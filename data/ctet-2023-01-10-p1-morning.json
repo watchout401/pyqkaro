@@ -1,0 +1,3049 @@
+[
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "In the field of child development, the concept of ‘brain plasticity’ suggests",
+  "options": [
+   "Entire period of childhood and adolescence is a sensitive period of cognitive development.",
+   "Development proceeds at same rate among all individuals.",
+   "Only heredity influences development, not environment.",
+   "Development in one domain doesn’t influence development in another domain."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Factors related to heredity of an individual and sources from environmental contexts",
+  "options": [
+   "have no influence on development.",
+   "interact in complex ways to shape development.",
+   "never interact or impact development.",
+   "have very minimal impact on development."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "Acchild acquires the earliest socialisation lessons from",
+  "options": [
+   "School",
+   "Media",
+   "Parents",
+   "Newspapers"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "As per Jean Piaget's theory of cognitive development, in which of the following stage do\nchildren begin to use symbols to represent objects ?",
+  "options": [
+   "Sensorimotor",
+   "Preoperational",
+   "Concrete operational",
+   "Formal operational"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "According to Jean Piaget, organised structures of knowledge in the brain are called",
+  "options": [
+   "Operations",
+   "Schemas",
+   "Reflexes",
+   "Concepts"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "‘Zone of Proximal Development’ concept in learning is discussed by",
+  "options": [
+   "Lawrence Kohlberg",
+   "Lev Vygotsky",
+   "Jean Piaget",
+   "Howard Gardner"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "While describing the process of thinking, Lev Vygotsky categorically emphasized on the\nimportance of",
+  "options": [
+   "Culture",
+   "Maturation",
+   "Negative feedback",
+   "Reinforcement"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Who among the following proposed a sequence of development stages to describe moral\nreasoning among children and adults ?",
+  "options": [
+   "B. F. Skinner",
+   "Howard Gardner",
+   "Lawrence Kohlberg",
+   "Lev Vygotsky"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nA teacher should provide a range of teaching-learning materials and educational resources in\nthe classroom and should encourage students to explore them.\nReason (R):\nStudents are capable of constructing knowledge in a conducive classroom environment.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "Both (A) and (R) false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "Intelligence Quotient (IQ) tests are often criticised for :",
+  "options": [
+   "biased norms",
+   "doing qualitative assessment",
+   "being culturally sensitive",
+   "incorporating social context of children"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "As per Lev Vygostsky, language _____ -",
+  "options": [
+   "hinders thinking",
+   "facilitates thinking",
+   "has no role in facilitating thinking",
+   "has very slight impact on thinking"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "Practice of limiting the optional choice of ‘Home Science’ for girls and ‘Physical Education’ for\nboys is grounded in",
+  "options": [
+   "Gender stereotypes",
+   "Inclusive approach",
+   "Gender equality",
+   "Discovery approach"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "Diversity ina classroom is a____ for teaching-learning process.",
+  "options": [
+   "Problem",
+   "Resource",
+   "Hinderance",
+   "Barrier"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following kind of assessment becomes ‘Assessment as learning’ for students ?",
+  "options": [
+   "Assessment done by the teacher at the end of session",
+   "Assessment done by special educator before the session",
+   "Self-assessment by students",
+   "Assessment done through standardised tests"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nA teacher should encourage students to revise questions and clarify doubts while learning\nabout a new concept.\nReason (R):\nRaising questions creates a block in development of critical thinking.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "For successful inclusion of students belonging to disadvantaged groups, which of the following\nis likely to cause hinderance ?",
+  "options": [
+   "Celebration of cultural and religious diversity",
+   "Acknowledgment of role models from their social groups",
+   "Highlighting differences in various practices and creating hierarchies among them",
+   "Inculcating a shared national identity and promoting a feeling of belongingness"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "Students with learning difficulties",
+  "options": [
+   "are all alike in academic characteristics.",
+   "should be taught in a special school.",
+   "are always hyperactive.",
+   "are likely to differ in their academic strengths and challenges."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "For successful inclusion of students with low vision, it is important to",
+  "options": [
+   "have appropriate assistive devices in the class",
+   "practice segregation of these students",
+   "fix their seat far from the board",
+   "deliver lessons only through visual presentation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Students having Attention Deficit Hyperactivity Disorder (ADHD) are likely to",
+  "options": [
+   "have persistent pattern of impulsivity.",
+   "stay in assigned seat for long period.",
+   "have high patience level to listen to everyone.",
+   "be very organised with their actions."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following strategy is likely to be effective in catering to the needs of students with\ngiftedness ?",
+  "options": [
+   "Giving additional time to comprehend information",
+   "Assiging simple and easy questions",
+   "Giving choice of self-initiated higher order thinking tasks",
+   "Keeping low expectations of success from them"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "To gain non-innate learnings such as playing a flute, playing chess",
+  "options": [
+   "some form of explicit instructions and intrinsic motivation are required.",
+   "any kind of explicit instructions or motivation are not required.",
+   "explicit instruction is required but any kind of motivation is not needed.",
+   "explicit instruction from any source is not required at all."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "Students learn best",
+  "options": [
+   "through text-books only",
+   "by repeating words of the teacher only",
+   "by interacting with their surroundings",
+   "through passive imitation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "Pedagogies which are dominantly__ yield to _____ of knowledge.\nby students.",
+  "options": [
+   "child-centric, construction",
+   "teacher-centric, construction",
+   "child-centric, mere reproduction",
+   "teacher-centric, destruction"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following type becomes a barrier to students’ engagement in learning process ?",
+  "options": [
+   "Assignment related to students lives.",
+   "Assignment based on students interest.",
+   "Assignment that are too easy for students.",
+   "Assignment giving value to students opinions."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "Learning should be",
+  "options": [
+   "meaningful and contextualised",
+   "decontextualised and meaningless",
+   "meaningful and decontextualised",
+   "contextualised and meaningless"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "While the process of problem-solving involves a lot of back and forth, yet typically the first step\nin the process of problem-solving process is",
+  "options": [
+   "finding appropriate solution",
+   "representing the problem",
+   "identifying the problem",
+   "evaluating the solution implemented"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Even before entering formal education, children develop fairly rich understanding of their\nsurroundings including the objects and events they encounter in their everyday life. A teacher\nshould",
+  "options": [
+   "Ignore their understandings completely.",
+   "Attempt to replace it with standardised school curriculum.",
+   "Give importance to this understanding for advancing their knowledge.",
+   "Consider this understanding faulty and irrelevant for learning."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A):\nSchools should ignore the emotional side of learning.\nReason (R):\nEmotions and cognition are not related.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "Education should aim at motivating students for",
+  "options": [
+   "Competition",
+   "Rote memorisation",
+   "Independent thinking",
+   "Passive knowledge reproduction"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "Learning can be facilitated by",
+  "options": [
+   "promoting entity view of ability",
+   "not sharing the objectives of task with learners",
+   "increasing competition among students",
+   "providing opportunties for reflection"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "{Sum of multiples of 5 from 15 to 30 + HCF of 24 and 40 - smallest prime number} is equal to",
+  "options": [
+   "92",
+   "93",
+   "96",
+   "97"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "What must be added to (6 + 0.6 + 0.06 + 0.006) to obtain the number 7 ?",
+  "options": [
+   "0.034",
+   "0.334",
+   "0.340",
+   "0.343"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "The sum of five consecutive even numbers is 60. What will be the sum, if the next two even\nnumbers are also added to it ?",
+  "options": [
+   "90",
+   "94",
+   "96",
+   "98"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "Scales, pencils and erasers are available in packets of 6, 10 and 12 respectively. If a\nshopkeeper wants to buy equal number of these items, then what is the minimum number of\npackets of scales, pencils and erasers respectively he needs to buy ?",
+  "options": [
+   "9,7,5",
+   "8, 8,8",
+   "10, 6,5",
+   "6, 5, 10"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "Shivani’s mothers gave her = 300 on standing first in an examination. She gave one-fourth of\nthe money to her brother, one-third of the remaining to her younger sister and kept the\nremaining money for herself. How much money (in 2) did she keep for herself ?",
+  "options": [
+   "125",
+   "150",
+   "165",
+   "215"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "Raghav wants to purchase the following items. Prices and quantities required are given below :\nItem _____ Price _____ Quantity\nMilk _____ = 50 per litre _____ 1 litre\nCurd _____ 280 per kg _____ 250g\nMangoes _____ 260 per kg _____ 4\n1 2 kg\nBananas _____ 24 each _____ ; dozen\nIf he has 2 190 with him, then which of the following statements is correct ?",
+  "options": [
+   "He has exact amount for purchasing the required items.",
+   "He is short by",
+   "He has enough money to purchase 75 g more curd.",
+   "He will have a balance of 2 4 with him."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is true ?",
+  "options": [
+   "3 right angles = 300°",
+   "35 tight angles = 315°",
+   "2 right angles = 190",
+   "25 AAT = 215°"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-options",
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following cannot be the lengths of the sides of a right angled triangle ?",
+  "options": [
+   "15m, 8em, 17cm",
+   "6 cm, 8 cm, 10 cm",
+   "4-cm, 5 cm, 6 cm",
+   "5 cm, 12cm, 13cm"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "How many capital letters of the English alphabets have rotational symmetry ?",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "8"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "From a 12cm long and 8 cm wide rectangular sheet, squares of sides of 3 cm are cut off from\nall the corners. What is the area (in cm) of the remaining sheet ?",
+  "options": [
+   "50",
+   "60",
+   "72",
+   "84"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "Train P leaves station A at 6:40 o'clock and reaches station B at 21:30 o'clock on the same\nday. Train Q leaves station A at 19:10 o'clock and reaches station B at 10:50 o'clock the next\nday. Which train takes more time and how much more time (in minutes) ?",
+  "options": [
+   "P, 30",
+   "P,40",
+   "Q, 50",
+   "Q,70"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "Ankit runs on a circular track of length 400 m. He makes 3 rounds daily on it. How much\ndistance (in km) does he cover on the track in a week ?",
+  "options": [
+   "7.2",
+   "8.4",
+   "8.8",
+   "9.4"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "What comes next in the folllowing pattern ?\n1A1,4B 8, 9C 27, 16 D 64,",
+  "options": [
+   "25 D 125",
+   "25 E 100",
+   "25 E 125",
+   "36 E 100"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "540 students of a school voted for the best group song presented in a competition. Then, on\nthe basis of the obtained votes, these group songs A, B, C and D were represented on a pie\nchart by angles of 120\ngroup song B ? (Assume that one student has voted only for one group song.)\n(4) 100\n(2) 120\n(3) 140\n(4) 150\nwe fart & aye ae ofearitrar H weg aaa aa TAT qa form 540\nFrarteat + waar Prat | oct Hat he ATaTe Te St AYES AAT A, B, C az D aT\nTH We ate STF feta fear wan, fae few qa FH ee Oe HAT: 120°,\n80\n(mera atte Ph aH rears Hart Wee aS As Hh fers Aa sar S 1)",
+  "options": [
+   "100",
+   "120",
+   "140",
+   "150"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "The following table shows the marks in English and Mathemathics obtained by four friends :\nEnglish _____ Mathematics\nYogesh _____ 72 _____ 64\nJoseph _____ 75 _____ 68\nVinita _____ 69 _____ 79\nDevika _____ 73 _____ 76\nWhich of the options given below is correct ?",
+  "options": [
+   "Joseph obtained maximum marks in English but minimum marks in Mathematics.",
+   "Devika got maximum marks in English and Mathematics combined.",
+   "Vinita obtained maximum marks in English as well as in Mathematics.",
+   "Yogesh obtained least marks in English as well as in Mathematics."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "Theorems in mathematics can be proved by using",
+  "options": [
+   "Experimentation",
+   "Deduction",
+   "Verification",
+   "Observation"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is the best example of a crude method of assessment that encourages\nmechanical computation and rote memorization ?",
+  "options": [
+   "Asking students to solve problems given in a worksheet by consulting peers and taking teacher’s assistance.",
+   "Asking students to recite multiplication tables and formulae as these are basic skills required for computation.",
+   "Posing a real problem for students to solve that involves mathematical computations and concepts.",
+   "Taking regular formative assessment after every key topic is being discussed or taught in class."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not true with respect to Van Hiele’s Theory of Geometric Thinking ?",
+  "options": [
+   "The levels are age dependent.",
+   "The levels are developmental.",
+   "The levels are sequential.",
+   "The levels move from concrete to abstract thinking in geometry."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following statements related with use(s) of games in mathematics is/are true\n?\n(a) New concepts can be developed only through formal lecturing and not\nthrough games.\n(b) Games can be effectively used for practising newly developed mathematical\nskills.\n(c) Games cannot be used for assesment.\nChoose the correct option :",
+  "options": [
+   "Only (a)",
+   "Only (b)",
+   "(b) and (c)",
+   "(a) and (c)"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "A-student in your class is able to infer that if set A has more objects than set B and set B has\nmore objects than set C, then set A will have more objects than set C.\nWhich of the following measurement principles the student seems to have acquired ?",
+  "options": [
+   "Proportional thinking",
+   "Commutativity",
+   "Conservation",
+   "Transitivity"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "Study of patterns has been promoted at primary level because :",
+  "options": [
+   "Patterns are artistic in nature.",
+   "Itis easy for a teacher to teach patterns at primary level.",
+   "Patterns lay the base for many mathematical concepts.",
+   "In primary grades, the syllabus is very less so children can be engaged in drawing patterns."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "While introducing the concept of numbers to class-I students, Mr. Abdullah, uses various\nobjects/materials such as pencils, balls, toffees, etc.\nWhich of the following represents the most appropriate reason to use this strategy ?",
+  "options": [
+   "To bring students’ attention towards familiar objects.",
+   "To have some leisure time in a mathematics class.",
+   "Numbers, being an abstract concept, require concrete examples for conceptualisation.",
+   "Students need to be motivated to learn number concepts."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "In Synthetic method, we proceed from",
+  "options": [
+   "Known to unknown",
+   "Unknown to known",
+   "Complex to simple",
+   "Example to rule"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework 2005, the textbooks of mathematics at primary\nlevel must include :",
+  "options": [
+   "Technical mathematical vocabulary.",
+   "Mathematical stories, games and activities.",
+   "Formal algorithms to solve questions.",
+   "Precise definitions of mathematical concepts."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "Evaluation is useful for various stakeholders in education. For a teacher, as one of the\nstakeholders, evaluation is helpful to",
+  "options": [
+   "Frame syllabus and develop curriculum",
+   "Give important information about how to run a school",
+   "Identify both general and individualised learning challenges faced by students",
+   "Take valuable and serious administrative decisions"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "Achild in a mathematics classroom, writes\n478>4-9\n7:26 >7:3\nWhich of the following is the most appropriate reason for this error ? The child",
+  "options": [
+   "is careless and inattentive in the class.",
+   "needs to be given more similar problems to practise.",
+   "has over-generalized the rule that a three-digit number is greater than a two-digit number.",
+   "has mathematical learning disabilities."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework 2005, primary level mathematics teaching and\nlearning should focus on",
+  "options": [
+   "learning mathematical terminologies",
+   "memorizing of algorithms",
+   "mathematical explorations through activities",
+   "rigorous practice of solving questions"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not true about nature of mathematics ?",
+  "options": [
+   "Itis based on logical reasoning",
+   "It has its own unique language and symbols",
+   "Itis abstract in nature",
+   "It has a very limited application in other disciplines"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework 2005, the statement, “School mathematics can\nplay a significant role in developing estimation and approximation skills” is",
+  "options": [
+   "Not true since mathematics is a subject which requires exact answers.",
+   "True since students may approximate the answers as it is difficult to remember many formulae and algorithms.",
+   "True since it helps in saving time in solving problems.",
+   "True since solutions to many scientific, mathematical and everyday problems involve estimation and approximation."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following would be least appropriate to teach fractions to students at primary\nlevel?",
+  "options": [
+   "Using pictorial representations of fractions.",
+   "Differentiating between fractions and natural numbers using definitions.",
+   "Using daily life examples of part and whole relationships.",
+   "Using paper-folding techniques to represent various fractions."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "A tourist has reported as follows :\n“lam in a village. Heavy rains is a common feature at this place. Hence, the villagers have\nmade their houses almost 10 to 12 ft (i.e., 3 to 3.5 metres) above the ground on the bamboo\npillars. The inner sides are also made of wood. The roofs are slopy.”\nThe village must be in",
+  "options": [
+   "Himachal Pradesh",
+   "Uttarakhand",
+   "Assam",
+   "Andhra Pradesh"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "The largest fair/tribal festival in South India is",
+  "options": [
+   "Kumbha Mela",
+   "Sammakka Saralamma Jatara",
+   "Kharchi Festival",
+   "Gangaji Fair"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "[tis a social concern that sewage in many cities in India is still",
+  "options": [
+   "cleaned by machines",
+   "cleaned by manual scavengers",
+   "the best facility",
+   "is owned by private companies"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "Pochampalli is the name of",
+  "options": [
+   "folk art paintings made with special colours",
+   "sarees with traditional geometric patterns of dying",
+   "type of goats whose fine wool is used for making shawls",
+   "range of ancient Indian temples"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q65",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements :\nA. Lieutenant Commander Wahida Prism is a doctor in the Indian Navy.\nB. Wahida Prism comes from a very small village and has done her schooling\nfrom a government school.\nC. Wahida Prism is the first woman to lead a parade.\nD. Wahida Prism is a medical officer and just gives medicine to the patients.\nThe correct statements is/are :",
+  "options": [
+   "Only A",
+   "A andD",
+   "A, BandC",
+   "A, B andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "The unique art of embroidery of Varanasi is",
+  "options": [
+   "Zardozi",
+   "Toda",
+   "Phulkari",
+   "Kantha"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following would one use for travelling to space ?",
+  "options": [
+   "A satellite",
+   "A rocket",
+   "An airplane",
+   "A meteoroid"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "People from villages migrate to cities and towns",
+  "options": [
+   "for better hygiene and open spaces",
+   "for better air quality and health provisions",
+   "for better job opportunities and educational facilities",
+   "for better water quality and social rules"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "We observe that in urban areas most of the wells which were functional about 40 years ago\nhave dried up. Consider the following possible reasons for drying up of water in the wells.\nA. No one wants to use well as there are taps in every home.\nB. People love to draw underground water using electric motor.\nC. The soil around the trees, wells and nearby areas is now covered with\ncement/ coal tar to make the surrounding clean.\nD. The lakes (ponds) in which rainwater used to collect are no longer there.\nTall buildings may be seen in those places.\nThe correct answers are",
+  "options": [
+   "A, B and C",
+   "B, C andD",
+   "A, C andD",
+   "A, BandD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "On account of Yoga day celebrations, an EVS teacher decided to take 5\" grade students on a\ntour to the ‘Yoga capital of the World’, which is",
+  "options": [
+   "Ranikhet",
+   "Ooty",
+   "Rishikesh",
+   "Gangtok"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "At home, children are told to eat slowly and chew well. The most appropriate reason/s is/are\nA. they eat less\nB. their teeth remain safe\nC. they don’t drink water while eating\nD. their food digests properly\nChoose the correct option :",
+  "options": [
+   "AandB",
+   "B andD",
+   "A, B andD",
+   "Only D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "Highest class of roads which are mostly 6 lanes or above are called",
+  "options": [
+   "National highways",
+   "Airways",
+   "Expressways",
+   "Waterways"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Solve the following riddle :\n“On my head | have a crest,\nAll say | dance the best,\nOf my feathers | am proud.”\nlam",
+  "options": [
+   "Parrot",
+   "Dove",
+   "Duck",
+   "Peacock"
+  ],
+  "flags": [
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "The popular art and craft of Daman and Diu is :",
+  "options": [
+   "Bamboo craft",
+   "Warli painting",
+   "Stoneware",
+   "Tortoise shell craft"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "Vitamins and minerals are called micronutrients because",
+  "options": [
+   "they can only be obtained by artificial supplements.",
+   "their deficiency causes various kinds of diseases.",
+   "they are required by humans in smaller amounts.",
+   "they are important components of all food items."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements explains the fact that Environmental Studies is an\ninter-disciplinary subject ?\nA. It integrates the knowledge of various subjects for understanding all the aspects\nof environments.\nB. It is an interdisciplinary area which includes concepts in various forms.\nC. Itis an area of interaction between biological, social and cultural environments.\nD. Itis an area of interaction and mutual dependence between living and non-living\ncomponents.\nE. It is the prior preparation of science and social science subjects of upper\nprimary classes.",
+  "options": [
+   "A, Bandc",
+   "B, C andD",
+   "C, D andE",
+   "A, BandE"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "Theme-based approach in EVS helps in",
+  "options": [
+   "covering all concepts and issues",
+   "developing sensitivity towards the environment",
+   "developing student-teacher relationship",
+   "accessing knowledge holistically"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements explain the nature of CCE ?\nA. This is an assessment which is done at the end of lesson and year.\nB. This is an assessment of what has been learnt instead of assessment for\nlearning.\nC. This is providing an opportunity to learn constructively.\nD. This is an assessment for learning instead of assessment of what has been\nlearnt.",
+  "options": [
+   "AandB",
+   "B and C",
+   "C andD",
+   "A andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "CCEin EVS stands for",
+  "options": [
+   "Continuous and Cumulative Evaluation",
+   "Cumulative and Cognitive Evaluation",
+   "Comprehensive and Cumulative Evaluation",
+   "Continuous and Comprehensive Evaluation"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements are the objective of EVS ?\nA. To provide direct information, definitions & description about the environment.\nB. To develop sensitivity towards current environmental issues.\nC. To generate situations to interact with environment and acquire knowledge by self.\nD. To develop the efficiency to remove the environmental problems.",
+  "options": [
+   "A andB",
+   "Bandc",
+   "B, CandD",
+   "A, B and D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "In EVS, an environment as a concept is meant to include",
+  "options": [
+   "physical environment and biological environment",
+   "biological environment, physical environment, socio-cultural environment",
+   "physical environment and socio-cultural environment",
+   "biological environment, life processes and systems, socio-cultural environment"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q82",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "While waiting for the school bus in the morning, Mona was asking her son Jayesh, facts and\ndefinitions for the EVS test to be held today.\nWhich of the following statements are big barriers for learning of Jayesh ?\nA. Mona is helping Jayesh by doing so, because by revising, Jayesh will learn\nfacts and definitions by heart.\nB. Mona is helping Jayesh by doing so, because facts and definitions are learnt\nbetter in the morning hours.\nC. Mona is making Jayesh anxious by asking facts and definitions, instead of\nnurturing natural curiosity.\nD. Mona is making Jayesh anxious by asking facts and definitions instead of\ndeveloping process skills.",
+  "options": [
+   "A, B and C",
+   "B, C andD",
+   "C andD",
+   "AandB"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "EVS text book is\nA. Child-centred\nB. Teacher-centred\nC. Subject-centred\nD. Community-centred",
+  "options": [
+   "Only A",
+   "A and C",
+   "A andB",
+   "A andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "While teaching “Foods” to class IV students, Rukmini made the students eat “Chaat” a popular\nfood, She asked students to describe the taste and guess the ingredients used in the chaat.\nThis approach will help in the development of which of the following type of process skill ?",
+  "options": [
+   "Theoretical skill",
+   "Practical skill",
+   "Observation skill",
+   "Skill of describing"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q85",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "The skills developed by students when they conduct the activity given in the topic ‘what floats,\nwhat sinks’ are",
+  "options": [
+   "Observation, Discovery, Discussions",
+   "Interviewing, Questioning, Cooperation",
+   "Observation, Recording, Analysis",
+   "Explanation, Discussion, Concern for Justice & Equality"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Radha, an EVS teacher was making “Poori” at her home on Diwali. Her daughter Geeta\nwondered why the poori puffed on frying. As a teacher what should Radha do ?\nA. Tell her that water molecules get converted into steam and poori gets puffed\ndue to steam thus formed.\nB. Ask her to think about other similar eatables that get puffed like “chapati” and\nthink about the reason.\nC. Ask her to think about the reason and explain why poori gets puffed upon frying\nin oil.\nD. Show her that plate covering the rice utensil during cooking also moves\nupwards and ask why it moves upwards.",
+  "options": [
+   "AandB",
+   "BandC",
+   "C andD",
+   "B andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "In class IV, chapter on ‘Changing Times’, students are expected to interact with their\ngrandparents to find out about their childhood. This approach relies on",
+  "options": [
+   "History",
+   "Archaeology",
+   "Written records",
+   "Oral history"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "Ina camp, during evening Nayeema asked students to sweep their room for cleaning it. Mani\nsaid, “My grandmother says that if we sweep the house after sunset, we will become poor.”\nWhat should Nayeema do ?",
+  "options": [
+   "Tell Mani that no such thing happens if we sweep the house in the evening.",
+   "Tell Mani that keeping the place where we live clean is essential and so sweeping must be done.",
+   "Ask Mani if she has swept the house earlier to see what happens when sweeping is done after sunset.",
+   "Tell Mani to sweep the room and test whether she becomes poor by doing so."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "Students are encouraged to actively engage in the learning process thus developing practical\nskills that will be of help in their lives later. Such an idea depends upon",
+  "options": [
+   "Discovery approach",
+   "Inquiry method",
+   "Conceptual approach",
+   "Experiential learning"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "While on a visit to the zoo, students were observing rabbits. Kiran asked the teacher, “Which is\nthe rabbit who ran the race with the tortoise ? Where is the tortoise ?”\nKiran’s questions indicate which of the following objectives of EVS learning ?",
+  "options": [
+   "To connect children with the explorative activities",
+   "To nourish the creativity of children",
+   "To develop an awareness towards environmental issues",
+   "To develop sensitivity towards wild animals"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 91,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Scientists discovered that some naturally-occurring lake bacteria grow faster and more\nefficiently on the remains of plastic bags than on natural matter like leaves and twigs. The\nstudy involved sampling 29 lakes across Scandinavia between August and September 2019.\n2. The carbon compounds in plastic are broken down by bacteria and used as food for their\ngrowth. The effect is quite apparent: when plastic pollution raised the overall carbon level in\nlake water by just 4%, the rate of bacterial growth more than doubled. According to the\nfindings, the plastic pollution in lakes is likely ‘priming’ the bacteria for rapid growth. It's almost\nlike the plastic pollution is getting the bacteria’s appetite going. This suggests that plastic\npollution is stimulating the whole food web in lakes, because more bacteria means more food\nfor the bigger organisms like ducks and fish.\n3. Enriching waters with particular species of bacteria could be a natural way to remove plastic\npollution from the environment according to the researchers. Lake bacteria were found to\nprefer plastic-derived carbon compounds over natural ones. The scientists believe this is\nbecause the carbon compounds from plastics are easier for the bacteria to break down and\nuse as food.\n4. The effect varied depending on the diversity of bacterial species present in the lake water —\nlakes with more different species were better at breaking down plastic pollution. The study also\nfound that bacteria removed more plastic pollution in lakes that had fewer unique natural\ncarbon compounds. This is because the bacteria in the lake water had fewer other food\nsources.\n5. The results will help to prioritize lakes where pollution control is most urgent and to identify\nmicrobes that could be harnessed to help break down plastic waste and better manage\nenvironmental pollution.\n6. This does not condone ongoing plastic pollution, the scientists caution. Some of the\ncompounds within plastics can have toxic effects on the environment, particularly at high\nconcentrations. If a lake has a lot of plastic pollution, but low bacterial diversity and a lot of\ndifferent natural organic compounds, then its ecosystem will be more vulnerable to damage.",
+  "question": "Which of the following words is opposite in meaning to the word ‘apparent’ as used in para 2 of\nthe passage?",
+  "options": [
+   "seeming",
+   "invisible",
+   "possible",
+   "clear"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 92,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Scientists discovered that some naturally-occurring lake bacteria grow faster and more\nefficiently on the remains of plastic bags than on natural matter like leaves and twigs. The\nstudy involved sampling 29 lakes across Scandinavia between August and September 2019.\n2. The carbon compounds in plastic are broken down by bacteria and used as food for their\ngrowth. The effect is quite apparent: when plastic pollution raised the overall carbon level in\nlake water by just 4%, the rate of bacterial growth more than doubled. According to the\nfindings, the plastic pollution in lakes is likely ‘priming’ the bacteria for rapid growth. It's almost\nlike the plastic pollution is getting the bacteria’s appetite going. This suggests that plastic\npollution is stimulating the whole food web in lakes, because more bacteria means more food\nfor the bigger organisms like ducks and fish.\n3. Enriching waters with particular species of bacteria could be a natural way to remove plastic\npollution from the environment according to the researchers. Lake bacteria were found to\nprefer plastic-derived carbon compounds over natural ones. The scientists believe this is\nbecause the carbon compounds from plastics are easier for the bacteria to break down and\nuse as food.\n4. The effect varied depending on the diversity of bacterial species present in the lake water —\nlakes with more different species were better at breaking down plastic pollution. The study also\nfound that bacteria removed more plastic pollution in lakes that had fewer unique natural\ncarbon compounds. This is because the bacteria in the lake water had fewer other food\nsources.\n5. The results will help to prioritize lakes where pollution control is most urgent and to identify\nmicrobes that could be harnessed to help break down plastic waste and better manage\nenvironmental pollution.\n6. This does not condone ongoing plastic pollution, the scientists caution. Some of the\ncompounds within plastics can have toxic effects on the environment, particularly at high\nconcentrations. If a lake has a lot of plastic pollution, but low bacterial diversity and a lot of\ndifferent natural organic compounds, then its ecosystem will be more vulnerable to damage.",
+  "question": "Which one of the following words is similar in meaning to the word ‘unique’ as used in para 4 of\nthe passage?",
+  "options": [
+   "ordinary",
+   "similar",
+   "irrelevant",
+   "extraordinary"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 93,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Scientists discovered that some naturally-occurring lake bacteria grow faster and more\nefficiently on the remains of plastic bags than on natural matter like leaves and twigs. The\nstudy involved sampling 29 lakes across Scandinavia between August and September 2019.\n2. The carbon compounds in plastic are broken down by bacteria and used as food for their\ngrowth. The effect is quite apparent: when plastic pollution raised the overall carbon level in\nlake water by just 4%, the rate of bacterial growth more than doubled. According to the\nfindings, the plastic pollution in lakes is likely ‘priming’ the bacteria for rapid growth. It's almost\nlike the plastic pollution is getting the bacteria’s appetite going. This suggests that plastic\npollution is stimulating the whole food web in lakes, because more bacteria means more food\nfor the bigger organisms like ducks and fish.\n3. Enriching waters with particular species of bacteria could be a natural way to remove plastic\npollution from the environment according to the researchers. Lake bacteria were found to\nprefer plastic-derived carbon compounds over natural ones. The scientists believe this is\nbecause the carbon compounds from plastics are easier for the bacteria to break down and\nuse as food.\n4. The effect varied depending on the diversity of bacterial species present in the lake water —\nlakes with more different species were better at breaking down plastic pollution. The study also\nfound that bacteria removed more plastic pollution in lakes that had fewer unique natural\ncarbon compounds. This is because the bacteria in the lake water had fewer other food\nsources.\n5. The results will help to prioritize lakes where pollution control is most urgent and to identify\nmicrobes that could be harnessed to help break down plastic waste and better manage\nenvironmental pollution.\n6. This does not condone ongoing plastic pollution, the scientists caution. Some of the\ncompounds within plastics can have toxic effects on the environment, particularly at high\nconcentrations. If a lake has a lot of plastic pollution, but low bacterial diversity and a lot of\ndifferent natural organic compounds, then its ecosystem will be more vulnerable to damage.\nWhich part of speech does the underlined word belong to in the following sentence?",
+  "question": "If a lake has a lot of plastic pollution, but low bacterial diversity and a lot of different natural\norganic compounds, then its ecosystem will be more vulnerable to damage.",
+  "options": [
+   "conjunction",
+   "preposition",
+   "adverb",
+   "pronoun"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 94,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Scientists discovered that some naturally-occurring lake bacteria grow faster and more\nefficiently on the remains of plastic bags than on natural matter like leaves and twigs. The\nstudy involved sampling 29 lakes across Scandinavia between August and September 2019.\n2. The carbon compounds in plastic are broken down by bacteria and used as food for their\ngrowth. The effect is quite apparent: when plastic pollution raised the overall carbon level in\nlake water by just 4%, the rate of bacterial growth more than doubled. According to the\nfindings, the plastic pollution in lakes is likely ‘priming’ the bacteria for rapid growth. It's almost\nlike the plastic pollution is getting the bacteria’s appetite going. This suggests that plastic\npollution is stimulating the whole food web in lakes, because more bacteria means more food\nfor the bigger organisms like ducks and fish.\n3. Enriching waters with particular species of bacteria could be a natural way to remove plastic\npollution from the environment according to the researchers. Lake bacteria were found to\nprefer plastic-derived carbon compounds over natural ones. The scientists believe this is\nbecause the carbon compounds from plastics are easier for the bacteria to break down and\nuse as food.\n4. The effect varied depending on the diversity of bacterial species present in the lake water —\nlakes with more different species were better at breaking down plastic pollution. The study also\nfound that bacteria removed more plastic pollution in lakes that had fewer unique natural\ncarbon compounds. This is because the bacteria in the lake water had fewer other food\nsources.\n5. The results will help to prioritize lakes where pollution control is most urgent and to identify\nmicrobes that could be harnessed to help break down plastic waste and better manage\nenvironmental pollution.\n6. This does not condone ongoing plastic pollution, the scientists caution. Some of the\ncompounds within plastics can have toxic effects on the environment, particularly at high\nconcentrations. If a lake has a lot of plastic pollution, but low bacterial diversity and a lot of\ndifferent natural organic compounds, then its ecosystem will be more vulnerable to damage.\nWhich part of the sentence contains an error?\nMostly the newly recruited officers have no experience in the public sector.",
+  "question": "(a) _____ (b) _____ (c) _____ (d)",
+  "options": [
+   "(b)",
+   "()",
+   "(c)",
+   "(a)"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 95,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Scientists discovered that some naturally-occurring lake bacteria grow faster and more\nefficiently on the remains of plastic bags than on natural matter like leaves and twigs. The\nstudy involved sampling 29 lakes across Scandinavia between August and September 2019.\n2. The carbon compounds in plastic are broken down by bacteria and used as food for their\ngrowth. The effect is quite apparent: when plastic pollution raised the overall carbon level in\nlake water by just 4%, the rate of bacterial growth more than doubled. According to the\nfindings, the plastic pollution in lakes is likely ‘priming’ the bacteria for rapid growth. It's almost\nlike the plastic pollution is getting the bacteria’s appetite going. This suggests that plastic\npollution is stimulating the whole food web in lakes, because more bacteria means more food\nfor the bigger organisms like ducks and fish.\n3. Enriching waters with particular species of bacteria could be a natural way to remove plastic\npollution from the environment according to the researchers. Lake bacteria were found to\nprefer plastic-derived carbon compounds over natural ones. The scientists believe this is\nbecause the carbon compounds from plastics are easier for the bacteria to break down and\nuse as food.\n4. The effect varied depending on the diversity of bacterial species present in the lake water —\nlakes with more different species were better at breaking down plastic pollution. The study also\nfound that bacteria removed more plastic pollution in lakes that had fewer unique natural\ncarbon compounds. This is because the bacteria in the lake water had fewer other food\nsources.\n5. The results will help to prioritize lakes where pollution control is most urgent and to identify\nmicrobes that could be harnessed to help break down plastic waste and better manage\nenvironmental pollution.\n6. This does not condone ongoing plastic pollution, the scientists caution. Some of the\ncompounds within plastics can have toxic effects on the environment, particularly at high\nconcentrations. If a lake has a lot of plastic pollution, but low bacterial diversity and a lot of\ndifferent natural organic compounds, then its ecosystem will be more vulnerable to damage.",
+  "question": "Which is the word of caution given by the scientists?",
+  "options": [
+   "Some bacteria feed on remains of plastic bags.",
+   "Plastic pollution is stimulating the whole food web in lakes.",
+   "Bacteria can remove plastic pollution from lakes.",
+   "Compounds within plastics can have toxic effect on the environment."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 96,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Scientists discovered that some naturally-occurring lake bacteria grow faster and more\nefficiently on the remains of plastic bags than on natural matter like leaves and twigs. The\nstudy involved sampling 29 lakes across Scandinavia between August and September 2019.\n2. The carbon compounds in plastic are broken down by bacteria and used as food for their\ngrowth. The effect is quite apparent: when plastic pollution raised the overall carbon level in\nlake water by just 4%, the rate of bacterial growth more than doubled. According to the\nfindings, the plastic pollution in lakes is likely ‘priming’ the bacteria for rapid growth. It's almost\nlike the plastic pollution is getting the bacteria’s appetite going. This suggests that plastic\npollution is stimulating the whole food web in lakes, because more bacteria means more food\nfor the bigger organisms like ducks and fish.\n3. Enriching waters with particular species of bacteria could be a natural way to remove plastic\npollution from the environment according to the researchers. Lake bacteria were found to\nprefer plastic-derived carbon compounds over natural ones. The scientists believe this is\nbecause the carbon compounds from plastics are easier for the bacteria to break down and\nuse as food.\n4. The effect varied depending on the diversity of bacterial species present in the lake water —\nlakes with more different species were better at breaking down plastic pollution. The study also\nfound that bacteria removed more plastic pollution in lakes that had fewer unique natural\ncarbon compounds. This is because the bacteria in the lake water had fewer other food\nsources.\n5. The results will help to prioritize lakes where pollution control is most urgent and to identify\nmicrobes that could be harnessed to help break down plastic waste and better manage\nenvironmental pollution.\n6. This does not condone ongoing plastic pollution, the scientists caution. Some of the\ncompounds within plastics can have toxic effects on the environment, particularly at high\nconcentrations. If a lake has a lot of plastic pollution, but low bacterial diversity and a lot of\ndifferent natural organic compounds, then its ecosystem will be more vulnerable to damage.",
+  "question": "What does the writer mean by the expression ‘bacteria’s appetite going’?",
+  "options": [
+   "hunger increases",
+   "hunger decreases phenomenally",
+   "no change in hunger",
+   "hunger decreases gradually"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 97,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Scientists discovered that some naturally-occurring lake bacteria grow faster and more\nefficiently on the remains of plastic bags than on natural matter like leaves and twigs. The\nstudy involved sampling 29 lakes across Scandinavia between August and September 2019.\n2. The carbon compounds in plastic are broken down by bacteria and used as food for their\ngrowth. The effect is quite apparent: when plastic pollution raised the overall carbon level in\nlake water by just 4%, the rate of bacterial growth more than doubled. According to the\nfindings, the plastic pollution in lakes is likely ‘priming’ the bacteria for rapid growth. It's almost\nlike the plastic pollution is getting the bacteria’s appetite going. This suggests that plastic\npollution is stimulating the whole food web in lakes, because more bacteria means more food\nfor the bigger organisms like ducks and fish.\n3. Enriching waters with particular species of bacteria could be a natural way to remove plastic\npollution from the environment according to the researchers. Lake bacteria were found to\nprefer plastic-derived carbon compounds over natural ones. The scientists believe this is\nbecause the carbon compounds from plastics are easier for the bacteria to break down and\nuse as food.\n4. The effect varied depending on the diversity of bacterial species present in the lake water —\nlakes with more different species were better at breaking down plastic pollution. The study also\nfound that bacteria removed more plastic pollution in lakes that had fewer unique natural\ncarbon compounds. This is because the bacteria in the lake water had fewer other food\nsources.\n5. The results will help to prioritize lakes where pollution control is most urgent and to identify\nmicrobes that could be harnessed to help break down plastic waste and better manage\nenvironmental pollution.\n6. This does not condone ongoing plastic pollution, the scientists caution. Some of the\ncompounds within plastics can have toxic effects on the environment, particularly at high\nconcentrations. If a lake has a lot of plastic pollution, but low bacterial diversity and a lot of\ndifferent natural organic compounds, then its ecosystem will be more vulnerable to damage.",
+  "question": "According to the scientists, what could be harnessed to help break down plastic waste?",
+  "options": [
+   "bacteria",
+   "microbes",
+   "bigger organisms",
+   "leaves and twigs"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 98,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Scientists discovered that some naturally-occurring lake bacteria grow faster and more\nefficiently on the remains of plastic bags than on natural matter like leaves and twigs. The\nstudy involved sampling 29 lakes across Scandinavia between August and September 2019.\n2. The carbon compounds in plastic are broken down by bacteria and used as food for their\ngrowth. The effect is quite apparent: when plastic pollution raised the overall carbon level in\nlake water by just 4%, the rate of bacterial growth more than doubled. According to the\nfindings, the plastic pollution in lakes is likely ‘priming’ the bacteria for rapid growth. It's almost\nlike the plastic pollution is getting the bacteria’s appetite going. This suggests that plastic\npollution is stimulating the whole food web in lakes, because more bacteria means more food\nfor the bigger organisms like ducks and fish.\n3. Enriching waters with particular species of bacteria could be a natural way to remove plastic\npollution from the environment according to the researchers. Lake bacteria were found to\nprefer plastic-derived carbon compounds over natural ones. The scientists believe this is\nbecause the carbon compounds from plastics are easier for the bacteria to break down and\nuse as food.\n4. The effect varied depending on the diversity of bacterial species present in the lake water —\nlakes with more different species were better at breaking down plastic pollution. The study also\nfound that bacteria removed more plastic pollution in lakes that had fewer unique natural\ncarbon compounds. This is because the bacteria in the lake water had fewer other food\nsources.\n5. The results will help to prioritize lakes where pollution control is most urgent and to identify\nmicrobes that could be harnessed to help break down plastic waste and better manage\nenvironmental pollution.\n6. This does not condone ongoing plastic pollution, the scientists caution. Some of the\ncompounds within plastics can have toxic effects on the environment, particularly at high\nconcentrations. If a lake has a lot of plastic pollution, but low bacterial diversity and a lot of\ndifferent natural organic compounds, then its ecosystem will be more vulnerable to damage.\nRead the following statements :\nA: Lake bacteria prefers natural carbon compounds over plastic derived ones.",
+  "question": "B: Plastic pollution increases the rate of bacterial growth.",
+  "options": [
+   "Ais correct, B is incorrect.",
+   "Ais incorrect, B is correct.",
+   "Both A and B are correct.",
+   "Both A and B are incorrect."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 99,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Scientists discovered that some naturally-occurring lake bacteria grow faster and more\nefficiently on the remains of plastic bags than on natural matter like leaves and twigs. The\nstudy involved sampling 29 lakes across Scandinavia between August and September 2019.\n2. The carbon compounds in plastic are broken down by bacteria and used as food for their\ngrowth. The effect is quite apparent: when plastic pollution raised the overall carbon level in\nlake water by just 4%, the rate of bacterial growth more than doubled. According to the\nfindings, the plastic pollution in lakes is likely ‘priming’ the bacteria for rapid growth. It's almost\nlike the plastic pollution is getting the bacteria’s appetite going. This suggests that plastic\npollution is stimulating the whole food web in lakes, because more bacteria means more food\nfor the bigger organisms like ducks and fish.\n3. Enriching waters with particular species of bacteria could be a natural way to remove plastic\npollution from the environment according to the researchers. Lake bacteria were found to\nprefer plastic-derived carbon compounds over natural ones. The scientists believe this is\nbecause the carbon compounds from plastics are easier for the bacteria to break down and\nuse as food.\n4. The effect varied depending on the diversity of bacterial species present in the lake water —\nlakes with more different species were better at breaking down plastic pollution. The study also\nfound that bacteria removed more plastic pollution in lakes that had fewer unique natural\ncarbon compounds. This is because the bacteria in the lake water had fewer other food\nsources.\n5. The results will help to prioritize lakes where pollution control is most urgent and to identify\nmicrobes that could be harnessed to help break down plastic waste and better manage\nenvironmental pollution.\n6. This does not condone ongoing plastic pollution, the scientists caution. Some of the\ncompounds within plastics can have toxic effects on the environment, particularly at high\nconcentrations. If a lake has a lot of plastic pollution, but low bacterial diversity and a lot of\ndifferent natural organic compounds, then its ecosystem will be more vulnerable to damage.\nWhat are the effects of increasing plastic pollution in lakes?\nA. Appetite of lake bacteria grows.\nB. Carbon level of lake water increases.\nC. Lake bacteria start disappearing.",
+  "question": "D. Increase in appetite of ducks and fish.",
+  "options": [
+   "A,B",
+   "B,C",
+   "A,D",
+   "A,C"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 100,
+  "part": "IV",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n”\n“And where are they? | pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "question": "The poet wants to highlight the little girl’s",
+  "options": [
+   "innocence and simplicity",
+   "foolishness",
+   "stubborn attitude",
+   "irrational behaviour"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 101,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n”\n“And where are they? | pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "question": "What expression came on the girl's face? A look of",
+  "options": [
+   "happiness",
+   "amazement",
+   "wonder",
+   "disbelief"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 102,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n”\n“And where are they? | pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "question": "What was the age of the girl?",
+  "options": [
+   "Seven",
+   "Six",
+   "Eight",
+   "Nine"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 103,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n“And where are they? | pray you tell.” She answered, “Seven are we;”\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "question": "Identify the poetic device in line no. 7.",
+  "options": [
+   "Oxymoron",
+   "Paradox",
+   "Alliteration",
+   "Metaphor"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 104,
+  "part": "IV",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n“And where are they? | pray you tell.” She answered, “Seven are we;”\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "question": "Find the synonym of the word ‘dwell’ as used in line 12.",
+  "options": [
+   "wonder",
+   "run",
+   "play",
+   "live"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 105,
+  "part": "IV",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it's life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n“And where are they? | pray you tell.” She answered, “Seven are we;”\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "question": "How many siblings of the girl are not alive?",
+  "options": [
+   "two",
+   "four",
+   "five",
+   "seven"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "When children enter school with different language experiences from home and community,\nthe teacher in school should",
+  "options": [
+   "neglect their home language.",
+   "focus on language of instruction.",
+   "make use of their home language.",
+   "ask them not to use their home language at school."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following should teachers not practice with children to make them effective\ncommunicators?",
+  "options": [
+   "Play with language and use it for purposes.",
+   "Produce language",
+   "Build and share knowledge",
+   "Memorising the dialogues for role play to perform well."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "Which among the following is a correct statement?",
+  "options": [
+   "Children who come to English class are like a clean slate.",
+   "In Class-1, children do not know English at all.",
+   "Children come to school with a treasure of experience of their own.",
+   "Students’ experiences do not support their learning."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "Every child is equipped with a set of syntactic rules called universal grammar. This is related to",
+  "options": [
+   "Language Acquisition Device",
+   "Language Acquiring Device",
+   "Learning Acquisition Derive",
+   "Language Acquisition Derive"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "The process of linking letters with their sounds to read new words is called",
+  "options": [
+   "Morphology",
+   "Word Recognition",
+   "Phonological Decoding",
+   "Reading Comprehension"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "Which approach enables a teacher to appreciate other languages in the classroom and provide\na bridge for students to understand concepts and develop a closer link with their home\nlanguage and instruction language of school?",
+  "options": [
+   "Three-language formula",
+   "Multilingual approach",
+   "Multi-grade approach",
+   "Direct approach"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is nota correct statement?",
+  "options": [
+   "Speaking is the second stage following listening.",
+   "The writing skill should be developed before speaking skills.",
+   "Practice in listening should precede practice in speaking.",
+   "The language skills should be practised in integration."
+  ],
+  "flags": [
+   "no-official-key"
+  ],
+  "section": "English (Language I)",
+  "answer": null,
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "The language a child uses with his friends is different from the language used with his\nteachers. The same way he speaks to his mother about food, etc. in different ways. Which\naspect of language plays a part here?",
+  "options": [
+   "Environmental aspect",
+   "Psychological aspect",
+   "Informal aspect",
+   "Social aspect"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "The teacher first explained the rules of tenses to the students and then asked them to frame\nsentences on present, past and future tense. She is following",
+  "options": [
+   "Deductive Approach",
+   "Inductive Approach",
+   "Situational Approach",
+   "Structural Approach"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "Language rich environment refers to the environment which provides an opportunity to a child\nto",
+  "options": [
+   "see, notice and use the language.",
+   "overcome language deficit.",
+   "create sentences he/she has never heard.",
+   "learn beyond the classroom."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is mottrue about assessment?",
+  "options": [
+   "Assessment helps in identifying the child’s strengths, needs, interests, and preferences.",
+   "Assessment potentiates child’s performance and scaffolds it through interventions.",
+   "Assessment helps in comparing students’ performances with each other in the class.",
+   "Assessment contributes to early identification of learning gaps and learning difficulties."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is nottrue about Communicative language teaching methods?",
+  "options": [
+   "It promotes learners to encounter real-life situations.",
+   "It focuses on minimising spelling and grammatical errors.",
+   "It prepares the learners for meaningful and authentic communicative activity.",
+   "It lays emphasis on using language to communicate meaningfully in the target language."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q118",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher while developing speaking skills among the learners said that we should keep some\nimportant factors while speaking. The factors that influence our choice of words when we\nspeak to someone are\n|. Context\nIl. Climate\nIll. The person we are speaking to\nIV. Motivation",
+  "options": [
+   "1, Hand Ill",
+   "1, ll and IV",
+   "11, land IV",
+   "Ill and IV only"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q119",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "Remedial Teaching is for the students who",
+  "options": [
+   "cannot understand the topic or are facing difficulty.",
+   "are irregular in attending classes.",
+   "have learning disabilities.",
+   "are proficient in the target language."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-10-p1-morning-iv-q120",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-10",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "If one of the learners in your class is visually impaired, as a language teacher you will",
+  "options": [
+   "support the child by doing his work.",
+   "provide braille books and audio aids to read and listen to the text.",
+   "give maximum opportunity to peers to help him out.",
+   "fix the duty of parents to complete his work."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ }
+]

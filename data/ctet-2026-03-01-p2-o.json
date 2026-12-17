@@ -1,0 +1,5294 @@
+[
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q1",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "An effective strategy for solving ill‑defined problems is :",
+  "options": [
+   "Focusing on functional fixedness",
+   "Means‑Ends analysis",
+   "Algorithms",
+   "Learning by rote"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q2",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following set of qualities characterizes critical thinking ?\n(i) Ability to question\n(ii) Ability to self‑reflect\n(iii) Ability to test previously held assumptions\n(iv) Ability to think convergently\nChoose the correct option :",
+  "options": [
+   "(i) and (iv)",
+   "(ii), (iii) and (iv)",
+   "(i), (ii) and (iii)",
+   "(i) and (ii)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q3",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statement about the role of heredity and environment in the development of a child is\ncorrect ?",
+  "options": [
+   "While heredity contributes in unfolding of the child’s characteristic traits, the entirety of a child’s development is solely based on environmental factors.",
+   "While heredity provides the genetic blueprint for an individual’s development, the expression of those genes can be influenced by environmental factors.",
+   "Both heredity and environment contribute 50% each in the development of a child.",
+   "Dispositions are linked with environmental factors but actual development occurs on the basis of heredity."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q4",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "Arpita and Anu give their books to each other since both consider it ‘an equal exchange of favours’. At which\nlevel of Kohlberg’s moral development theory are Arpita and Anu ?",
+  "options": [
+   "Heteronomous level",
+   "Post‑conventional level",
+   "Conventional level",
+   "Pre‑conventional level"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q5",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements\nand choose the correct option.\nAssertion (A) : When unable to ‘make meaning’, efficient readers slow down and reread the text clarifying\nconfusion before continuing further.\nReason (R) : Metacognition hinders the process of meaning‑making.",
+  "options": [
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q6",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following sets describe ways in which a school should be inclusive ?\n(i) Modification of curriculum as required\n(ii) Expecting students to totally adapt to the school’s culture\n(iii) Fostering an ethos of care and respect\n(iv) Opportunities for collaborative learning\nChoose the correct option :",
+  "options": [
+   "(i), (iii) and (iv)",
+   "(ii), (iii) and (iv)",
+   "(i), (ii), (iii) and (iv)",
+   "(i), (ii) and (iii)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q7",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statement about socialization is correct ?",
+  "options": [
+   "Socialization cultivates shared sources of meaning and value.",
+   "Socialization is culture‑independent and context‑neutral.",
+   "Socialization happens only during childhood.",
+   "Norms and beliefs cannot be acquired through socialization process."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q8",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Role of a teacher in ‘reciprocal teaching’ is characterized by :",
+  "options": [
+   "a shift from being a support and guide towards gradual release of responsibility to the students.",
+   "being a mere recipient of the suggestions given by students.",
+   "the position of dominance and sole authority to disseminate the information to students.",
+   "his/her position of being a passive observer throughout the process."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q9",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "An assessment approach aiming to support students’ learning is characterized by :",
+  "options": [
+   "Consideration of method of solving the problem along with the outcome.",
+   "Focus on inaccuracies only while ignoring the process and endeavours.",
+   "Exams done at the end of the year through objective type questions.",
+   "Evaluation and marking based on standardized quiz‑based tests."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q10",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is an effective strategy of emotional regulation ?",
+  "options": [
+   "Channelling emotions to use them as a source of inspiration and creative endeavours",
+   "Waiting until emotions escalate to the point of losing control",
+   "Reacting impulsively to emotional triggers",
+   "Suppressing emotions in order to conform to social norms"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q11",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Learning about a concept/category is easier if :",
+  "options": [
+   "previous knowledge about the concept is not activated.",
+   "concept is represented in abstract and complex ways.",
+   "familiar examples are provided while introducing the concept.",
+   "lots of advanced information is given to create cognitive load."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q12",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "According to Jean Piaget, what is the role of symbolic thought in cognitive development ?",
+  "options": [
+   "Symbolic thought develops after cognitive development is complete.",
+   "Symbolic thought impacts cognitive development only in children with language delays.",
+   "Symbolic thought causes mental confusion and hinders cognitive development.",
+   "Symbolic thought facilitates cognitive development by allowing for mental processes like problem‑solving."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q13",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following typical characteristics is a child struggling with dysgraphia likely to show ?",
+  "options": [
+   "Aggression, frustration and stress",
+   "Impulsiveness; difficulty in concentrating and forgetfulness",
+   "Slow in written work; makes poorly formed letters, has difficulty copying from blackboard",
+   "Withdrawal, guilt and anxiety"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q14",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "A teacher is providing learners with the chances to be exposed to and analyze concepts in order to help them\nunderstand the content through her support. This is an example of :",
+  "options": [
+   "Expository teaching",
+   "Guided discovery",
+   "Pre‑dispositional learning",
+   "Observational modelling"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q15",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statements is correct about gender development in contemporary times ?",
+  "options": [
+   "Gender is purely and solely determined by an individual’s anatomy at birth.",
+   "Gender exists on a binary concept – one is either male or female.",
+   "Gender identity is influenced by cultural conceptions.",
+   "Gender identity is not influenced by socialization."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q16",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following hinders problem‑solving ?",
+  "options": [
+   "Breaking down large complex problems into manageable smaller problems",
+   "Fixating on a single trait of a composite problem",
+   "Applying algorithms and heuristics",
+   "Using a solution which was effective in solving a similar problem earlier"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q17",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "Activities which ______________ are detrimental to students’ motivation to learn.",
+  "options": [
+   "are moderately difficult for students",
+   "connect with real life of students",
+   "cater to students’ needs and interests",
+   "aim at intangible goals decided solely by the teacher"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q18",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "Following Lev Vygotsky’s ideas on learning, a teacher should :",
+  "options": [
+   "encourage students to continually compete with each other.",
+   "prevent integration of cultural knowledge in discussions.",
+   "capitalize on dialogue and group learning during activities.",
+   "discourage verbalization and thinking aloud among students."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q19",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Jean Piaget gave importance to ____________ in the course of development and learning.",
+  "options": [
+   "exam‑centric pedagogy",
+   "conditioning of behaviour",
+   "children’s maturation and readiness to learn",
+   "cultural tools"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q20",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements\nand choose the correct option.\nAssertion (A) : Teachers should ensure enough ‘wait time’, which is the length of time a teacher pauses, after\nasking a question.\nReason (R) : Diversity is an asset and not an obstacle.",
+  "options": [
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q21",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements\nand choose the correct option.\nAssertion (A) : Children learn most effectively when they are criticized frequently for their mistakes.\nReason (R) : Frequent criticism makes children self‑reliant which helps in improving their academic\nperformance.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are false.",
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q22",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "Inclusion of students belonging to disadvantaged backgrounds requires :",
+  "options": [
+   "identity‑based segregation of students.",
+   "consideration of socio‑cultural diversity.",
+   "execution of standardized curriculum.",
+   "tradition of exam‑centered pedagogy."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q23",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "Contemporary theorists believe that childhood is :",
+  "options": [
+   "A life stage that is awaiting adulthood.",
+   "A stage associated with divinity, purity and goodness.",
+   "Merely a transitional stage.",
+   "Variable and dynamic."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q24",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements\nand choose the correct option.\nAssertion (A) : A middle school language arts teacher selects stories and clippings from newspapers and\nmagazines that portray men and women in non‑traditional roles.\nReason (R) : Countering prevalent gender stereotypes by presenting other models is an effective way to\novercome gender bias.",
+  "options": [
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true, but (R) is not the correct explantion of (A).",
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q25",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "The process of bringing back the information stored in memory to current state is called _____________.",
+  "options": [
+   "Forgetting",
+   "Decay",
+   "Retrieval",
+   "Attention"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q26",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statements about classroom assessment is correct ?",
+  "options": [
+   "Use of norm‑referenced assessment that compares performance of the student to that of peers motivates students to learn more meaningfully.",
+   "Focus of assessment should be paper‑pencil assessment rather than non‑written behaviours to maintain objectivity.",
+   "Formative assessment should include tasks which inform teachers about what students know about the concept before they begin teaching.",
+   "Summative assessment does not serve any purpose and should not be undertaken since the process is more important than the final learning outcome."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q27",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements\nand choose the correct option.\nAssertion (A) : Adaptations such as audio tapes, use of computer software which provides text‑to‑speech\ninput, extended time to complete assignments, facilitate learning for students who are visually challenged.\nReason (R) : Teachers should adapt the curriculum to provide equity and meet the needs of diverse learners.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q28",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements\nand choose the correct option.\nAssertion (A) : Adolescents have difficulty with emotional regulation and inhibiting their impulses and are\nquite susceptible to peer pressure.\nReason (R) : Physiological and hormonal changes during adolescence impact the behaviour of adolescents in a\nvariety of ways.",
+  "options": [
+   "Both (A) and (R) are false.",
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q29",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "Gifted children :",
+  "options": [
+   "excel in all academic as well as co‑curricular areas.",
+   "exhibit high cognitive abilities as well as skills of social communication.",
+   "get distracted easily and have low concentration span.",
+   "absorb information quickly and accurately."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-i-q30",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statements about language and cognition is not correct as per Lev Vygotsky’s theory ?",
+  "options": [
+   "Language development hinders cognitive development.",
+   "Inner speech is used for mental reasoning.",
+   "Language inevitably affects the way a child thinks.",
+   "External speech is used to converse with others."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q31",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "The greatest number which can divide the numbers 282, 696 and 1616, leaving the same remainder 6 in each\ncase, is :",
+  "options": [
+   "48",
+   "23",
+   "24",
+   "46"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q32",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not written correctly in Roman Numerals ?",
+  "options": [
+   "XXV",
+   "LXXII",
+   "LXIII",
+   "VXII"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q33",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "If , then what is the value of ?",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q34",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "The length of a diagonal of a square is 8 cm. If its area (in cm2) is y, then value of (3y – 15) is :",
+  "options": [
+   "75",
+   "81",
+   "96",
+   "85"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q35",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "A certain sum becomes ₹ 6,300 at 10% p.a. in 4 years at simple interest. What will be the amount of the same\nsum in 2 years at the same rate, if interest is compounded yearly ?",
+  "options": [
+   "₹ 5,566",
+   "₹ 5,445",
+   "₹ 5,324",
+   "₹ 5,082"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q36",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "The expression 9x2 – 12xy + 21x + 4y2 – 14y + 12 is factorised as :",
+  "options": [
+   "(3x – 2y + 3) (3x – 2y + 4)",
+   "(3x – 2y + 2) (3x – 2y + 6)",
+   "(3x + 2y – 2) (3x + 2y – 6)",
+   "(3x + 2y – 3) (3x + 2y – 4) 2 2"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q37",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "In a parallelogram PQRS, ∠P = 2x + 20°, ∠Q = 2y – 40°, ∠R = 5x – 100° and ∠S = 3y – 100°. Then, the\nvalue of (x + y) is equal to :",
+  "options": [
+   "100°",
+   "120°",
+   "140°",
+   "160°"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q38",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "Two alternate interior angles formed by the intersection of two parallel lines by a transversal are\n(5y – 10°) and (7y – 90°). Then, the value of (3y – 20°) is :",
+  "options": [
+   "90°",
+   "110°",
+   "120°",
+   "100°"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q39",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "of is equal to :",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q40",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "A man sold two articles for ₹ 850 each. On one article, he earns a profit of 25% and on the other article, he\nsuffers a loss of 15%. What is his overall profit ?",
+  "options": [
+   "₹ 30",
+   "₹ 20",
+   "₹ 25",
+   "₹ 22"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q41",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "A four‑digit number 3x15 is a multiple of 3. Then, the sum of all the possible values of x is :",
+  "options": [
+   "9",
+   "6",
+   "12",
+   "18"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q42",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "Sides AB and AC of a triangle ABC are produced to points D and E respectively. Bisectors of angles CBD and\nBCE intersect each other at the point O. If ∠BAC = 50°, then ∠BOC is equal to :",
+  "options": [
+   "115°",
+   "105°",
+   "75°",
+   "65°"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q43",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following figures has rotational symmetry, but no line symmetry ?",
+  "options": [
+   "Kite",
+   "Parallelogram",
+   "Rectangle",
+   "Rhombus"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q44",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "The distance between two parallel sides of a trapezium is 8 cm. If the perimeter of the trapezium is 52 cm and\nits non‑parallel sides are of length 10 cm each, then area of the trapezium (in cm2) is :",
+  "options": [
+   "192",
+   "64",
+   "128",
+   "96"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q45",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "is equal to :",
+  "options": [
+   "4x2",
+   "– 2x2",
+   "– 4x2",
+   "2x2"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q46",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "The difference between the median and the mode of the observations\n13, 16, 12, 14, 19, 12, 13, 14, 12, 15, 16, 15, 18, 19 is :",
+  "options": [
+   "6·0",
+   "2·5",
+   "4·5",
+   "3·0"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q47",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "If 12500 = 5x × 2y, then which of the following can be expressed in the form 5x–1 × 22y ?",
+  "options": [
+   "500",
+   "10000",
+   "2500",
+   "62500 x y x–1 2y"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q48",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "Height of a right circular cylinder is 6 m. If three times the sum of the areas of its two circular bases is twice its\ncurved surface area, then volume of the cylinder (in m3) is :",
+  "options": [
+   "96 π",
+   "64 π",
+   "48 π",
+   "112 π"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q49",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "ABC is a right triangle, right‑angled at B. D and E are points on side AB such that AD = DE = EB. Then,\nis equal to :",
+  "options": [
+   "",
+   "",
+   "",
+   "1 2 ​"
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q50",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "Numbers from 8 to 92 were written on paper slips (one number on one slip) and were kept in a box. Then, a slip\nwas taken out from the box, without looking into it. What is the probability that the number on the slip will be a\nmultiple of 7 ?",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q51",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements with respect to linear equations is not true ?",
+  "options": [
+   "In an equation, at least one of the two expressions must contain the variable.",
+   "The equality that involves variables is an equation.",
+   "If we multiply or divide both sides of the equality by the same whole number, it still holds.",
+   "The value of equation (6y + 10) depends on the value of ‘y’."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q52",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following is most appropriate for assessing problem‑solving ability ?",
+  "options": [
+   "Assess child’s ability to recall the solution of a problem solved by him/her previously.",
+   "Assess child’s ability to use knowledge in a familiar situation.",
+   "Assess child’s ability to use his/her knowledge and skills in a new situation.",
+   "Assess child’s ability to solve word problems only."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q53",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "In which of the following situations do the results have an equal chance of occurring ?",
+  "options": [
+   "The chances of a train being on time or late.",
+   "The chances of a ticket which was waitlisted being confirmed.",
+   "A student getting a question from the 3 chapters she prepared, out of",
+   "Captains of two teams tossing a coin to decide which team will bat first."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q54",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "A method of assessment, useful in theme‑based learning, undertaken over a period of time and generally\ninvolves collection and analysis of data is a :",
+  "options": [
+   "Project",
+   "Checklist",
+   "Rubric",
+   "Portfolio"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q55",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "A middle school mathematics teacher writes the following patterns of numbers on the blackboard :\n9 + 1 = 10 = 10 × 1\n99 + 1 = 100 = 10 × 10\n999 + 1 = 1000 = 10 × 100\nWhich of the following mathematical concept/concepts can be addressed through the above pattern ?\n(i) Introducing the concept of greatest 1‑digit, greatest 2‑digit, greatest 3‑digit number, and so on.\n(ii) It can be used to introduce the concept of 10000.\n(iii) It can be used to introduce the concept of addition.\nChoose the correct option :",
+  "options": [
+   "Only (i)",
+   "(ii) and (iii)",
+   "Only (ii)",
+   "(i) and (ii)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q56",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following is usually not used as a strategy in Summative Assessment ?",
+  "options": [
+   "Paper‑pencil test",
+   "Term End Exam",
+   "Observation",
+   "Performance test"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q57",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not true for rational numbers ?",
+  "options": [
+   "Closed under division",
+   "Closed under subtraction",
+   "Closed under addition",
+   "Closed under multiplication"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q58",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following does not represent the correct sequence of teaching the given concepts ?",
+  "options": [
+   "Proportion should precede percentage",
+   "Fractions should precede rational numbers",
+   "Addition should precede subtraction",
+   "Decimals should precede fractions"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q59",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "The “Baudhayana Sulba Sutra”, which is a part of the rich Indian knowledge system, gives the same result as\ngiven by :",
+  "options": [
+   "Mean Value Theorem",
+   "Pythagoras’ theorem",
+   "External angle theorem",
+   "Basic Proportionality theorem"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q60",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework, 2005, which among the following is not a narrow aim of\nteaching mathematics ?",
+  "options": [
+   "To develop numeracy skills",
+   "To enhance the ability in solving algebraic equations",
+   "To develop the right attitude for problem‑solving",
+   "To develop an ability to identify geometrical shapes"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q61",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 61,
+  "part": "II",
+  "context": null,
+  "question": "A metal X burns in oxygen with a white flame to form a white ash. Identify X and the type of reaction :",
+  "options": [
+   "Ca, Decomposition",
+   "Zn, Endothermic",
+   "Mg, Combination",
+   "Al, Thermal Decomposition"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q62",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 62,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not an advantage of using manure over fertilizers ?",
+  "options": [
+   "It makes the soil porous.",
+   "It increases the number of friendly microbes.",
+   "It fixes atmospheric nitrogen.",
+   "It enhances the water holding capacity of the soil."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q63",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 63,
+  "part": "II",
+  "context": null,
+  "question": "Arrange the following statements about the process of digestion in cows in the correct sequence :\n(i) Chewing of cud\n(ii) Partial digestion of food\n(iii) Storage of food in stomach\n(iv) Quick swallowing of food\nChoose the correct option :",
+  "options": [
+   "(iv), (i), (ii), (iii)",
+   "(iv), (iii), (ii), (i)",
+   "(iv), (ii), (i), (iii)",
+   "(i), (ii), (iv), (iii)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q64",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 64,
+  "part": "II",
+  "context": null,
+  "question": "A ball is thrown upwards. Which of the following statements is true at the highest point before it begins to fall\ndown ?",
+  "options": [
+   "Velocity is zero; net force is zero.",
+   "Velocity is zero; gravitational force acts.",
+   "Velocity is maximum; gravitational force acts.",
+   "Velocity is maximum; net force is zero."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q65",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 65,
+  "part": "II",
+  "context": null,
+  "question": "Read the following statements :\nStatement I : Isotopes of an element have the same chemical properties.\nStatement II : Chemical properties do not depend on number of neutrons.\nChoose the correct option :",
+  "options": [
+   "Both Statements I and II are true, but Statement II is not the correct reason for Statement I.",
+   "Statement I is true, but Statement II is false.",
+   "Both Statements I and II are false.",
+   "Both Statements I and II are true and Statement II is the correct reason for Statement I."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q66",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 66,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following processes leads to production of lactic acid ?",
+  "options": [
+   "Aerobic respiration in humans",
+   "Anaerobic respiration in humans",
+   "Anaerobic respiration in yeast",
+   "Rise of dough after addition of yeast and sugar"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q67",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 67,
+  "part": "II",
+  "context": null,
+  "question": "Seema and Ashutosh set up a simple pendulum in the laboratory to calculate its time period such that the\ndistance between the two extreme positions of the bob is ‘D’. Seema observes that the pendulum bob covers\ndistance D/4 in 2 seconds. Ashutosh thinks that Seema made an error while conducting the experiment and\nrepeats it. He observes that the bob covers distance 3D/2 in 10 seconds.\nWhich of the following is true ?",
+  "options": [
+   "The time period of a pendulum is equal to 12 seconds in both the cases.",
+   "Time period of pendulum calculated by Seema is greater than that calculated by Ashutosh.",
+   "Time period of pendulum calculated by Ashutosh is greater than that calculated by Seema.",
+   "The time period of a pendulum will be same in both the cases as it depends on mass of the bob."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q68",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 68,
+  "part": "II",
+  "context": null,
+  "question": "Mahesh left the wheat dough in the open. After a few days, it started to emit a foul smell. What could be the\nreason ?",
+  "options": [
+   "Growth of bacteria in the wheat dough",
+   "Growth of saprophytic fungi which break down the carbohydrates",
+   "The oxidation of bran which produces lactic acid",
+   "The reduction of the bran particles in dough which weaken gluten‑forming proteins"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q69",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 69,
+  "part": "II",
+  "context": null,
+  "question": "Two circuits A and B are placed in close vicinity to each other. Circuit A comprises a galvanometer connected\nto two ends of the closed circuit. Circuit B comprises a battery and a key connected to two ends of the circuit.\nInitially the key is not inserted. Which of the following will be observed if the key is inserted and later\nremoved ?",
+  "options": [
+   "There are momentary galvanometer deflections in opposite directions that die out shortly.",
+   "There are momentary galvanometer deflections in the same direction that die out shortly.",
+   "The galvanometer shows no deflection throughout.",
+   "There is momentary deflection in the galvanometer that dies out shortly and there is no effect when the key is removed."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q70",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 70,
+  "part": "II",
+  "context": null,
+  "question": "What is the reason for preferring pressure cookers over open pans for cooking the food quickly at high\naltitudes ?",
+  "options": [
+   "Lowering of boiling point of water at high altitudes due to increase in atmospheric pressure",
+   "Increase in boiling point of water at high altitudes due to decrease in atmospheric pressure",
+   "Lowering of boiling point of water at high altitudes due to decrease in atmospheric pressure",
+   "Increase in boiling point of water at high altitudes due to increase in atmospheric pressure"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q71",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 71,
+  "part": "II",
+  "context": null,
+  "question": "Consider the following statements :\n(i) Density of Ball A = 13600 kg/m3.\n(ii) Density of Ball B = 7800 kg/m3.\n(iii) Ball A is heavier than Ball B.\n(iv) Volume of Ball A is identical to that of Ball B.\nIf Balls A and B are submerged into two identical containers containing water, which of the following\nwould hold true ?",
+  "options": [
+   "Both Balls A and B will displace same amount of water",
+   "Ball A will displace less water than Ball B",
+   "Ball A will displace more water than Ball B",
+   "Both Balls A and B will not displace any water"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q72",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 72,
+  "part": "II",
+  "context": null,
+  "question": "Read the descriptions of various layers of soil given below and identify the horizons for X, Y, Z in the correct\nsequence :\nX : The layer is made of small lumps of rocks with cracks\nY : The layer is soft and porous and retains more water\nZ : The compact layer containing a lot of minerals but less humus",
+  "options": [
+   "Top‑soil, C‑horizon, B‑horizon",
+   "C‑horizon, B‑horizon, Top‑soil",
+   "A‑horizon, B‑horizon, C‑horizon",
+   "C‑horizon, A‑horizon, B‑horizon"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q73",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 73,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following represents a set of communicable diseases ?",
+  "options": [
+   "Tuberculosis, cholera, measles",
+   "Cholera, hypertension, common cold",
+   "Common flu, asthma, tuberculosis",
+   "Chickenpox, cancer, common cold"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q74",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 74,
+  "part": "II",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements\nand choose the correct option.\nAssertion (A) : Ice floats on water.\nReason (R) : Ice combines with surrounding air which leads to increase in buoyancy.",
+  "options": [
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "(A) is false, but (R) is true.",
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q75",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 75,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements about the process of obtaining wool is incorrect ?",
+  "options": [
+   "Dyeing of different colours is done after picking out the burrs.",
+   "Sorting is done after shearing.",
+   "Shearing is done after scouring.",
+   "Shearing is done before picking out the burrs."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q76",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 76,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements about eukaryotic cells is/are not true ?\n(i) They can be both unicellular and multicellular.\n(ii) They have a well organized nucleus.\n(iii) Blue‑green algae are eukaryotic cells.\n(iv) They do not have nuclear membrane.\nOptions :",
+  "options": [
+   "(i) and (ii)",
+   "(ii) and (iii)",
+   "(iii) and (iv)",
+   "Only (iv)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q77",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 77,
+  "part": "II",
+  "context": null,
+  "question": "A girl is standing in front of a magical mirror. She observes the image of her head bigger, the middle portion of\nher body of the same size and that of the legs smaller in size. Which of the following is the correct order of the\ncombinations of the magical mirror from top to bottom ?",
+  "options": [
+   "Concave, convex, convex",
+   "Convex, plane, convex",
+   "Convex, concave, plane",
+   "Concave, plane, convex"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q78",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 78,
+  "part": "II",
+  "context": null,
+  "question": "Select the mismatched pair :",
+  "options": [
+   "Estrogen – Ovary",
+   "Thyroxine – Thyroid Gland",
+   "Adrenaline – Pituitary Gland",
+   "Testosterone – Testes"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q79",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 79,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following options about Reaction I (R1) and Reaction II (R2) are correct ?\nReaction I (R1) : Reaction of slaked lime with carbon dioxide\nReaction II (R2) : Heating of calcium bicarbonate",
+  "options": [
+   "R1 – Exothermic, R2 – Combination",
+   "R1 – Endothermic, R2 – Exothermic",
+   "R1 – Decomposition, R2 – Endothermic",
+   "R1 – Exothermic, R2 – Decomposition"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q80",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 80,
+  "part": "II",
+  "context": null,
+  "question": "An aqueous solution ‘X’ turns phenolphthalein solution pink. But, on addition of aqueous solution ‘Y’ to ‘X’,\nthe colour disappears. Which of the following is true about X and Y ?",
+  "options": [
+   "X is strongly basic and Y is a weak base",
+   "X has pH less than 7 and Y has pH greater than 7",
+   "X is strongly acidic and Y is a weak acid",
+   "X has pH more than 7 and Y has pH less than 7"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q81",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 81,
+  "part": "II",
+  "context": null,
+  "question": "Read the excerpt given below :\n“With the help of geometry, Euclid explained why distant objects appear smaller and nearby objects appear\nbigger. Interestingly, he believed that vision is caused by light rays emanating from the eye and falling on the\nobjects seen. However, Aryabhatta pointed out in 5th century BC that an object is seen when it is illuminated\nby light from an external source.”\nWhat does the above excerpt illustrate about science ?\nS1 : Science is tentative.\nS2 : Science is subjective.",
+  "options": [
+   "S1 is true and S2 is false",
+   "Both S1 and S2 are false",
+   "S1 is false and S2 is true",
+   "Both S1 and S2 are true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q82",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 82,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is an alternative conception ?",
+  "options": [
+   "Floating or sinking of an object depends on the nature of the material it is made up of.",
+   "Heavier objects always sink while lighter objects float.",
+   "The buoyant force on an object immersed in water depends on the water displaced by it.",
+   "Floating or sinking depends upon the shape of the object."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q83",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 83,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following correctly describes a scientific hypothesis ?",
+  "options": [
+   "A hypothesis is a concise statement about a phenomenon that may be framed before or after the experiment.",
+   "A hypothesis is a tentative explanation based on what is already known.",
+   "A hypothesis is a broad explanation firmly supported by evidence.",
+   "A hypothesis is a set of observations of a phenomenon verified by experimentation."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q84",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 84,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following tasks is most likely to promote ‘analytical thinking’ among students ?",
+  "options": [
+   "State one situation where a virtual image is formed in a convex lens.",
+   "Separate a mixture of sulphur and iron provided to you.",
+   "Illustrate fractional distillation by taking an example.",
+   "Demonstrate a chemical test for identification of alkali metals."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q85",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 85,
+  "part": "II",
+  "context": null,
+  "question": "A teacher gives an iron nail, a coal piece, an aluminium wire and a pencil lead to her students and asks them to\nidentify the materials that can be beaten into thin sheets. She further asks them to record their findings. Which\nof the following process skills are being assessed through this task ?",
+  "options": [
+   "Classifying, Communicating, Observing",
+   "Hypothesizing, Observing, Predicting",
+   "Predicting, Classifying, Questioning",
+   "Questioning, Classifying, Observing"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q86",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 86,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following does not characterize ‘Critical Pedagogy’ in Science ?\n(i) Teacher plays the role of moral authority in class and ensures discipline.\n(ii) Teacher provides opportunity to learners to express themselves.\n(iii) Teacher tries to avoid conflicts and differences among learners.\n(iv) Teacher cultivates understanding of socio‑economic diversity among learners.\nOptions :",
+  "options": [
+   "(iii) and (iv)",
+   "(i) and (iii)",
+   "(i) and (ii)",
+   "(ii) and (iii)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q87",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 87,
+  "part": "II",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements\nand choose the correct option.\nAssertion (A) : A good scientific theory must be non‑falsifiable.\nReason (R) : Even one observation against the predictions of a theory is sufficient to prove the theory wrong.",
+  "options": [
+   "Both A and R are true and R is correct reason of A.",
+   "A is false, but R is true.",
+   "Both A and R are true, but R is not the correct reason of A.",
+   "A is true, but R is false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q88",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 88,
+  "part": "II",
+  "context": null,
+  "question": "NCF‑2005 recommends that a teacher should engage in action‑research. Which of the following aspects is not\nintegral to conducting action‑research ?",
+  "options": [
+   "It is conducted by practitioners themselves rather than professional researchers.",
+   "Its purpose is to develop a new educational theory related to teaching‑learning.",
+   "The results of action‑research may not always be generalizable.",
+   "It is a planned process involving identification of a problem faced by the practitioner related to teaching‑learning."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q89",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 89,
+  "part": "II",
+  "context": null,
+  "question": "During a science class, a teacher explored students’ perceptions about how scientists may look like to which\nshe received the following responses. Which of these presents the most apt description of\nscientists ?",
+  "options": [
+   "They are always serious and in thought.",
+   "They are like any other person.",
+   "They are very brilliant but somewhat lost.",
+   "They are agile and always in a hurry."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-ii-q90",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 90,
+  "part": "II",
+  "context": null,
+  "question": "A teacher wants to use inquiry approach to teach ‘shadow formation’ to her learners. Which of the following\nstrategies would be most suitable for teaching‑learning of this concept ?",
+  "options": [
+   "Show a PowerPoint presentation on formation of shadows.",
+   "Let the learners observe around them and try different materials for the formation of shadows.",
+   "Ask the learners to read relevant text from the textbook.",
+   "Demonstrate the formation of shadows by objects to learners."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q31",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 31,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements on the impact of Indigo crop on peasant life :\nA. When the indigo crop was delivered to the planter after the harvest, a new loan was given to\nthe ryot.\nB. The price that the peasants got for the indigo they had produced was very low.\nC. The planters insisted on the best soils for indigo.\nD. Indigo did not have deep roots and exhausted the soil.\nChoose the correct option :",
+  "options": [
+   "Only A, C and D are correct.",
+   "Only B, C and D are correct.",
+   "Only A, B and D are correct.",
+   "Only A, B and C are correct."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q32",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 32,
+  "part": "III",
+  "context": null,
+  "question": "Match the following columns :\nA. Creation of Andhra Pradesh as a State i. 1956\nB. States Reorganisation Commission submitted its first report ii. 1953\nC. Gujarat came into existence as a State iii. 1966\nD. Haryana became a State iv. 1960\nChoose the correct option :",
+  "options": [
+   "A‑iii, B‑i, C‑iv, D‑ii",
+   "A‑i, B‑ii, C‑iii, D‑iv",
+   "A‑ii, B‑i, C‑iv, D‑iii",
+   "A‑iv, B‑iii, C‑ii, D‑i"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q33",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 33,
+  "part": "III",
+  "context": null,
+  "question": "The Buddha told the Vajjis that they would continue to prosper as long as :\nA. They held frequent public assemblies.\nB. They met and acted together.\nC. They followed established rules.\nD. Vajji women were not held by force or captured.\nChoose the correct option :",
+  "options": [
+   "A and C are correct.",
+   "A, B, C and D are correct.",
+   "A, B and C are correct.",
+   "A and B are correct."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q34",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 34,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is the correct sequence in which states were annexed under the Doctrine of Lapse, from the\nearliest to the last ?",
+  "options": [
+   "Satara, Sambalpur, Udaipur, Nagpur, Jhansi",
+   "Sambalpur, Satara, Nagpur, Udaipur, Jhansi",
+   "Sambalpur, Satara, Udaipur, Nagpur, Jhansi",
+   "Satara, Nagpur, Udaipur, Sambalpur, Jhansi"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q35",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 35,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following was a tax in the form of forced labour during the reign of the Cholas ?",
+  "options": [
+   "Vetti",
+   "Peruvazhi",
+   "Kadamai",
+   "Porvari"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q36",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 36,
+  "part": "III",
+  "context": null,
+  "question": "Read the given statements (A) and (B) :\n(A) : During the nineteenth century, Christian missionaries began setting up schools for tribal groups and lower\ncaste children.\n(B) : At the same time, the poor began leaving their villages to look for jobs that were opening up in the cities.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (B) are true.",
+   "Both (A) and (B) are false.",
+   "(A) is false, but (B) is true.",
+   "(A) is true, but (B) is false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q37",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 37,
+  "part": "III",
+  "context": null,
+  "question": "Match the following :\nCrop/Item Site\nA. Green gram i. Koldihwa\nB. Black gram ii. Chirand\nC. Fragmented animal bone iii. Paiyampalli\nD. Dog iv. Burzahom\nChoose the correct option :",
+  "options": [
+   "A‑i, B‑iii, C‑ii, D‑iv",
+   "A‑ii, B‑iii, C‑i, D‑iv",
+   "A‑iii, B‑i, C‑ii, D‑iv",
+   "A‑i, B‑ii, C‑iii, D‑iv"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q38",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 38,
+  "part": "III",
+  "context": null,
+  "question": "The Paramhansa Mandali was founded in 1840 to work for the abolition of which of the following\nissues ?",
+  "options": [
+   "Sati system",
+   "Child marriage",
+   "Widow marriage",
+   "Caste system"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q39",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 39,
+  "part": "III",
+  "context": null,
+  "question": "The Ahoms migrated to the Brahmaputra Valley in the thirteenth century from the present‑day ___________ .",
+  "options": [
+   "Myanmar",
+   "Nepal",
+   "Bangladesh",
+   "Bhutan"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q40",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 40,
+  "part": "III",
+  "context": null,
+  "question": "Match the following in the context of earliest kingdoms :\nA B\nA. Magadha i. Vaishali\nB. Vajji ii. Rajgriha\nC. Avanti iii. Taxila\nD. Gandhara iv. Ujjain\nChoose the correct option :",
+  "options": [
+   "A‑i, B‑iii, C‑iv, D‑ii",
+   "A‑iv, B‑ii, C‑iii, D‑i",
+   "A‑ii, B‑i, C‑iv, D‑iii",
+   "A‑iii, B‑iv, C‑i, D‑ii"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q41",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 41,
+  "part": "III",
+  "context": null,
+  "question": "From the following, how many pairs are correctly matched as mentioned in the Pallava inscriptions ?\nI. Sabha – Assembly of Brahmin landowners\nII. Ur – Organisation of Merchants\nIII. Nagaram – Village assembly\nChoose the correct option :",
+  "options": [
+   "All three",
+   "Only one",
+   "Only two",
+   "None of these"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q42",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 42,
+  "part": "III",
+  "context": null,
+  "question": "Who said, “We must indeed become nawabs ourselves” ?",
+  "options": [
+   "Major Lawrence",
+   "Warren Hastings",
+   "Harry Verelst",
+   "Robert Clive"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q43",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 43,
+  "part": "III",
+  "context": null,
+  "question": "Which one of the following is not true for the Indian National Congress during the colonial period ?",
+  "options": [
+   "It demanded a greater voice for Indians in the government and in the administration.",
+   "It wanted the Legislative Councils to be more representative.",
+   "It demanded the civil service examinations be held in London, not in India.",
+   "In the first twenty years it was “moderate” in its objectives and methods."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q44",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 44,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements are true about widow remarriage law in colonial India ?\nA. A law permitting widow marriage was passed in 1858.\nB. The number of widows who remarried increased.\nC. Many conservative groups continued to oppose this new law.\nD. Those who remarried were not easily accepted in society.\nChoose the correct option :",
+  "options": [
+   "A and D",
+   "B and D",
+   "C and D",
+   "A and C"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q45",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 45,
+  "part": "III",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and\nchoose the correct option.\nAssertion (A) : Tropical deciduous trees shed their leaves in the dry season.\nReason (R) : Trees adapt according to climatic conditions and shed their leaves to conserve water in dry season.",
+  "options": [
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are false.",
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q46",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 46,
+  "part": "III",
+  "context": null,
+  "question": "What do we call the streams of water flowing constantly on the ocean surface in definite directions ?",
+  "options": [
+   "Tides",
+   "Currents",
+   "Tsunami",
+   "Waves"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q47",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 47,
+  "part": "III",
+  "context": null,
+  "question": "What causes the formation of mushroom rocks ?",
+  "options": [
+   "Deposition",
+   "Erosion",
+   "Weathering",
+   "Earthquake"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q48",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 48,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following pairs and identify how many of the given pairs are correctly matched :\nType of forest Tree found\nA. Tropial Rain Forest — Mahogany\nB. Tropical Deciduous Forest — Rosewood\nC. Thorny Bushes — Deodar\nD. Mangrove Forests — Sundari\nChoose the correct option :",
+  "options": [
+   "Only three",
+   "Only two",
+   "All four",
+   "Only one"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q49",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 49,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements is/are correct about meteoroids ?\nA. They are found between the orbits of Mars and Jupiter.\nB. It is believed that they are parts of a planet which exploded many years ago.\nC. These are small pieces of rocks which move around the Sun and sometimes they come close\nto the Earth and tend to drop upon it.\nChoose the correct option :",
+  "options": [
+   "Only C",
+   "Only B",
+   "Only A",
+   "Only A and C"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q50",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 50,
+  "part": "III",
+  "context": null,
+  "question": "A population pyramid narrow at the base and higher in size reflects :\nA. High death rates of infants\nB. Low birth rates\nC. Increased life expectancy\nD. Decreased death rates\nChoose the correct option :",
+  "options": [
+   "Only A, B and C",
+   "Only A, C and D",
+   "Only B, C and D",
+   "Only A and B"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q51",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 51,
+  "part": "III",
+  "context": null,
+  "question": "Agriculture includes __________.\nA. Growing vegetables\nB. Pisciculture\nC. Horticulture\nD. Rearing of livestock\nChoose the correct option :",
+  "options": [
+   "Only A, C and D",
+   "Only A and B",
+   "Only A",
+   "Only A, B and C"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q52",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 52,
+  "part": "III",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and\nchoose the correct option.\nAssertion (A) : Wet clothes take a longer time to dry on a humid day.\nReason (R) : The rate of evaporation increases on a humid day.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "(A) is true, but (R) is false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q53",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 53,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements about migration :\nA. Migration has no effect on population size as people emigrate from the country and almost an equal\nnumber of them immigrate to the country.\nB. International migration is largely from the less developed nations to the more developed nations.\nC. Sudan is an example of a country that has experienced a loss in population due to emigration.\nChoose the correct option :",
+  "options": [
+   "Only A and C are correct.",
+   "Only A and B are correct.",
+   "All A, B and C are correct.",
+   "Only B and C are correct."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q54",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 54,
+  "part": "III",
+  "context": null,
+  "question": "The opening time of Central Government offices in India is 09:00 a.m. IST. What will be the local time of\nopening of the Central Government offices located at 78° 30′ East Longitude near Hyderabad and\n92° 45′ East Longitude near Aizawl, respectively ?",
+  "options": [
+   "09:41 a.m. and 08:44 a.m. respectively",
+   "08:44 a.m. and 09:41 a.m. respectively",
+   "09:16 a.m. and 08:19 a.m. respectively",
+   "08:19 a.m. and 09:16 a.m. respectively"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q55",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 55,
+  "part": "III",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and\nchoose the correct option.\nAssertion (A) : Polar easterlies in the northern hemisphere move towards the right direction.\nReason (R) : The Earth rotating on its axis affects the direction of the winds.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q56",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 56,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements is true about heat zones of the Earth ?",
+  "options": [
+   "All the areas lying between the Equator and the Arctic Circle are called temperate zone.",
+   "The mid‑day Sun never shines overhead on any latitude beyond the Tropic of Cancer and the Tropic of Capricorn.",
+   "In the whole Southern hemisphere the Sun does not rise much above the horizon, Sun rays are always slanting here.",
+   "The mid‑day Sun is exactly overhead at least once a year on all latitudes in between the Tropic of Cancer and Arctic Circle."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q57",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 57,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements is/are correct for temperate zones ?\nA. Temperate zones have moderate temperature.\nB. The mid‑day Sun never shines overhead on any latitude in this zone.\nC. It spans between the Arctic Circle and the Equator in the Northern hemisphere only.\nChoose the correct option :",
+  "options": [
+   "Only A and B",
+   "Only A and C",
+   "Only A",
+   "All A, B and C"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q58",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 58,
+  "part": "III",
+  "context": null,
+  "question": "In which state would you find the sea coast where Vasco da Gama first landed after discovering the sea route from\nEurope to India ?",
+  "options": [
+   "Karnataka",
+   "Andhra Pradesh",
+   "Kerala",
+   "Tamil Nadu"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q59",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 59,
+  "part": "III",
+  "context": null,
+  "question": "“An African‑American refused to give up her seat on a bus to a white man in 1955 and the incident led to the Civil\nRights Movement in USA.” Who was this person ?",
+  "options": [
+   "Rosa Luxemburg",
+   "Rosa Parks",
+   "Noam Chomsky",
+   "Nelson Mandela"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q60",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 60,
+  "part": "III",
+  "context": null,
+  "question": "The most distinctive aspect about the tribal societies is that there is very little ___________ among them.",
+  "options": [
+   "heterogeneity",
+   "hierarchy",
+   "diversity",
+   "disunity"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q61",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements :\n(A) Enforcement of laws is even more important when the law seeks to protect the weak from the strong.\n(B) Markets everywhere tend to be exploitative of workers only.\nChoose the correct option :",
+  "options": [
+   "Only (B) is correct.",
+   "Only (A) is correct.",
+   "Both (A) and (B) are correct.",
+   "Neither (A) nor (B) is correct."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q62",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "The National Medical Commission’s Code of Medical Ethics states every physician should prescribe drugs that\ncome under ___________ medicines.",
+  "options": [
+   "Generic",
+   "International",
+   "Superfluous",
+   "Preventive"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q63",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "What would you commonly associate a ginning mill with ?",
+  "options": [
+   "Wheat flour",
+   "Sugar",
+   "Cotton bales",
+   "Sunflower"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q64",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "Electronic Voting Machines (EVMs) are being used in India since 2004 for all general elections. It mainly saves\n___________.",
+  "options": [
+   "approximately 1,50,000 trees that are required to be cut to make ballot papers for every general election",
+   "the energy and efforts of local public",
+   "the time of the voters and the Election Commission",
+   "the money transferred illegally for getting votes"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q65",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "Which mechanism in a democratic country puts a limit on the powers of the government ?",
+  "options": [
+   "Presence of pressure groups",
+   "Multi‑party system",
+   "Regular elections",
+   "People asserting their rights"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q66",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "Which among the following statements is/are true ?\nA. Women are emotional, is a common gender stereotype.\nB. The concepts of purity and pollution are associated with caste system.\nC. English is a superior language, is a prejudiced statement.\nD. Recognition of plurality of religions is not a feature of diversity in India.\nChoose the correct option :",
+  "options": [
+   "Only B and D",
+   "A, B and C",
+   "Only B",
+   "Only A"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q67",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "A stereotypical viewpoint regards housework as ____________.",
+  "options": [
+   "women’s natural work",
+   "time‑consuming for women",
+   "difficult for women",
+   "valuable work that women do"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q68",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following are features of the Indian Constitution ?\nA. It offers special privileges for the supremacy of the judiciary.\nB. It adopts universal adult franchise.\nC. It guarantees equality before the law to all citizens.\nD. It offers special privileges to the poorest and most disadvantaged Indians.\nChoose the correct option :",
+  "options": [
+   "A, B and C only",
+   "A, B and D only",
+   "B, C and D only",
+   "A, C and D only"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q69",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following Fundamental Rights are given to every arrested person under Article 22 of the Indian\nConstitution ?\nA. The right to be informed of the offence for which he/she is being arrested.\nB. The right to be presented before a magistrate within 48 hours of arrest.\nC. The right not to be ill‑treated or tortured during arrest or in custody.\nD. The right of women and children not to be arrested.\nChoose the correct option :",
+  "options": [
+   "Only B, C and D are correct.",
+   "Only A and D are correct.",
+   "Only A and B are correct.",
+   "Only A and C are correct."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q70",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "Which part of the Indian Constitution serves as a guide to the Independent Indian State to institute laws and policies\nthat help reduce the poverty of the masses ?",
+  "options": [
+   "Fundamental Rights",
+   "Fundamental Duties",
+   "Directive Principles of State Policy",
+   "Federalism"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q71",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "Which statement is/are correct regarding evaluation ?\nA. According to the National Education Policy 2020, the evaluation of children will be creative and\nmultidimensional (360 degree) in a holistic manner.\nB. Formative assessment is competency‑based, it promotes learning among students.\nC. Criterion‑referenced assessment refers to how a student scores in comparison to other students.\nD. Norm‑referenced assessment refers to how a student’s score compares to apre‑determined standard.\nChoose the correct option :",
+  "options": [
+   "A, C and D only",
+   "A, B, C and D",
+   "A and D only",
+   "A only"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q72",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "What should be the sequence the students must follow to prepare a project on the theme, ‘Role of Government in\nHealth System’ ?\nA. Presenting the findings\nB. Deciding on the objectives\nC. Planning of collection of data\nD. Finding the specific sources of data\nChoose the correct option :",
+  "options": [
+   "B, C, D, A",
+   "A, C, B, D",
+   "A, B, C, D",
+   "B, D, C, A"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q73",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following sources will provide primary information ‘to teach about challenges faced by women at\nworkplace’ ?",
+  "options": [
+   "Biographies",
+   "Personal interviews",
+   "Textbooks",
+   "Newspaper articles"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q74",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following methods of teaching social science involves students to go beyond textbooks ?\nA. Project work\nB. Lecture\nC. Questioning\nD. Demonstration\nChoose the correct option :",
+  "options": [
+   "A, B and C",
+   "A, C and D",
+   "A and B",
+   "B and C"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q75",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "Which one of the following questions will develop critical or logical thinking in students ?\nA. Open‑ended questions\nB. Closed‑ended questions\nC. Exploratory questions\nD. Convergent questions\nChoose the correct option :",
+  "options": [
+   "B, C and D",
+   "A, C and D",
+   "A, B and D",
+   "A, B and C"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q76",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "What is the main objective of peer assessment in the evaluation ?",
+  "options": [
+   "Enabling students to learn to assess and provide constructive feedback.",
+   "Making the evaluation process simple and easy for the teacher.",
+   "Strengthening social relationships while providing feedback to improve performance of peers.",
+   "Providing a structured learning process to critique peer students."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q77",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "During a discussion on the topic “How Weather Forecasts Help Us” in a social studies class, a teacher may :",
+  "options": [
+   "show a PowerPoint presentation containing the summary of textbook contents.",
+   "assign the role of persons involved in different rural and urban professions to students.",
+   "show a news clip on weather forecasting.",
+   "ask students to draw pictures of different weather conditions."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q78",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "While discussing gender roles in the classroom a teacher should :\nA. Suggest different professions for males and females.\nB. Offer different types of education to boys and girls.\nC. Lay emphasis on challenging gender stereotypes in one’s everyday life.\nChoose the correct option :",
+  "options": [
+   "A and B",
+   "B and C",
+   "A and C",
+   "Only C"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q79",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "A learner is continuously getting low marks in social science. Which of the following assessments is required to\nunderstand the difficulties ?\nA. Placement\nB. Summative\nC. Diagnostic\nD. Formative\nChoose the correct option :",
+  "options": [
+   "A and D",
+   "Only B",
+   "C and D",
+   "A and B"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q80",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "Ambika wants to teach her class about land features, ocean currents, volcanoes and climate. Which of the following\nteaching‑learning material should she choose ?",
+  "options": [
+   "Working models, maps, globe",
+   "Charts, scrapbooks, graphs",
+   "Graphs, pictures, flashcards",
+   "Timelines, blackboard, specimens"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q81",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "The objectives of teaching history are to :\nA. illustrate the sources used to reconstruct history.\nB. appreciate the skills and knowledge of early societies.\nC. identify archaeological evidences and making deductions from them.\nD. remember all the dates, places and persons whose details are discussed in textbooks.\nChoose the correct option :",
+  "options": [
+   "B, C and D",
+   "A, B and D",
+   "A, C and D",
+   "A, B and C"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q82",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "Consider statements (A) and (B) :\n(A) Cooperative learning and collaborative learning are two different methods to teach social sciences.\n(B) In a classroom, each student prepared a presentation on the theme “Our Food” and contributed to the overall\ntheme. This is an example of collaborative learning.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (B) are correct.",
+   "Only (A) is correct.",
+   "Only (B) is correct.",
+   "Both (A) and (B) are incorrect."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q83",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "The teacher tells the students that “the temperature decreases with the increase in height up to a certain level of the\natmosphere”. Then the students solve problems related to the temperature of different places located at different\nlatitudes. This is an example of ____________.",
+  "options": [
+   "Constructivist approach",
+   "Interdisciplinary approach",
+   "Deductive approach",
+   "Inductive approach"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q84",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "Sonu is a visually disabled student of class VII. With reference to this, choose the correct option from the\nstatements given below :",
+  "options": [
+   "Social science teacher must modify her teaching and assessment strategies to include him in the normal class.",
+   "He must be in a special school.",
+   "All students of the class should be sympathetic towards him.",
+   "He can study in a normal school, but he should be promoted to the next class without any examination."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q85",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "Suppose a middle school social studies teacher assigns a project work on Shivaji. Which of the following would be\nhighly relevant to develop critical thinking ?\nA. Prescribed textbook\nB. Books from school library\nC. Details from more than one Internet website\nD. Information shared by the teacher in class\nE. Information shared in social networking applications\nChoose the correct option :",
+  "options": [
+   "Only A, C, D and E",
+   "Only A, B and C",
+   "Only A, B, C and D",
+   "Only A and D"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q86",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Which of the questions or activities promote analytical thinking and creativity ?\nA. The Harappan civilization settled near which river ?\nB. Make a map of your house.\nC. Why are day and night not equal throughout the year ?\nD. What is the purpose of celebrating festivals ?\nChoose the correct option :",
+  "options": [
+   "Only A and B",
+   "A, C and D only",
+   "Only C and D",
+   "Only A and D"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q87",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following could be the aim of a social science teacher ?\nA. Making students respond to desired situations.\nB. Accepting the student as an active learner.\nC. Controlling the free expression of students to maintain discipline.\nD. Giving importance to the ambitious behaviour of the students, motivating them to become ambitious.\nChoose the correct option :",
+  "options": [
+   "B only",
+   "A, C and D only",
+   "A, B, C and D",
+   "A only"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q88",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following would be the correct sequence of the steps in the 5E model lesson plan ?",
+  "options": [
+   "Evaluate, explain, explore, engage, elaborate",
+   "Engage, explore, explain, elaborate, evaluate",
+   "Explore, engage, explain, elaborate, evaluate",
+   "Explain, elaborate, evaluate, engage, explore"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q89",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and\nchoose the correct option.\nAssertion (A) : In the classroom, concepts should be explained to the students through the lived experiences of\nindividuals and communities.\nReason (R) : Teaching generalised notes on cultural, social and class differences may generate their own biases,\nprejudices and attitudes in classroom.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "(A) is false, but (R) is true.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "(A) is true, but (R) is false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iii-q90",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the statements and\nchoose the correct option.\nAssertion (A) : Explaining about civilization and culture, the teacher tells the children that social studies is related\nto culture and civilization and at the same time it affirms the scientific approach.\nReason (R) : Social science has nothing to do with art. Science, when combined with society, becomes social\nscience; therefore, it is related only to science.",
+  "options": [
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q91",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 91,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "What did the cricket do in summer ?",
+  "options": [
+   "Sat and played",
+   "Sang",
+   "Slept and relaxed",
+   "Slogged like an ant"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q92",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 92,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "Study the following statements :\nA. During winter, it was difficult to dance in the snow‑covered ground.\nB. However, the cricket could have enjoyed skating.",
+  "options": [
+   "A is right and B is wrong.",
+   "B is right and A is wrong.",
+   "Both A and B are right.",
+   "Both A and B are wrong."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q93",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 93,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "What made the cricket go to the ant ?",
+  "options": [
+   "Starvation and famine",
+   "Empty cupboard",
+   "Piles of grains at ant’s place",
+   "Approaching winter"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q94",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 94,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "Which genre does the poem belong to ?",
+  "options": [
+   "Sonnet",
+   "Epic",
+   "Fable",
+   "Lyric"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q95",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 95,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "What is the theme of the poem ?",
+  "options": [
+   "We should always keep slogging like the ant.",
+   "We should always pursue our hobbies.",
+   "If we don't care for our future, we will eventually suffer.",
+   "We should keep partying and dancing."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q96",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 96,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "‘... sunny months of gay summer and spring.’\nIdentify the figure of speech used in the above line",
+  "options": [
+   "Metaphor",
+   "Alliteration",
+   "Simile",
+   "Personification Directions : Answer the following questions by selecting the correct/most appropriate option."
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q97",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 97,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "Language classroom often focuses on group and pair work. This also helps in developing an important value\nassociated with an inclusive classroom, which is :",
+  "options": [
+   "Sympathy",
+   "Competition",
+   "Collaboration",
+   "Envy"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q98",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 98,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "One day you bring some objects to the class and ask the children to name them. You write their responses on\nthe blackboard and tell them that all these names are used for some objects which are called ‘nouns’ and then\ngive its definition. The method you are using is called :",
+  "options": [
+   "Deductive method",
+   "Incidental method",
+   "Inductive method",
+   "Direct Method"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q99",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 99,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "When monolingual speakers move from formal to informal modes of speech in the same spoken or gestured\nidea, it is called :",
+  "options": [
+   "Code‑mixing",
+   "Dialect",
+   "Code‑switching",
+   "Slang"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q100",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 100,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "Some words can have more than one meaning. The meaning of words in a particular language relates to which\nof the following ?",
+  "options": [
+   "Syntax",
+   "Phonology",
+   "Morphology",
+   "Semantics"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q101",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 101,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "The purpose of remedial teaching is to :",
+  "options": [
+   "introduce new language items.",
+   "teach again, the language items not properly learnt.",
+   "test recently taught items.",
+   "teach again, the language items already learnt."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q102",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 102,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "Skinner opined that children would repeat sounds if they were followed by a pleasurable response. This\nviewpoint has its foundation in :",
+  "options": [
+   "the nativist theory.",
+   "observational learning.",
+   "the language acquisition device.",
+   "operant conditioning."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q103",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 103,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "Based on your observation to develop a particular skill, you decide to use the Direct method in your class. For\nwhich skill will you use this method ?",
+  "options": [
+   "Listening skills",
+   "Speaking skills",
+   "Writing skills",
+   "Reading skills"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q104",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 104,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "Which among the following theorists hypothesized that children have a built‑in readiness to learn language ?",
+  "options": [
+   "Skinner",
+   "Jim Cummins",
+   "Freud",
+   "Chomsky"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q105",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 105,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "question": "To learn about the system of rules that govern how words can be meaningfully arranged to form phrases and\nsentences, you need to study :",
+  "options": [
+   "Syntax",
+   "Morphology",
+   "Phonetics",
+   "Semantics"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q106",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "If children hear two languages spoken around them, this exposure to two languages will :",
+  "options": [
+   "not make any difference.",
+   "put children at a disadvantage.",
+   "put children at an advantage.",
+   "confuse them."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q107",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "Input is defined as the _____________ a learner hears and responds to for its meaning.",
+  "options": [
+   "Language",
+   "Communication",
+   "Conversation",
+   "Rules"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q108",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "Your friend is asked to teach functional grammar. She comes to you for help. You tell her that functional\ngrammar means teaching grammar in/through :",
+  "options": [
+   "context.",
+   "rules supported with examples.",
+   "explanation of literary content.",
+   "rules in isolation."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q109",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "A ‘Recall‑Type’ test is a test of :",
+  "options": [
+   "Thinking ability",
+   "Memory",
+   "Understanding",
+   "Imagination"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q110",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "Children are motivated by activities that are :",
+  "options": [
+   "meaningful to them.",
+   "planned by an adult.",
+   "meaningful to teachers.",
+   "planned by children."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q111",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "You want to identify the deficiencies and difficulties of the learners in your class. Which of the following\nevaluations would you use for the purpose ?",
+  "options": [
+   "Criterion‑referenced evaluation",
+   "Summative evaluation",
+   "Diagnostic evaluation",
+   "Follow‑up evaluation"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q112",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "The doctors amputated Aimee’s legs because ____________.",
+  "options": [
+   "they were disfigured",
+   "they were not of the same length",
+   "they were not strong",
+   "they had no bones"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q113",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "When Aimee began to use designer legs, she caught the attention of ____________.",
+  "options": [
+   "sports committees",
+   "designers",
+   "photographers",
+   "the fashion and beauty industry"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q114",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "Aimee had a painful childhood because :\nA. both her legs did not have bones.\nB. she underwent a lot of surgeries.",
+  "options": [
+   "Only A is correct",
+   "Only B is correct",
+   "Both A and B are correct",
+   "Both A and B are incorrect"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q115",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following statements is true ?",
+  "options": [
+   "The Boston meet was for double amputees only.",
+   "Aimee’s mother gave her special care when she was a young child.",
+   "Soon Aimee started promoting health products.",
+   "At the Boston meet, Aimee was the only one on wooden legs."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q116",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "At the Boston sports meet, Aimee discovered that all the other athletes had only one artificial leg. That did not\ndiscourage her. Instead, she began to do something. What was it ?",
+  "options": [
+   "She decided to enter long jump competition next.",
+   "She decided to participate in athletics.",
+   "She decided to have designer legs.",
+   "She decided to enter the fashion industry."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q117",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following words is most similar in meaning to the word, ‘self‑sufficient’ ?",
+  "options": [
+   "Independent",
+   "Needy",
+   "Dependent",
+   "Helpless"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q118",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following words is most opposite to the word, ‘unconventional’ ?",
+  "options": [
+   "Innovative",
+   "Eccentric",
+   "Traditional",
+   "Unusual"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q119",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "Identify the clause in the underlined part of the following sentence.\nA year later, she broke the world record in it.",
+  "options": [
+   "Principal clause",
+   "Adverb clause",
+   "Adjective clause",
+   "Noun clause"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-iv-q120",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "Which part of speech does the underlined word in the following sentence belong to ?\nHer mother, however, treated her as a self‑sufficient person.",
+  "options": [
+   "Adverb",
+   "Interjection",
+   "Conjunction",
+   "Adjective"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q121",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 121,
+  "part": "V",
+  "context": null,
+  "question": "Study the following statements carefully marked as Assertion (A) and Reason (R). Choose the correct option from the\nalternatives given below.\nAssertion (A) : We need to design clear policies to create an enabling, inclusive, and non‑discriminatory digital\neconomy.\nReason (R) : The pandemic has promoted the usage of digital ecosystem and digital economy.",
+  "options": [
+   "(A) is true, but (R) is false.",
+   "(A) is false, but (R) is true.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q122",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 122,
+  "part": "V",
+  "context": "Directions : Read the passage given below and answer the questions (Q. Nos. 121 to 127) that follow by selecting\nthe correct/most appropriate option.\n1    Digital transformation as “the most remarkable change of our era” found its echo in many parts of the G20 Bali\nLeaders’ Declaration. From economy to sustainability, all were looped in the strings of digital innovation.\n2    “The proper use of digital technologies can become a force multiplier in the decades‑long global fight against\npoverty. Digital solutions can also be helpful in the fight against climate change — as we all saw in the examples\nof remote‑working and paperless green offices during COVID.” Citing India’s experience of the past few years,\nour Prime Minister said, “If we make digital architecture inclusive, it can bring about socio‑economic\ntransformation. Digital use can bring scale and speed. These solutions are based on open source, open APIs, open\nstandards, which are interoperable and public. This is our approach based on the digital revolution that is going on\nin India today.”\n3    The G20 Bali Leaders’ Declaration noted, “The COVID‑19 pandemic has accelerated the transformation of the\ndigital ecosystem and digital economy. We acknowledge that affordable and high‑quality digital connectivity is\nessential for digital inclusion and digital transformation, while a resilient, safe and secure online environment is\nnecessary to enhance confidence and trust in the digital economy. We recognise the importance of policies to\ncreate an enabling, inclusive, open, fair and non‑discriminatory digital economy that fosters the application of\nnew technologies, allows businesses and entrepreneurs to thrive, and protects and empowers consumers, while\naddressing the challenges related to digital divides, privacy, data protection, intellectual property rights, and\nonline safety.”\n4    The G20 Indonesia Digital Economy Working Group (DEWG), thus, established the G20 Digital Innovation\nNetwork (DIN) to enhance engagement among global innovation builders and drivers such as start‑ups, venture\ncapitalists and corporations. The main idea was to establish the G20 DIN as a launching pad for the Digital\nEconomy, labelling it as post‑pandemic recovery and beyond.",
+  "question": "Digital technologies can help in solving the major challenges of :\nA. Poverty\nB. Climate change\nC. Price surge\nD. Paperless green offices\nChoose the most appropriate combination of alternatives, as highlighted in the passage",
+  "options": [
+   "A, B, D",
+   "B, C, D",
+   "A, B, C",
+   "A, C, D"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q123",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 123,
+  "part": "V",
+  "context": null,
+  "question": "Study the following statements :\nA. Success of digital technology depends on high quality digital connectivity.\nB. Online environment needs to be safe and secure.",
+  "options": [
+   "B is right and A is wrong.",
+   "A is right and B is wrong.",
+   "Both A and B are right.",
+   "Both A and B are wrong."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q124",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 124,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following words mean the same as ‘fosters’ (para 3) ?",
+  "options": [
+   "squelches",
+   "encourages",
+   "serves",
+   "stifles"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q125",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 125,
+  "part": "V",
+  "context": null,
+  "question": "Read the following statements carefully and choose the most appropriate alternative :\nA. G20 enhances engagement among Global Innovation builders as start‑ups\nB. G20 is a launching pad for digital economy.",
+  "options": [
+   "B is correct and A is wrong.",
+   "Both A and B are correct.",
+   "Both A and B are wrong.",
+   "A is correct and B is wrong."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q126",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 126,
+  "part": "V",
+  "context": null,
+  "question": "Which part of speech is the underlined word in the following sentence ?\n“From economy to sustainability, all were looped in the strings of digital innovation.”",
+  "options": [
+   "Adjective",
+   "Preposition",
+   "Conjunction",
+   "Verb"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q127",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 127,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following is the appropriate word from para 2 which means the same as ‘metamorphosis’ ?",
+  "options": [
+   "inclusion",
+   "transformation",
+   "application",
+   "importance"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q128",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 128,
+  "part": "V",
+  "context": "Directions : Read the passage given below and answer the questions (Q. Nos. 128 to 135) that follow by selecting the\ncorrect/most appropriate options.\nThe Japanese economy is being driven by small and medium‑sized enterprises offering new ways of doing things.\nWorking hard to deliver quality products and services is hard‑wired into every good Japanese business. But those principles\nare especially important to the nation’s booming small and medium‑sized enterprises (SMEs) and niche companies. An\nincredible 3·58 million SMEs make up 99·7% of all Japanese businesses, and they play a massive role — by doing all the\nlittle things right. Utilizing an agile corporate structure, many such firms are thriving, whether supplying business contracts or\nselling direct to customers.\nWith Asia‑Pacific neighbours leading the way in mass production and lower‑cost models, Japanese firms have been taking a\nmore focused and customer‑centric approach. “A large number of manufacturers have shifted towards niche fields. Although\nJapanese products cannot remain competitive regarding cost and volume, they excel where high quality is needed,” said\nYoshio Komuro, CEO and President of precision metal rollers firm, Rikazai Co. Ltd.\nMamoru Iwata, President of manufacturing prototype specialists, Sanken Kogyo Co. Ltd. said that adaptability is a crucial\nfactor in his firm’s success. “As we do not work with mass production, client needs change from time to time and as such, our\nfocus of production changes often,” Iwata said. “Ensuring that clients are happy and satisfied is our number one priority.”",
+  "question": "The passage talks about :",
+  "options": [
+   "Asia‑Pacific business models.",
+   "innovative Japanese enterprises.",
+   "elements required for flourishing business.",
+   "best business model."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q129",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 129,
+  "part": "V",
+  "context": null,
+  "question": "What are the bases of Japanese businesses ?",
+  "options": [
+   "Good service and quality products",
+   "Mass production and low cost",
+   "Demand and supply",
+   "Cost control but quality compromise"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q130",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 130,
+  "part": "V",
+  "context": null,
+  "question": "Japanese firms believe in the principle of :",
+  "options": [
+   "doing most of all little things right.",
+   "doing new things.",
+   "doing all little things right.",
+   "doing only few important things right."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q131",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 131,
+  "part": "V",
+  "context": null,
+  "question": "Japanese products are not in competition with other countries in terms of :",
+  "options": [
+   "mass production, low‑cost models.",
+   "customer‑centric approach.",
+   "cost and volume.",
+   "high profit margins."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q132",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 132,
+  "part": "V",
+  "context": null,
+  "question": "Choose the word which most nearly means the same as the underlined one in the following expression\n‘... nation’s booming small and medium ...’",
+  "options": [
+   "loud",
+   "supplanting",
+   "noisy",
+   "growing"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q133",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 133,
+  "part": "V",
+  "context": null,
+  "question": "Which part of speech is the underlined word in the following sentence ?\n‘... many such firms are thriving, whether supplying business contracts or selling direct to customers.’",
+  "options": [
+   "Adverb",
+   "Verb",
+   "Gerund",
+   "Noun"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q134",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 134,
+  "part": "V",
+  "context": null,
+  "question": "Read the following statements and choose the correct option :\nA. Firms are utilizing an agile corporate structure.\nB. A large number of manufacturers have shifted to niche fields.",
+  "options": [
+   "A is true, but B is false.",
+   "A is correct but not related to B.",
+   "Both A and B are false.",
+   "Both A and B are true but not connected to each other."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q135",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 135,
+  "part": "V",
+  "context": "Directions : Read the passage given below and answer the questions (Q. Nos. 128 to 135) that follow by selecting the\ncorrect/most appropriate options.\nThe Japanese economy is being driven by small and medium‑sized enterprises offering new ways of doing things.\nWorking hard to deliver quality products and services is hard‑wired into every good Japanese business. But those principles\nare especially important to the nation’s booming small and medium‑sized enterprises (SMEs) and niche companies. An\nincredible 3·58 million SMEs make up 99·7% of all Japanese businesses, and they play a massive role — by doing all the\nlittle things right. Utilizing an agile corporate structure, many such firms are thriving, whether supplying business contracts or\nselling direct to customers.\nWith Asia‑Pacific neighbours leading the way in mass production and lower‑cost models, Japanese firms have been taking a\nmore focused and customer‑centric approach. “A large number of manufacturers have shifted towards niche fields. Although\nJapanese products cannot remain competitive regarding cost and volume, they excel where high quality is needed,” said\nYoshio Komuro, CEO and President of precision metal rollers firm, Rikazai Co. Ltd.\nMamoru Iwata, President of manufacturing prototype specialists, Sanken Kogyo Co. Ltd. said that adaptability is a crucial\nfactor in his firm’s success. “As we do not work with mass production, client needs change from time to time and as such, our\nfocus of production changes often,” Iwata said. “Ensuring that clients are happy and satisfied is our number one priority.”",
+  "question": "According to the passage, what is not a crucial factor in a firm’s success ? Select the most appropriate combination.\nA. Adaptability\nB. Mass production\nC. Change in focus of production\nD. Client satisfaction\nE. New offerings",
+  "options": [
+   "A, B, E",
+   "C, D, E",
+   "A, C, D",
+   "A, D, E Directions : Answer the following questions by selecting the correct/most appropriate option."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q136",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 136,
+  "part": "V",
+  "context": null,
+  "question": "As a teacher, you prefer to use audio‑visual aids and physical activities in your teaching. You do this because you find\nthat they :",
+  "options": [
+   "provide relief to you in the classroom.",
+   "divert the attention of the learners.",
+   "facilitate effective assessment.",
+   "utilize maximum number of senses to enhance learning."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q137",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 137,
+  "part": "V",
+  "context": null,
+  "question": "You go through the students’ notebooks and give remarks. This is an example of :",
+  "options": [
+   "Daily remarks",
+   "Evaluation",
+   "Feedback",
+   "Notebook checking"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q138",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 138,
+  "part": "V",
+  "context": null,
+  "question": "Good speakers have the ability of :",
+  "options": [
+   "Paraphrasing",
+   "Quick analysis",
+   "Understanding",
+   "Translating"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q139",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 139,
+  "part": "V",
+  "context": null,
+  "question": "Rakesh, a student in your class, often makes errors in tense forms. To help him overcome this problem, you can :",
+  "options": [
+   "scold Rakesh to make him learn the rules.",
+   "ask Rakesh to write the rules ten times in his notebook.",
+   "explain to him the rules of grammar.",
+   "take up many examples for the entire class and pay special attention to Rakesh."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q140",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 140,
+  "part": "V",
+  "context": null,
+  "question": "You are in the process of selecting the most suitable teaching aid. Which one of the following is not relevant in respect\nof selection of correct teaching aids ?",
+  "options": [
+   "It need not have specific educational values.",
+   "It should be child‑centered.",
+   "It should be in sync with the topic being taught in the class.",
+   "It should be simple and easy to use."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q141",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 141,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following are not related to emergent literacy ?",
+  "options": [
+   "Understanding that print carries meaning",
+   "Early phonological awareness",
+   "Taking note",
+   "Basic alphabet knowledge"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q142",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 142,
+  "part": "V",
+  "context": null,
+  "question": "Children who are differently abled join a new school. Teachers give different reactions. Which one reflects the concept\nof inclusive education ?",
+  "options": [
+   "“Oh ! How can I teach children who cannot even hear ?”",
+   "“Wow ! It will provide a good opportunity for the children to learn to help each other and be supportive.”",
+   "“Oh ! How will such children mix with other children of the class ?”",
+   "“Oh ! There should be a separate section for such children.”"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q143",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 143,
+  "part": "V",
+  "context": null,
+  "question": "You love to have classroom discourse because it :",
+  "options": [
+   "does not give importance to learner’s contributions.",
+   "brings clarity and distinctiveness in the speech.",
+   "hardly prompts the learners to think.",
+   "gives you power as a teacher."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q144",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 144,
+  "part": "V",
+  "context": null,
+  "question": "Which among the following highlights the significant difference in Vygotsky’s and Piaget’s theory ?",
+  "options": [
+   "The relationship between language and thought",
+   "The constructive/objective role of children in the process of meaning‑making",
+   "Understanding children as active/passive learners",
+   "Understanding that learning is a simple/complex process"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q145",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 145,
+  "part": "V",
+  "context": null,
+  "question": "The most important element in Communicative Language Teaching is :",
+  "options": [
+   "meaning.",
+   "the structure of language.",
+   "the skill of writing.",
+   "memorizing the rules of grammar."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q146",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 146,
+  "part": "V",
+  "context": null,
+  "question": "Which speaker would be most likely to engage in code‑mixing ?",
+  "options": [
+   "Satyaveer, a monolingual adult",
+   "Garv, a bilingual child",
+   "Meera, a bilingual adult",
+   "Arpita, a monolingual child"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q147",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 147,
+  "part": "V",
+  "context": null,
+  "question": "You observe that Mandakini, a student of class IV, often makes mistakes while using tenses. You can help Mandakini\novercome this problem by :",
+  "options": [
+   "giving her real life situations or examples where she can use tenses.",
+   "asking her to memorize rules of tenses thoroughly.",
+   "explaining or writing rules of grammar.",
+   "asking Mandakini to write tenses 10 times in her notebook."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q148",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 148,
+  "part": "V",
+  "context": null,
+  "question": "A language teacher wants to conduct a problem‑solving method effectively in her class. She should :",
+  "options": [
+   "ask the students to consult their parents.",
+   "look at the students’ activities from a distance.",
+   "encourage divergent thinking.",
+   "participate actively in the process."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q149",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 149,
+  "part": "V",
+  "context": null,
+  "question": "A listener listens to the main idea, predicting, drawing inferences and summarizing. What are these strategies known\nas ?",
+  "options": [
+   "Bottom‑up processes",
+   "Top‑down processes",
+   "Cognitive processes",
+   "Analytical processes"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p2-o-v-q150",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P2",
+  "set": "O",
+  "qno": 150,
+  "part": "V",
+  "context": null,
+  "question": "Phonemic awareness refers to :",
+  "options": [
+   "the ability to identify and manipulate phonemes in spoken words.",
+   "the ability to establish relation between phonemes and graphemes.",
+   "reading words accurately and fluently.",
+   "writing with correct spellings."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ }
+]

@@ -1,0 +1,5297 @@
+[
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q1",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "According to Vygotsky, what is the role of the teacher in facilitating cognitive development ?",
+  "options": [
+   "To provide information and knowledge to the student.",
+   "To guide and support the student’s learning through scaffolding.",
+   "To allow the student to learn completely independently.",
+   "To give only those tasks that the student can currently do independently."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q2",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statements about adolescence is not correct ?",
+  "options": [
+   "Adolescence is a social construction.",
+   "Adolescence is generally considered to begin with puberty - the process that leads to sexual maturity and the ability to reproduce.",
+   "Adolescence is developmental transition between childhood and adulthood entailing physical, cognitive and psychosocial changes.",
+   "Children across different cultures usher in and experience adolescence in a similar manner."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q3",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "Sujata participates eagerly in the dance competition only because she is interested in winning the\nfirst prize of cash. Sujata is :",
+  "options": [
+   "Intrinsically motivated",
+   "Extrinsically motivated",
+   "Mastery-Oriented learner",
+   "Failure-avoiding learner"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q4",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "In order to address the individual differences among learners, a teacher should :",
+  "options": [
+   "acknowledge differences as abnormal and kind of deficit",
+   "be indifferent towards individual differences",
+   "consider differences as obvious feature of human diversity",
+   "implement a rigid and uniform curriculum for all learners"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q5",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "Jean Piaget believed that knowledge is :",
+  "options": [
+   "constructed by the child rather than being passed passively from the environment.",
+   "innate and given rather than acquired through interactions.",
+   "co-constructed in interactions with more knowledgeable others.",
+   "a visible behavioural change that can be measured with reliability. ¡"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q6",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "In a progressive classroom assessment is :",
+  "options": [
+   "Dynamic",
+   "Objective",
+   "Summative",
+   "Normative"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q7",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following process is essential in meaning-making of the information received from\nenvironment and store it further in memory ?",
+  "options": [
+   "Attention",
+   "Decay",
+   "Forgetting",
+   "Retrieval"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q8",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is an example of a question that requires students to analyze information ?",
+  "options": [
+   "What is the plot of the novel “To Kill a Mockingbird” ?",
+   "What is the theme of the novel “To Kill a Mockingbird”?",
+   "How does the author use symbolism in “To Kill a Mockingbird”?",
+   "Who is the protagonist of “To Kill a Mockingbird”?"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q9",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nTeachers should constantly reflect on their own stereotypes and bias.\nReason (R) :\nCulturally responsive teaching means that teachers are reflective.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q10",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "The central argument of Carol Gilligan’s critique of Kohlberg’s theory of moral development is\naround :",
+  "options": [
+   "Ethics of care and the feminist perspective.",
+   "Overestimation of children’s moral abilities.",
+   "Use of experimental design in studying children.",
+   "Educational implications of the study for school going children."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q11",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nLearning from real-life problems and concrete experiences gives the children multiple pathways\nfor learning and retrieving information.\nReason (R) :\nDevelopment is relatively orderly and sequential.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q12",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "Dyslexia is a _________ condition which impacts learner’s ability to ________.",
+  "options": [
+   "emotional, draw pictures",
+   "neurological, link sounds with symbols",
+   "physiological, socialize with peers",
+   "sensory, coordinate body movements"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q13",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "A middle school teacher wants to enable meaningful learning by helping students make connections\nbetween concepts and real-world applications. Which of the following activities would be an\nappropriate pedagogical strategy ?",
+  "options": [
+   "Let the students memorize terms and definitions.",
+   "Let the students complete worksheets with multiple choice questions.",
+   "Let the students learn by the method of stimulus-response conditioning.",
+   "Let the students research on a current issue in small groups and present their findings to the class."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q14",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "In which stage of Kohlberg’s moral development do children’s reasoning revolve around ethics of\nlaw ?",
+  "options": [
+   "Pre-conventional morality",
+   "Conventional morality",
+   "Heteronomous morality",
+   "Autonomous morality"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q15",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following does not exemplify an inclusive classroom ?",
+  "options": [
+   "Incorporation of diverse perspectives",
+   "Following reasonable accommodation",
+   "Offering differentiated instruction",
+   "Encouraging competitive ethos"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q16",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "Work in progress Portfolios are an effective tool for formative assessment because :\n(a) They involve students in the process of assessment.\n(b) They offer insights about the progress of individual students.\n(c) They focus mainly in the presentation of the final product.\n(d) They offer tangible evidence of student learning.",
+  "options": [
+   "(b), (c)",
+   "(a), (d)",
+   "(a), (b), (c)",
+   "(a), (b), (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q17",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following describes a mastery goal orientation ?",
+  "options": [
+   "focus on achieving a certain level of performance for competing with others.",
+   "focus on improving ones’ skills and understanding of a task.",
+   "focus on achieving a high grade for receiving external rewards.",
+   "focus on avoiding failure or punishment for fear of humiliation."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q18",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following best describes the role of the teacher in progressive education ?",
+  "options": [
+   "The teacher is the primary source of knowledge and authority in the classroom.",
+   "The teacher provides diverse materials for children to experiment and provides scaffolding as and when required.",
+   "The teacher is responsible for ensuring strict adherence to curriculum standards.",
+   "The teacher lets the children learn independently and does not interfere in their learning."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q19",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Asking Critical questions such as “how much and in what ways are various gender represented in\ntextbooks and media” would encourage :",
+  "options": [
+   "Questioning gender stereotypes",
+   "Strengthening gender constancy",
+   "Reinforcing gender identity",
+   "Discouraging gender role flexibility"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q20",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "According to Jean Piaget the ability to use symbols for symbols such as letting the letter X stand for\nan unknown numeral develops during __________ and enables the children to learn _________.",
+  "options": [
+   "concrete operational stage; algebra and calculus",
+   "concrete operational stage; conservation and seriation",
+   "formal operational stage; algebra and calculus",
+   "formal operational stage; conservation and seriation ¡"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q21",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "Alok shows the following behaviours : Holds head in an awkward position when reading; squinting\nand rubbing the eye frequently; redness/swelling of eyes; confusing letters. These can be symptoms\nof potential :",
+  "options": [
+   "Visual problems",
+   "Language comprehension problems",
+   "Autistic spectrum disorder",
+   "Communication disorder"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q22",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nIn an inclusive classroom, adaptations should be made in learning goals, pedagogical strategies as\nwell as assessment.\nReason (R) :\nThe philosophy of inclusion advocates elimination of all individual differences through pedagogical\napproaches and assessment.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q23",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "According to Lev-Vygotsky children benefit from the experience of interacting with __________\nwhile working _______ their zone of proximal development.",
+  "options": [
+   "more knowledgeable others; within",
+   "more knowledgeable others; just outside",
+   "the physical environment; within",
+   "the physical environment; just outside"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q24",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "A teacher notices that one of her students is highly distractible and has trouble paying attention\nduring class. Which of the following strategies would is an effective strategy in helping the student\nstay focused ?",
+  "options": [
+   "Giving the student repeated tasks to do during class.",
+   "Strictly telling the student to increase their attention span.",
+   "Giving a timer to student for self-regulation and time-management.",
+   "Calling the parents and taking strict disciplinary action against the student."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q25",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nStudents are more likely to do well and stay in school if they have emotional attachment to their\nschool and believe that they matter.\nReason (R) :\nEmotions play a significant role in learning.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q26",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is a core principle of constructivist learning theory ?",
+  "options": [
+   "Teachers should provide direct instruction and explicit guidance to students.",
+   "Learning occurs when students receive correct answers and feedback from teachers.",
+   "Students construct their own knowledge through active engagement with their environment.",
+   "Learning is primarily a passive process that involves receiving and memorizing information."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q27",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nThe less able a child is to do a task the more directions the teachers should give and as the child can\ndo more and more the teacher should help less and less.\nReason (R) :\nIntelligence cannot be accurately measured by calculating IQ.\nChoose the correct option.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q28",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following characterise the process of socialization ?\n(a) It is a linear process. (b) It is a complex process.\n(c) It is a multidimensional process. (d) It takes place uniquely in different cultures.",
+  "options": [
+   "(a), (b)",
+   "(b), (c)",
+   "(b), (c), (d)",
+   "(a), (b), (c), (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q29",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nThere is no objectively definable moment when a child enters middle childhood or adolescence.\nReason (R) :\nDevelopment is continuous in nature.\nChoose the correct option.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-i-q30",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "An elementary school teacher can strongly influence students’ development of academic self-concept\nby :",
+  "options": [
+   "Keeping very low expectations from all students",
+   "Punishing autonomy and initiative in students",
+   "Rewarding autonomy and initiative in students",
+   "Keeping very low expectations from special students"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q31",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "BD is the diagonal of parallelogram ABCD such that ∠CBD=12x, ∠ABD=7y, ∠ADB=608 and\n∠CDB=288. Then, the value of 2x+3y is :",
+  "options": [
+   "208",
+   "218",
+   "228",
+   "238"
+  ],
+  "flags": [
+   "degree-symbol"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q32",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "A student listed the following properties of Rational Numbers. Which one/ones is/are correct ?\n(a) A rational number includes integers.\n(b) 0 (zero) is not a rational number.\n(c) All fractions are rational numbers.\nChoose the correct option :",
+  "options": [
+   "(a) and (c)",
+   "Only (b)",
+   "Only (c)",
+   "(a) and (b)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q33",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "One of the factors of p3x+p2(x−y)−p(y+z)−z is :",
+  "options": [
+   "p 2x−py+z",
+   "p 2x+py+z",
+   "p 2x−py−z",
+   "p2x+py−z p3x+p2(x−y)−p(y+z)−z"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q34",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "If the median of the data 30, 8, 7, 3, 17, 15, 21, 24, 29, 23 is x and the median of the data obtained\nby replacing 3 by 33 and 8 by 18 in the above data is y, then what is the difference between\ny and x ?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q35",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "Three numbers are in the ratio 2 : 3 : 4 and the sum of their cubes is 33957. What is the sum of the\nthree numbers ?",
+  "options": [
+   "54",
+   "63",
+   "72",
+   "81"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q36",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "The number of vertices (V), edges (E) and faces (F) of a polyhedron are respectively 10, 15 and x.\nThen, the value of (3x−12) is :",
+  "options": [
+   "7",
+   "9",
+   "14",
+   "18"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q37",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "If =   ÷   , then what is the value of  y + x  ?\ny  3  3  \n3 19 38 48",
+  "options": [
+   "−",
+   "",
+   "",
+   "− 16 48 73 265  1  −3  2  −4 x y −1"
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "hindi-residue",
+   "math-layout",
+   "odd-chars",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q38",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "Concept was labelled as ‘Schema’ by :",
+  "options": [
+   "Vygotsky",
+   "Piaget",
+   "Bruner",
+   "Van Hieles __________"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q39",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "If x=1.011+10.11−12.101+0.1011, then what should be added to x to get the sum as 1.1 ?",
+  "options": [
+   "1.9789",
+   "0.3111",
+   "0.2211",
+   "1.1311"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q40",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "Teacher conducted an oral assessment in class and found that Ram can speak definition of all\ntypes of numbers - odd, even, prime and composite accurately, but not able to identify the numbers\naccurately when given a set of numbers.\nWhich of the following is most appropriate for the above situation ?",
+  "options": [
+   "Ram has good memory but lacks practice.",
+   "Ram has good memory but lacks concentration.",
+   "Ram has good memory but lacks conceptual understanding.",
+   "Ram has analytical ability."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q41",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "A shopkeeper sells an article for ₹324 after giving a discount of 28% on its marked price. The cost\nprice of the article is ₹300. If he sells the article by giving 18% discount on its same marked price,\nthen what will be his profit percent ?",
+  "options": [
+   "10%",
+   "19%",
+   "23%",
+   "24%"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q42",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "The product of two rational numbers is − . If one of the two numbers is − , then the reciprocal\n3 2\nof the other number lies between :\n3 9 9 1 1 1 1 1",
+  "options": [
+   "and",
+   "and",
+   "and",
+   "and 20 50 50 5 5 4 4 3"
+  ],
+  "flags": [
+   "duplicate-options",
+   "math-layout"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q43",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "A class VI mathematics teacher posed the following problem to her students :\n“In a morning walk, three persons started together. Their steps measure 70 cm, 85 cm and 95 cm\nrespectively. What is the minimum distance each should walk so that all can cover the same\ndistance in complete steps ?”\nWhich of the following concepts would be required to solve the given problem ?",
+  "options": [
+   "Concept of HCF",
+   "Concept of LCM",
+   "Concept of division",
+   "Concept of proportion"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q44",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "A student was given the following problem on percentage to solve,\n“Find the percentage of decrease if the population of a city decreased from 28,000 to 26,500.”\nShe wrote the following solution,\nOriginal population = 28,000; New population = 26,500\n26,500\n% decrease = × 100% = 94.6%\n28,000\nWhich of the following is most appropriate with respect to the response of the student ?",
+  "options": [
+   "Student is able to understand the concept of percentage but is not able to understand percentage of which quantity is to be found.",
+   "Student has solved the question correctly but has used wrong symbols in solution.",
+   "Student does not know the concept of percentage.",
+   "Student has made a careless mistake."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q45",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "The difference between two supplementary angles is 208. If the smaller of these angles is p, then\nthe value of 3p−508 is :",
+  "options": [
+   "3108",
+   "2708",
+   "2508",
+   "1908"
+  ],
+  "flags": [
+   "degree-symbol"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q46",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "x varies inversely as y. When x=3.5, then y=2.4. What is the value of y when x=5.6 ?",
+  "options": [
+   "1.4",
+   "1.5",
+   "2.1",
+   "2.8"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q47",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following Learning-Teaching Resources (LTRs) are most appropriate for visually\nchallenged students in mathematics classroom ?\n(a) Geogebra (b) Taylor’s abacus (c) Computer (d) Spreadsheet\nChoose the correct option :",
+  "options": [
+   "(a) and (b)",
+   "(c) and (d)",
+   "(b) and (c)",
+   "(b), (c) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q48",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "National Education Policy (NEP) 2020 recommends that Sports Integrated Pedagogy needs to be\nused in classroom teaching. Which among the following are correct in the context of using sports\nintegrated pedagogy in mathematics classroom ?\n(a) Teaching-learning process shall become joyful.\n(b) It is not possible to use sports for teaching mathematics.\n(c) It will be time consuming and hence needs to be avoided.\n(d) Apart from popular sports, there are many indigenous sports which can be used in teaching\nmathematics.\nChoose the correct option :",
+  "options": [
+   "(a) and (c)",
+   "(b) and (c)",
+   "(a) and (d)",
+   "(b), (c) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q49",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "The area of the curved surface of a right circular cylinder is 4400 cm2 and the circumference of its\n 22 \nbase is 110 cm. Its volume (in m3) is :  Use π= \n 7 ",
+  "options": [
+   "0.0284",
+   "0.0385",
+   "0.0285",
+   "0.0382"
+  ],
+  "flags": [
+   "hindi-residue",
+   "odd-chars"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q50",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "A box opened at the top is made of wood of thickness 3 cm. Its external length, breadth and height\nare respectively 1.48 m, 1.16 m and 83 cm (base=length×breadth). What will be the cost of\npainting its inner surface at ₹150 per m2 ?",
+  "options": [
+   "₹838.20",
+   "₹839.10",
+   "₹841.40",
+   "₹842.50"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q51",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "In triangles ABC and DEF; ∠B=908, BC=8 cm, ∠A=408, DE=8 cm, ∠F=408 and ∠E=908. Then,\nwhich of the following statements is true ?",
+  "options": [
+   "∆ABC ≅ ∆DEF, by RHS",
+   "∆ABC ≅ ∆FED, by RHS",
+   "∆ABC ≅ ∆DFE, by AAS",
+   "∆ABC ≅ ∆FED, by AAS"
+  ],
+  "flags": [
+   "degree-symbol"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q52",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "Three consecutive integers are such that when they are taken in increasing order and multiplied\nby 3, 5 and 2, respectively, they add up to 99. What is the sum of the original first and third\nintegers ?",
+  "options": [
+   "16",
+   "18",
+   "20",
+   "24"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q53",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "A middle school mathematics teacher poses the following question to her class.\n“Which type of graph would you use to show the following data ?\n(a) The heights of participants in an athletics meet\n(b) The number of passengers boarding trains from 9:00 am to 9:00 pm at a station.”\nThe intention of the teacher is to -",
+  "options": [
+   "Help learners understand the difference between bar graph and line graph.",
+   "Introduce the concept of pie charts.",
+   "Teach line graph through contextual situations.",
+   "Teach the use of histograms for data representation."
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q54",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "If a 8 - digit number 9 4 7 1 x 9 y 2 is divisible by 72, then which of the following statements is not\ntrue ?",
+  "options": [
+   "x=8 and y=5",
+   "x=4 and y=9",
+   "x=9 and y=5",
+   "x=3 and y=1"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q55",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "Mathematics is a way of thinking since :\n(a) It provides an opportunity for students to engage in proofs and examining patterns.\n(b) Students reproduce formulae and symbols during problem solving.\n(c) Students use appropriate strategies for solving various new problems.\nChoose the correct option :",
+  "options": [
+   "(a) and (b)",
+   "(b) and (c)",
+   "(a) and (c)",
+   "Only (b)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q56",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "The following table shows the number of different fruits kept in a carton :\nType of Pome-\nMangoes Apples Oranges Guavas\nfruits granates\nNumber 44 56 42 30 38\nIf a pie chart is constructed for the above data, what will be the angle of the sector representing\napples ?",
+  "options": [
+   "79.28",
+   "728",
+   "968",
+   "100.88"
+  ],
+  "flags": [
+   "degree-symbol",
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q57",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "The lengths of the parallel sides of a trapezium are 11 cm and 25 cm and the distance between\nthem is 12 cm. Its area is equal to the area of a rectangle whose sides are in the ratio 3 : 2. What is\nthe perimeter (in cm) of the rectangle ?",
+  "options": [
+   "40",
+   "50",
+   "60",
+   "70"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q58",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "If A=−2x2+12x, B=11−8x+3x2, C=17−4x2 and D=x2−x−3, then what is the sum of the\nco-efficients of x2 and x in (A+B+C−D) ?",
+  "options": [
+   "0",
+   "−1",
+   "1",
+   "3"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q59",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not a dimension of assessment of mathematics learning ?",
+  "options": [
+   "Communication",
+   "Patterns and procedures",
+   "Disposition towards mathematics",
+   "Mathematical reasoning"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q60",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "In triangle PQR, ∠P=558 and QR=18 cm. In which of the following cases, ∆PQR can be an\nobtuse scalene triangle ?",
+  "options": [
+   "∠R=258 and PQ=18 cm",
+   "∠R=158 and PR > 18 cm",
+   "∠R=658 and PQ > 18 cm",
+   "∠R=358 and PR=18 cm"
+  ],
+  "flags": [
+   "degree-symbol"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q61",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 61,
+  "part": "II",
+  "context": null,
+  "question": "Read the following paragraph carefully and select the option which would correctly fill the blanks\nin the given order.\nSound is produced by vibration and different musical instruments have specific vibrating parts. In\na X the sound is produced by stretched strings, in a Y it is the stretched membrane that\nvibrates and in a Z the vibrating part that produces sound is the air column.\nX, Y and Z can respectively be :",
+  "options": [
+   "sitar, harmonium, dholak",
+   "dholak, ektara, mouth organ",
+   "guitar, tabla, shehnai",
+   "ektara, violin, piano"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q62",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 62,
+  "part": "II",
+  "context": null,
+  "question": "Identify the set of micronutrients (nutrients required by plants in small quantities) :",
+  "options": [
+   "Potassium, Magnesium, Copper",
+   "Copper, Phosphorous, Calcium",
+   "Sulphur, Aluminium, Chlorine",
+   "Zinc, Iron, Manganese"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q63",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 63,
+  "part": "II",
+  "context": null,
+  "question": "Read the following statements carefully and select the correct option.\nAssertion (A) : The stars in the night sky appear to move from east to west.\nReason (R) : The earth rotates from west to east.",
+  "options": [
+   "(A) and (R) are both correct and (R) is the correct explanation for (A).",
+   "(A) and (R) are both correct but (R) is not the correct explanation for (A).",
+   "(A) is correct but (R) is incorrect.",
+   "(A) and (R) are both incorrect."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q64",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 64,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements regarding rusting of iron are true ?\n(a) It involves a chemical reaction between iron and oxygen.\n(b) It is an exothermic reaction.\n(c) It can take place at room temperature.\n(d) It is reversible reaction.",
+  "options": [
+   "(a), (b), (d)",
+   "(b) and (c)",
+   "(a) and (d)",
+   "(a), (b) and (c)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q65",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 65,
+  "part": "II",
+  "context": null,
+  "question": "Match the substances in column A with their chemical names in column B.\n(A) (B)\n(a) Slaked lime (i) Calcium oxide\n(b) Table salt (ii) Sodium bicarbonate\n(c) Limestone (iii) Calcium carbonate\n(d) Caustic soda (iv) Calcium hydroxide\n(e) Quick lime (v) Sodium hydroxide\n(f) Baking soda (vi) Sodium chloride",
+  "options": [
+   "(a)-(iv), (b)-(vi), (c)-(iii), (d)-(v), (e)-(i), (f)-(ii)",
+   "(a)-(vi), (b)-(ii), (c)-(v), (d)-(i), (e)-(iii), (f)-(iv)",
+   "(a)-(i), (b)-(vi), (c)-(iii), (d)-(v), (e)-(ii), (f)-(iv)",
+   "(a)-(iv), (b)-(v), (c)-(iii), (d)-(ii), (e)-(i), (f)-(vi)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q66",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 66,
+  "part": "II",
+  "context": null,
+  "question": "Identify the correct statement(s) :\n(a) : A fact is an observation that has repeatedly been found to be true over the time.\n(b) : A law is a theory that has repeatedly been found to be true over the time.",
+  "options": [
+   "Only (a)",
+   "(a) and (b)",
+   "Only (b)",
+   "Neither (a) nor (b)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q67",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 67,
+  "part": "II",
+  "context": null,
+  "question": "Read the following text :\nWhen a negatively charged rod is brought near an uncharged electroscope,\n(a) the electroscope leaves move further apart\n(b) both the electroscope leaves acquire similar charge\n(c) the negative charges pass on to the electroscope causing its leaves to move further apart\nOf the above three statements :",
+  "options": [
+   "(a) is an observation while (b) and (c) are inferences",
+   "(a) and (b) are observations and (c) is an inference",
+   "(a), (b) and (c) are observations",
+   "(a), (b) and (c) are inferences"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q68",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 68,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following gases are responsible for acid rain ?\n(a) Nitrogen (b) Oxygen (c) Ozone\n(d) Sulphur dioxide (e) Nitric oxide",
+  "options": [
+   "(a) and (b)",
+   "(b) and (c)",
+   "(c) and (d)",
+   "(d) and (e)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q69",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 69,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is NOT indicative of the hypothesising skill ?",
+  "options": [
+   "Formulating questions which lead to inquiry",
+   "Attempting to explain observations or relationships in terms of some principle",
+   "Using the senses to gather information",
+   "Identifying variables for an experiment"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q70",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 70,
+  "part": "II",
+  "context": null,
+  "question": "Identify the correct statements from the following :\n(a) Generally non-metals do not react with water.\n(b) Generally non-metals do not react with acids.",
+  "options": [
+   "Only (a)",
+   "Only (b)",
+   "Both (a) and (b)",
+   "Neither (a) nor (b)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q71",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 71,
+  "part": "II",
+  "context": null,
+  "question": "A ball is thrown up in the air. It reaches a maximum height and then returns to the thrower.\nWhich of the following quantities have the same values during the upward and downward motion\nof the ball ?",
+  "options": [
+   "Acceleration",
+   "Force of gravity",
+   "Displacement",
+   "Work done by gravity"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1,
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q72",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 72,
+  "part": "II",
+  "context": null,
+  "question": "A body has a linear momentum of p and a mass of m. The kinetic energy of the body\nis :\np2",
+  "options": [
+   "p2m",
+   "2p2m",
+   "",
+   "pm 2m"
+  ],
+  "flags": [
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q73",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 73,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is the most suitable strategy for introducing the students to the concept of\n‘chemical reactions’ at upper primary level ?",
+  "options": [
+   "Explain the concept of valence electrons and electronic configuration",
+   "Write the chemical equations in symbolic form and ask students to observe",
+   "Define a chemical reaction and give examples",
+   "Hold a discussion on chemical reactions which students are likely to have observed in their lives"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q74",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 74,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is a set of animals in which all show external fertilization ?",
+  "options": [
+   "Hens, lizards, butterflies",
+   "Lizards, butterflies, frogs",
+   "Butterflies, frogs, fish",
+   "Frogs, fish, starfish"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q75",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 75,
+  "part": "II",
+  "context": null,
+  "question": "Consider the test item given below and match the following :\nColumn - A Column - B\nUnit of force Joule\nSymbol of iron HCl\nFormula of hydrochloric acid Ag\nUnit of work\nSymbol of silver Calorie\nSymbol of battery Fe\nNewton\nWhich of the following is not a reason that can be given to justify that the item is poorly\nconstructed ?",
+  "options": [
+   "For an entry in column A there are at the most two plausible entries in column B",
+   "There are unequal entries in column A and B",
+   "The matching pairs can be easily guessed",
+   "There is inconsistency among entries"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q76",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 76,
+  "part": "II",
+  "context": null,
+  "question": "Read the following statements and select the correct option.\nAssertion (A) :\nDried raisins when left in plain water for some time swell due to osmosis.\nReason (R) :\nPlant cells have a selectively permeable cell membrane.",
+  "options": [
+   "(A) and (R) are both correct and (R) is the correct explanation for (A).",
+   "(A) and (R) are both correct but (R) is not the correct explanation for (A).",
+   "(A) is correct but (R) is incorrect.",
+   "(A) is incorrect but (R) is correct."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q77",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 77,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following would be a most suitable strategy to introduce the topic ‘deficiency diseases’\nat upper primary level ?",
+  "options": [
+   "Provide a definition of balanced diet and introduce the concept of deficiency.",
+   "Arrange for a doctor’s prescription pertaining to a deficiency disease and hold a discussion around it.",
+   "List the various nutrients and the functions they perform in human body.",
+   "Hold a discussion on common human diseases."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q78",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 78,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following best explains the statement ‘science promotes scepticism’ ?",
+  "options": [
+   "Scientists judge the validity of a claim based on objective empirical evidence",
+   "Science is purely inductive in nature",
+   "Scientists do not trust the findings of other scientists",
+   "Scientists are open-minded and willing to modify their ideas"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q79",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 79,
+  "part": "II",
+  "context": null,
+  "question": "A box of mass 500 gm is lying on a horizontal table. Which of the following statements is true\nregarding the force(s) acting on it ? [g=10 m/s2]",
+  "options": [
+   "No force acts on it",
+   "An unbalanced force of 5 N acts on it in downward direction",
+   "A pair of balanced forces acts on it",
+   "An unbalanced force of 5 N acts on it in the upward direction"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q80",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 80,
+  "part": "II",
+  "context": null,
+  "question": "X is a device which is used to see around corners and is based on the principle of Y .\nX and Y respectively are :",
+  "options": [
+   "Telescope, reflection",
+   "Kaleidoscope, refraction",
+   "Periscope, reflection",
+   "Periscope, dispersion"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q81",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 81,
+  "part": "II",
+  "context": null,
+  "question": "X and Y are thick, black liquids which can be used for metalling the roads. X is derived from\npetroleum and Y is derived from coal. Which of the following can X and Y respectively\nbe ?",
+  "options": [
+   "Bitumen, Coal Tar",
+   "Coal Tar, Charcoal",
+   "Charcoal, Bitumen",
+   "Coal Tar, Bitumen"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q82",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 82,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not desirable with respect to carrying out of a classroom demonstration\nby a teacher ?",
+  "options": [
+   "Rehearse the demonstration before carrying it out in class",
+   "Emphasise beforehand the linkages that students are required to make",
+   "Supplement the demonstration with explanations",
+   "Follow up the demonstration with discussion"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q83",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 83,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statement(s) is correct ?",
+  "options": [
+   "Fertilisers are richer in specific nutrients as compared to manure",
+   "Fertilisers enhance the water holding capacity of the soil",
+   "Fertilisers provide a lot of humus to the soil",
+   "Fertilisers increase the number of friendly microbes in soil"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q84",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 84,
+  "part": "II",
+  "context": null,
+  "question": "Find the set that correctly matches the plants in column A with the mode of asexual reproduction\nwhich they exhibit :\nColumn A Column B\n(a) Rose (i) Budding\n(b) Yeast (ii) Spore formation\n(c) Ferns (iii) Fragmentation\n(d) Spirogyra (iv) Pollination\n(v) Vegetative propagation",
+  "options": [
+   "(a)-(v), (b)-(i), (c)-(ii), (d)-(iii)",
+   "(a)-(iv), (b)-(i), (c)-(v), (d)-(iii)",
+   "(a)-(v), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q85",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 85,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following plant disease(s) are caused by bacteria ?\n(a) Rust of wheat (b) Citrus tanker (c) Yellow vein mosaic of bhindi",
+  "options": [
+   "(a) and (b)",
+   "Only (b)",
+   "(b) and (c)",
+   "Only (c)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q86",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 86,
+  "part": "II",
+  "context": null,
+  "question": "The difference between maximum and minimum resistance that can be obtained by connecting\n1\nthree resistances of Ω each is :\n3\n2 8 1",
+  "options": [
+   "Ω",
+   "Ω",
+   "1Ω",
+   "Ω 3 9 9 1"
+  ],
+  "flags": [
+   "duplicate-options",
+   "math-layout"
+  ],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q87",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 87,
+  "part": "II",
+  "context": null,
+  "question": "A teacher, while teaching the chapter ‘Body Movements’ to class VI students shows the following\nimages to her students :\nA sailing boat, swimming fish and a flying aeroplane. She then asks the students to reflect on the\nshape of the images and the manner of movement. Which of the following are likely to be employed\nby students in answering ?\n(a) Classifying (b) Observing (c) Inductive reasoning (d) Measuring",
+  "options": [
+   "(a) and (b)",
+   "(b) and (c)",
+   "(c) and (d)",
+   "(a) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q88",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 88,
+  "part": "II",
+  "context": null,
+  "question": "Seed dispersal may be said to help the plants in all of the following except :",
+  "options": [
+   "over crowding",
+   "avoid competition for sunlight, water and minerals",
+   "invade new habitats",
+   "produce new varieties"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q89",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 89,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is the most suitable reason behind Newtons theory of gravitation being\nregarded as an excellent theory ?",
+  "options": [
+   "It explains larger number of observations by making fewer assumptions",
+   "It has been arrived at after thorough experimentation",
+   "It has been formulated using the precise language of mathematics",
+   "It has been developed over a long period of time"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-ii-q90",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 90,
+  "part": "II",
+  "context": null,
+  "question": "Read the following statements carefully and select the correct option.\nS1 : Rayon is a synthetic fibre.\nS2 : Rayon is made without using any natural raw material.",
+  "options": [
+   "Both S1 and S2 are true",
+   "S1 is true and S2 is false",
+   "S1 is false and S2 is true",
+   "Both S1 and S2 are false"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q31",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 31,
+  "part": "III",
+  "context": null,
+  "question": "Read the Assertion (A) and Reason (R) carefully :\nAssertion (A) :\nIn 1960, the bilingual state of Bombay was divided into separate states for Marathi and Gujarati\nspeaking people.\nReason (R) :\nIn 1966, the state of Punjab was also divided into two States Punjab for Punjabi speakers and\nHaryana for Haryanavi or Hindi speakers.\nChoose the correct option of the following :",
+  "options": [
+   "Both (A) and (R) are true and (R) explains (A)",
+   "Both (A) and (R) are true but (R) does not explain (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q32",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 32,
+  "part": "III",
+  "context": null,
+  "question": "Ladakh is also called Little Tibet due to :\n(a) Geographical proximity (b) Religious similarity\n(c) Similar cuisines (d) Linguistic similarity\nChoose the correct options :",
+  "options": [
+   "(a), (b) and (c)",
+   "(b), (c) and (d)",
+   "(a), (b) and (d)",
+   "(a), (b), (c) and (d) __________"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q33",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 33,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following ideas was questioned by people from the seventh century\nonwards ?",
+  "options": [
+   "Only human beings pass through countless cycles of births.",
+   "All human beings are equal at the time of birth.",
+   "One could break the cycle of rebirth through personal effort.",
+   "Social privileges are a result of one’s birth."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q34",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 34,
+  "part": "III",
+  "context": null,
+  "question": "The atmosphere is a thin layer of air surrounding the Earth. What keeps the air to remain around\nthe earth ?",
+  "options": [
+   "Gravitational force of the Earth",
+   "Heat of the sun",
+   "Rocks and oceans on the earth",
+   "Gravitational force of moon"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q35",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 35,
+  "part": "III",
+  "context": null,
+  "question": "Read the Assertion (A) and Reason (R) carefully :\nAssertion (A) :\nIt was during Shah Jahan’s reign that the different elements of Mughal architecture were fused\ntogether in a grand harmonious synthesis.\nReason (R) :\nHis reign witnessed a huge amount of construction activity especially in Agra and Delhi.\nChoose the correct option of the following :",
+  "options": [
+   "Both (A) and (R) are true and (R) explains (A)",
+   "Both (A) and (R) are true but (R) does not explain (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q36",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 36,
+  "part": "III",
+  "context": null,
+  "question": "Our solar family consists of following celestial bodies :",
+  "options": [
+   "Constellations, Planets, Sun",
+   "Satellites, Planets, Pole star",
+   "Sun, Planets, Satellites, Asteroids, Meteroites",
+   "Planets, Satellites, Asteroids, Saptarishi"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q37",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 37,
+  "part": "III",
+  "context": null,
+  "question": "Read the statements (A) and (B) carefully :\n(A) : In 1817, James Mill published ‘A History of British India’ in three volumes.\n(B) : In this he divided Indian history into three periods - Ancient, Medieval and Modern.\nChoose the correct option of the following :",
+  "options": [
+   "Both (A) and (B) are true",
+   "Both (A) and (B) are false",
+   "(A) is true but (B) is false",
+   "(A) is false but (B) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q38",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 38,
+  "part": "III",
+  "context": null,
+  "question": "Railway network is now extensively being built in mountainous areas. Select the most suitable\nreason.",
+  "options": [
+   "It is easy to construct railways in mountains.",
+   "Mountains are highly eroded.",
+   "Mountain people are making railways.",
+   "There are advanced technological developments to enable it."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q39",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 39,
+  "part": "III",
+  "context": null,
+  "question": "Read the statements (A) and (B) carefully :\n(A) : In 1770, a terrible famine killed ten million people in Bengal.\n(B) : About one-third of the population was wiped out.\nChoose the correct option of the following :",
+  "options": [
+   "Both (A) and (B) are true",
+   "Both (A) and (B) are false",
+   "(A) is true but (B) is false",
+   "(A) is false but (B) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q40",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 40,
+  "part": "III",
+  "context": null,
+  "question": "Choose the statements that explain the Ganga-Brahmaputra Basin in Indian subcontinent.\n(a) Coniferous forests grow in this region.\n(b) The Basin lies in sub-tropical region.\n(c) The area is dominated by Monsoon climate.\n(d) The basin area has a varied topography.\nChoose the correct option :",
+  "options": [
+   "(a), (b), (c)",
+   "(b), (c), (d)",
+   "(a), (b), (d)",
+   "(a), (c), (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q41",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 41,
+  "part": "III",
+  "context": null,
+  "question": "The book ‘Stripurushtulna’ was written by which one of the following reformer ?",
+  "options": [
+   "Pandita Ramabai",
+   "Veerasalingam Pantulu",
+   "Tarabai Shinde",
+   "E.V. Ramaswamy Naicker (Periyar) “Sò"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q42",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 42,
+  "part": "III",
+  "context": null,
+  "question": "The earliest evidence of growing crops like wheat and barley are located in which one of the\nfollowing places ? Choose the correct option.",
+  "options": [
+   "Garo hills",
+   "Malabar hills",
+   "Sulaiman and Kirthar hills",
+   "Nilgiri hills"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q43",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 43,
+  "part": "III",
+  "context": null,
+  "question": "Reasons and Assertions :\nAssertion (A) :\nStereotypes prevent people from doing certain things that they are good at.\nReason (R) :\nStereotypes stop us from recognizing unique qualities and skills in individuals and fit them into\none pattern.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q44",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 44,
+  "part": "III",
+  "context": null,
+  "question": "Which of following two gases make up the bulk of the Atmosphere ?",
+  "options": [
+   "Nitrogen and Hydrogen",
+   "Carbondioxide and Oxygen",
+   "Nitrogen and Oxygen",
+   "Ozone and Helium"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q45",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 45,
+  "part": "III",
+  "context": null,
+  "question": "Read the statements (A) and (B) carefully :\n(A) : The Veda Samaj was established in Madras in 1864.\n(B) : It was inspired by the Arya Samaj.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (B) are true",
+   "Both (A) and (B) are false",
+   "(A) is true but (B) is false",
+   "(A) is false but (B) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q46",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 46,
+  "part": "III",
+  "context": null,
+  "question": "The Child Marriage Restraint Act was passed in 1929. According to this Act, what was the respective\nminimum age approved for marriage, for men and women ?",
+  "options": [
+   "20 years and 18 years",
+   "18 years and 16 years",
+   "21 years and 18 years",
+   "17 years and 15 years"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q47",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 47,
+  "part": "III",
+  "context": null,
+  "question": "India and Bangladesh are leading producers of jute. Choose the correct statements that support\ngrowth of jute.\n(a) It grows well in alluvial soil.\n(b) It requires high temperature.\n(c) It requires low temperature and low rainfall.\n(d) It requires heavy rainfall and humidity.\nChoose the correct options :",
+  "options": [
+   "(a), (b), (c) are correct",
+   "(a), (b), (d) are correct",
+   "(b), (c), (d) are correct",
+   "(a), (c), (d) are correct"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q48",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 48,
+  "part": "III",
+  "context": null,
+  "question": "Winds blow dry leaves down the pavement. How do winds blow ?",
+  "options": [
+   "Movement of air from high pressure area to low pressure area.",
+   "Movement of air from low pressure area to high pressure areas.",
+   "Movement of condensed air.",
+   "Movement of plants and animals."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q49",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 49,
+  "part": "III",
+  "context": null,
+  "question": "Torrid Zone on Earth receives maximum heat as :",
+  "options": [
+   "it is land locked",
+   "it is bounded by oceans",
+   "the mid-day sun is exactly overhead",
+   "rays of the sun are slanting here"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q50",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 50,
+  "part": "III",
+  "context": null,
+  "question": "Lines drawn on a globe are known as latitudes and longitudes. What purpose do these lines\nserve ?",
+  "options": [
+   "To make designs on globe",
+   "To locate places on earth",
+   "To beautify the globe",
+   "They are furrows on earth and indicate physical features of the earth"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q51",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 51,
+  "part": "III",
+  "context": null,
+  "question": "Which one of the following is not true regarding Hindustan Socialist Republican Association (HSRA).\nChoose the correct option :",
+  "options": [
+   "Bhagat Singh and his comrades founded this organisation.",
+   "It was founded in 1928 at Firozeshah Kotla in Delhi.",
+   "It was founded in 1928 at Amritsar in Punjab.",
+   "Members of the HSRA assassinated Saunders, a police officer."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q52",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 52,
+  "part": "III",
+  "context": null,
+  "question": "Read the assertion (A) and reason (R) carefully :\nAssertion (A) :\nThe Mahalwari settlement for revenue collection was introduced by Holt Mackenzie.\nReason (R) :\nThe charge of collecting the revenue and paying it to the company was given to the village headman,\nrather than the Zamindar.\nChoose the correct option of the following :",
+  "options": [
+   "Both (A) and (R) are true and (R) explains (A)",
+   "Both (A) and (R) are true but (R) does not explain (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q53",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 53,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements help in sustainable development with reference to present day\nresource availability ?\n(a) Reducing consumption of resources\n(b) Increasing resource use\n(c) Recycling resources\n(d) Reusing things\nChoose the correct options :",
+  "options": [
+   "(a), (c), (d)",
+   "(a), (b), (c)",
+   "(b), (c), (d)",
+   "(a), (b), (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q54",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 54,
+  "part": "III",
+  "context": null,
+  "question": "‘Periyapuranam’, a Tamil work informs us about whom ?",
+  "options": [
+   "Kings and queens",
+   "Scholars and poets",
+   "Ordinary men and women",
+   "Soldiers and military generals “"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q55",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 55,
+  "part": "III",
+  "context": null,
+  "question": "What makes an object or substance a resource ?",
+  "options": [
+   "Purification",
+   "Utility or usability",
+   "Extraction",
+   "Discovery of object"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q56",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 56,
+  "part": "III",
+  "context": null,
+  "question": "The prairies are known as ‘Granaries of the World’. Select the conditions that help in production\nof surplus wheat in this region.\n(a) People do not use technology here.\n(b) People are very hardworking here.\n(c) Scientific methods of cultivation are used here.\n(d) There is a lack of rainfall in this region.\nChoose the correct option :",
+  "options": [
+   "(a) and (b) are correct",
+   "(b) and (c) are correct",
+   "(a) and (d) are correct",
+   "(c) and (d) are correct"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q57",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 57,
+  "part": "III",
+  "context": null,
+  "question": "The true representative model of our Earth is :",
+  "options": [
+   "Map",
+   "Satellite image",
+   "Rugby ball",
+   "Globe"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q58",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 58,
+  "part": "III",
+  "context": null,
+  "question": "Read the assertion (A) and reason (R) carefully :\nAssertion (A) :\nTribes have rich and unique cultural traditions including their own language and music etc.\nReason (R) :\nLand, forests, grasslands and water are regarded as the wealth of the entire tribe and everybody\nshares and uses these together.\nChoose the correct option of the following :",
+  "options": [
+   "Both (A) and (R) are true and (R) explains (A)",
+   "Both (A) and (R) are true but (R) does not explains (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q59",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 59,
+  "part": "III",
+  "context": null,
+  "question": "The diseases that spread from one person to another through water, food, air etc. are called as :",
+  "options": [
+   "Genetic diseases",
+   "Communicable diseases",
+   "Acquired diseases",
+   "Congenital diseases"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q60",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 60,
+  "part": "III",
+  "context": null,
+  "question": "Read the assertion (A) and reason (R) carefully :\nAssertion (A) :\nDadabhai Naoroji, one of the great leader of Indian National Congress, never become the President\nof INC.\nReason (R) :\nHe was a businessman and publicist settled in London and for sometime a member of the British\nParliament.\nChoose the correct option of the following :",
+  "options": [
+   "Both (A) and (R) are true and (R) explains (A)",
+   "Both (A) and (R) are true but (R) does not explain (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q61",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "Assertion (A) :\nTeaching of social studies is important at the elementary stage.\nReason (R) :\nIt sensitises the child to social issues and develops in him/her a respect for difference and diversity.\nChoose the correct option from the following :",
+  "options": [
+   "Both (A) and (R) are true and (R) explains (A)",
+   "Both (A) and (R) are true but (R) does not explain (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q62",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "Reasons and Assertions :\nAssertion (A) :\nMany cases of farmer’s suicides have been reported from villages in India.\nReason (R) :\nFailure of Monsoons and inability to repay loans leads to distress among farmers.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q63",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "Identify the immediate measures which ensure women’s safety and enable them to take up jobs,\nsupport family income and in becoming self-reliant.\n(a) Provision of child-care centres\n(b) Reservation of seats for women in parliament\n(c) Provision of occupational safety\n(d) Pick and drop facility for night shifts\nChoose the correct option :",
+  "options": [
+   "(a), (b) and (c)",
+   "(a), (c) and (d)",
+   "(a), (b) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q64",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements are true about inquiry approach ?\n(a) It encourages problem solving skills.\n(b) It helps find ways to gather and evaluate evidence.\n(c) Teacher decides the pace of learning.\n(d) It is a quick way of learning.\nChoose the most appropriate option :",
+  "options": [
+   "(a) and (c)",
+   "(b), (c) and (d)",
+   "(a), (c) and (d)",
+   "(a) and (b)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q65",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "Identify a skill-based objective of teaching social sciences from the following options.",
+  "options": [
+   "To understand the cultures of people living in different societies",
+   "To develop an ability to draw a map",
+   "To develop a respect for difference and diversity",
+   "To acquire knowledge of continents"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q66",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following Assertion (A) and Reason (R) and choose the correct option :\nAssertion (A) :\nThe disciplines that make up the social science are history, geography, political science and\neconomics.\nReason (R) :\nThere is interrelationship between the disciplines.",
+  "options": [
+   "Both (A) and (R) are true and (R) explains (A)",
+   "Both (A) and (R) are true but (R) does not explains (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1,
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q67",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "While evaluating social science the following questions will help to understand its\nobjectives :\n(a) What skills are emphasised in the syllabus ?\n(b) Is it derived from a standard text or combination of texts ?\n(c) How detailed is the outline of syllabus ?\n(d) What level of competence is demanded of learner on each social science skill ?\nChoose the correct option :",
+  "options": [
+   "(a) and (b)",
+   "(a) and (d)",
+   "(a), (b) and (c)",
+   "(a), (b) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q68",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "The Indian judiciary upholds the rule of law, without any fear or external influence, and maintains\neffective control over the actions of the government because of :",
+  "options": [
+   "Supremacy of judiciary in India",
+   "Independence of judiciary in India",
+   "Judicial activism",
+   "Democratic values enshrined in Indian Constitution"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q69",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is not a characteristic of continuous comprehensive evaluation ?",
+  "options": [
+   "It makes evaluation an integral part of the teaching-learning process.",
+   "It focuses on all-round development of the child’s personality.",
+   "It includes an assessment of scholastic as well as co-scholastic aspects of the students growth.",
+   "It focuses on marks based evaluation of student’s work."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q70",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "Many workshops and factories located in industrial areas employ casual workers because :\n(a) They can hire and fire them according to their convenience.\n(b) They save on salaries and other job benefits which are paid to the permanent workers.\n(c) Casual workers work long hours without demanding overtime wages.\n(d) Casual workers are more hard working as compared to permanent ones.\nChoose the correct option :",
+  "options": [
+   "(a), (b) and (c)",
+   "(b), (c) and (d)",
+   "(a), (b) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q71",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "Fill in the blank with correct option.\nAn alert and vigilant public is necessary for developing a strong __________.",
+  "options": [
+   "Monarchy",
+   "Democracy",
+   "Oligarchy",
+   "Autocracy"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q72",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "In Indian secularism, the state maintains a “Principled distance” with respect to religion. This\nmeans that :\n(a) State could interfere in religious matters on the basis of ideals laid out in the Constitution.\n(b) State and religion can interfere in each other’s matters.\n(c) State and religion cannot transgress each other’s boundaries.\n(d) State can regulate religious affairs when need arises.\nChoose the correct option :",
+  "options": [
+   "(a) and (b)",
+   "(b) and (d)",
+   "(a) and (d)",
+   "(c) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q73",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Assertion and Reason :\nAssertion (A) :\nOpen-book exams shift the focus away from rote learning to a more involved engagement with the\ntextbook.\nReason (R) :\nOpen-book exams reduce the burden of students as they don’t need to prepare for the exam\nbeforehand.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
+   "Only (A) is true",
+   "Only (R) is true"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q74",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "Following are some questions/comments that you have received from your students in a class.\nWhich question reflects the student’s ability to critically look at the issue of poverty and\ninequality ?",
+  "options": [
+   "Why is it that luxury cars and beggars can both be seen at traffic signals ?",
+   "Why can’t poor people work harder to improve their lives ?",
+   "When will India become developed and get rid of poverty ?",
+   "Why does government give free goods to the poor ? Won’t it make them lazy ?"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q75",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements is irrelevant representation of diagnostic evaluation ?",
+  "options": [
+   "They are used for comparing the learning achievements of all the students in class.",
+   "They are conducted during the instructional process.",
+   "They help to identify learning difficulties.",
+   "They are usually followed by remedial classes."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q76",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "At which stage of school education as per NCF 2005, are social science topics independently\nintroduced to students in textbooks ?\nChoose the correct option of the following.",
+  "options": [
+   "Primary Stage",
+   "Upper Primary Stage",
+   "Secondary Stage",
+   "Higher Secondary Stage"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q77",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is true about sources ?\n(a) They are more concrete in nature\n(b) They are all historical in nature\n(c) They are objective\n(d) They include accounts of eye witness and personal letters\nChoose the correct option :",
+  "options": [
+   "(a) and (d)",
+   "(a) and (b)",
+   "(a), (b) and (c)",
+   "(a), (c) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q78",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following classroom activities will help students critically look at the role of media in\nsociety ?\n(a) Asking students to have a classroom discussion on the topic ‘can the govt. prevent certain\nnews from being aired on T.V ? Why might it do so ?’\n(b) Asking students to bring clippings from different newspapers on the same issue and make\ncomparisons regarding how they have reported it.\n(c) Asking students to collect news items they have received in whatsapp groups or through\nsocial media platforms and using them as pedagogic resources.\nChoose the correct option :",
+  "options": [
+   "(a) and (b)",
+   "(a) and (c)",
+   "(b) and (c)",
+   "(a), (b) and (c)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q79",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "For teaching which of the following topics, a tree chart would be best suited ?",
+  "options": [
+   "To give summary of reign of a ruler",
+   "To illustrate the hierarchy of historical events in a particular era, such as wars, revolutions or social movements",
+   "To teach modern history",
+   "Distribution of demographic variables such as age, gender, race etc"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q80",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following resources/strategies can make a social science classroom\ninclusive ?",
+  "options": [
+   "Display of stories and photos of people from various communities and regions.",
+   "Teaching only dominant views of society.",
+   "Avoiding examples from immediate environment.",
+   "Encouraging only answers from textbooks."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q81",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "It is possible that there might be students belonging to marginalised sections in your class. So,\nwhen you are talking about the notion of marginalisation, which of the following things should\nyou keep in mind before introducing the topic ?\n(a) Taking names of particular communities might cause discomfort to those belonging to those\ncommunities.\n(b) Such issues need to be handled with sensitivity.\n(c) Some students might feel shame in talking about their experiences of discrimination.\n(d) Students should be forced to share their experiences.\nChoose the most appropriate option :",
+  "options": [
+   "(a) and (b)",
+   "(a) and (c)",
+   "(a), (b) and (c)",
+   "(a), (b) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q82",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is/are features of a project work ?\n(a) They provide opportunity to the students to go beyond the textbook.\n(b) A project work should ideally be done at home so that there is more time for teaching in\nclass.\n(c) A group project helps develop collaborative skills in students.\nChoose the most appropriate answer :",
+  "options": [
+   "Only (a)",
+   "(a) and (b)",
+   "(a) and (c)",
+   "(b) and (c)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q83",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "What is the advantage of field work as a method of social science ?",
+  "options": [
+   "Provides students first hand knowledge",
+   "Develops skills of presenting, proposing and arguing",
+   "Helps to memorize facts",
+   "Helps in testing knowledge of the students"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q84",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "Why do elections take place after a fixed time interval in democracy ?\n(a) To ensure accountability of the government\n(b) To ensure equal political participation by the parties\n(c) To encourage political debate and public dialogue\n(d) It is a customary practice\nChoose the correct options :",
+  "options": [
+   "(a), (b) and (c)",
+   "(b), (c) and (d)",
+   "(a), (b) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q85",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "Which is the best method to teach the concept of ‘Insolation’ ?",
+  "options": [
+   "Case study",
+   "Brain-storming",
+   "Demonstration",
+   "Survey"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q86",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "The statement, ‘The Indian Constitution provides safeguards to religious and linguistic minorities\nas part of Fundamental Rights’ infers that :\n(a) it protects minorities against possible cultural domination by the majority.\n(b) it protects minorities from any discrimination by the majority.\n(c) it safeguards minority interests.\n(d) it guarantees economic opportunities to minorities.\nChoose the correct option :",
+  "options": [
+   "(a), (b) and (c)",
+   "(b), (c) and (d)",
+   "(a), (b) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q87",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is most appropriate for reducing curricular load of Social Science\nsyllabus ?\n(a) Minimising the emphasis on memorizing facts and focus on comprehension.\n(b) Focusing on conceptual clarity.\n(c) Skipping certain topics from the textbook based on exam directives and teacher’s lacks of\nfamiliarity with the theme.\nChoose the correct option :",
+  "options": [
+   "(a), (b) and (c)",
+   "Only (a) and (b)",
+   "Only (b) and (c)",
+   "Only (a) and (c)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q88",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "Two Fundamental Rights which the marginalized groups can invoke, to insist that they be treated\nwith dignity and as equals, are :\n(a) Right to Equality\n(b) Cultural and Educational Rights\n(c) Right against Exploitation\n(d) Right to Liberty\nChoose the correct answers :",
+  "options": [
+   "(a) and (b)",
+   "(b) and (c)",
+   "(c) and (d)",
+   "(a) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q89",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following assessment questions (A) and (B) related to the working of the state\ngovernment.\n(A) : What is the purpose of a press conference ? How is it different from a Legislative Assembly\ndebate ?\n(B) : What is the term used to refer to elected representatives who are not members of the ruling\nparty and who play the role of questioning govt. decisions ?\nChoose the correct option :",
+  "options": [
+   "(A) tests conceptual knowledge whereas (B) tests factual knowledge.",
+   "(A) tests factual knowledge whereas (B) tests conceptual knowledge.",
+   "Both (A) and (B) test conceptual knowledge.",
+   "Both (A) and (B) test factual knowledge."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iii-q90",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "The distinctiveness of Adivasi societies is attributed to :\n(a) prevalence of caste system\n(b) practice of a range of tribal religions distinct from other prevalent religions\n(c) distinct language use\n(d) presence of little hierarchy\nChoose the correct option :",
+  "options": [
+   "(a), (b) and (c)",
+   "(b), (c) and (d)",
+   "(a), (b) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q91",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 91,
+  "part": "IV",
+  "context": "Read the given passage and answer the questions that follow. (91-99)\n1.   We were walking across the garden when my daughter spotted a cluster of familiar red flowers.\nShe pulled me to one side and then, looking excitedly at me as though she had a secret to share, she\npulled me down to her height and whispered in my ears. I shot up straight almost as soon as she\nhad finished her sentence. With my mouth ajar, I was about to tell her that it was probably not a\ngood idea to do so when I was transported to the time when I was around her age.\n2.   It had been a rather long day from school and I was dead tired. I was walking along the pathway\nthat was lined with many ixora plants when my friend grabbed me by the arm. Before I could do\nanything, he gleefully plucked a single flower from the cluster and showed it to me. Unimpressed,\nI was not about to be swayed by a puny flower and was about to admonish him when he turned\nthe flower upside down to show me a tiny almost invisible thread-like thing that protruded out\nfrom its stalk.\n3.   He pulled the faint yellowish thread and right at the end of it, a tiny drop of nectar appeared. At\nleast, that was what I think it was, as it was really quite sweet. That day we raided the ixora\nplants. We really had a lot of fun. I could still taste the sweetness till today. My daughter’s urgent\ntug brought me back to reality. I turned to my daughter and decided that she too needed to know\nthe joy of tasting sweet nectar from beautiful blooms.",
+  "question": "Identify the parts of speech of the underlined words.\nI was transported to the time when I was around her age.",
+  "options": [
+   "noun, verb",
+   "adjective, preposition",
+   "noun, preposition",
+   "noun, adverb"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q92",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 92,
+  "part": "IV",
+  "context": "Read the given passage and answer the questions that follow. (91-99)\n1.   We were walking across the garden when my daughter spotted a cluster of familiar red flowers.\nShe pulled me to one side and then, looking excitedly at me as though she had a secret to share, she\npulled me down to her height and whispered in my ears. I shot up straight almost as soon as she\nhad finished her sentence. With my mouth ajar, I was about to tell her that it was probably not a\ngood idea to do so when I was transported to the time when I was around her age.\n2.   It had been a rather long day from school and I was dead tired. I was walking along the pathway\nthat was lined with many ixora plants when my friend grabbed me by the arm. Before I could do\nanything, he gleefully plucked a single flower from the cluster and showed it to me. Unimpressed,\nI was not about to be swayed by a puny flower and was about to admonish him when he turned\nthe flower upside down to show me a tiny almost invisible thread-like thing that protruded out\nfrom its stalk.\n3.   He pulled the faint yellowish thread and right at the end of it, a tiny drop of nectar appeared. At\nleast, that was what I think it was, as it was really quite sweet. That day we raided the ixora\nplants. We really had a lot of fun. I could still taste the sweetness till today. My daughter’s urgent\ntug brought me back to reality. I turned to my daughter and decided that she too needed to know\nthe joy of tasting sweet nectar from beautiful blooms.",
+  "question": "From the given anecdote, one can assume that the 2 characters shared the relationship of :",
+  "options": [
+   "best friends",
+   "mother and daughter",
+   "school-mates",
+   "grandmother and grand-child"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q93",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 93,
+  "part": "IV",
+  "context": "Read the given passage and answer the questions that follow. (91-99)\n1.   We were walking across the garden when my daughter spotted a cluster of familiar red flowers.\nShe pulled me to one side and then, looking excitedly at me as though she had a secret to share, she\npulled me down to her height and whispered in my ears. I shot up straight almost as soon as she\nhad finished her sentence. With my mouth ajar, I was about to tell her that it was probably not a\ngood idea to do so when I was transported to the time when I was around her age.\n2.   It had been a rather long day from school and I was dead tired. I was walking along the pathway\nthat was lined with many ixora plants when my friend grabbed me by the arm. Before I could do\nanything, he gleefully plucked a single flower from the cluster and showed it to me. Unimpressed,\nI was not about to be swayed by a puny flower and was about to admonish him when he turned\nthe flower upside down to show me a tiny almost invisible thread-like thing that protruded out\nfrom its stalk.\n3.   He pulled the faint yellowish thread and right at the end of it, a tiny drop of nectar appeared. At\nleast, that was what I think it was, as it was really quite sweet. That day we raided the ixora\nplants. We really had a lot of fun. I could still taste the sweetness till today. My daughter’s urgent\ntug brought me back to reality. I turned to my daughter and decided that she too needed to know\nthe joy of tasting sweet nectar from beautiful blooms.",
+  "question": "‘to be transported in time’ means __________.",
+  "options": [
+   "travel backwards",
+   "to indulge in time travel",
+   "recollect memories of the past",
+   "to take future decisions"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q94",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 94,
+  "part": "IV",
+  "context": "Read the given passage and answer the questions that follow. (91-99)\n1.   We were walking across the garden when my daughter spotted a cluster of familiar red flowers.\nShe pulled me to one side and then, looking excitedly at me as though she had a secret to share, she\npulled me down to her height and whispered in my ears. I shot up straight almost as soon as she\nhad finished her sentence. With my mouth ajar, I was about to tell her that it was probably not a\ngood idea to do so when I was transported to the time when I was around her age.\n2.   It had been a rather long day from school and I was dead tired. I was walking along the pathway\nthat was lined with many ixora plants when my friend grabbed me by the arm. Before I could do\nanything, he gleefully plucked a single flower from the cluster and showed it to me. Unimpressed,\nI was not about to be swayed by a puny flower and was about to admonish him when he turned\nthe flower upside down to show me a tiny almost invisible thread-like thing that protruded out\nfrom its stalk.\n3.   He pulled the faint yellowish thread and right at the end of it, a tiny drop of nectar appeared. At\nleast, that was what I think it was, as it was really quite sweet. That day we raided the ixora\nplants. We really had a lot of fun. I could still taste the sweetness till today. My daughter’s urgent\ntug brought me back to reality. I turned to my daughter and decided that she too needed to know\nthe joy of tasting sweet nectar from beautiful blooms.",
+  "question": "‘I was about to admonish him ....’.\nThe underlined word can be replaced by the word -",
+  "options": [
+   "appreciate",
+   "reprimand",
+   "refuse",
+   "cajole"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q95",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 95,
+  "part": "IV",
+  "context": "Read the given passage and answer the questions that follow. (91-99)\n1.   We were walking across the garden when my daughter spotted a cluster of familiar red flowers.\nShe pulled me to one side and then, looking excitedly at me as though she had a secret to share, she\npulled me down to her height and whispered in my ears. I shot up straight almost as soon as she\nhad finished her sentence. With my mouth ajar, I was about to tell her that it was probably not a\ngood idea to do so when I was transported to the time when I was around her age.\n2.   It had been a rather long day from school and I was dead tired. I was walking along the pathway\nthat was lined with many ixora plants when my friend grabbed me by the arm. Before I could do\nanything, he gleefully plucked a single flower from the cluster and showed it to me. Unimpressed,\nI was not about to be swayed by a puny flower and was about to admonish him when he turned\nthe flower upside down to show me a tiny almost invisible thread-like thing that protruded out\nfrom its stalk.\n3.   He pulled the faint yellowish thread and right at the end of it, a tiny drop of nectar appeared. At\nleast, that was what I think it was, as it was really quite sweet. That day we raided the ixora\nplants. We really had a lot of fun. I could still taste the sweetness till today. My daughter’s urgent\ntug brought me back to reality. I turned to my daughter and decided that she too needed to know\nthe joy of tasting sweet nectar from beautiful blooms.",
+  "question": "Complete the word analogy :\ncluster : bunch : : puny : ? .",
+  "options": [
+   "delicate",
+   "colourful",
+   "prickly",
+   "long-stalked P-II !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q96",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 96,
+  "part": "IV",
+  "context": "Read the given passage and answer the questions that follow. (91-99)\n1.   We were walking across the garden when my daughter spotted a cluster of familiar red flowers.\nShe pulled me to one side and then, looking excitedly at me as though she had a secret to share, she\npulled me down to her height and whispered in my ears. I shot up straight almost as soon as she\nhad finished her sentence. With my mouth ajar, I was about to tell her that it was probably not a\ngood idea to do so when I was transported to the time when I was around her age.\n2.   It had been a rather long day from school and I was dead tired. I was walking along the pathway\nthat was lined with many ixora plants when my friend grabbed me by the arm. Before I could do\nanything, he gleefully plucked a single flower from the cluster and showed it to me. Unimpressed,\nI was not about to be swayed by a puny flower and was about to admonish him when he turned\nthe flower upside down to show me a tiny almost invisible thread-like thing that protruded out\nfrom its stalk.\n3.   He pulled the faint yellowish thread and right at the end of it, a tiny drop of nectar appeared. At\nleast, that was what I think it was, as it was really quite sweet. That day we raided the ixora\nplants. We really had a lot of fun. I could still taste the sweetness till today. My daughter’s urgent\ntug brought me back to reality. I turned to my daughter and decided that she too needed to know\nthe joy of tasting sweet nectar from beautiful blooms.",
+  "question": "In para 1, according to the mother it was not a good idea to :",
+  "options": [
+   "taste sweet nectar from flowers",
+   "raid the ixora plants",
+   "walk in the garden the whole day long",
+   "walk along the pathway alone"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q97",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 97,
+  "part": "IV",
+  "context": "Read the given passage and answer the questions that follow. (91-99)\n1.   We were walking across the garden when my daughter spotted a cluster of familiar red flowers.\nShe pulled me to one side and then, looking excitedly at me as though she had a secret to share, she\npulled me down to her height and whispered in my ears. I shot up straight almost as soon as she\nhad finished her sentence. With my mouth ajar, I was about to tell her that it was probably not a\ngood idea to do so when I was transported to the time when I was around her age.\n2.   It had been a rather long day from school and I was dead tired. I was walking along the pathway\nthat was lined with many ixora plants when my friend grabbed me by the arm. Before I could do\nanything, he gleefully plucked a single flower from the cluster and showed it to me. Unimpressed,\nI was not about to be swayed by a puny flower and was about to admonish him when he turned\nthe flower upside down to show me a tiny almost invisible thread-like thing that protruded out\nfrom its stalk.\n3.   He pulled the faint yellowish thread and right at the end of it, a tiny drop of nectar appeared. At\nleast, that was what I think it was, as it was really quite sweet. That day we raided the ixora\nplants. We really had a lot of fun. I could still taste the sweetness till today. My daughter’s urgent\ntug brought me back to reality. I turned to my daughter and decided that she too needed to know\nthe joy of tasting sweet nectar from beautiful blooms.",
+  "question": "‘To be dead tired’ does not mean -",
+  "options": [
+   "to feel too tired to walk",
+   "to be exhausted",
+   "to be completely exhausted",
+   "to feel refreshed"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q98",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 98,
+  "part": "IV",
+  "context": "Read the given passage and answer the questions that follow. (91-99)\n1.   We were walking across the garden when my daughter spotted a cluster of familiar red flowers.\nShe pulled me to one side and then, looking excitedly at me as though she had a secret to share, she\npulled me down to her height and whispered in my ears. I shot up straight almost as soon as she\nhad finished her sentence. With my mouth ajar, I was about to tell her that it was probably not a\ngood idea to do so when I was transported to the time when I was around her age.\n2.   It had been a rather long day from school and I was dead tired. I was walking along the pathway\nthat was lined with many ixora plants when my friend grabbed me by the arm. Before I could do\nanything, he gleefully plucked a single flower from the cluster and showed it to me. Unimpressed,\nI was not about to be swayed by a puny flower and was about to admonish him when he turned\nthe flower upside down to show me a tiny almost invisible thread-like thing that protruded out\nfrom its stalk.\n3.   He pulled the faint yellowish thread and right at the end of it, a tiny drop of nectar appeared. At\nleast, that was what I think it was, as it was really quite sweet. That day we raided the ixora\nplants. We really had a lot of fun. I could still taste the sweetness till today. My daughter’s urgent\ntug brought me back to reality. I turned to my daughter and decided that she too needed to know\nthe joy of tasting sweet nectar from beautiful blooms.",
+  "question": "Read the following sentences :\nAssertion (A) :\nThe child was excited to share a secret with her mother.\nReason (R) :\nThe mother was in disbelief and went down memory lane.",
+  "options": [
+   "(A) is correct, but (R) is incorrect",
+   "Both (A) and (R) are correct",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q99",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 99,
+  "part": "IV",
+  "context": "Read the given passage and answer the questions that follow. (91-99)\n1.   We were walking across the garden when my daughter spotted a cluster of familiar red flowers.\nShe pulled me to one side and then, looking excitedly at me as though she had a secret to share, she\npulled me down to her height and whispered in my ears. I shot up straight almost as soon as she\nhad finished her sentence. With my mouth ajar, I was about to tell her that it was probably not a\ngood idea to do so when I was transported to the time when I was around her age.\n2.   It had been a rather long day from school and I was dead tired. I was walking along the pathway\nthat was lined with many ixora plants when my friend grabbed me by the arm. Before I could do\nanything, he gleefully plucked a single flower from the cluster and showed it to me. Unimpressed,\nI was not about to be swayed by a puny flower and was about to admonish him when he turned\nthe flower upside down to show me a tiny almost invisible thread-like thing that protruded out\nfrom its stalk.\n3.   He pulled the faint yellowish thread and right at the end of it, a tiny drop of nectar appeared. At\nleast, that was what I think it was, as it was really quite sweet. That day we raided the ixora\nplants. We really had a lot of fun. I could still taste the sweetness till today. My daughter’s urgent\ntug brought me back to reality. I turned to my daughter and decided that she too needed to know\nthe joy of tasting sweet nectar from beautiful blooms.",
+  "question": "Read the following sentences :\n(a) The writer is traumatised by the memories of her childhood.\n(b) The daughter’s secret brings back nostalgic memories of the school days.\n(c) The writer wants her child to be connected to the sweet pleasures of nature.",
+  "options": [
+   "(a) and (c) are correct, (b) is incorrect",
+   "(b) and (c) are incorrect, (a) is correct",
+   "(a) and (b) are correct, (c) is incorrect",
+   "(b) and (c) are correct, (a) is incorrect"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q100",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 100,
+  "part": "IV",
+  "context": "Read the given extract and answer the questions that follow. (100-105)\nMy tea is nearly ready and the sun has left the sky;\nIts time to take the window to see Leerie going by;\nFor every night at tea time and before you take your seat,\nWith lantern and with ladder he comes posting up the street.\nNow Tom would be a driver and Maria may go to the sea;\nAnd my papa’s a banker and as rich as he can be;\nBut I, when I’m stronger and choose what I’m to do,\nO Leerie, I’ll go around at night and light the lamps with you\nFor we are very lucky, with a lamp before the door;\nAnd Leerie stops to light it as he lights so many more;\nAnd O ! Before you hurry by with ladder and with light,\nO Leerie, see a little child and nod to him tonight !",
+  "question": "Why does the poet consider himself to be fortunate ?",
+  "options": [
+   "He has a rich banker father.",
+   "He doesn’t have to light other peoples’ doors.",
+   "He has light at night by his door.",
+   "He is strong and doesn’t have to make a choice in life. P-II !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q101",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 101,
+  "part": "IV",
+  "context": "Read the given extract and answer the questions that follow. (100-105)\nMy tea is nearly ready and the sun has left the sky;\nIts time to take the window to see Leerie going by;\nFor every night at tea time and before you take your seat,\nWith lantern and with ladder he comes posting up the street.\nNow Tom would be a driver and Maria may go to the sea;\nAnd my papa’s a banker and as rich as he can be;\nBut I, when I’m stronger and choose what I’m to do,\nO Leerie, I’ll go around at night and light the lamps with you\nFor we are very lucky, with a lamp before the door;\nAnd Leerie stops to light it as he lights so many more;\nAnd O ! Before you hurry by with ladder and with light,\nO Leerie, see a little child and nod to him tonight !",
+  "question": "The phrase, ‘the sun has left the sky’ indicates that -",
+  "options": [
+   "it is morning",
+   "it is forenoon",
+   "it is afternoon",
+   "it is evening time"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q102",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 102,
+  "part": "IV",
+  "context": "Read the given extract and answer the questions that follow. (100-105)\nMy tea is nearly ready and the sun has left the sky;\nIts time to take the window to see Leerie going by;\nFor every night at tea time and before you take your seat,\nWith lantern and with ladder he comes posting up the street.\nNow Tom would be a driver and Maria may go to the sea;\nAnd my papa’s a banker and as rich as he can be;\nBut I, when I’m stronger and choose what I’m to do,\nO Leerie, I’ll go around at night and light the lamps with you\nFor we are very lucky, with a lamp before the door;\nAnd Leerie stops to light it as he lights so many more;\nAnd O ! Before you hurry by with ladder and with light,\nO Leerie, see a little child and nod to him tonight !",
+  "question": "Read the following sentences :\n(a) The poet occasionally has a light outside his door.\n(b) The poet wants to be a banker like his father when he grows up.\n(c) The poet is fascinated by the lamp lighter’s profession.",
+  "options": [
+   "(a) and (c) are correct, (b) is incorrect",
+   "(b) and (c) are correct, (a) is incorrect",
+   "(a) and (b) are incorrect, (c) is correct",
+   "(a) and (b) are correct, (c) is incorrect"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q103",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 103,
+  "part": "IV",
+  "context": "Read the given extract and answer the questions that follow. (100-105)\nMy tea is nearly ready and the sun has left the sky;\nIts time to take the window to see Leerie going by;\nFor every night at tea time and before you take your seat,\nWith lantern and with ladder he comes posting up the street.\nNow Tom would be a driver and Maria may go to the sea;\nAnd my papa’s a banker and as rich as he can be;\nBut I, when I’m stronger and choose what I’m to do,\nO Leerie, I’ll go around at night and light the lamps with you\nFor we are very lucky, with a lamp before the door;\nAnd Leerie stops to light it as he lights so many more;\nAnd O ! Before you hurry by with ladder and with light,\nO Leerie, see a little child and nod to him tonight !",
+  "question": "With reference to the poem, complete the word analogy :\nLeerie : lamplighter : : father : ?.",
+  "options": [
+   "rich businessman",
+   "driver",
+   "sailor",
+   "banker"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q104",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 104,
+  "part": "IV",
+  "context": "Read the given extract and answer the questions that follow. (100-105)\nMy tea is nearly ready and the sun has left the sky;\nIts time to take the window to see Leerie going by;\nFor every night at tea time and before you take your seat,\nWith lantern and with ladder he comes posting up the street.\nNow Tom would be a driver and Maria may go to the sea;\nAnd my papa’s a banker and as rich as he can be;\nBut I, when I’m stronger and choose what I’m to do,\nO Leerie, I’ll go around at night and light the lamps with you\nFor we are very lucky, with a lamp before the door;\nAnd Leerie stops to light it as he lights so many more;\nAnd O ! Before you hurry by with ladder and with light,\nO Leerie, see a little child and nod to him tonight !",
+  "question": "Identify the rhyme scheme in lines 5 - 8.",
+  "options": [
+   "abba",
+   "aabb",
+   "abab",
+   "aaba"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q105",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 105,
+  "part": "IV",
+  "context": "Read the given extract and answer the questions that follow. (100-105)\nMy tea is nearly ready and the sun has left the sky;\nIts time to take the window to see Leerie going by;\nFor every night at tea time and before you take your seat,\nWith lantern and with ladder he comes posting up the street.\nNow Tom would be a driver and Maria may go to the sea;\nAnd my papa’s a banker and as rich as he can be;\nBut I, when I’m stronger and choose what I’m to do,\nO Leerie, I’ll go around at night and light the lamps with you\nFor we are very lucky, with a lamp before the door;\nAnd Leerie stops to light it as he lights so many more;\nAnd O ! Before you hurry by with ladder and with light,\nO Leerie, see a little child and nod to him tonight !",
+  "question": "The poet looks at the lamp-lighter’s profession with -",
+  "options": [
+   "wonder",
+   "jealousy",
+   "curiosity",
+   "confusion"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q106",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "Malayalam spoken by a particular community in Kozhikodi is slightly different from the Malayalam\nspoken by others in the same place. What is the Malayalam spoken by the particular community\nknown as ?",
+  "options": [
+   "Two varieties of Malayalam",
+   "Regional dialect of Malayalam",
+   "Social dialect of Malayalam",
+   "They are two different languages"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q107",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "Following learning task was given to learners in different groups. Find out what is this vocabulary\nlearning activity known as.\nFind words and phrases which relate to the following words.",
+  "options": [
+   "Thematic Vocabulary",
+   "Word clusters",
+   "Cluster Vocabulary",
+   "Word Web"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q108",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "The language we use for day-to-day, face-to-face interaction is known as :",
+  "options": [
+   "Cognitive Academic Language Proficiency (CALP)",
+   "Basic Interpersonal Communication Skills (BICS)",
+   "Communicative language skills",
+   "Interpersonal language proficiency P-II !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q109",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher at the secondary stage gives a text/short story and asks them to read and discuss the\nmeaning and ideas of the text from the point of view of power and justice. What does the teacher\nattempt to develop in the learners ?",
+  "options": [
+   "Critical literacy skills",
+   "Critical pedagogy",
+   "Critical language development",
+   "Higher order language skills"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q110",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "Procedural knowledge in the teaching-learning grammar is __________.",
+  "options": [
+   "knowing how to do the grammatical item.",
+   "knowledge about the grammatical item.",
+   "knowing the rules of the grammatical item.",
+   "knowing the language and its culture."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q111",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher of Class VII conducts a pair work activity in which the pairs are given a story of ten\nsentences. One in the pair reads out the first sentences and the other in the pair writes that\nsentence. Then other in the pair read out second sentence and the first in the pair writes the\nsecond sentence. Likewise the pairs complete the whole story. Later they compare their writing\nwith the original text given to them. What is this activity known as ?",
+  "options": [
+   "Mutual Writing",
+   "Mutual Listening",
+   "Sentence Dictation",
+   "Mutual Dictation"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q112",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following is NOT true of Sign Language ?",
+  "options": [
+   "Sign language has many varieties.",
+   "Sign language is a natural language.",
+   "Sign language does not have a grammar.",
+   "Sign language has a grammar."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q113",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is true of the three language formula ?",
+  "options": [
+   "Mother tongue/home language/regional language as the first language.",
+   "English/Hindi/home language/local language as the first language.",
+   "Mother tongue/home language/Hindi as the first language.",
+   "Mother tongue/home language/English as the first language."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q114",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "Remedial teaching is for :",
+  "options": [
+   "learners who need attention on certain aspects of language learning.",
+   "teachers who need to modify their teaching for certain student to learn the language.",
+   "learners and teachers to understand and modify/improve their teaching/learning strategies.",
+   "learners and teachers to enhance the scores in the examination in language paper. P-II !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q115",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "A method of teaching in which a teacher and four students form a collaborative learning group\nwith different roles. Dialogues occur on the content of the text passage, which creates a zone of\nproximal development in which reading comprehension improves. This method is referred to as :",
+  "options": [
+   "Grammar Translation Method",
+   "Reciprocal Teaching",
+   "Structural Approach",
+   "Model Reading"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q116",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "A language teacher tells a story in English and asks learners to work in group to tell the story in the\nlanguages known to them and then in the common language of the classroom. What is this\npedagogical strategy known as ?",
+  "options": [
+   "Translanguaging",
+   "Multilingual policy",
+   "Multilanguage teaching",
+   "Language acquisition"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q117",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "A learner reads through the news item in the newspaper to know specific information. This\nreading is known as ____________.",
+  "options": [
+   "Critical reading",
+   "Skimming",
+   "Scanning",
+   "Study skill"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q118",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "What is ‘interlingual identification’ ?",
+  "options": [
+   "Learner’s judgment that something in the native language and something in the target language are similar.",
+   "Learner’s judgment that something in the native language and something in the target language are dissimilar.",
+   "Learner’s judgment that the knowledge of the native language interferes in the learning of second language.",
+   "Learner’s understanding that learning of different languages warrants different abilities."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q119",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "Shreya is a Class VI learner who moves from the Jalander in Punjab to Madurai in Tamil Nadu as\nher father has been transferred. She knows Punjabi as her mother tongue and English language\nshe studies as her second language in school. She is able to speak and read Tamil learning from her\nneighbourhood. Which one of the following statements is true based on the languages she now\nknows ?",
+  "options": [
+   "Her Punjabi and Tamil come under language acquisition and English comes under language learning.",
+   "Her Tamil comes under language acquisition and English and Punjabi come under language learning.",
+   "All the three languages, Punjabi, Tamil and English under language learning.",
+   "Her English comes under language acquisition and Punjabi and Tamil come under language learning."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-iv-q120",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following is NOT the purpose of extensive reading ?",
+  "options": [
+   "Reading for appreciation",
+   "Reading for extrapolation",
+   "Reading for learning grammar",
+   "Reading for pleasure P-II !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q121",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 121,
+  "part": "V",
+  "context": "Read the given passage and answer the questions that follow, (121-128)\n1.   The loss in earnings that farmers see due to extreme weather events or erratic seasonality is, by\nnow, accepted as the most widely felt economic impact of climate change. Farmers were the first\npeople to feel the impacts of climate change, which ultimately affects the country’s overall\nagricultural output and adds to food inflation. High food prices, in turn, could result in people\nslashing down consumption, which adversely impacts nutritional security.\n2.   A significant number of farming households produce food for their own consumption. These\nhouseholds have given birth to an old saying : those who eat their own food are the healthiest. In\ncountries like India, where malnutrition is high and food insecurity is a nagging constant, such\nhouseholds have used the home production system to remain out of this crisis. As studies point\nout, these households are also protected from market fluctuations, thus ensuring that they can\nafford healthy food. Obviously, they are not impacted by food inflation either.\n3.   But there are serious conversations taking place over how climate change-induced extreme weather\nevents would impact such households. We need to understand the link between nutrition intake\nand household food production, and whether weather fluctuations would have any impact on\nthis. Researchers have analysed village level data from households with their own food production\nand consumption, and co-related this with the local weather conditions to infer whether there\nwas a correlation. The paper establishes that people growing their own food consume more, thus\nadding to nutrition levels and attaining overall food security. There was also reduction in child\nstunting and underweight conditions as well as women achieving a normal body mass index.\nThese trends are more pronounced in remote villages.",
+  "question": "Read the following sentences :\n(a) A significant number of Indian households afford healthy food.\n(b) Household food production has limited impact on food inflation.\n(c) Food insecurity is an occasional phenomenon in India.",
+  "options": [
+   "(a), (b) and (c) are all incorrect",
+   "(a) and (c) are incorrect, (b) is correct",
+   "(a) and (b) are incorrect, (c) is correct",
+   "(b) and (c) are incorrect, (a) is correct"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q122",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 122,
+  "part": "V",
+  "context": "Read the given passage and answer the questions that follow, (121-128)\n1.   The loss in earnings that farmers see due to extreme weather events or erratic seasonality is, by\nnow, accepted as the most widely felt economic impact of climate change. Farmers were the first\npeople to feel the impacts of climate change, which ultimately affects the country’s overall\nagricultural output and adds to food inflation. High food prices, in turn, could result in people\nslashing down consumption, which adversely impacts nutritional security.\n2.   A significant number of farming households produce food for their own consumption. These\nhouseholds have given birth to an old saying : those who eat their own food are the healthiest. In\ncountries like India, where malnutrition is high and food insecurity is a nagging constant, such\nhouseholds have used the home production system to remain out of this crisis. As studies point\nout, these households are also protected from market fluctuations, thus ensuring that they can\nafford healthy food. Obviously, they are not impacted by food inflation either.\n3.   But there are serious conversations taking place over how climate change-induced extreme weather\nevents would impact such households. We need to understand the link between nutrition intake\nand household food production, and whether weather fluctuations would have any impact on\nthis. Researchers have analysed village level data from households with their own food production\nand consumption, and co-related this with the local weather conditions to infer whether there\nwas a correlation. The paper establishes that people growing their own food consume more, thus\nadding to nutrition levels and attaining overall food security. There was also reduction in child\nstunting and underweight conditions as well as women achieving a normal body mass index.\nThese trends are more pronounced in remote villages.",
+  "question": "Identify the parts of speech of the underlined words.\nA significant number of farming households produce food for their own consumption.",
+  "options": [
+   "adjective, pronoun",
+   "adverb, pronoun",
+   "noun, adjective",
+   "noun, pronoun"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q123",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 123,
+  "part": "V",
+  "context": "Read the given passage and answer the questions that follow, (121-128)\n1.   The loss in earnings that farmers see due to extreme weather events or erratic seasonality is, by\nnow, accepted as the most widely felt economic impact of climate change. Farmers were the first\npeople to feel the impacts of climate change, which ultimately affects the country’s overall\nagricultural output and adds to food inflation. High food prices, in turn, could result in people\nslashing down consumption, which adversely impacts nutritional security.\n2.   A significant number of farming households produce food for their own consumption. These\nhouseholds have given birth to an old saying : those who eat their own food are the healthiest. In\ncountries like India, where malnutrition is high and food insecurity is a nagging constant, such\nhouseholds have used the home production system to remain out of this crisis. As studies point\nout, these households are also protected from market fluctuations, thus ensuring that they can\nafford healthy food. Obviously, they are not impacted by food inflation either.\n3.   But there are serious conversations taking place over how climate change-induced extreme weather\nevents would impact such households. We need to understand the link between nutrition intake\nand household food production, and whether weather fluctuations would have any impact on\nthis. Researchers have analysed village level data from households with their own food production\nand consumption, and co-related this with the local weather conditions to infer whether there\nwas a correlation. The paper establishes that people growing their own food consume more, thus\nadding to nutrition levels and attaining overall food security. There was also reduction in child\nstunting and underweight conditions as well as women achieving a normal body mass index.\nThese trends are more pronounced in remote villages.",
+  "question": "Complete the given word analogy :\nlocal : global : : erratic : ?.",
+  "options": [
+   "believable",
+   "consistent",
+   "disputable",
+   "dependable P-II !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q124",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 124,
+  "part": "V",
+  "context": "Read the given passage and answer the questions that follow, (121-128)\n1.   The loss in earnings that farmers see due to extreme weather events or erratic seasonality is, by\nnow, accepted as the most widely felt economic impact of climate change. Farmers were the first\npeople to feel the impacts of climate change, which ultimately affects the country’s overall\nagricultural output and adds to food inflation. High food prices, in turn, could result in people\nslashing down consumption, which adversely impacts nutritional security.\n2.   A significant number of farming households produce food for their own consumption. These\nhouseholds have given birth to an old saying : those who eat their own food are the healthiest. In\ncountries like India, where malnutrition is high and food insecurity is a nagging constant, such\nhouseholds have used the home production system to remain out of this crisis. As studies point\nout, these households are also protected from market fluctuations, thus ensuring that they can\nafford healthy food. Obviously, they are not impacted by food inflation either.\n3.   But there are serious conversations taking place over how climate change-induced extreme weather\nevents would impact such households. We need to understand the link between nutrition intake\nand household food production, and whether weather fluctuations would have any impact on\nthis. Researchers have analysed village level data from households with their own food production\nand consumption, and co-related this with the local weather conditions to infer whether there\nwas a correlation. The paper establishes that people growing their own food consume more, thus\nadding to nutrition levels and attaining overall food security. There was also reduction in child\nstunting and underweight conditions as well as women achieving a normal body mass index.\nThese trends are more pronounced in remote villages.",
+  "question": "What is correct about the health status of farmers who take to household food production ?",
+  "options": [
+   "children are malnourished",
+   "better nutritional intake",
+   "stunted growth of children",
+   "women with higher body mass index"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q125",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 125,
+  "part": "V",
+  "context": "Read the given passage and answer the questions that follow, (121-128)\n1.   The loss in earnings that farmers see due to extreme weather events or erratic seasonality is, by\nnow, accepted as the most widely felt economic impact of climate change. Farmers were the first\npeople to feel the impacts of climate change, which ultimately affects the country’s overall\nagricultural output and adds to food inflation. High food prices, in turn, could result in people\nslashing down consumption, which adversely impacts nutritional security.\n2.   A significant number of farming households produce food for their own consumption. These\nhouseholds have given birth to an old saying : those who eat their own food are the healthiest. In\ncountries like India, where malnutrition is high and food insecurity is a nagging constant, such\nhouseholds have used the home production system to remain out of this crisis. As studies point\nout, these households are also protected from market fluctuations, thus ensuring that they can\nafford healthy food. Obviously, they are not impacted by food inflation either.\n3.   But there are serious conversations taking place over how climate change-induced extreme weather\nevents would impact such households. We need to understand the link between nutrition intake\nand household food production, and whether weather fluctuations would have any impact on\nthis. Researchers have analysed village level data from households with their own food production\nand consumption, and co-related this with the local weather conditions to infer whether there\nwas a correlation. The paper establishes that people growing their own food consume more, thus\nadding to nutrition levels and attaining overall food security. There was also reduction in child\nstunting and underweight conditions as well as women achieving a normal body mass index.\nThese trends are more pronounced in remote villages.",
+  "question": "By which word can the underlined word be replaced in the given sentence ?\n‘These trends are more pronounced in remote areas.’",
+  "options": [
+   "disregarded",
+   "important",
+   "noticeable",
+   "ignored"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q126",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 126,
+  "part": "V",
+  "context": "Read the given passage and answer the questions that follow, (121-128)\n1.   The loss in earnings that farmers see due to extreme weather events or erratic seasonality is, by\nnow, accepted as the most widely felt economic impact of climate change. Farmers were the first\npeople to feel the impacts of climate change, which ultimately affects the country’s overall\nagricultural output and adds to food inflation. High food prices, in turn, could result in people\nslashing down consumption, which adversely impacts nutritional security.\n2.   A significant number of farming households produce food for their own consumption. These\nhouseholds have given birth to an old saying : those who eat their own food are the healthiest. In\ncountries like India, where malnutrition is high and food insecurity is a nagging constant, such\nhouseholds have used the home production system to remain out of this crisis. As studies point\nout, these households are also protected from market fluctuations, thus ensuring that they can\nafford healthy food. Obviously, they are not impacted by food inflation either.\n3.   But there are serious conversations taking place over how climate change-induced extreme weather\nevents would impact such households. We need to understand the link between nutrition intake\nand household food production, and whether weather fluctuations would have any impact on\nthis. Researchers have analysed village level data from households with their own food production\nand consumption, and co-related this with the local weather conditions to infer whether there\nwas a correlation. The paper establishes that people growing their own food consume more, thus\nadding to nutrition levels and attaining overall food security. There was also reduction in child\nstunting and underweight conditions as well as women achieving a normal body mass index.\nThese trends are more pronounced in remote villages.",
+  "question": "As mentioned in para 1, what is the series of events that are triggered by climate change ?\n(a) increase in prices of food items\n(b) detrimental effect on nutritional security\n(c) extreme weather conditions\n(d) reduced food consumption",
+  "options": [
+   "(a) → (d) → (c) → (b)",
+   "(c) → (a) → (d) → (b)",
+   "(b) → (c) → (d) → (a)",
+   "(c) → (b) → (d) → (a)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q127",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 127,
+  "part": "V",
+  "context": "Read the given passage and answer the questions that follow, (121-128)\n1.   The loss in earnings that farmers see due to extreme weather events or erratic seasonality is, by\nnow, accepted as the most widely felt economic impact of climate change. Farmers were the first\npeople to feel the impacts of climate change, which ultimately affects the country’s overall\nagricultural output and adds to food inflation. High food prices, in turn, could result in people\nslashing down consumption, which adversely impacts nutritional security.\n2.   A significant number of farming households produce food for their own consumption. These\nhouseholds have given birth to an old saying : those who eat their own food are the healthiest. In\ncountries like India, where malnutrition is high and food insecurity is a nagging constant, such\nhouseholds have used the home production system to remain out of this crisis. As studies point\nout, these households are also protected from market fluctuations, thus ensuring that they can\nafford healthy food. Obviously, they are not impacted by food inflation either.\n3.   But there are serious conversations taking place over how climate change-induced extreme weather\nevents would impact such households. We need to understand the link between nutrition intake\nand household food production, and whether weather fluctuations would have any impact on\nthis. Researchers have analysed village level data from households with their own food production\nand consumption, and co-related this with the local weather conditions to infer whether there\nwas a correlation. The paper establishes that people growing their own food consume more, thus\nadding to nutrition levels and attaining overall food security. There was also reduction in child\nstunting and underweight conditions as well as women achieving a normal body mass index.\nThese trends are more pronounced in remote villages.",
+  "question": "Some households have remained out of the crisis of food insecurity by adopting -",
+  "options": [
+   "high food prices",
+   "climate change conditions",
+   "protection from extreme weather conditions",
+   "home production systems"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q128",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 128,
+  "part": "V",
+  "context": "Read the given passage and answer the questions that follow, (121-128)\n1.   The loss in earnings that farmers see due to extreme weather events or erratic seasonality is, by\nnow, accepted as the most widely felt economic impact of climate change. Farmers were the first\npeople to feel the impacts of climate change, which ultimately affects the country’s overall\nagricultural output and adds to food inflation. High food prices, in turn, could result in people\nslashing down consumption, which adversely impacts nutritional security.\n2.   A significant number of farming households produce food for their own consumption. These\nhouseholds have given birth to an old saying : those who eat their own food are the healthiest. In\ncountries like India, where malnutrition is high and food insecurity is a nagging constant, such\nhouseholds have used the home production system to remain out of this crisis. As studies point\nout, these households are also protected from market fluctuations, thus ensuring that they can\nafford healthy food. Obviously, they are not impacted by food inflation either.\n3.   But there are serious conversations taking place over how climate change-induced extreme weather\nevents would impact such households. We need to understand the link between nutrition intake\nand household food production, and whether weather fluctuations would have any impact on\nthis. Researchers have analysed village level data from households with their own food production\nand consumption, and co-related this with the local weather conditions to infer whether there\nwas a correlation. The paper establishes that people growing their own food consume more, thus\nadding to nutrition levels and attaining overall food security. There was also reduction in child\nstunting and underweight conditions as well as women achieving a normal body mass index.\nThese trends are more pronounced in remote villages.",
+  "question": "Which statement is incorrect with regard to household food production ?",
+  "options": [
+   "Nutritional intake was better",
+   "Food consumption in such households was higher",
+   "Women enjoyed normal body mass index",
+   "Increase in number of malnourished children"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q129",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 129,
+  "part": "V",
+  "context": "Read the given extract and answer the questions that follow. (129-135)\n1.   Untouchable, a charming French comedy about two friends who have almost nothing in common,\nhas been a huge international success. But before the story became a cinematic sensation, how\nexactly did a rich French aristocrat and an Algerian immigrant with a criminal past become good\nfriends ? Philip and Abdul first met in Paris in 1993 when Philip was looking for a nurse. He was\nfrom a very wealthy family. At one time he had been a successful business man, living a life of\ngreat luxury. Then he had a terrible paragliding accident and lost the use of his arms and legs.\nLife in a wheelchair was lonely and boring. Philip was struggling to imagine the future, and he\nneeded practical help with his day-to-day life.\n2.   Philip interviewed more than 80 people for the job of a nurse. But none of them seemed right.\nThen he met Abdul, who had quit a life of crime in Algeria and moved to France to look for work.\nHe was lively, intelligent and quick-thinking, with a crazy sense of humour. Philip got on with\nAbdul immediately, and he offered him the job. The two men didn’t have much in common.\nAbdul loved pop music, but Philip preferred classical music. Philip loved modern art, but Abdul\nhated it. Philip’s family was sure that he had made a bad choice. They believed that Philip needed\nsomeone much more sensible. Meanwhile, Abdul wasn’t planning on staying in the job for long.\n3.   However, their working relationship quickly developed into a close friendship. Abdul gave Philip\nthe support he needed. More importantly, his energy and sense of humour brought fun and\nexcitement back into Philip’s life. Abdul helped Philip make trips to other countries. Both of them\nnow live in different countries, each with a wife and family. They keep in touch regularly. All that\nreally matters to their friendship, though, it is their shared love of laughter and adventure.\nP-II !SAS-24-II!                                   71                                                 M",
+  "question": "Read the sentences given below :\n(a) ‘Untouchable’ is a French comedy movie.\n(b) The theme revolves around 2 friends, Philip and Abdul, who have similar tastes.\n(c) The movie was a huge success in France and Algeria.",
+  "options": [
+   "(a), (b) and (c) are all incorrect",
+   "(a) and (c) are correct, (b) is incorrect",
+   "(b) and (c) are incorrect, (a) is correct",
+   "(a) and (b) are correct, (c) is incorrect"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q130",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 130,
+  "part": "V",
+  "context": "Read the given extract and answer the questions that follow. (129-135)\n1.   Untouchable, a charming French comedy about two friends who have almost nothing in common,\nhas been a huge international success. But before the story became a cinematic sensation, how\nexactly did a rich French aristocrat and an Algerian immigrant with a criminal past become good\nfriends ? Philip and Abdul first met in Paris in 1993 when Philip was looking for a nurse. He was\nfrom a very wealthy family. At one time he had been a successful business man, living a life of\ngreat luxury. Then he had a terrible paragliding accident and lost the use of his arms and legs.\nLife in a wheelchair was lonely and boring. Philip was struggling to imagine the future, and he\nneeded practical help with his day-to-day life.\n2.   Philip interviewed more than 80 people for the job of a nurse. But none of them seemed right.\nThen he met Abdul, who had quit a life of crime in Algeria and moved to France to look for work.\nHe was lively, intelligent and quick-thinking, with a crazy sense of humour. Philip got on with\nAbdul immediately, and he offered him the job. The two men didn’t have much in common.\nAbdul loved pop music, but Philip preferred classical music. Philip loved modern art, but Abdul\nhated it. Philip’s family was sure that he had made a bad choice. They believed that Philip needed\nsomeone much more sensible. Meanwhile, Abdul wasn’t planning on staying in the job for long.\n3.   However, their working relationship quickly developed into a close friendship. Abdul gave Philip\nthe support he needed. More importantly, his energy and sense of humour brought fun and\nexcitement back into Philip’s life. Abdul helped Philip make trips to other countries. Both of them\nnow live in different countries, each with a wife and family. They keep in touch regularly. All that\nreally matters to their friendship, though, it is their shared love of laughter and adventure.\nP-II !SAS-24-II!                                   71                                                 M",
+  "question": "Complete the given word analogy :\nLuxury : opulence : : sensation : ? .",
+  "options": [
+   "disaster",
+   "callousness",
+   "feeling",
+   "suspicion"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q131",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 131,
+  "part": "V",
+  "context": "Read the given extract and answer the questions that follow. (129-135)\n1.   Untouchable, a charming French comedy about two friends who have almost nothing in common,\nhas been a huge international success. But before the story became a cinematic sensation, how\nexactly did a rich French aristocrat and an Algerian immigrant with a criminal past become good\nfriends ? Philip and Abdul first met in Paris in 1993 when Philip was looking for a nurse. He was\nfrom a very wealthy family. At one time he had been a successful business man, living a life of\ngreat luxury. Then he had a terrible paragliding accident and lost the use of his arms and legs.\nLife in a wheelchair was lonely and boring. Philip was struggling to imagine the future, and he\nneeded practical help with his day-to-day life.\n2.   Philip interviewed more than 80 people for the job of a nurse. But none of them seemed right.\nThen he met Abdul, who had quit a life of crime in Algeria and moved to France to look for work.\nHe was lively, intelligent and quick-thinking, with a crazy sense of humour. Philip got on with\nAbdul immediately, and he offered him the job. The two men didn’t have much in common.\nAbdul loved pop music, but Philip preferred classical music. Philip loved modern art, but Abdul\nhated it. Philip’s family was sure that he had made a bad choice. They believed that Philip needed\nsomeone much more sensible. Meanwhile, Abdul wasn’t planning on staying in the job for long.\n3.   However, their working relationship quickly developed into a close friendship. Abdul gave Philip\nthe support he needed. More importantly, his energy and sense of humour brought fun and\nexcitement back into Philip’s life. Abdul helped Philip make trips to other countries. Both of them\nnow live in different countries, each with a wife and family. They keep in touch regularly. All that\nreally matters to their friendship, though, it is their shared love of laughter and adventure.\nP-II !SAS-24-II!                                   71                                                 M",
+  "question": "What bound the two very different men together for years ?",
+  "options": [
+   "their love for adventure sports",
+   "warm friendship",
+   "love for music",
+   "their immigration status"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q132",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 132,
+  "part": "V",
+  "context": "Read the given extract and answer the questions that follow. (129-135)\n1.   Untouchable, a charming French comedy about two friends who have almost nothing in common,\nhas been a huge international success. But before the story became a cinematic sensation, how\nexactly did a rich French aristocrat and an Algerian immigrant with a criminal past become good\nfriends ? Philip and Abdul first met in Paris in 1993 when Philip was looking for a nurse. He was\nfrom a very wealthy family. At one time he had been a successful business man, living a life of\ngreat luxury. Then he had a terrible paragliding accident and lost the use of his arms and legs.\nLife in a wheelchair was lonely and boring. Philip was struggling to imagine the future, and he\nneeded practical help with his day-to-day life.\n2.   Philip interviewed more than 80 people for the job of a nurse. But none of them seemed right.\nThen he met Abdul, who had quit a life of crime in Algeria and moved to France to look for work.\nHe was lively, intelligent and quick-thinking, with a crazy sense of humour. Philip got on with\nAbdul immediately, and he offered him the job. The two men didn’t have much in common.\nAbdul loved pop music, but Philip preferred classical music. Philip loved modern art, but Abdul\nhated it. Philip’s family was sure that he had made a bad choice. They believed that Philip needed\nsomeone much more sensible. Meanwhile, Abdul wasn’t planning on staying in the job for long.\n3.   However, their working relationship quickly developed into a close friendship. Abdul gave Philip\nthe support he needed. More importantly, his energy and sense of humour brought fun and\nexcitement back into Philip’s life. Abdul helped Philip make trips to other countries. Both of them\nnow live in different countries, each with a wife and family. They keep in touch regularly. All that\nreally matters to their friendship, though, it is their shared love of laughter and adventure.\nP-II !SAS-24-II!                                   71                                                 M",
+  "question": "Why did Philip need a nurse ?",
+  "options": [
+   "To wipe out Abdul’s criminal past.",
+   "To help him with day-to-day practical things of life.",
+   "To listen to classical music together.",
+   "To resolve Abdul’s immigration status."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q133",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 133,
+  "part": "V",
+  "context": "Read the given extract and answer the questions that follow. (129-135)\n1.   Untouchable, a charming French comedy about two friends who have almost nothing in common,\nhas been a huge international success. But before the story became a cinematic sensation, how\nexactly did a rich French aristocrat and an Algerian immigrant with a criminal past become good\nfriends ? Philip and Abdul first met in Paris in 1993 when Philip was looking for a nurse. He was\nfrom a very wealthy family. At one time he had been a successful business man, living a life of\ngreat luxury. Then he had a terrible paragliding accident and lost the use of his arms and legs.\nLife in a wheelchair was lonely and boring. Philip was struggling to imagine the future, and he\nneeded practical help with his day-to-day life.\n2.   Philip interviewed more than 80 people for the job of a nurse. But none of them seemed right.\nThen he met Abdul, who had quit a life of crime in Algeria and moved to France to look for work.\nHe was lively, intelligent and quick-thinking, with a crazy sense of humour. Philip got on with\nAbdul immediately, and he offered him the job. The two men didn’t have much in common.\nAbdul loved pop music, but Philip preferred classical music. Philip loved modern art, but Abdul\nhated it. Philip’s family was sure that he had made a bad choice. They believed that Philip needed\nsomeone much more sensible. Meanwhile, Abdul wasn’t planning on staying in the job for long.\n3.   However, their working relationship quickly developed into a close friendship. Abdul gave Philip\nthe support he needed. More importantly, his energy and sense of humour brought fun and\nexcitement back into Philip’s life. Abdul helped Philip make trips to other countries. Both of them\nnow live in different countries, each with a wife and family. They keep in touch regularly. All that\nreally matters to their friendship, though, it is their shared love of laughter and adventure.\nP-II !SAS-24-II!                                   71                                                 M",
+  "question": "Abdul migrated to France to -",
+  "options": [
+   "work in the movie industry",
+   "run away from the Algerian police",
+   "listen to pop music",
+   "search for employment"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q134",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 134,
+  "part": "V",
+  "context": "Read the given extract and answer the questions that follow. (129-135)\n1.   Untouchable, a charming French comedy about two friends who have almost nothing in common,\nhas been a huge international success. But before the story became a cinematic sensation, how\nexactly did a rich French aristocrat and an Algerian immigrant with a criminal past become good\nfriends ? Philip and Abdul first met in Paris in 1993 when Philip was looking for a nurse. He was\nfrom a very wealthy family. At one time he had been a successful business man, living a life of\ngreat luxury. Then he had a terrible paragliding accident and lost the use of his arms and legs.\nLife in a wheelchair was lonely and boring. Philip was struggling to imagine the future, and he\nneeded practical help with his day-to-day life.\n2.   Philip interviewed more than 80 people for the job of a nurse. But none of them seemed right.\nThen he met Abdul, who had quit a life of crime in Algeria and moved to France to look for work.\nHe was lively, intelligent and quick-thinking, with a crazy sense of humour. Philip got on with\nAbdul immediately, and he offered him the job. The two men didn’t have much in common.\nAbdul loved pop music, but Philip preferred classical music. Philip loved modern art, but Abdul\nhated it. Philip’s family was sure that he had made a bad choice. They believed that Philip needed\nsomeone much more sensible. Meanwhile, Abdul wasn’t planning on staying in the job for long.\n3.   However, their working relationship quickly developed into a close friendship. Abdul gave Philip\nthe support he needed. More importantly, his energy and sense of humour brought fun and\nexcitement back into Philip’s life. Abdul helped Philip make trips to other countries. Both of them\nnow live in different countries, each with a wife and family. They keep in touch regularly. All that\nreally matters to their friendship, though, it is their shared love of laughter and adventure.\nP-II !SAS-24-II!                                   71                                                 M",
+  "question": "Which aspect of Abdul’s personality is not true ?",
+  "options": [
+   "He had a criminal past record.",
+   "He was quick-witted and supportive.",
+   "He shared a close rapport with his employer.",
+   "He preferred listening to classical music."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q135",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 135,
+  "part": "V",
+  "context": "Read the given extract and answer the questions that follow. (129-135)\n1.   Untouchable, a charming French comedy about two friends who have almost nothing in common,\nhas been a huge international success. But before the story became a cinematic sensation, how\nexactly did a rich French aristocrat and an Algerian immigrant with a criminal past become good\nfriends ? Philip and Abdul first met in Paris in 1993 when Philip was looking for a nurse. He was\nfrom a very wealthy family. At one time he had been a successful business man, living a life of\ngreat luxury. Then he had a terrible paragliding accident and lost the use of his arms and legs.\nLife in a wheelchair was lonely and boring. Philip was struggling to imagine the future, and he\nneeded practical help with his day-to-day life.\n2.   Philip interviewed more than 80 people for the job of a nurse. But none of them seemed right.\nThen he met Abdul, who had quit a life of crime in Algeria and moved to France to look for work.\nHe was lively, intelligent and quick-thinking, with a crazy sense of humour. Philip got on with\nAbdul immediately, and he offered him the job. The two men didn’t have much in common.\nAbdul loved pop music, but Philip preferred classical music. Philip loved modern art, but Abdul\nhated it. Philip’s family was sure that he had made a bad choice. They believed that Philip needed\nsomeone much more sensible. Meanwhile, Abdul wasn’t planning on staying in the job for long.\n3.   However, their working relationship quickly developed into a close friendship. Abdul gave Philip\nthe support he needed. More importantly, his energy and sense of humour brought fun and\nexcitement back into Philip’s life. Abdul helped Philip make trips to other countries. Both of them\nnow live in different countries, each with a wife and family. They keep in touch regularly. All that\nreally matters to their friendship, though, it is their shared love of laughter and adventure.\nP-II !SAS-24-II!                                   71                                                 M",
+  "question": "Identify the parts of speech of the underlined words.\nHowever, their working relationship quickly developed into a close friendship.",
+  "options": [
+   "adjective, adverb",
+   "verb, adverb",
+   "adjective, verb",
+   "noun, adverb"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q136",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 136,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following methods advocates oral drilling and ‘mastery of the formal properties of\nlanguage’ as essential for language learning ?",
+  "options": [
+   "Audiolingualism",
+   "Communicative language teaching",
+   "Grammar translation method",
+   "Total Physical Response P-II !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q137",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 137,
+  "part": "V",
+  "context": null,
+  "question": "Elam is a student of class VII is able to speak four languages, Kannada, Marathi, Hindi and English.\nHe uses all the four languages freely when he speaks to his parents at home and in school he uses\nHindi, Kannada and English as these are the language known to his friends and teachers. What is\nthis practice known as ?",
+  "options": [
+   "Translingual ability",
+   "Code-meshing",
+   "Code-moving",
+   "Interlanguage"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q138",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 138,
+  "part": "V",
+  "context": null,
+  "question": "Which one of the following statements is true of language learning ?",
+  "options": [
+   "Knowledge of the native/first language interferes in the learning of second language.",
+   "Knowledge of the native/first language has nothing to do in the learning of second language.",
+   "Knowledge of the native/first language supports in the learning of second language.",
+   "First language learning and second language are completely distinct."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q139",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 139,
+  "part": "V",
+  "context": null,
+  "question": "A teacher of class VI brought items like spoon, plate, utensils, boxes and pan to her classroom to\nteach vocabulary from there writing a description of objects in kitchen. What are these objects\nknown as in language teaching ?",
+  "options": [
+   "Teaching materials",
+   "Realia",
+   "Cooking items",
+   "Real life tasks"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q140",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 140,
+  "part": "V",
+  "context": null,
+  "question": "Declarative knowledge is __________",
+  "options": [
+   "knowing to pronounce word in a language.",
+   "knowledge about the grammatical item.",
+   "knowing how to identify an error in a grammatical item.",
+   "knowing how to do the grammatical item."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q141",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 141,
+  "part": "V",
+  "context": null,
+  "question": "Here is a situation where students were exposed to the opposite perspective of the subject under\nconsideration to allow them to further understand it. What does this process attempt to promote\namong learners ?",
+  "options": [
+   "Critical analysis",
+   "Process based pedagogy",
+   "Critical Literacy",
+   "Literacy development"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q142",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 142,
+  "part": "V",
+  "context": null,
+  "question": "What is ‘Translanguaging’ ?",
+  "options": [
+   "It refers to moving from one language to another language while teaching-learning languages.",
+   "It refers to understanding how languages change over the period of time.",
+   "It is a pedagogical process of using more than one language as resources in a classroom.",
+   "It is language-in-education policy on how many languages are to be taught in a school."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q143",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 143,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following processes involved for learning to write well in a language ?",
+  "options": [
+   "Braining storming – making an outline – drafting – jotting down points – editing – finalizing.",
+   "Braining storming – jotting down points – writing the draft – making an outline – editing – finalising.",
+   "Braining storming – jotting down points – writing the draft – editing – making an outline – finalizing.",
+   "Braining storming – jotting down points – making an outline – writing the draft – editing – finalising."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q144",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 144,
+  "part": "V",
+  "context": null,
+  "question": "Learners in a class of Social Science try to capture the main ideas of the classroom lecture and\nmake point of the lecture. What is this skill known as ?",
+  "options": [
+   "Study skill",
+   "Listening skill",
+   "Writing skill",
+   "Cognitive skill P-II !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q145",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 145,
+  "part": "V",
+  "context": null,
+  "question": "Here is a question. Read and find out which typology of question it belongs to.\nHaving read the story of the little girl, you feel moved by her suffering and courage to face the\ntrouble. You would write a letter to the little girl appreciating her. Write the letter in about 120\nwords.",
+  "options": [
+   "Expressive questions",
+   "Long answer question",
+   "Extrapolative question",
+   "Discursive question"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q146",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 146,
+  "part": "V",
+  "context": null,
+  "question": "A teacher in class VIII read out a text of five sentences in English twice and asked her learners to\nlisten to the text carefully. Then she asked them to work in group of four to recreate text nearer to\nthe one read out, not exactly the same. What is this activity known as ?",
+  "options": [
+   "Writing task",
+   "Paragraph Dictation",
+   "Collective Dictation",
+   "Listening task"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2,
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q147",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 147,
+  "part": "V",
+  "context": null,
+  "question": "This refers to the proficiency in academic language or language needed for various content areas.",
+  "options": [
+   "Inter-language proficiency",
+   "Basic Interpersonal Communication Skills (BICS)",
+   "Communicative language proficiency",
+   "Cognitive Academic Language Proficiency (CALP)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q148",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 148,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following is NOT true of National Education Policy 2020 on language education ?",
+  "options": [
+   "Study of a classical language under three language formula.",
+   "Study of mother tongue/home language under three language formula.",
+   "Study of Indian languages under three language formula.",
+   "Study of English as language under three language formula."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q149",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 149,
+  "part": "V",
+  "context": null,
+  "question": "Which one of the following is true of the three language formula ?",
+  "options": [
+   "All children begin their schooling in the medium of English/home language and move on to add at least two more languages by the time they complete their high school.",
+   "All children begin their schooling in their state language and move on to add at least two more languages by the time they complete their high school.",
+   "All children begin their schooling in the official language, Hindi and move on to add at least two more languages by the time they complete their high school.",
+   "All children begin their schooling in their mother tongue/home language and move on to add at least two more languages by the time they complete their high school."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-01-21-p2-m-v-q150",
+  "exam": "CTET",
+  "session": "Jan 2024",
+  "date": "2024-01-21",
+  "paper": "P2",
+  "set": "M",
+  "qno": 150,
+  "part": "V",
+  "context": null,
+  "question": "Learning Outcomes attempt to enable learner to :",
+  "options": [
+   "attain the grammatical knowledge in measurable terms.",
+   "attain the competencies in measurable terms.",
+   "attain minimum levels of learning of all skills.",
+   "attain language components in measurable terms. P-II !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ }
+]

@@ -1,0 +1,3042 @@
+[
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "While domains of development sometimes overlap in explaining students’ abilities, yet which of\nthe following domain of development dominantly attempts to study the nature of reasoning of\nindividuals about their and others’ actions and behaviours?",
+  "options": [
+   "Language development",
+   "Moral development",
+   "Physical development",
+   "Cultural development"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Which principle of development states that development takes place from head to toe ?",
+  "options": [
+   "Development is predictable.",
+   "Development is a product of maturation and learning.",
+   "Development proceeds in a specific direction.",
+   "Rate of development varies across children."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nParents should be involved in discussions on childhood care.\nReason (R):\nA child's development is influenced by family's atmosphere.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "As per Jean Piaget's theory of cognitive development, the concept of class inclusion is attained\nby children during _____ stage.",
+  "options": [
+   "Concrete operational",
+   "Sensorimotor",
+   "Preoperational",
+   "Formal operational"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "According to Jean Piaget's theory of cognitive development, at which stage most children can\nthink hypothetically ?",
+  "options": [
+   "Sensorimotor",
+   "Preoperational",
+   "Concrete operational",
+   "Formal operational"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "As per Lev Vygotsky’s ideas, a teacher should help students to achieve zone of proximal\ndevelopment by providing :",
+  "options": [
+   "punishment",
+   "rewards",
+   "scaffolding",
+   "negative feedback"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "Lev Vygotsky emphaised on the use of\nchildren.",
+  "options": [
+   "interactions, physical",
+   "rewards, moral",
+   "mnemonics, social",
+   "cultural tools, cognitive"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Who among the following proposed the theory of moral development among children ?",
+  "options": [
+   "Konrad Lorenz",
+   "Sigmund Freud",
+   "Lawrence Kohlberg",
+   "Erik Erikson"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nActivity-based teaching-learning is considered child-centered.\nReason (R):\nTeachers do not play any role in teaching-learning process.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "The theory of multiple intelligence states that :",
+  "options": [
+   "Intelligence can be of different types.",
+   "Intelligence cannot be accelerated.",
+   "Intelligence can be measured accurately.",
+   "Intelligence levels are same among all individuals."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Lev Vygotsky views language :",
+  "options": [
+   "as a barrier in learning process.",
+   "as a cultural tool which facilitates learning.",
+   "as meaningless in thought process.",
+   "as an insignificant component of biological maturation."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "Buying blue-coloured clothes for boys and pink-coloured clothes for girls promotes :",
+  "options": [
+   "Gender stereotyping",
+   "Genetic characteristics of boys and girls",
+   "Gender fluidity",
+   "Sex selection"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "Sarita, an English teacher observed that her students show differences in their learning levels\nabout what she teaches. So Sarita should :",
+  "options": [
+   "follow a uniform way of teaching so that individual differences in learning are reduced.",
+   "make very strict rules for the students to follow.",
+   "incorporate a variety of experiences in her teaching to improve learning.",
+   "not be concerned about these difficulties."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "What should be the main purpose of assessment ?",
+  "options": [
+   "Labelling of students.",
+   "Same ability-based grouping of students.",
+   "Understanding learning progress of students.",
+   "Detention of students who score low."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Involving students in the process of assessment shifts the nature of assessment from :",
+  "options": [
+   "‘Assessment of learning’ to ‘Assessment for learning’",
+   "Formative assessment to Summative assessment",
+   "Comprehensive assessment to Non-comprehensive assessment",
+   "Continuous assessment to Non-continuous assessment"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "In order to support inclusion of students belonging to disadvantaged groups, a teacher should :",
+  "options": [
+   "Foster sense of belonging among all students.",
+   "Highlight students’ weakness in front of the class.",
+   "Teach these students in a separate section.",
+   "Use standardised curriculum for all students."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "To promote inclusion of a student with visual impairment a teacher should :",
+  "options": [
+   "verbally explain the information.",
+   "show charts to explain the concept.",
+   "use sign language.",
+   "look at them frequently."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "The characteristic feature of a specific learning disability ‘Dyslexia’ is :",
+  "options": [
+   "Difficulty in comprehension of text.",
+   "Difficulty in walking.",
+   "Difficulty in verbal communication.",
+   "Difficulty in eating."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following facility needs to be provided in the school to help children belonging to\ndeprived groups ?",
+  "options": [
+   "Providing flexibility in choosing the subjects.",
+   "Implementing same educational programmes for all children in the class.",
+   "Forcing them to take admission in special schools.",
+   "Teaching them in a separate section of same school."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "If Twinkle writes with her left hand, then her teacher should :",
+  "options": [
+   "Discourage her to use the left hand.",
+   "Allow her to exercise her choice.",
+   "Report it to the school counsellor.",
+   "Force her to use the right hand."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A):\nA teacher should encourage students to work in groups and promote discussions with peers.\nReason (R):\nLearning is a social process.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following should be used to promote effective and meaningful learning ?\n(i) examples\n(ji) non-examples\n(iii) analogies\n(iv) negative reinforcement",
+  "options": [
+   "Only (i)",
+   "(i) and (ii) only",
+   "(i), (ii) and (iii) only",
+   "(i), (ii), (iii) and (iv)"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "In aconstructivist classroom, learning should be conceptualised as :",
+  "options": [
+   "mere reproduction of knowledge.",
+   "disconnected from real life.",
+   "a result of classical conditioning.",
+   "a result of active interaction with environment."
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following strategies helps students to remember information for longer durations ?",
+  "options": [
+   "Creating groups of meaningless words related to information.",
+   "Presenting information in disorganised manner.",
+   "Creative visual metaphors and analogies related to information.",
+   "Presenting information without any context."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following should be avoided by a teacher if he wants to promote problem solving\nabilities in his students ?",
+  "options": [
+   "Motivate students to understand the problem properly.",
+   "Encourage them to see different perspectives of the problem.",
+   "Help them to develop the habit of doing systematic work.",
+   "Encourage them to complete the task anyhow."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "With reference to errors made by students, a teacher should :",
+  "options": [
+   "minimize errors by negative reinforcement.",
+   "minimize errors by punishment.",
+   "find out the learning gaps causing errors.",
+   "ignore the errors."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Cognition and emotions are",
+  "options": [
+   "independent to each other",
+   "rarely related to each other",
+   "interrelated to each other",
+   "not influenced by environmental factors"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "A student who considers his lack of ability as the reason for repeated failures is likely to\ndevelop a sense of",
+  "options": [
+   "high self-esteem",
+   "learned helplessness",
+   "positive self-concept",
+   "increased self-efficacy"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "National Education Policy 2020 emphasises on :",
+  "options": [
+   "Multidisciplinary education",
+   "Rigid curriculum",
+   "Summative assessment",
+   "Exam-centric pedagogy"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "_____ impacts learning negatively.",
+  "options": [
+   "Malnutrition",
+   "Curiosity",
+   "Metacognition",
+   "Mastery oriented goal ATT Bl THI BTS TAT HAT S |"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "Sum of two even numbers and two odd numbers is :",
+  "options": [
+   "Always even",
+   "Always odd",
+   "Neither even nor odd",
+   "Sometimes even and sometimes odd"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "A rectangular piece of cake is cut into 4 equal parts. One of these parts is divided into two\nequal parts. If the one part, so obtained, is divided into 4 equal parts again, then the smallest\npart will be",
+  "options": [
+   "a of the cake",
+   "_ of the cake",
+   "ot of the cake",
+   "; of the cake"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "Jeevan writes numbers 1 to 100 on a rectangle, which is divided into hundred equal squares.\nMinu shades all multiples of 8 in it with yellow. Mahin shades multiples of 9 in it with green.\nThen, the largest number in the rectangular array, which has both colours is",
+  "options": [
+   "8",
+   "9",
+   "36",
+   "72"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "Anagha wants to make a 3x 3 magic square using the numbers 3 to 11. What will be the sum\nof the numbers in each row ?",
+  "options": [
+   "20",
+   "21",
+   "7",
+   "14"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "Ifx and y are two numbers such that their sum is 110 and difference is 100, then",
+  "options": [
+   "x = 100, y= 10",
+   "x = 105, y=5",
+   "x = 90, y=20",
+   "x = 85, y=15"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following numbers is divisible by 9 ?",
+  "options": [
+   "261345",
+   "216315",
+   "216615",
+   "216617"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "The sum of all angles formed in the letter ‘H’ is equal to",
+  "options": [
+   "sum of angles of a triangle.",
+   "sum of interior angles of a quadrilateral.",
+   "angle opposite to hypotenuse of a right-angled triangle.",
+   "four times the angle formed at one vertex of an equilateral triangle."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "What will be the distance between the tips of minute hand and hour hand of a 12-hour clock at\n9:00 am, if minute hand is of 4 cm and hour hand is of 3 cm ?",
+  "options": [
+   "2.cm",
+   "4 em",
+   "5em",
+   "7 cm"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "A teacher gave three figures to class 5 students - (i) Circle, (ii) Square and\n(ili) Triangle.\nShe asked them, “How many figures will look same after half a turn” ?\nShe wants her students to learn about",
+  "options": [
+   "Rotational symmetry",
+   "Lines of symmetry",
+   "Comparison of angles",
+   "Comparison of areas"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "Bincy was born on 08-08-2007. Her age on 31-07-2022 was",
+  "options": [
+   "14 years 11 months 31 days",
+   "14 years 11 months 30 days",
+   "14 years 11 months 23 days",
+   "15 years 11 months 30 days"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "Reading in an electricity meter in June 2022 was 263 units. Next month it became 345 units. If\nelectricity charges for first 50 units is = 4 per unit and for 51 to 100 units, charge is = 5 per unit;\nwhat will be the total electricity charges for July 2022 ?",
+  "options": [
+   "2 160",
+   "200",
+   "560",
+   "2410"
+  ],
+  "flags": [
+   "no-official-key"
+  ],
+  "section": "Mathematics",
+  "answer": null,
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "A toy-car costs = 35-00, a banana costs 2 2:50, a notebook costs = 25-00 and a glass of lemon\njuice costs 12-50. Which of the following combination can Arun afford, if he has 2 50 with him\n2",
+  "options": [
+   "1 notebook, 1 banana and 2 glasses of juice",
+   "1 toy-car, 2 bananas and 1 notebook",
+   "1 notebook, 2 bananas and 1 glass of juice",
+   "2 notebooks and 1 banana"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following figures has largest area ?",
+  "options": [
+   "Rectangle with sides 3 units and 4 units",
+   "Square with sides 3 units",
+   "Circle with radius 2 units",
+   "Right-angled triangle with sides 3 units and 4 units (other than hypotenuse)"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "Marks obtained by class V students in a Mathematics Test are as shown below :\n6, 1, 2,8, 5, 0,5, 5, 1, 9, 7, 8, 5, 0, 0, 8, 3, 8, 10, 10, 3, 4, 7, 8, 9, 8,0, 2\nHow many students obtained marks more than or equal to 5 ?",
+  "options": [
+   "14",
+   "15",
+   "16",
+   "17"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "What will be the number on right hand side of the next row in the following pattern ?\n1+3=4\n14+3+5=9\n14+3+5+7=16",
+  "options": [
+   "18",
+   "20",
+   "25",
+   "36"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework, 2005, which of the following shows mathematical\nthinking of a child ?",
+  "options": [
+   "Ability to give exact definition of mathematical concepts",
+   "Ability to recall the correct formulae/facts",
+   "Ability to calculate fast",
+   "Ability to explain mathematical procedures"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following strategies are not suitable for students with low achievement in\nmathematics ?",
+  "options": [
+   "Using activities centered on students’ interest",
+   "Reducing the number of practice problems in a single work session",
+   "Assigning only the most difficult problem",
+   "Allocating extra time for teacher-guided practice"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "Achild in a mathematics class says that 5 dots, 5 sticks, 5 marbles all represent the number\nfive. The child is referring to which aspect of the number ?",
+  "options": [
+   "Ordinality",
+   "Nominality",
+   "Cardinality",
+   "Place value"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following pedagogical processes are appreciated to enhance Foundational\nNumeracy Skills among students as per ‘NIPUN Bharat Mission’ ?\nA. The classroom environment should cultivate the spirit of exploration and\nvisualization of concepts.\nB. Provide opportunities to enable child to solve real-life problems and not just\ntextbook problems.\nC. The instruction should be given in local language.\nD. Errors should not be given any space in a mathematics classroom.\nChoose the correct options :",
+  "options": [
+   "Only D",
+   "A, Band C",
+   "Only A",
+   "A, BandD"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "While introducing the concept of Addition of Fractions, in class V, Daljeet, a mathematics\nteacher focuses only on using the standard correct procedure to solve a given problem. She\ngives many questions to her learners for practice by using the algorithm taught. As a\nmathematics teacher, Daljeet exhibits",
+  "options": [
+   "Relational understanding",
+   "Instrumental understanding",
+   "An understanding of the needs of her learners",
+   "An understanding of the errors made by her learners in addition of fractions"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not an advantage of integrating Art in mathematics ?",
+  "options": [
+   "Helps visualization",
+   "Connects mathematics with the real world",
+   "Inculcates respect for culture and heritage",
+   "Helps in rote learning in mathematics"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "Gurdeep wants to develop a mathematics kit to be used in his primary mathematics classes.\nHe must include",
+  "options": [
+   "materials that are used in everyday life.",
+   "highly sophisticated instruments.",
+   "only ICT-based materials.",
+   "expensive concrete models."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following represents the correct sequence of Van Hiele’s levels of geometric\nthinking ?",
+  "options": [
+   "Visualization, Analysis, Relationships, Formal Deduction",
+   "Visualization, Relationships, Analysis, Formal Deduction",
+   "Relationships, Visualization, Formal Deduction, Analysis",
+   "Analysis, Visualization, Relationships, Formal Deduction"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "The terminologies ‘Area models’, ‘Length or Measurement models’ and ‘Set models’ are\nassociated with the teaching of which of the following mathematical concepts ?",
+  "options": [
+   "Place value",
+   "Areas of planes",
+   "Sets and data handling",
+   "Fractions"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework, 2005 posing meaningful problems in a\nmathematics classroom is one of the important practices. Which of the following is least related\nto the given statement ?",
+  "options": [
+   "Making students’ ideas in mathematics more visible in the classroom.",
+   "Emphasizing on the thinking process of students while he/she is posing a problem.",
+   "Directing students to pose problems that has unique, precise and correct answer.",
+   "Providing time to allow students to organize their thoughts."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements most appropriately represents the principle of equality in\nmathematics education ?",
+  "options": [
+   "Enhancing the learning of all by celebrating students’ diversity",
+   "Use of ICT in teaching mathematics in present times is a must for every school",
+   "Only few gifted students with computational skills can develop mathematical reasoning",
+   "Mathematics should be taught as compulsory subject upto class XII"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "When asked to write Thirty Eight, a class II child wrote it as 308. As a primary class\nmathematics teacher how will you rectify child’s error ?",
+  "options": [
+   "Provide similar examples for practice",
+   "Use manipulatives to strengthen the concept of place value",
+   "Ask the child to copy the answer from his/her classmate",
+   "Write the counting from 1 to 40 on blackboard and show the right answer"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "Who among the following are the authors of the book titled “A Handbook for Designing\nMathematics Laboratory in Schools” NCERT 2005",
+  "options": [
+   "V. S. Verma and A. Mukherjee",
+   "P. E. Bryant and T. Nunes",
+   "Hukum Singh, Ram Avtar and V. P. Singh",
+   "R. S. Aggarwal and P. Singh"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is nota characteristic of open-ended questions in mathematics ?",
+  "options": [
+   "Useful for secondary classes only",
+   "Trial and error",
+   "Multiple answers",
+   "Develops problem solving skills"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is not true about Bloom’s Taxonomy for mathematics ?",
+  "options": [
+   "Each domain is multi-tiered.",
+   "Each domain is arranged in a hierarchical structure.",
+   "Each domain classifies learning according to increasing levels of complexity.",
+   "Next level of learning is a prerequisite for the lower level of learning for a particular domain."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements about Stepwells (Bavdis) :\nA. These are the traditional systems of storage and conservation of rainwater.\nB. These were used as community resources.\nC. In stepwells, steps go down several steps deep but the people were allowed\nto draw water up from the well using pulleys,\nThe correct statements is/are",
+  "options": [
+   "Only A",
+   "AandB",
+   "A andC",
+   "B andC"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "Plants that grow without seeds are :",
+  "options": [
+   "Apples",
+   "Pinus",
+   "Fern",
+   "Prunes"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "In India we have around 22 Constitutionally recognized languages. Several States in India\nhave their own official languages. Santhali and Kuduk languages are spoken in",
+  "options": [
+   "Jharkhand",
+   "Assam",
+   "Manipur",
+   "Odisha"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "Jhum cultivation is :",
+  "options": [
+   "Organic agriculture",
+   "Slash and burn agriculture",
+   "Limited use of chemical pesticides",
+   "Crop rotation"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q65",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "Solve the following riddle :\n“My beak is very special\n| use it like a needle\nStitching leaves | make my home\nBy what name | am known ?",
+  "options": [
+   "Indian Robin",
+   "Sunbird",
+   "Tailorbird",
+   "Weaver bird"
+  ],
+  "flags": [
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "Chiropterophily is pollination of plants by :",
+  "options": [
+   "Birds",
+   "Bats",
+   "Squirrels",
+   "Bees"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "Our country is rich in heritage and culture and art is a part of the culture. The famous traditional\nart form of West Bengal is _____ 5",
+  "options": [
+   "Jamdani",
+   "Chikankari",
+   "Patola",
+   "Pochampalli"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements about elephants :\nA. Athree month-old baby elephant generally weighs less than 1 quintal.\nB. Elephants do not rest very much. They sleep for only two to four hours in a\nday.\nC. An elephant herd mainly has females and baby elephants. The oldest\nfemale is the leader of the herd.\nD. A herd may have 20 to 25 female elephants and young ones. Male\nelephants live in the herd till they are 8-10 years old.\nThe correct statements are :",
+  "options": [
+   "A, Band C",
+   "B, C andD",
+   "A and D only",
+   "B and C only"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "There are 3 traditional water conservation systems given below. Identify the correct option\nwhere you can see them:\nJohad, Stepwell, Lakes.",
+  "options": [
+   "Nalanda, Udaipur, Prayagraj, Jodhpur",
+   "Udaipur, Jaipur, Nalanda, Bikaner",
+   "Prayagraj, Nainital, Udaipur, Jaisalmer",
+   "Jodhpur, Jaisalmer, Bikaner, Udaipur"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "Neeraj Chopra is a champion Olympian. Which game does he play ?",
+  "options": [
+   "Javelin Throw",
+   "Shotput Throw",
+   "Archery",
+   "Triple Jump"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "Pitcher plant (Nepenthes) traps and eats frogs, insects and even mice. In our country this plant\nis found in",
+  "options": [
+   "Meghalaya",
+   "Nagaland",
+   "Mizoram",
+   "Arunachal Pradesh"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "Ravi's clinical pathology report diagnosed his haemoglobin level as 12 gm/dL. This means Ravi\nis/has :\nA. Anaemic\nB. Not Anaemic\nC. Normal haemoglobin level\nD. Normal red blood cell count",
+  "options": [
+   "Only B and C",
+   "Only A and C",
+   "Only C and D",
+   "Only B and D"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following pair is correct ?",
+  "options": [
+   "Sania Mirza : Table-tennis",
+   "Saina Nehwal : Badminton",
+   "P.T. Usha : Weightlifting",
+   "K. Malleshwari : Athletics"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "The Earth is round and it revolves around the Sun. So when there is mid-day in India, there is\nmid-night in",
+  "options": [
+   "Algeria",
+   "Alaska (USA)",
+   "Argentina",
+   "Canada"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "In ancient monuments, a part of the wall comes out in a round shape and they are also higher\nthan the walls. They are known as :",
+  "options": [
+   "Skylight",
+   "Dromer",
+   "Platform",
+   "Bastion"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "EVS curriculum follows a thematic approach because",
+  "options": [
+   "thematic approach develops an integrated and holistic understanding of topics",
+   "thematic approach develops a differentiated understanding of EVS topics",
+   "subject-centred approach will have thick textbooks",
+   "thematic approach helps one teacher teach all EVS topics easily"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "Nature of the Environmental Studies is described by which of the following terms ?\nA. Multidisciplinary\nB. Unified\nC. Integrated\nD. Solitary",
+  "options": [
+   "A, B and C",
+   "B, C andD",
+   "C andD",
+   "A andC"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1,
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "Portfolio is",
+  "options": [
+   "a collection of the best work done by a child in a particular duration.",
+   "a collection of the best work done by all the children in a particular duration.",
+   "a collection of all the work done by a child in a particular duration.",
+   "a collection of all the work done by all the children in a particular time."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1,
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "The syllabus of EVS gradually extends the child’s understanding of his/her world beginning\nfrom :",
+  "options": [
+   "Family",
+   "Immediate self",
+   "Neighbourhood",
+   "Country"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "As per EVS curriculum, children are expected to :\nA. acquire awareness about immediate surroundings through lived\nexperiences on various themes related to daily life.\nB. nurture natural curiosity and creativity for immediate surroundings.\nC. develop sensitivity for natural, physical and human resources in the\nimmediate environment.\nD. organize rallies and demonstrations to protect environment.\nThe correct option is :",
+  "options": [
+   "AandB",
+   "B and C",
+   "A, B and C",
+   "C and D"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following experiences are important for an EVS learner ?\nA. Contextual Experience\nB. Contrived Experience\nC. Real life Experience\nD. Simulated Experience",
+  "options": [
+   "A, BandC",
+   "B, CandD",
+   "C, DandA",
+   "D, AandB"
+  ],
+  "flags": [
+   "no-official-key"
+  ],
+  "section": "Environmental Studies",
+  "answer": null,
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q82",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements is true in relation to EVS ?\nA. EVS is taught from grade Ill to V.\nB. Ingrades | and II the skills of EVS are embedded in the curriculum of Math and\nLanguage.\nC. NCERT syllabus of EVS classifies the topics into themes and sub themes along\nwith their possible connections.\nD. The EVS curriculum enables the learner to appreciate the environment in a\nholistic manner and compartmentalize topics into science and social science.",
+  "options": [
+   "A, B andD",
+   "B, C andD",
+   "A, B and C",
+   "A andB"
+  ],
+  "flags": [
+   "ocr-options",
+   "ocr-noise"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "Which perspective do teachers teaching EVS need to develop in learners to understand\nenvironmental issues ?",
+  "options": [
+   "Multidisciplinary perspective",
+   "Disciplinary perspective",
+   "Global perspective",
+   "Preserving and protecting the environment"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following are suitable explainations of “observation” activities in EVS ?\nA. To enable children to see similarities to extend children’s learning.\nB. To enable children to see differences to extend children’s learning.\nC. Toenable children to seek information to extend children’s learning.\nD. Toenable children to nurture natural curiosity to extend children’s learning.",
+  "options": [
+   "AandB",
+   "B and C",
+   "C andD",
+   "A and C"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q85",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements clarify the nature of Continuous and Comprehensive\nEvaluation ?\nA. CCE is assigning grades to children for their overall progress.\nB. CCE is assigning marks to children for their overall progress.\nC. CCE provides information about the changes in the levels of students from\ntime to time.\nD. CCE is informing children about how they can progress in their learning\nprocess.",
+  "options": [
+   "AandB",
+   "B and C",
+   "C andD",
+   "D and A"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is most important for an EVS teacher to develop among its students\ntowards environment conservation ?",
+  "options": [
+   "Knowledge",
+   "Attitude",
+   "Skill",
+   "Understanding"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "Tashi is finding it difficult to explain the terms, “glucose”, “acid” and “acidity” given in the EVS\nBook. What should Tashi do ?",
+  "options": [
+   "Show the packets of glucose and acid to children.",
+   "Ask students to read the Hindi meanings of these words from the dictionary.",
+   "Try to explain in local language of children and discuss their experiences.",
+   "Invite local doctor in class for expert lecture."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "Environmental Studies is about which of the following forms of learning ?\nA. Factual\nB. Experiential\nC. Experimental",
+  "options": [
+   "AandB",
+   "A and C",
+   "B andC",
+   "A andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "The EVS curriculum should stress upon which of the following ?\nA. Content\nB. Process\nC. Facts\nD. Application",
+  "options": [
+   "AandB",
+   "B andC",
+   "C andD",
+   "B andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "Basva is going to conduct a puppet show on farmers’ life. This will develop which of the\nfollowing process skills in the students ?",
+  "options": [
+   "Remembering skill",
+   "Recognising skill",
+   "Conceptual skill",
+   "Observation skill"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 91,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate option :\n1. Kids for Tigers is an environmental educational programme for schools across India\nlaunched in 2000 which aims to bring out the vital connection between the survival of the tiger\nand ecological security of the Indian subcontinent. Through ‘edutainment’ workshops, tiger\nfests, nature walks, film shows and tiger information kits, Kids for Tigers seeks to increase\nawareness among children about India’s biodiversity and sensitize them to the fact that saving\ntigers and their forests will also secure our water supply and help save ourselves. Their\nrationale is simple, “We cannot save the tiger without saving its forests. If we do this, we are\nsaving India’s purest water sources”.\n2. The organization does not believe that children must wait to become adults before taking\ncharge of their destinies. They are encouraged to make their voices heard, to write to powerful\ndecision-makers and influence their own families and communities. These children are young\ndefenders of the wild and have lobbied for the tiger at the national level, asked for protection\nfor wildlife sanctuaries, met with political leaders, senior government officials, editors of\nnewspapers and magazines and public figures of all kinds. Their contributions have been\nrecognized and admired by environmental groups in India and abroad. Some of the world’s\nmost credible wildlife experts have taken out time to help groom the most promising among\nthese tiger warriors in their future role at the frontline of the tiger's defense.\n3. Public rallies, signature campaigns, petition sheets, photo exhibitions, celebration of eco\ndays, like World Environment Day are some activities undertaken to heighten the cause. The\naim is to increase the reach across the country. Even though there are no tigers in Kashmir,\nwork is being done to spread awareness about the endangered Hangul, the State animal.",
+  "question": "The word ‘charge’ in para 2 is a/an",
+  "options": [
+   "Adverb",
+   "Adjective",
+   "Noun",
+   "Verb"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 92,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate option :\n1. Kids for Tigers is an environmental educational programme for schools across India\nlaunched in 2000 which aims to bring out the vital connection between the survival of the tiger\nand ecological security of the Indian subcontinent. Through ‘edutainment’ workshops, tiger\nfests, nature walks, film shows and tiger information kits, Kids for Tigers seeks to increase\nawareness among children about India’s biodiversity and sensitize them to the fact that saving\ntigers and their forests will also secure our water supply and help save ourselves. Their\nrationale is simple, “We cannot save the tiger without saving its forests. If we do this, we are\nsaving India’s purest water sources”.\n2. The organization does not believe that children must wait to become adults before taking\ncharge of their destinies. They are encouraged to make their voices heard, to write to powerful\ndecision-makers and influence their own families and communities. These children are young\ndefenders of the wild and have lobbied for the tiger at the national level, asked for protection\nfor wildlife sanctuaries, met with political leaders, senior government officials, editors of\nnewspapers and magazines and public figures of all kinds. Their contributions have been\nrecognized and admired by environmental groups in India and abroad. Some of the world’s\nmost credible wildlife experts have taken out time to help groom the most promising among\nthese tiger warriors in their future role at the frontline of the tiger’s defense.\n3. Public rallies, signature campaigns, petition sheets, photo exhibitions, celebration of eco\ndays, like World Environment Day are some activities undertaken to heighten the cause. The\naim is to increase the reach across the country. Even though there are no tigers in Kashmir,\nwork is being done to spread awareness about the endangered Hangul, the State animal.",
+  "question": "In the expression, ‘spread awareness about the endangered Hangul’, the underlined word is\nalan",
+  "options": [
+   "Adjective",
+   "Verb",
+   "Noun",
+   "Adverb"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 93,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate option :\n1. Kids for Tigers is an environmental educational programme for schools across India\nlaunched in 2000 which aims to bring out the vital connection between the survival of the tiger\nand ecological security of the Indian subcontinent. Through ‘edutainment’ workshops, tiger\nfests, nature walks, film shows and tiger information kits, Kids for Tigers seeks to increase\nawareness among children about India’s biodiversity and sensitize them to the fact that saving\ntigers and their forests will also secure our water supply and help save ourselves. Their\nrationale is simple, “We cannot save the tiger without saving its forests. If we do this, we are\nsaving India’s purest water sources”.\n2. The organization does not believe that children must wait to become adults before taking\ncharge of their destinies. They are encouraged to make their voices heard, to write to powerful\ndecision-makers and influence their own families and communities. These children are young\ndefenders of the wild and have lobbied for the tiger at the national level, asked for protection\nfor wildlife sanctuaries, met with political leaders, senior government officials, editors of\nnewspapers and magazines and public figures of all kinds. Their contributions have been\nrecognized and admired by environmental groups in India and abroad. Some of the world’s\nmost credible wildlife experts have taken out time to help groom the most promising among\nthese tiger warriors in their future role at the frontline of the tiger's defense.\n3. Public rallies, signature campaigns, petition sheets, photo exhibitions, celebration of eco\ndays, like World Environment Day are some activities undertaken to heighten the cause. The\naim is to increase the reach across the country. Even though there are no tigers in Kashmir,\nwork is being done to spread awareness about the endangered Hangul, the State animal.",
+  "question": "Which word in para 2 is similar in meaning to the phrase ‘make an impact’ ?",
+  "options": [
+   "Credible",
+   "Influence",
+   "Lobbied",
+   "Charge"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 94,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate option :\n1. Kids for Tigers is an environmental educational programme for schools across India\nlaunched in 2000 which aims to bring out the vital connection between the survival of the tiger\nand ecological security of the Indian subcontinent. Through ‘edutainment’ workshops, tiger\nfests, nature walks, film shows and tiger information kits, Kids for Tigers seeks to increase\nawareness among children about India’s biodiversity and sensitize them to the fact that saving\ntigers and their forests will also secure our water supply and help save ourselves. Their\nrationale is simple, “We cannot save the tiger without saving its forests. If we do this, we are\nsaving India’s purest water sources”.\n2. The organization does not believe that children must wait to become adults before taking\ncharge of their destinies. They are encouraged to make their voices heard, to write to powerful\ndecision-makers and influence their own families and communities. These children are young\ndefenders of the wild and have lobbied for the tiger at the national level, asked for protection\nfor wildlife sanctuaries, met with political leaders, senior government officials, editors of\nnewspapers and magazines and public figures of all kinds. Their contributions have been\nrecognized and admired by environmental groups in India and abroad. Some of the world’s\nmost credible wildlife experts have taken out time to help groom the most promising among\nthese tiger warriors in their future role at the frontline of the tiger's defense.\n3. Public rallies, signature campaigns, petition sheets, photo exhibitions, celebration of eco\ndays, like World Environment Day are some activities undertaken to heighten the cause. The\naim is to increase the reach across the country. Even though there are no tigers in Kashmir,\nwork is being done to spread awareness about the endangered Hangul, the State animal.",
+  "question": "Which word in para 2 means the opposite of the word ‘destruction’ ?",
+  "options": [
+   "Contribution",
+   "Credible",
+   "Powerful",
+   "Protection"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 95,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate option :\n1. Kids for Tigers is an environmental educational programme for schools across India\nlaunched in 2000 which aims to bring out the vital connection between the survival of the tiger\nand ecological security of the Indian subcontinent. Through ‘edutainment’ workshops, tiger\nfests, nature walks, film shows and tiger information kits, Kids for Tigers seeks to increase\nawareness among children about India’s biodiversity and sensitize them to the fact that saving\ntigers and their forests will also secure our water supply and help save ourselves. Their\nrationale is simple, “We cannot save the tiger without saving its forests. If we do this, we are\nsaving India’s purest water sources”.\n2. The organization does not believe that children must wait to become adults before taking\ncharge of their destinies. They are encouraged to make their voices heard, to write to powerful\ndecision-makers and influence their own families and communities. These children are young\ndefenders of the wild and have lobbied for the tiger at the national level, asked for protection\nfor wildlife sanctuaries, met with political leaders, senior government officials, editors of\nnewspapers and magazines and public figures of all kinds. Their contributions have been\nrecognized and admired by environmental groups in India and abroad. Some of the world’s\nmost credible wildlife experts have taken out time to help groom the most promising among\nthese tiger warriors in their future role at the frontline of the tiger’s defense.\n3. Public rallies, signature campaigns, petition sheets, photo exhibitions, celebration of eco\ndays, like World Environment Day are some activities undertaken to heighten the cause. The\naim is to increase the reach across the country. Even though there are no tigers in Kashmir,\nwork is being done to spread awareness about the endangered Hangul, the State animal.\nRead the following statements :\n(A) Tiger warriors are being groomed by unknown wildlife experts.\n(B) The role of children in the future is to be at the forefront of protecting tigers.",
+  "question": "(C) To save the tiger, saving forests is vital.",
+  "options": [
+   "(B) and (C) are correct, (A) is incorrect",
+   "(A) and (B) are correct, (C) is incorrect",
+   "(A) and (C) are incorrect, (B) is correct",
+   "(A) and (B) are incorrect, (C) is correct"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 96,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate option :\n1. Kids for Tigers is an environmental educational programme for schools across India\nlaunched in 2000 which aims to bring out the vital connection between the survival of the tiger\nand ecological security of the Indian subcontinent. Through ‘edutainment’ workshops, tiger\nfests, nature walks, film shows and tiger information kits, Kids for Tigers seeks to increase\nawareness among children about India’s biodiversity and sensitize them to the fact that saving\ntigers and their forests will also secure our water supply and help save ourselves. Their\nrationale is simple, “We cannot save the tiger without saving its forests. If we do this, we are\nsaving India’s purest water sources”.\n2. The organization does not believe that children must wait to become adults before taking\ncharge of their destinies. They are encouraged to make their voices heard, to write to powerful\ndecision-makers and influence their own families and communities. These children are young\ndefenders of the wild and have lobbied for the tiger at the national level, asked for protection\nfor wildlife sanctuaries, met with political leaders, senior government officials, editors of\nnewspapers and magazines and public figures of all kinds. Their contributions have been\nrecognized and admired by environmental groups in India and abroad. Some of the world’s\nmost credible wildlife experts have taken out time to help groom the most promising among\nthese tiger warriors in their future role at the frontline of the tiger's defense.\n3. Public rallies, signature campaigns, petition sheets, photo exhibitions, celebration of eco\ndays, like World Environment Day are some activities undertaken to heighten the cause. The\naim is to increase the reach across the country. Even though there are no tigers in Kashmir,\nwork is being done to spread awareness about the endangered Hangul, the State animal.",
+  "question": "Activities which heighten the cause of tigers include",
+  "options": [
+   "Signature campaigns except workshops",
+   "Public rallies and film shows",
+   "Petition sheets but not nature walks",
+   "Photo exhibitions excluding film shows"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 97,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate option :\n1. Kids for Tigers is an environmental educational programme for schools across India\nlaunched in 2000 which aims to bring out the vital connection between the survival of the tiger\nand ecological security of the Indian subcontinent. Through ‘edutainment’ workshops, tiger\nfests, nature walks, film shows and tiger information kits, Kids for Tigers seeks to increase\nawareness among children about India’s biodiversity and sensitize them to the fact that saving\ntigers and their forests will also secure our water supply and help save ourselves. Their\nrationale is simple, “We cannot save the tiger without saving its forests. If we do this, we are\nsaving India’s purest water sources”.\n2. The organization does not believe that children must wait to become adults before taking\ncharge of their destinies. They are encouraged to make their voices heard, to write to powerful\ndecision-makers and influence their own families and communities. These children are young\ndefenders of the wild and have lobbied for the tiger at the national level, asked for protection\nfor wildlife sanctuaries, met with political leaders, senior government officials, editors of\nnewspapers and magazines and public figures of all kinds. Their contributions have been\nrecognized and admired by environmental groups in India and abroad. Some of the world’s\nmost credible wildlife experts have taken out time to help groom the most promising among\nthese tiger warriors in their future role at the frontline of the tiger's defense.\n3. Public rallies, signature campaigns, petition sheets, photo exhibitions, celebration of eco\ndays, like World Environment Day are some activities undertaken to heighten the cause. The\naim is to increase the reach across the country. Even though there are no tigers in Kashmir,\nwork is being done to spread awareness about the endangered Hangul, the State animal.",
+  "question": "‘Kids for Tigers’ is a programme for",
+  "options": [
+   "public figures",
+   "decision-makers",
+   "film-makers",
+   "school children"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 98,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate option :\n1. Kids for Tigers is an environmental educational programme for schools across India\nlaunched in 2000 which aims to bring out the vital connection between the survival of the tiger\nand ecological security of the Indian subcontinent. Through ‘edutainment’ workshops, tiger\nfests, nature walks, film shows and tiger information kits, Kids for Tigers seeks to increase\nawareness among children about India’s biodiversity and sensitize them to the fact that saving\ntigers and their forests will also secure our water supply and help save ourselves. Their\nrationale is simple, “We cannot save the tiger without saving its forests. If we do this, we are\nsaving India’s purest water sources”.\n2. The organization does not believe that children must wait to become adults before taking\ncharge of their destinies. They are encouraged to make their voices heard, to write to powerful\ndecision-makers and influence their own families and communities. These children are young\ndefenders of the wild and have lobbied for the tiger at the national level, asked for protection\nfor wildlife sanctuaries, met with political leaders, senior government officials, editors of\nnewspapers and magazines and public figures of all kinds. Their contributions have been\nrecognized and admired by environmental groups in India and abroad. Some of the world’s\nmost credible wildlife experts have taken out time to help groom the most promising among\nthese tiger warriors in their future role at the frontline of the tiger's defense.\n3. Public rallies, signature campaigns, petition sheets, photo exhibitions, celebration of eco\ndays, like World Environment Day are some activities undertaken to heighten the cause. The\naim is to increase the reach across the country. Even though there are no tigers in Kashmir,\nwork is being done to spread awareness about the endangered Hangul, the State animal.",
+  "question": "According to the writer, Environment Day activities are not undertaken by children to",
+  "options": [
+   "sensitize them about ecological security.",
+   "be ignorant about the cause of tigers.",
+   "increase reach across the country.",
+   "spread awareness."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 99,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate option :\n1. Kids for Tigers is an environmental educational programme for schools across India\nlaunched in 2000 which aims to bring out the vital connection between the survival of the tiger\nand ecological security of the Indian subcontinent. Through ‘edutainment’ workshops, tiger\nfests, nature walks, film shows and tiger information kits, Kids for Tigers seeks to increase\nawareness among children about India’s biodiversity and sensitize them to the fact that saving\ntigers and their forests will also secure our water supply and help save ourselves. Their\nrationale is simple, “We cannot save the tiger without saving its forests. If we do this, we are\nsaving India’s purest water sources”.\n2. The organization does not believe that children must wait to become adults before taking\ncharge of their destinies. They are encouraged to make their voices heard, to write to powerful\ndecision-makers and influence their own families and communities. These children are young\ndefenders of the wild and have lobbied for the tiger at the national level, asked for protection\nfor wildlife sanctuaries, met with political leaders, senior government officials, editors of\nnewspapers and magazines and public figures of all kinds. Their contributions have been\nrecognized and admired by environmental groups in India and abroad. Some of the world’s\nmost credible wildlife experts have taken out time to help groom the most promising among\nthese tiger warriors in their future role at the frontline of the tiger's defense.\n3. Public rallies, signature campaigns, petition sheets, photo exhibitions, celebration of eco\ndays, like World Environment Day are some activities undertaken to heighten the cause. The\naim is to increase the reach across the country. Even though there are no tigers in Kashmir,\nwork is being done to spread awareness about the endangered Hangul, the State animal.",
+  "question": "In the expression ‘to heighten the cause’, what does the writer intend to convey ?",
+  "options": [
+   "To think of temporary solutions",
+   "To increase personal popularity",
+   "To increase awareness",
+   "To have a limited scope"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 100,
+  "part": "IV",
+  "context": "Directions : Read the stanzas given below and answer the questions that follow by selecting\nthe correct/most appropriate option :\nThe synopsis looked good, the cover looked nice,\nYou opened the book and began a new life.\nYou found a new home, you met some new friends,\nYou kept on reading, hoping it would never end.\nYou danced through the pages, you sang out the words\nYou felt all their joy, and all their pain and hurt.\nThe pages cut your fingers, and the words cut your heart,\nLike the author had a knife, and was tearing your soul apart.\nYou laughed with the characters, and with them, you cried,\nYou fell in love with them, too but with them, you died,\nAnd when the book reached its end, and your broken heart couldn't heal,\nYou suddenly realized that all that you read is not real.",
+  "question": "What does the word ‘synopsis’ in line 1 mean ?",
+  "options": [
+   "Debate",
+   "Narration",
+   "Summary",
+   "Deliberation"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 101,
+  "part": "IV",
+  "context": "Directions : Read the stanzas given below and answer the questions that follow by selecting\nthe correct/most appropriate option :\nThe synopsis looked good, the cover looked nice,\nYou opened the book and began a new life.\nYou found a new home, you met some new friends,\nYou kept on reading, hoping it would never end.\nYou danced through the pages, you sang out the words\nYou felt all their joy, and all their pain and hurt.\nThe pages cut your fingers, and the words cut your heart,\nLike the author had a knife, and was tearing your soul apart.\nYou laughed with the characters, and with them, you cried,\nYou fell in love with them, too but with them, you died,\nAnd when the book reached its end, and your broken heart couldn't heal,\nYou suddenly realized that all that you read is not real.",
+  "question": "Which of the following feelings did the poet not feel initially while reading the book ?",
+  "options": [
+   "He was upset with life of the characters.",
+   "He wanted to keep on reading and not stop.",
+   "He enjoyed the new friends he made while reading.",
+   "He liked the cover and synopsis of the book."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 102,
+  "part": "IV",
+  "context": "Directions : Read the stanzas given below and answer the questions that follow by selecting\nthe correct/most appropriate option :\nThe synopsis looked good, the cover looked nice,\nYou opened the book and began a new life.\nYou found a new home, you met some new friends,\nYou kept on reading, hoping it would never end.\nYou danced through the pages, you sang out the words\nYou felt all their joy, and all their pain and hurt.\nThe pages cut your fingers, and the words cut your heart,\nLike the author had a knife, and was tearing your soul apart.\nYou laughed with the characters, and with them, you cried,\nYou fell in love with them, too but with them, you died,\nAnd when the book reached its end, and your broken heart couldn't heal,\nYou suddenly realized that all that you read is not real.\nRead the following statements :\n(A) The poet reached the end of the book he was reading.",
+  "question": "(B) He realized that the characters of the book were imaginary.",
+  "options": [
+   "Both (A) and (B) are false",
+   "(B) is true but (A) is false",
+   "(A) is true but (B) is false",
+   "Both (A) and (B) are true"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 103,
+  "part": "IV",
+  "context": "Directions : Read the stanzas given below and answer the questions that follow by selecting\nthe correct/most appropriate option :\nThe synopsis looked good, the cover looked nice,\nYou opened the book and began a new life.\nYou found a new home, you met some new friends,\nYou kept on reading, hoping it would never end.\nYou danced through the pages, you sang out the words\nYou felt all their joy, and all their pain and hurt.\nThe pages cut your fingers, and the words cut your heart,\nLike the author had a knife, and was tearing your soul apart.\nYou laughed with the characters, and with them, you cried,\nYou fell in love with them, too but with them, you died,\nAnd when the book reached its end, and your broken heart couldn't heal,\nYou suddenly realized that all that you read is not real.",
+  "question": "‘The words cut your heart.’ Which figure of speech can be identified in this line ?",
+  "options": [
+   "Parallelism",
+   "Metaphor",
+   "Simile",
+   "Alliteration"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 104,
+  "part": "IV",
+  "context": "Directions : Read the stanzas given below and answer the questions that follow by selecting\nthe correct/most appropriate option :\nThe synopsis looked good, the cover looked nice,\nYou opened the book and began a new life.\nYou found a new home, you met some new friends,\nYou kept on reading, hoping it would never end.\nYou danced through the pages, you sang out the words\nYou felt all their joy, and all their pain and hurt.\nThe pages cut your fingers, and the words cut your heart,\nLike the author had a knife, and was tearing your soul apart.\nYou laughed with the characters, and with them, you cried,\nYou fell in love with them, too but with them, you died,\nAnd when the book reached its end, and your broken heart couldn't heal,\nYou suddenly realized that all that you read is not real.",
+  "question": "What is conveyed in the line, ‘You danced through the pages, you sang out the words’ ?",
+  "options": [
+   "The poet felt joy, pain and hurt reading the book.",
+   "The poet was overjoyed while reading the book.",
+   "The poet sang and danced after reading the book.",
+   "The characters of the book danced before his eyes."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 105,
+  "part": "IV",
+  "context": "Directions : Read the stanzas given below and answer the questions that follow by selecting\nthe correct/most appropriate option :\nThe synopsis looked good, the cover looked nice,\nYou opened the book and began a new life.\nYou found a new home, you met some new friends,\nYou kept on reading, hoping it would never end.\nYou danced through the pages, you sang out the words\nYou felt all their joy, and all their pain and hurt.\nThe pages cut your fingers, and the words cut your heart,\nLike the author had a knife, and was tearing your soul apart.\nYou laughed with the characters, and with them, you cried,\nYou fell in love with them, too but with them, you died,\nAnd when the book reached its end, and your broken heart couldn't heal,\nYou suddenly realized that all that you read is not real.",
+  "question": "As conveyed by the poet in para 2, what were not his feelings that connected him to the\ncharacters of the book?",
+  "options": [
+   "Love",
+   "Pain",
+   "Sorrow",
+   "Jealousy"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "Knowledge of more than one language",
+  "options": [
+   "becomes a burden to the teacher in the language classroom.",
+   "configures the learners while learning in a new classroom.",
+   "is very helpful in teaching and learning a new language.",
+   "comes as interference in learning a new language."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "Ateacher believes that children are born with grammar rules in their brain and thus they can\nlearn any language. Her approach to language acquisition is aligned with",
+  "options": [
+   "Behaviourists",
+   "Cognitivists",
+   "Nativists",
+   "Constructivists"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "In the library period, students go to the library and read the book of their interest. They are\nengaged in",
+  "options": [
+   "Intensive reading",
+   "Scanning",
+   "Extensive reading",
+   "Critical reading"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "Print rich environment of the class refers to",
+  "options": [
+   "exposing children to books and other reading material in the class.",
+   "making the children learn the print handwriting.",
+   "making the children learn hand printing.",
+   "asking the children to collect waste material from their immediate environment and create something."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "The three stages of phonological awareness are",
+  "options": [
+   "syllables, words, sentences",
+   "sounds, pitch, tone",
+   "syllables, rhymes, phonemes",
+   "depth, speed, rhythm"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "At what age does phonological awareness at all three levels begin to develop?",
+  "options": [
+   "3-4 years old",
+   "4—-5 years old",
+   "5-6 years old",
+   "6 -7 years old"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "In preparing a fifth grade class to take a standardised reading test the teacher is best advised\nto:",
+  "options": [
+   "tell the children the test is very important and they should do the best they can.",
+   "coach the below grade level readers, as the rest of the class will do well anyway.",
+   "give the pupils practice in answering questions similar to the type that will appear on the test.",
+   "explain to the learner the characteristics of standarised test."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "Ina language class, a teacher gives individual attention to each child to help them in reading a\nnew text. This teacher believes that",
+  "options": [
+   "the learners always learn better in groups.",
+   "the teacher training programmes prescribe it.",
+   "it offers better opportunities to teachers to discipline each learner.",
+   "the children learn at different pace and learn differently."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "At primary level, it is better to teach in mother language because",
+  "options": [
+   "it develops self-confidence in teachers.",
+   "it makes teaching easy.",
+   "it is helpful in intellectual development.",
+   "it helps children to learn in natural atmosphere."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "Input rich environment can play an important role in language learning at primary grade by\nhelping the child to",
+  "options": [
+   "memorise the grammatical rules of the target language.",
+   "understand the structure of language.",
+   "learn language by translating the target language into home language.",
+   "provide opportunity where the language is seen, noticed and learnt."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "During the pre-writing process, the teacher asks children to organize their ideas for preparing\nthem to write. Which of the following strategies is not part of the pre-writing process ?",
+  "options": [
+   "Mind mapping",
+   "Freewriting",
+   "Brainstorming",
+   "Peer review"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "The purpose of peer review as an important strategy for improving student's writing process\nmust be",
+  "options": [
+   "to make them confident in finding faults of their peers.",
+   "to offer formative feedback to their peers which further helps them to improve their drafts.",
+   "to generate and develop ideas for their writing.",
+   "to be able to connect ideas and build paragraphs for the writing."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q118",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "According to Piaget, the language begins by the end of the first stage of cognitive\ndevelopment. This is referred to as",
+  "options": [
+   "Spatial awareness",
+   "Symbolic thought",
+   "Mental map",
+   "Object permanence"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q119",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "After reading a story, Geet retells the story in her own words and adds certain new characters\nand incidents. To handle the situation, the teacher should",
+  "options": [
+   "correct the child.",
+   "appreciate the child.",
+   "punish the child.",
+   "ignore the child."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-28-p1-morning-iv-q120",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "Cooing and babbling refer to first speech sounds of the infant. Here, cooing is",
+  "options": [
+   "the form of language adopted by adults when speaking to infants and toddlers.",
+   "pleasant vowel-like noises made by infants beginning around 2 months.",
+   "repetition of consonant-vowel combinations in long strings, beginning around six months of age.",
+   "short sentences with high pitched exaggerated intonation spoken by adults."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ }
+]

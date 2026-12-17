@@ -1,0 +1,3644 @@
+[
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "The most critical period of acquisition\nand development of language is",
+  "options": [
+   "pre-natal period.",
+   "early childhood.",
+   "middle childhood.",
+   "adolescence."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is a stage of\nmoral development proposed by\nLawrence Kohlberg ?",
+  "options": [
+   "Latency Stage",
+   "The social contract orientation",
+   "Concrete operational stage",
+   "Industry vs. Inferiority stage"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "During classroom discussions, a\nteacher often pays more attention to\nboys than girls. This is an example of",
+  "options": [
+   "Gender bias.",
+   "Gender identity.",
+   "Gender relevance.",
+   "Gender constancy."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is an effective\nstrategy to reduce children’s gender\nstereotyping and gender-role\nconformity ?",
+  "options": [
+   "Discussion about gender bias",
+   "Emphasizing gender-specific roles",
+   "Gender-segregated play groups",
+   "Gender-segregated seating arrangement"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following theorists while\nviewing children as active seekers of\nknowledge emphasized the influence\nof social and cultural contents on their\nthinking ?",
+  "options": [
+   "John B. Watson",
+   "Lev Vygotsky",
+   "Jean Piaget",
+   "Lawrence Kohlberg"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "While working on a jig-saw puzzle, 5\nyears old Najma says to herself,\n“Where is the blue piece ? No, not this\none, darker one that would go here\nand make this shoe”.\nThis kind of talk is referred to by\nVygotsky as",
+  "options": [
+   "private speech.",
+   "talk aloud.",
+   "scaffolding.",
+   "egocentric speech."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "Giving cues to children and offering\nsupport as and when needed is an\nexample of",
+  "options": [
+   "reinforcement.",
+   "conditioning.",
+   "modelling.",
+   "scaffolding."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following behaviours\ncharacterize the ‘concrete operational\nstage’ as proposed by Jean Piaget ?",
+  "options": [
+   "Hypothetico-deduction reasoning; propositional thought",
+   "Conservation; class inclusion",
+   "Deferred imitation; object permanence",
+   "Make-believe play; irreversibility of thought"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is a Piagetian\nconstruct in the context of cognitive\ndevelopment of children ?",
+  "options": [
+   "Schemas",
+   "Observational learning",
+   "Conditioning",
+   "Reinforcement"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "Primary objective of Assessment\nshould be",
+  "options": [
+   "assigning rank to students.",
+   "understanding children’s clarity and confusions about related concepts.",
+   "labelling students as per their score.",
+   "marking pass or fail in the report cards."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statements\nabout intelligence is correct ?",
+  "options": [
+   "Intelligence is a fixed ability determined at the time of birth only.",
+   "Intelligence can be accurately measured and determined by using standardized tests.",
+   "Intelligence is a unitary factor and a single trait.",
+   "Intelligence is multi-dimensional and a set of complex abilities."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "Ruhi always thinks of multiple\nsolutions to a problem many of which\nare original solutions. Ruhi is\ndisplaying characteristics of a/an",
+  "options": [
+   "creative thinker.",
+   "convergent thinker.",
+   "rigid thinker.",
+   "egocentric thinker."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "In a situation of less participation of\nstudents belonging to a deprived\ngroup in teaching – learning process, a\nteacher should",
+  "options": [
+   "ask the children to withdraw from school.",
+   "accept this situation as it is.",
+   "lower her expectations from such students.",
+   "reflect on her own teaching and find ways to improve student’s involvement."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "In an inclusive classroom, a teacher\n_________ Individualized Education\nPlans.",
+  "options": [
+   "should not prepare",
+   "should occasionally prepare",
+   "should actively prepare",
+   "should discourage the preparation of"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "The primary characteristic of children\nwith ‘dyslexia’ includes",
+  "options": [
+   "attention deficit disorders.",
+   "divergent thinking; fluency in reading.",
+   "inability to read fluently.",
+   "engaging in repetitive locomotor actions."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "The concept of ‘Inclusive Education’\nas advocated in the Right to Education\nAct, 2009 is based on",
+  "options": [
+   "the behaviouristic principles.",
+   "a sympathetic attitude towards disabled.",
+   "a rights-based humanistic perspective.",
+   "mainstreaming of the disabled by offering them primarily vocational education."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "In the constructivist framework,\nlearning is primarily",
+  "options": [
+   "based on rote-memorization.",
+   "centered around reinforcement.",
+   "acquired through conditioning.",
+   "focused on the process of meaning- making."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "‘Naive theories’ that children\nconstruct about various phenomenon",
+  "options": [
+   "should be ignored by the teacher.",
+   "should be punished by the teacher.",
+   "should be ‘replaced’ by correct one through repetitive memorization.",
+   "should be challenged by presenting counter evidence and examples."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Child-centered pedagogy promotes",
+  "options": [
+   "exclusive reliance on text books.",
+   "giving primacy to children’s experiences.",
+   "rote memorisation.",
+   "labelling and categorization of students base on ability."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "Emotions and cognition are _________\neach other.",
+  "options": [
+   "completely separate from",
+   "independent of",
+   "inter-woven with",
+   "not related to"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statements\nabout learning is correct from a\nconstructivist perspective ?",
+  "options": [
+   "Learning is the process of reproduction and recall.",
+   "Learning is the process of rote memorization.",
+   "Learning is conditioning of behaviours by repetitive association.",
+   "Learning is the process of construction of knowledge by active engagement."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "Presenting students with clear\nexamples and non-examples",
+  "options": [
+   "is an effective way to encourage conceptual change.",
+   "leads to confusion in the minds of students.",
+   "causes gaps in their understanding of concepts.",
+   "focuses on procedural knowledge rather than conceptual understanding."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "Repeatedly asking children to engage\nin learning activities either to avoid\npunishment or to gain a reward",
+  "options": [
+   "decreases extrinsic motivation.",
+   "increases intrinsic motivation.",
+   "would encourage children to focus on mastery rather than performance goals.",
+   "decreases children’s natural interest and curiosity involved in learning."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following practices\npromote meaningful learning ?\n(i) Corporal punishment\n(ii) Co-operative learning environment\n(iii) Continuous and comprehensive\nevaluation\n(iv) Constant comparative evaluation",
+  "options": [
+   "(i), (ii)",
+   "(ii), (iii)",
+   "(i), (ii), (iii)",
+   "(ii), (iii), (iv)"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "How can teachers facilitate\nunderstanding of complex concepts in\nchildren ?",
+  "options": [
+   "By delivering a lecture",
+   "By organizing competitive events",
+   "By repetitive mechanical drill",
+   "By providing opportunities for exploration and discussion"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "A primary school teacher can\nencourage children to become effective\nproblem solvers by",
+  "options": [
+   "offering materialistic rewards for every small tasks.",
+   "emphasizing only on procedural knowledge.",
+   "dismissing and penalizing ‘incorrect answers’.",
+   "encouraging children to make intuitive guesses and then brainstorming on the same."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "In which of the following periods does\nphysical growth and development\noccur at a rapid pace ?",
+  "options": [
+   "Infancy and early childhood",
+   "Early childhood and middle childhood",
+   "Middle childhood and adolescence",
+   "Adolescence and adulthood"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is NOT a\nprinciple of development ?",
+  "options": [
+   "Development is lifelong.",
+   "Development is modifiable.",
+   "Development is influenced by both heredity and environment.",
+   "Development is universal and cultural contents do not influence it."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "The primary cause of individual\nvariations is",
+  "options": [
+   "the genetic code received by the individuals from birth parents.",
+   "the inborn characteristics.",
+   "the environmental influences.",
+   "the complex interplay between the heredity and the environment."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following are examples\nof secondary socializing agency ?",
+  "options": [
+   "Family and neighbourhood",
+   "Family and media",
+   "School and media",
+   "Media and neighbourhood"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "Three brands of pens A, B and C are\navailable in packets of 10, 12 and 24\nrespectively. If a shopkeeper wants to\nbuy equal number of pens of each\nbrand, what is the minimum number\nof packets of each brand, he should\nbuy ?",
+  "options": [
+   "A = 10, B = 12, C = 5",
+   "A = 5, B = 12, C = 10",
+   "A = 10, B = 5, C = 12",
+   "A = 12, B = 10, C = 5"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "The side of a square is 4 cm. It is cut\ninto 4 equal squares. What is the area\nof each small square ?",
+  "options": [
+   "4 cm2",
+   "1 cm2",
+   "16 cm2",
+   "8 cm2"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is\nnot correct ?",
+  "options": [
+   "All prime numbers are odd numbers.",
+   "There are infinitely many prime numbers.",
+   "A prime number has only two factors.",
+   "There are only four single digit prime numbers."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "A number that is divisible by all the\nnumbers from 1 to 10 (both inclusive) is",
+  "options": [
+   "10",
+   "100",
+   "604",
+   "2520"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "Ayesha has only ₹5 and ₹10 coins\nwith her. If the total number of coins\nshe has is 25 and the amount of money\nwith her is ₹160, then the number of\n₹5 and ₹10 coins with her are",
+  "options": [
+   "18 and 7 respectively",
+   "10 and 15 respectively",
+   "15 and 10 respectively",
+   "20 and 5 respectively"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "Evaluate :\n17.5  3 – 21  7 – 3  12.5",
+  "options": [
+   "52.5",
+   "12",
+   "120",
+   "50"
+  ],
+  "flags": [
+   "odd-chars"
+  ],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "One-sixth of the trees in a garden are\nneem trees. Half of the trees are\nAshoka trees and the remaining are\neucalyptus trees. If the number of\nneem trees is five, how many\neucalyptus trees are there in the\ngarden ?",
+  "options": [
+   "5",
+   "10",
+   "15",
+   "20"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "A train leaves Delhi on 29 th August,\n2019 at 16 : 30 hours and reaches its\ndestination on 31 August at 08 : 45\nst\nhours. The total travel time of the\njourney is",
+  "options": [
+   "36 hours 15 minutes",
+   "38 hours 45 minutes",
+   "39 hours 45 minutes",
+   "40 hours 15 minutes"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "In which of the following, lengths have\nbeen arranged in decreasing order ?",
+  "options": [
+   "8500 mm, 800 cm 8 mm, 80 dm 8 cm, 8 m",
+   "80 dm 8 cm, 8500 mm, 8 m, 800 cm 8 mm",
+   "8 m, 80 dm 8 cm, 8500 mm, 800 cm 8 mm",
+   "8500 mm, 80 dm 8 cm, 800 cm 8 mm, 8 m A"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "A 180 cm long wire is formed into a\nrectangle. If the width of this\nrectangle is 30 cm, what is its length ?",
+  "options": [
+   "45 cm",
+   "60 cm",
+   "90 cm",
+   "120 cm"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "When asked to write 44, some\nstudents of grade II wrote it as 404. As\na teacher, how will you address this ?",
+  "options": [
+   "correct their answer in their copies",
+   "explain principle of exchange using concrete material",
+   "group them with those who have done it correctly",
+   "tell them to find out correct answer"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "The main purpose of introducing\n‘mapping’ in the primary\nMathematics curriculum is/are\nA. to promote spatial thinking\nB. to promote proportional reasoning\nC. to make subject easy and interesting\nD. to break the monotony of numbers",
+  "options": [
+   "A & C",
+   "A & D",
+   "A & B",
+   "B & C"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following topics are not\npart of primary school Mathematics\ncurriculum as per NCF 2005 ?",
+  "options": [
+   "Tessellation",
+   "Symmetry",
+   "Patterns",
+   "Ratio"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following\nresources/TLM can be used by the\nteacher to show that two rectangles of\ndifferent dimensions can have same\narea without using formula ?\nA. Scale\nB. Graph paper\nC. Thread\nD. Tiles",
+  "options": [
+   "only B",
+   "B & D",
+   "only C",
+   "A & D A"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following could be\ncontributing factor to\nunderachievement in mathematics ?",
+  "options": [
+   "Gender",
+   "Socio-cultural backbroud",
+   "Nature of Mathematics",
+   "Innate ability of person"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is the most\n1\nappropriate strategy to explain that\n4\n1\nis less than ?\n3",
+  "options": [
+   "using LCM method",
+   "using paper strips",
+   "using Dienes blocks",
+   "using number chart"
+  ],
+  "flags": [
+   "math-layout"
+  ],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is the most\nimportant aspect of making lesson\nplan while teaching Mathematics to\nprimary school children ?",
+  "options": [
+   "following the sequence of text book.",
+   "presenting mathematical concepts in structured manner.",
+   "providing opportunities to students to allow construction of concepts.",
+   "writing activities and questions for reference."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following can NOT be\nconsidered a feature of a constructivist\nMathematics classroom ?",
+  "options": [
+   "The role of language and dialogue in learning Mathematics is given due attention.",
+   "The teacher acknowledges that students may construct multiple understandings from a given interaction.",
+   "Objective type test items are used as the primary means of assessment.",
+   "Connections between Mathematics and other curricular areas are highlighted."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is\nin agreement with the constructionist\nview of Mathematics ?",
+  "options": [
+   "Mathematics is about learning facts.",
+   "Mathematicians are required to discover the ‘truths’.",
+   "Mathematics is entirely objective.",
+   "Visualisation is an important aspect of Mathematics."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following activities is\nbest suited for the development of\nspatial understanding among children ?",
+  "options": [
+   "Drawing the top view of a bottle",
+   "Locating cities on a map",
+   "Noting the time of moon rise",
+   "Representing numbers on a number line"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is NOT true with\nrespect to the learning of Mathematics ?",
+  "options": [
+   "Ability to perform and excel in Mathematics is innate.",
+   "Teachers’ beliefs about learners have powerful impact on learning outcomes.",
+   "Students’ socio-economic background impacts their performance in Mathematics.",
+   "School’s language of instruction can impact a child’s performance in Mathematics."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "Identify the type of the following word\nproblem :\n“I have 6 pencils. Manish has two\nmore than me. How many pencils does\nManish have ?”",
+  "options": [
+   "Comparison addition",
+   "Comparison subtraction",
+   "Takeaway addition",
+   "Takeaway subtraction"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is NOT true of\nthe Hindu-Arabic system of\nnumeration ?",
+  "options": [
+   "The position of a digit in a number dictates its value.",
+   "It is additive in nature.",
+   "It follows the base 2 system.",
+   "It is multiplicative in nature."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "Identify a desirable practice for\nteaching Geometry at primary level ?",
+  "options": [
+   "Geometry at primary level should be limited to recognition of simple basic shapes.",
+   "The teacher should begin by giving clear definitions of simple shapes and showing examples.",
+   "Children should be given ample opportunities to develop an intuitive understanding of space.",
+   "Developing extensive geometric vocabulary need not be an objective at primary level."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is an indicator\nof mathematical reasoning ?",
+  "options": [
+   "Ability to provide definitions of mathematical concepts.",
+   "Ability to provide a justification for a mathematical procedure.",
+   "Ability to calculate efficiently.",
+   "Ability to recall the correct formulae in different situations."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "The price list of vegetables in a super\nmarket is given as follows :\nItem Quantity Price (`)\nTomato 1 kg 40\nPotato 2 kg 25\nCarrot 250 g 20\nBottlegourd 1 kg 10\nChillies 100 g 10\nLemon 4 pieces 10\n1\nSanjay buys kg tomatoes, 1 kg\n2\n1\npotatoes, kg carrot, 250 g chillies\n2\nand 6 lemons. He gives a note of ₹200\nto the bill clerk at the counter. How\nmuch money will he get back ?",
+  "options": [
+   "₹112.50",
+   "₹87.50",
+   "₹86.50",
+   "₹97.50 A 56.          :  (`  )   1 kg 40  2 kg 25  250 g 20  1 kg 10  100 g 10  4  10  1 1   2 kg  , 1 kg , 2 kg , 250 g   6          ₹200          ? (1) ₹112.50 (2) ₹87.50 (3) ₹86.50 (4) ₹97.50 A (22) "
+  ],
+  "flags": [
+   "math-layout",
+   "merged-columns",
+   "merged-next-question",
+   "odd-chars",
+   "too-long"
+  ],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "I am a 2 digit number.\n\nThe digit in tens place and the\ndigit in units place are\nconsecutive prime numbers.\n\nThe sum of digits is multiple of\n3 and 4.\nThe number is",
+  "options": [
+   "57",
+   "23",
+   "35",
+   "13"
+  ],
+  "flags": [
+   "odd-chars"
+  ],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "The parking rates of car in a railway\nstation parking are depicted as follows :\n(a) Upto 2 hrs – ₹50\n(b) More than 2 hrs\nand upto 5 hrs – ₹75\n(c) After 5 hrs – ₹10 per extra\nhour upto 8 hrs.\n(d) More than 8 hrs\nand upto 12 hrs – ₹150\n(e) More than 12 hrs\nand upto 24 hrs – ₹250\nRajeev parks his car at 7.00 a.m. and\ncomes back to pick it up at 4.30 p.m.\non the same day. How much money\ndoes he have to pay ?",
+  "options": [
+   "₹135",
+   "₹150",
+   "₹130",
+   "₹100"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is at third\nplace when the numbers are arranged\nin ascending order ?\n7.07, 7.70, 7.707, 7.007, 0.77",
+  "options": [
+   "7.70",
+   "7.007",
+   "7.07",
+   "7.707"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "In a five digit number, the digit\nat ten’s place is 8, digit at units place\nis one-fourth of the digit at ten’s place,\nthe digit at thousands place is 0,\ndigit at hundreds place is twice that of\nunits place and the digit at\nten thousands place is thrice the\ndigit at unit’s place. What is the\nnumber ?",
+  "options": [
+   "64082",
+   "64028",
+   "46028",
+   "60482"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "A person boarded an express train on\n29 th November, 2019 at Surat\n(Gujarat) for Nagarcoil (Kerala). The\ntrain departed from Surat at 19:45\nhours and reached Nagarcoil at 11:45\nhours on 1 st December, 2019. If the\ndistance between Surat and Nagarcoil\nby train route is nearly 2120 km, the\naverage speed of the train during this\njourney was",
+  "options": [
+   "132.5 km/h",
+   "60 km/h",
+   "53 km/h",
+   "45 km/h"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "Which one of the following is a weight\nlifter of international fame ?",
+  "options": [
+   "Sunita Williams",
+   "Bachhendri Pal",
+   "Suryamani",
+   "Karnam Malleshwari"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "Which one of the following is a group\nof roots ?",
+  "options": [
+   "Beetroot, Potato, Ginger",
+   "Carrot, Turmeric, Ginger",
+   "Sweet Potato, Radish, Turmeric",
+   "Carrot, Beetroot, Radish"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "Desert Oak is a tree which is found in",
+  "options": [
+   "Abu Dhabi",
+   "Australia",
+   "desert of Rajasthan",
+   "the desert of UAE"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q65",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements\nabout Nepenthese, a plant which hunts.\nA. This plant is found in Australia,\nIndonesia and Meghalaya in India.\nB. It has a pitcher-like shape and\nthe mouth is covered by a leaf.\nC. It can trap and eat only small\ninsects.\nD. It emits a pleasant sound to\nattract small insects which get\ntrapped and cannot get out.\nThe correct statements are",
+  "options": [
+   "A and B only",
+   "A and C only",
+   "B and D only",
+   "A, B and C"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "In which one of the following states of\nIndia is Dandi seashore located where\nMahatma Gandhi did his famous\nmarch before independence ?",
+  "options": [
+   "Andhra Pradesh",
+   "Karnataka",
+   "Maharashtra",
+   "Gujarat"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "High fever with shiver which can be\ntreated with the bark of Cinchona tree\nis",
+  "options": [
+   "typhoid",
+   "malaria",
+   "chikungunya",
+   "dengue"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "A doctor is located at X and his\nhospital is located at Y. There is no\nstraight lane from the doctor’s house\nto the hospital. So, the doctor first\ngoes to A which is 600 m due east of\nX, then goes to B which is 450 m due\nsouth of A, then to C which is 120 m\ndue west of B and finally reaches the\nhospital at Y which is 90 m due north\nof C. With respect to the hospital the\ncorrect direction of the doctors house is",
+  "options": [
+   "north-east",
+   "north-west",
+   "south-east",
+   "south-west"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "“Cheraw” is the dance form of the\npeople of",
+  "options": [
+   "Jharkhand",
+   "Mizoram",
+   "Manipur",
+   "Meghalaya"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "Neighbouring states of Tamil Nadu are",
+  "options": [
+   "Andhra Pradesh, Odisha, Karnataka",
+   "Kerala, Andhra Pradesh, Maharashtra",
+   "Karnataka, Chhattisgarh, Kerala",
+   "Andhra Pradesh, Kerala, Karnataka"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "Which one of the following should\nNOT be the objective of teaching EVS\nat primary level as per NCF-2005 ?",
+  "options": [
+   "To nurture the curiosity and creativity of the child particularly in relation to the natural environment.",
+   "To engage the child in exploratory and hands on activities to acquire basic cognitive and psychomotor skills through observation, classification, inference, etc.",
+   "To train children to locate and comprehend relationships between the natural, social and cultural environment.",
+   "To develop precise quantitative skills among children through understanding of environmental issues."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "EVS for classes-III to V is a subject\narea which integrates –",
+  "options": [
+   "the concepts and issues of Science.",
+   "the concepts and issues of Science, Social studies and Environmental education.",
+   "the concepts and issues of Social science and Science.",
+   "the concepts and issues of Science and Environmental education."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is true w.r.t.\nEVS ?",
+  "options": [
+   "EVS is a subject taught from classes I to V.",
+   "For classes I and II, EVS is taught through language and Mathematics.",
+   "For classes II, III and IV, issues and concerns of EVS are taught through language and Mathematics.",
+   "For classes I and II, concerns and issues of EVS are taught through Science and Social science."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "Children get lot of space to learn EVS\nthrough exploration. This indicates\nthat",
+  "options": [
+   "EVS is learnt through rote.",
+   "EVS is learnt through information.",
+   "EVS is child centred.",
+   "EVS is teacher centred."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is a subtheme\nunder the theme suggested in the EVS\nsyllabus ?",
+  "options": [
+   "Family and Friends",
+   "Food",
+   "Animals",
+   "Things we make and do"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is a desirable\npractice for an EVS teacher ?",
+  "options": [
+   "Addressing multicultural dimensions of diverse classrooms.",
+   "Encouraging children to provide important information related to the concepts of EVS.",
+   "Linear arrangement of six themes of EVS.",
+   "Relying only in textbooks."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is/are\nimportant in constructing knowledge\nin EVS by the children ?\nA. Active participation of children.\nB. Community members of children\nC. Text books of EVS\nD. Description and definition given\nin the textbook of EVS",
+  "options": [
+   "A, B and C",
+   "A and C only",
+   "A, C and D",
+   "C only"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "Children can be effectively engaged in\nEVS learning through\nA. Narratives\nB. Stories\nC. Effective explanation of\nconcepts by the teacher\nD. Effective demonstration and\nexplanation of concepts by the\nteacher",
+  "options": [
+   "A, C, D",
+   "A and B only",
+   "C and D only",
+   "A, B and C"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "Objective/s of EVS teacher who\nencourages his/her children to observe\nanimals and make pictures on their\nown is/are to\nA. Develop creativity of children\nB. Develop observation and design\nskills of children\nC. Develop aesthetic sense of\nchildren",
+  "options": [
+   "A only",
+   "A and C only",
+   "B only",
+   "A, B and C"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "In EVS learning of crafts and arts\nwhile working in groups, is\nencouraged because\nA. Group learning is easier and\nvery effective strategy for\nteachers to tackle the problem\nof indiscipline of the class.\nB. Group learning promotes peer\nlearning.\nC. Group learning improves social\ninteractions.\nD. Group learning help in\ncompleting the syllabus of EVS\nin time.",
+  "options": [
+   "A and D only",
+   "B and D only",
+   "B and C only",
+   "C and D only"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is/are the most\neffective resource for EVS learning ?\nA. Family members\nB. Members of the community\nC. Newspapers\nD. Classroom",
+  "options": [
+   "D only",
+   "C and D only",
+   "A, B and C",
+   "A and B only"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q82",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following principle of\nlearning is followed in EVS ?",
+  "options": [
+   "Global to local",
+   "Abstract to concrete",
+   "Unknown to known",
+   "Known to unknown"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is NOT a tool\nfor Formative Assessment of learning\nin EVS ?",
+  "options": [
+   "Portfolio",
+   "Rating scale",
+   "Anecdotal records",
+   "Annual achievement test"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following should be\navoided while assessing children in\nEVS ?",
+  "options": [
+   "Judging the answers given by children in terms of right or wrong.",
+   "Discuss “What we have learnt” given at the end of each chapter of EVS textbook of class V",
+   "Use indicators for assessment",
+   "Qualitative assessment of children’s learning"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q85",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "A teacher of class V conducts an\nactivity in which she asks her children\nto drop some sugar on the ground and\nasks them to wait until the ants come\nthere. Children can be given\nmeaningful learning from this activity\nif teacher _____.",
+  "options": [
+   "encourages her/his children to observe the activity",
+   "encourages his/her children to share their experiences",
+   "encourages her/his children to observe, share their experiences followed by discussion on the activity.",
+   "encourages her/his children to answer the questions at their home related to the activity."
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following list :\nTortoise, Crocodile, Crow, Duck, Fish\nIn this list which one of the following\nis different from the others ?",
+  "options": [
+   "Fish",
+   "Crow",
+   "Crocodile",
+   "Tortoise"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "Column-I Column-II\n(City/State) (Most liked food)\nA. Hongkong I. Boiled tapioca\nwith any cury\nB. Kerala II. Fish cooked in\nmustard oil\nC. Kashmir III. Sea fish cooked in\ncoconut oil\nD. Goa IV. Chholay Bhature\nV. Cooked Snakes\nThe correct match of term of Column-I\nwith that of Column-II is :",
+  "options": [
+   "A-V; B-II; C-III; D-IV",
+   "A-V; B-I; C-II; D-III",
+   "A-V; B-III; C-II; D-I",
+   "A-III; B-II; C-IV; D-I"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "Which one of the following bird’s\nspecies moves its neck back and forth\nwith a jerk.",
+  "options": [
+   "Owl",
+   "Crow",
+   "Barbet",
+   "Mynah"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following description of\nhouses :\nA. In Rajasthan the villagers live in\nmud houses with roofs of thorny\nbushes.\nB. In Manali (Himachal Pradesh)\nhouses are made on bamboo\npillers\nC. In Leh two floor houses are\nmade of stones. The ground\nfloor is for animals and for\nstoring necessary things.\nThe correct statement(s) is/are",
+  "options": [
+   "A and B",
+   "B and C",
+   "A and C",
+   "Only C"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements\nabout elephants :\nA. Elephants do not rest very\nmuch, they sleep 2 to 4 hours\nonly in a day.\nB. An adult elephant can eat more\nthan 200 kg of leaves and twigs\nin a day.\nC. They love to play with mud and\nwater, the mud keeps their skin\ncool.\nD. In elephant herd the oldest\nfemale elephant decides\neverything.\nThe correct statements are",
+  "options": [
+   "A, B and C",
+   "B, C and D",
+   "C, D and A",
+   "A, B and D A (34)"
+  ],
+  "flags": [],
+  "source": "colsplit",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 91,
+  "part": "IV",
+  "context": "Directions : Read the passage given below\nand answer the questions    that follow\n(Q. Nos. 91 to 99), by selecting the correct/\nmost appropriate options :\n1.     Kangri Karchok, the Kailash Purana of\nthe   Tibetans   describes  the  sacred\nelephant-mouthed river or Langchen\nKhambab as a long and extensive river\nthat rises from the ‘lake unconquerable’,\nthe Tso Maphan or Manasarovar that\nflows from the mountainous regions of\nTibet. According to this holy book, this\ncold river with its sands of gold, circles\nthe holy Manasarovar seven times before\ntaking its course to the west.\n2.     The Langchen Khambab flows down\nfrom the red coloured mountains of the\nKanglung Kangri Glacier in the Trans-\nHimalayan region of Tibet, channelling\nits way through the earth forests of\nTholing and Tsparang of the Gugi\nKingdom. These earth forests are full of\npillars formed by rocks that collectively\nappear like a forest from afar – an ‘out\nof the world’ landscape that was formed\nby geological movements of the earth\nand erosion by wind and water. The\nKhyunglung ruins also lies on the\nnorthern bank of the Sutlej river in this\nvalley which was once known as the\n‘Garuda Valley”.\n3.     This mighty river then flows north-west\nfor about 260 km before entering\nHimachal Pradesh through Shipki La\ncutting across the formidable Himalayan\nranges of Zanskar, the Greater Himalaya\nand the Dhauladhar. Subsequently, the\nwaters meander through the gigantic\nKinnaur Kailash-Jorkanden Range at\nReckong Peo creating the terrifying\nSutlej gorge. Then it streams into\nShimla, Kullu, Mandi and Bilaspur and\nis responsible for the rich cultivation of\ngrapes, apples and apricots all along its\nbanks. After its confluence with the\nRiver Spiti at Khab it is known as Sutlej.\n4.     It is 1,448 km in length, making it the\nlongest among the five rivers of Punjab.\nExtensively used for irrigation, it is\ntopographically divided into the Upper\nSutlej Basin and Lower Sutlej Basin. It\nleaves the Himachal boundary to enter\nthe plains of the Punjab at the Bhakra\nDam, the second highest gravity dam\nand a major point of water supply and\nelectricity generation for the North of\nIndia.",
+  "question": "What makes the earth forests of\nTholing and Tsparang look amazing ?",
+  "options": [
+   "The ruins on the banks of the Sutlej.",
+   "Abundance of flora and fauna.",
+   "Cool breeze that makes people feel drowsy.",
+   "Pillars formed by rocks resembling a forest."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 92,
+  "part": "IV",
+  "context": "Directions : Read the passage given below\nand answer the questions    that follow\n(Q. Nos. 91 to 99), by selecting the correct/\nmost appropriate options :\n1.     Kangri Karchok, the Kailash Purana of\nthe   Tibetans   describes  the  sacred\nelephant-mouthed river or Langchen\nKhambab as a long and extensive river\nthat rises from the ‘lake unconquerable’,\nthe Tso Maphan or Manasarovar that\nflows from the mountainous regions of\nTibet. According to this holy book, this\ncold river with its sands of gold, circles\nthe holy Manasarovar seven times before\ntaking its course to the west.\n2.     The Langchen Khambab flows down\nfrom the red coloured mountains of the\nKanglung Kangri Glacier in the Trans-\nHimalayan region of Tibet, channelling\nits way through the earth forests of\nTholing and Tsparang of the Gugi\nKingdom. These earth forests are full of\npillars formed by rocks that collectively\nappear like a forest from afar – an ‘out\nof the world’ landscape that was formed\nby geological movements of the earth\nand erosion by wind and water. The\nKhyunglung ruins also lies on the\nnorthern bank of the Sutlej river in this\nvalley which was once known as the\n‘Garuda Valley”.\n3.     This mighty river then flows north-west\nfor about 260 km before entering\nHimachal Pradesh through Shipki La\ncutting across the formidable Himalayan\nranges of Zanskar, the Greater Himalaya\nand the Dhauladhar. Subsequently, the\nwaters meander through the gigantic\nKinnaur Kailash-Jorkanden Range at\nReckong Peo creating the terrifying\nSutlej gorge. Then it streams into\nShimla, Kullu, Mandi and Bilaspur and\nis responsible for the rich cultivation of\ngrapes, apples and apricots all along its\nbanks. After its confluence with the\nRiver Spiti at Khab it is known as Sutlej.\n4.     It is 1,448 km in length, making it the\nlongest among the five rivers of Punjab.\nExtensively used for irrigation, it is\ntopographically divided into the Upper\nSutlej Basin and Lower Sutlej Basin. It\nleaves the Himachal boundary to enter\nthe plains of the Punjab at the Bhakra\nDam, the second highest gravity dam\nand a major point of water supply and\nelectricity generation for the North of\nIndia.",
+  "question": "Langchen Khambab is a boon for the\nNorth of India because :",
+  "options": [
+   "it is a major source of water supply and power generation.",
+   "it brings along with it mountain soil and minerals.",
+   "the prosperity of the whole of India depends on it.",
+   "it abounds in aquatic animals."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 93,
+  "part": "IV",
+  "context": "Directions : Read the passage given below\nand answer the questions    that follow\n(Q. Nos. 91 to 99), by selecting the correct/\nmost appropriate options :\n1.     Kangri Karchok, the Kailash Purana of\nthe   Tibetans   describes  the  sacred\nelephant-mouthed river or Langchen\nKhambab as a long and extensive river\nthat rises from the ‘lake unconquerable’,\nthe Tso Maphan or Manasarovar that\nflows from the mountainous regions of\nTibet. According to this holy book, this\ncold river with its sands of gold, circles\nthe holy Manasarovar seven times before\ntaking its course to the west.\n2.     The Langchen Khambab flows down\nfrom the red coloured mountains of the\nKanglung Kangri Glacier in the Trans-\nHimalayan region of Tibet, channelling\nits way through the earth forests of\nTholing and Tsparang of the Gugi\nKingdom. These earth forests are full of\npillars formed by rocks that collectively\nappear like a forest from afar – an ‘out\nof the world’ landscape that was formed\nby geological movements of the earth\nand erosion by wind and water. The\nKhyunglung ruins also lies on the\nnorthern bank of the Sutlej river in this\nvalley which was once known as the\n‘Garuda Valley”.\n3.     This mighty river then flows north-west\nfor about 260 km before entering\nHimachal Pradesh through Shipki La\ncutting across the formidable Himalayan\nranges of Zanskar, the Greater Himalaya\nand the Dhauladhar. Subsequently, the\nwaters meander through the gigantic\nKinnaur Kailash-Jorkanden Range at\nReckong Peo creating the terrifying\nSutlej gorge. Then it streams into\nShimla, Kullu, Mandi and Bilaspur and\nis responsible for the rich cultivation of\ngrapes, apples and apricots all along its\nbanks. After its confluence with the\nRiver Spiti at Khab it is known as Sutlej.\n4.     It is 1,448 km in length, making it the\nlongest among the five rivers of Punjab.\nExtensively used for irrigation, it is\ntopographically divided into the Upper\nSutlej Basin and Lower Sutlej Basin. It\nleaves the Himachal boundary to enter\nthe plains of the Punjab at the Bhakra\nDam, the second highest gravity dam\nand a major point of water supply and\nelectricity generation for the North of\nIndia.",
+  "question": "Read the following sentences :\nA. Kangri Karchok is a holy book\nof the Tibetans.\nB. Langchen Khambab is\nresponsible for rich cultivation\nof various types of fruits in the\nHimachal Pradesh.",
+  "options": [
+   "A is true, B is false.",
+   "B is true, A is false.",
+   "Both A and B are true.",
+   "Both A and B are false."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 94,
+  "part": "IV",
+  "context": "Directions : Read the passage given below\nand answer the questions    that follow\n(Q. Nos. 91 to 99), by selecting the correct/\nmost appropriate options :\n1.     Kangri Karchok, the Kailash Purana of\nthe   Tibetans   describes  the  sacred\nelephant-mouthed river or Langchen\nKhambab as a long and extensive river\nthat rises from the ‘lake unconquerable’,\nthe Tso Maphan or Manasarovar that\nflows from the mountainous regions of\nTibet. According to this holy book, this\ncold river with its sands of gold, circles\nthe holy Manasarovar seven times before\ntaking its course to the west.\n2.     The Langchen Khambab flows down\nfrom the red coloured mountains of the\nKanglung Kangri Glacier in the Trans-\nHimalayan region of Tibet, channelling\nits way through the earth forests of\nTholing and Tsparang of the Gugi\nKingdom. These earth forests are full of\npillars formed by rocks that collectively\nappear like a forest from afar – an ‘out\nof the world’ landscape that was formed\nby geological movements of the earth\nand erosion by wind and water. The\nKhyunglung ruins also lies on the\nnorthern bank of the Sutlej river in this\nvalley which was once known as the\n‘Garuda Valley”.\n3.     This mighty river then flows north-west\nfor about 260 km before entering\nHimachal Pradesh through Shipki La\ncutting across the formidable Himalayan\nranges of Zanskar, the Greater Himalaya\nand the Dhauladhar. Subsequently, the\nwaters meander through the gigantic\nKinnaur Kailash-Jorkanden Range at\nReckong Peo creating the terrifying\nSutlej gorge. Then it streams into\nShimla, Kullu, Mandi and Bilaspur and\nis responsible for the rich cultivation of\ngrapes, apples and apricots all along its\nbanks. After its confluence with the\nRiver Spiti at Khab it is known as Sutlej.\n4.     It is 1,448 km in length, making it the\nlongest among the five rivers of Punjab.\nExtensively used for irrigation, it is\ntopographically divided into the Upper\nSutlej Basin and Lower Sutlej Basin. It\nleaves the Himachal boundary to enter\nthe plains of the Punjab at the Bhakra\nDam, the second highest gravity dam\nand a major point of water supply and\nelectricity generation for the North of\nIndia.",
+  "question": "Which one of the following words is\nmost similar in meaning to the word\n‘gigantic’ as used in the passage (Para\n4) ?",
+  "options": [
+   "terrifying",
+   "high",
+   "formidable",
+   "huge"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 95,
+  "part": "IV",
+  "context": "Directions : Read the passage given below\nand answer the questions    that follow\n(Q. Nos. 91 to 99), by selecting the correct/\nmost appropriate options :\n1.     Kangri Karchok, the Kailash Purana of\nthe   Tibetans   describes  the  sacred\nelephant-mouthed river or Langchen\nKhambab as a long and extensive river\nthat rises from the ‘lake unconquerable’,\nthe Tso Maphan or Manasarovar that\nflows from the mountainous regions of\nTibet. According to this holy book, this\ncold river with its sands of gold, circles\nthe holy Manasarovar seven times before\ntaking its course to the west.\n2.     The Langchen Khambab flows down\nfrom the red coloured mountains of the\nKanglung Kangri Glacier in the Trans-\nHimalayan region of Tibet, channelling\nits way through the earth forests of\nTholing and Tsparang of the Gugi\nKingdom. These earth forests are full of\npillars formed by rocks that collectively\nappear like a forest from afar – an ‘out\nof the world’ landscape that was formed\nby geological movements of the earth\nand erosion by wind and water. The\nKhyunglung ruins also lies on the\nnorthern bank of the Sutlej river in this\nvalley which was once known as the\n‘Garuda Valley”.\n3.     This mighty river then flows north-west\nfor about 260 km before entering\nHimachal Pradesh through Shipki La\ncutting across the formidable Himalayan\nranges of Zanskar, the Greater Himalaya\nand the Dhauladhar. Subsequently, the\nwaters meander through the gigantic\nKinnaur Kailash-Jorkanden Range at\nReckong Peo creating the terrifying\nSutlej gorge. Then it streams into\nShimla, Kullu, Mandi and Bilaspur and\nis responsible for the rich cultivation of\ngrapes, apples and apricots all along its\nbanks. After its confluence with the\nRiver Spiti at Khab it is known as Sutlej.\n4.     It is 1,448 km in length, making it the\nlongest among the five rivers of Punjab.\nExtensively used for irrigation, it is\ntopographically divided into the Upper\nSutlej Basin and Lower Sutlej Basin. It\nleaves the Himachal boundary to enter\nthe plains of the Punjab at the Bhakra\nDam, the second highest gravity dam\nand a major point of water supply and\nelectricity generation for the North of\nIndia.",
+  "question": "Which one of the following words is\nthe most opposite in meaning to the\nword ‘sacred’ as used in the passage\n(Para 1) ?",
+  "options": [
+   "pure",
+   "noble",
+   "unholy",
+   "moral A"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 96,
+  "part": "IV",
+  "context": "Directions : Read the passage given below\nand answer the questions    that follow\n(Q. Nos. 91 to 99), by selecting the correct/\nmost appropriate options :\n1.     Kangri Karchok, the Kailash Purana of\nthe   Tibetans   describes  the  sacred\nelephant-mouthed river or Langchen\nKhambab as a long and extensive river\nthat rises from the ‘lake unconquerable’,\nthe Tso Maphan or Manasarovar that\nflows from the mountainous regions of\nTibet. According to this holy book, this\ncold river with its sands of gold, circles\nthe holy Manasarovar seven times before\ntaking its course to the west.\n2.     The Langchen Khambab flows down\nfrom the red coloured mountains of the\nKanglung Kangri Glacier in the Trans-\nHimalayan region of Tibet, channelling\nits way through the earth forests of\nTholing and Tsparang of the Gugi\nKingdom. These earth forests are full of\npillars formed by rocks that collectively\nappear like a forest from afar – an ‘out\nof the world’ landscape that was formed\nby geological movements of the earth\nand erosion by wind and water. The\nKhyunglung ruins also lies on the\nnorthern bank of the Sutlej river in this\nvalley which was once known as the\n‘Garuda Valley”.\n3.     This mighty river then flows north-west\nfor about 260 km before entering\nHimachal Pradesh through Shipki La\ncutting across the formidable Himalayan\nranges of Zanskar, the Greater Himalaya\nand the Dhauladhar. Subsequently, the\nwaters meander through the gigantic\nKinnaur Kailash-Jorkanden Range at\nReckong Peo creating the terrifying\nSutlej gorge. Then it streams into\nShimla, Kullu, Mandi and Bilaspur and\nis responsible for the rich cultivation of\ngrapes, apples and apricots all along its\nbanks. After its confluence with the\nRiver Spiti at Khab it is known as Sutlej.\n4.     It is 1,448 km in length, making it the\nlongest among the five rivers of Punjab.\nExtensively used for irrigation, it is\ntopographically divided into the Upper\nSutlej Basin and Lower Sutlej Basin. It\nleaves the Himachal boundary to enter\nthe plains of the Punjab at the Bhakra\nDam, the second highest gravity dam\nand a major point of water supply and\nelectricity generation for the North of\nIndia.",
+  "question": "Which part of the following sentence\ncontains an error ?\nI am not in best position to advise you\n(a) (b) (c)\nin this matter\n.\n(d)",
+  "options": [
+   "(a)",
+   "(b)",
+   "(d)",
+   "(c)"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 97,
+  "part": "IV",
+  "context": "Directions : Read the passage given below\nand answer the questions    that follow\n(Q. Nos. 91 to 99), by selecting the correct/\nmost appropriate options :\n1.     Kangri Karchok, the Kailash Purana of\nthe   Tibetans   describes  the  sacred\nelephant-mouthed river or Langchen\nKhambab as a long and extensive river\nthat rises from the ‘lake unconquerable’,\nthe Tso Maphan or Manasarovar that\nflows from the mountainous regions of\nTibet. According to this holy book, this\ncold river with its sands of gold, circles\nthe holy Manasarovar seven times before\ntaking its course to the west.\n2.     The Langchen Khambab flows down\nfrom the red coloured mountains of the\nKanglung Kangri Glacier in the Trans-\nHimalayan region of Tibet, channelling\nits way through the earth forests of\nTholing and Tsparang of the Gugi\nKingdom. These earth forests are full of\npillars formed by rocks that collectively\nappear like a forest from afar – an ‘out\nof the world’ landscape that was formed\nby geological movements of the earth\nand erosion by wind and water. The\nKhyunglung ruins also lies on the\nnorthern bank of the Sutlej river in this\nvalley which was once known as the\n‘Garuda Valley”.\n3.     This mighty river then flows north-west\nfor about 260 km before entering\nHimachal Pradesh through Shipki La\ncutting across the formidable Himalayan\nranges of Zanskar, the Greater Himalaya\nand the Dhauladhar. Subsequently, the\nwaters meander through the gigantic\nKinnaur Kailash-Jorkanden Range at\nReckong Peo creating the terrifying\nSutlej gorge. Then it streams into\nShimla, Kullu, Mandi and Bilaspur and\nis responsible for the rich cultivation of\ngrapes, apples and apricots all along its\nbanks. After its confluence with the\nRiver Spiti at Khab it is known as Sutlej.\n4.     It is 1,448 km in length, making it the\nlongest among the five rivers of Punjab.\nExtensively used for irrigation, it is\ntopographically divided into the Upper\nSutlej Basin and Lower Sutlej Basin. It\nleaves the Himachal boundary to enter\nthe plains of the Punjab at the Bhakra\nDam, the second highest gravity dam\nand a major point of water supply and\nelectricity generation for the North of\nIndia.",
+  "question": "Which part of speech is the underlined\nword in the following sentence :\nI don’t know why he is so hostile to\nme.",
+  "options": [
+   "Adjective",
+   "Adverb",
+   "Preposition",
+   "Pronoun"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 98,
+  "part": "IV",
+  "context": "Directions : Read the passage given below\nand answer the questions    that follow\n(Q. Nos. 91 to 99), by selecting the correct/\nmost appropriate options :\n1.     Kangri Karchok, the Kailash Purana of\nthe   Tibetans   describes  the  sacred\nelephant-mouthed river or Langchen\nKhambab as a long and extensive river\nthat rises from the ‘lake unconquerable’,\nthe Tso Maphan or Manasarovar that\nflows from the mountainous regions of\nTibet. According to this holy book, this\ncold river with its sands of gold, circles\nthe holy Manasarovar seven times before\ntaking its course to the west.\n2.     The Langchen Khambab flows down\nfrom the red coloured mountains of the\nKanglung Kangri Glacier in the Trans-\nHimalayan region of Tibet, channelling\nits way through the earth forests of\nTholing and Tsparang of the Gugi\nKingdom. These earth forests are full of\npillars formed by rocks that collectively\nappear like a forest from afar – an ‘out\nof the world’ landscape that was formed\nby geological movements of the earth\nand erosion by wind and water. The\nKhyunglung ruins also lies on the\nnorthern bank of the Sutlej river in this\nvalley which was once known as the\n‘Garuda Valley”.\n3.     This mighty river then flows north-west\nfor about 260 km before entering\nHimachal Pradesh through Shipki La\ncutting across the formidable Himalayan\nranges of Zanskar, the Greater Himalaya\nand the Dhauladhar. Subsequently, the\nwaters meander through the gigantic\nKinnaur Kailash-Jorkanden Range at\nReckong Peo creating the terrifying\nSutlej gorge. Then it streams into\nShimla, Kullu, Mandi and Bilaspur and\nis responsible for the rich cultivation of\ngrapes, apples and apricots all along its\nbanks. After its confluence with the\nRiver Spiti at Khab it is known as Sutlej.\n4.     It is 1,448 km in length, making it the\nlongest among the five rivers of Punjab.\nExtensively used for irrigation, it is\ntopographically divided into the Upper\nSutlej Basin and Lower Sutlej Basin. It\nleaves the Himachal boundary to enter\nthe plains of the Punjab at the Bhakra\nDam, the second highest gravity dam\nand a major point of water supply and\nelectricity generation for the North of\nIndia.",
+  "question": "‘Lake unconquerable’ refers to :",
+  "options": [
+   "Langchen Khambab river",
+   "Lake Manasarovar",
+   "Lake Rakshatal",
+   "The Sutlej river"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 99,
+  "part": "IV",
+  "context": "Directions : Read the passage given below\nand answer the questions    that follow\n(Q. Nos. 91 to 99), by selecting the correct/\nmost appropriate options :\n1.     Kangri Karchok, the Kailash Purana of\nthe   Tibetans   describes  the  sacred\nelephant-mouthed river or Langchen\nKhambab as a long and extensive river\nthat rises from the ‘lake unconquerable’,\nthe Tso Maphan or Manasarovar that\nflows from the mountainous regions of\nTibet. According to this holy book, this\ncold river with its sands of gold, circles\nthe holy Manasarovar seven times before\ntaking its course to the west.\n2.     The Langchen Khambab flows down\nfrom the red coloured mountains of the\nKanglung Kangri Glacier in the Trans-\nHimalayan region of Tibet, channelling\nits way through the earth forests of\nTholing and Tsparang of the Gugi\nKingdom. These earth forests are full of\npillars formed by rocks that collectively\nappear like a forest from afar – an ‘out\nof the world’ landscape that was formed\nby geological movements of the earth\nand erosion by wind and water. The\nKhyunglung ruins also lies on the\nnorthern bank of the Sutlej river in this\nvalley which was once known as the\n‘Garuda Valley”.\n3.     This mighty river then flows north-west\nfor about 260 km before entering\nHimachal Pradesh through Shipki La\ncutting across the formidable Himalayan\nranges of Zanskar, the Greater Himalaya\nand the Dhauladhar. Subsequently, the\nwaters meander through the gigantic\nKinnaur Kailash-Jorkanden Range at\nReckong Peo creating the terrifying\nSutlej gorge. Then it streams into\nShimla, Kullu, Mandi and Bilaspur and\nis responsible for the rich cultivation of\ngrapes, apples and apricots all along its\nbanks. After its confluence with the\nRiver Spiti at Khab it is known as Sutlej.\n4.     It is 1,448 km in length, making it the\nlongest among the five rivers of Punjab.\nExtensively used for irrigation, it is\ntopographically divided into the Upper\nSutlej Basin and Lower Sutlej Basin. It\nleaves the Himachal boundary to enter\nthe plains of the Punjab at the Bhakra\nDam, the second highest gravity dam\nand a major point of water supply and\nelectricity generation for the North of\nIndia.",
+  "question": "According to Kangri Karchok,\nLangchen Khambab does not/is not",
+  "options": [
+   "have sands of gold.",
+   "circle the Manasarovar seven times.",
+   "flow very gently through the hills.",
+   "a cold river."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 100,
+  "part": "IV",
+  "context": "Directions : Read the extract given below\nand answer the questions that follow\n(Q. Nos. 100 to 105) by selecting the\ncorrect/most appropriate options :\nLight Brigade\nBy Alfred Tennyson\nHalf a league, half a league,\nHalf a league onward,\nAll in the valley of Death\nRode the six hundred.\n“Forward the Light Brigade !\nCharge for the guns !” he said.\nInto the valley of Death\nRode the six hundred.\nForward, the Light Brigade!”\nWas there a man dismay’d ?\nNot tho’ the soldier knew\nSome one had blunder’d.\nTheirs not to make reply,\nTheirs not to reason why,\nTheirs but to do and die.\nInto the valley of Death\nRode the six hundred.",
+  "question": "The expression ‘the valley of death’\nrefers to :",
+  "options": [
+   "the place where the dead soldiers are lying buried.",
+   "the impending death of soldiers.",
+   "the house of death.",
+   "a nightmarish place."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 101,
+  "part": "IV",
+  "context": "Directions : Read the extract given below\nand answer the questions that follow\n(Q. Nos. 100 to 105) by selecting the\ncorrect/most appropriate options :\nLight Brigade\nBy Alfred Tennyson\nHalf a league, half a league,\nHalf a league onward,\nAll in the valley of Death\nRode the six hundred.\n“Forward the Light Brigade !\nCharge for the guns !” he said.\nInto the valley of Death\nRode the six hundred.\nForward, the Light Brigade!”\nWas there a man dismay’d ?\nNot tho’ the soldier knew\nSome one had blunder’d.\nTheirs not to make reply,\nTheirs not to reason why,\nTheirs but to do and die.\nInto the valley of Death\nRode the six hundred.",
+  "question": "Which of the following statements is\nnot true ?\nThe military discipline teaches the\nsoldiers :",
+  "options": [
+   "to do and die.",
+   "to obey their commander’s order.",
+   "to act tactfully in the battlefield.",
+   "not to ask any question."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 102,
+  "part": "IV",
+  "context": "Directions : Read the extract given below\nand answer the questions that follow\n(Q. Nos. 100 to 105) by selecting the\ncorrect/most appropriate options :\nLight Brigade\nBy Alfred Tennyson\nHalf a league, half a league,\nHalf a league onward,\nAll in the valley of Death\nRode the six hundred.\n“Forward the Light Brigade !\nCharge for the guns !” he said.\nInto the valley of Death\nRode the six hundred.\nForward, the Light Brigade!”\nWas there a man dismay’d ?\nNot tho’ the soldier knew\nSome one had blunder’d.\nTheirs not to make reply,\nTheirs not to reason why,\nTheirs but to do and die.\nInto the valley of Death\nRode the six hundred.",
+  "question": "Which of the following adjectives does\nnot apply to the soldiers ?",
+  "options": [
+   "courageous",
+   "disciplined",
+   "patriotic",
+   "impractical"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 103,
+  "part": "IV",
+  "context": "Directions : Read the extract given below\nand answer the questions that follow\n(Q. Nos. 100 to 105) by selecting the\ncorrect/most appropriate options :\nLight Brigade\nBy Alfred Tennyson\nHalf a league, half a league,\nHalf a league onward,\nAll in the valley of Death\nRode the six hundred.\n“Forward the Light Brigade !\nCharge for the guns !” he said.\nInto the valley of Death\nRode the six hundred.\nForward, the Light Brigade!”\nWas there a man dismay’d ?\nNot tho’ the soldier knew\nSome one had blunder’d.\nTheirs not to make reply,\nTheirs not to reason why,\nTheirs but to do and die.\nInto the valley of Death\nRode the six hundred.",
+  "question": "Name the figure of speech used in ‘the\nValley of Death’.",
+  "options": [
+   "Metaphor",
+   "Simile",
+   "Synecdoche",
+   "Metonymy"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 104,
+  "part": "IV",
+  "context": "Directions : Read the extract given below\nand answer the questions that follow\n(Q. Nos. 100 to 105) by selecting the\ncorrect/most appropriate options :\nLight Brigade\nBy Alfred Tennyson\nHalf a league, half a league,\nHalf a league onward,\nAll in the valley of Death\nRode the six hundred.\n“Forward the Light Brigade !\nCharge for the guns !” he said.\nInto the valley of Death\nRode the six hundred.\nForward, the Light Brigade!”\nWas there a man dismay’d ?\nNot tho’ the soldier knew\nSome one had blunder’d.\nTheirs not to make reply,\nTheirs not to reason why,\nTheirs but to do and die.\nInto the valley of Death\nRode the six hundred.",
+  "question": "Which literary device is used in the\nexpression, ‘to do and die’ ?",
+  "options": [
+   "Assonance",
+   "Alliteration",
+   "Simile",
+   "Personification"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 105,
+  "part": "IV",
+  "context": "Directions : Read the extract given below\nand answer the questions that follow\n(Q. Nos. 100 to 105) by selecting the\ncorrect/most appropriate options :\nLight Brigade\nBy Alfred Tennyson\nHalf a league, half a league,\nHalf a league onward,\nAll in the valley of Death\nRode the six hundred.\n“Forward the Light Brigade !\nCharge for the guns !” he said.\nInto the valley of Death\nRode the six hundred.\nForward, the Light Brigade!”\nWas there a man dismay’d ?\nNot tho’ the soldier knew\nSome one had blunder’d.\nTheirs not to make reply,\nTheirs not to reason why,\nTheirs but to do and die.\nInto the valley of Death\nRode the six hundred.",
+  "question": "In the first stanza of the extract, the\nsoldiers are :",
+  "options": [
+   "talking to each other about their personal problems.",
+   "waiting for their commander’s order.",
+   "thinking about the result of the war.",
+   "seen riding fast to the enemy territory."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "In the multilingual classroom learners\ncan interact _____.",
+  "options": [
+   "in the medium of instruction followed by the school.",
+   "in their own language and can be a mix of words from more than one language.",
+   "only in the language prescribed in three-language formula.",
+   "in the language with which the teacher is familiar."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "Diagnostic tests are administered to\n_____.",
+  "options": [
+   "find out deficiencies of the students with a view to planning remedies.",
+   "assess the suitability of a candidate for a specific programme.",
+   "test the language proficiency of students for providing them jobs.",
+   "judge the students’ capabilities."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "Structural approach gives more\nimportance to _____.",
+  "options": [
+   "speech and reading",
+   "reading only",
+   "speech only",
+   "reading and writing"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "Which among the following does not\ncome under meaning based activities ?",
+  "options": [
+   "Interacting with the text.",
+   "Using previous knowledge.",
+   "Reading the text and then narrating the same to peers.",
+   "Reading out every word aloud and translating it. A"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "_____ comprehension is the skill of\nreading a piece of text closely or\nintensely for the purpose of extracting\nspecific information from the text.",
+  "options": [
+   "Inferential",
+   "Global",
+   "Local",
+   "Transactional"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "It is a type of writing in which the\nteacher provides the situation and\nhelps the class to prepare it. The\nteacher continuously provides\nfeedback, direction and expansion of\nideas to the learners.",
+  "options": [
+   "Controlled writing",
+   "Guided writing",
+   "Free writing",
+   "Product writing"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher asked the students of class\nV to read the text thoroughly. Then\nshe asked them to answer the\nquestions with reference to the context\n(RTC). In this process she is\nencouraging students for _____.",
+  "options": [
+   "skimming",
+   "scanning",
+   "intensive reading",
+   "extensive reading"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "The term ‘Comprehensible input’ is\nassociated with _____.",
+  "options": [
+   "Lev Vygotsky",
+   "Stephen Krashan",
+   "Noam Chomsky",
+   "James Asher"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is not a sub 118.\nskill of reading ?",
+  "options": [
+   "Connecting",
+   "Predicting",
+   "Synthesizing",
+   "Transcripting"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is least\nimportant in enhancing speaking skill\nof children ?",
+  "options": [
+   "Listening patiently to children’s talk.",
+   "Giving them an opportunity to express their feelings and ideas.",
+   "Asking closed ended questions.",
+   "Organizing discussions on a given topic."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "At primary level literature is helpful\nin developing language of learners as :",
+  "options": [
+   "it encourages the learners to complete the worksheets based on it.",
+   "it is an authentic material covering various genres.",
+   "it develops teachers’ interpretative, creative and critical abilities.",
+   "it is a good basis for the only expansion of vocabulary."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher prepares a worksheet and\nremoves every seventh word from the\ntext. Then she asks the learners to",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "bbox",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q121",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 121,
+  "part": "V",
+  "context": null,
+  "question": "Which methods do authorities not use\nto suppress people fighting for\nfreedom ?",
+  "options": [
+   "Inquisition",
+   "Excommunication",
+   "Persuasion",
+   "Tortures"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q122",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 122,
+  "part": "V",
+  "context": null,
+  "question": "Reaction against established religion\nprompts people not to :",
+  "options": [
+   "join other religious organisations.",
+   "to start a new religion.",
+   "follow some guru.",
+   "join some cult."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q123",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 123,
+  "part": "V",
+  "context": null,
+  "question": "Real freedom, according to the\nauthor, is",
+  "options": [
+   "economic freedom.",
+   "inner freedom.",
+   "political freedom.",
+   "religious freedom."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q124",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 124,
+  "part": "V",
+  "context": null,
+  "question": "Read the following sentences :\nA. Individual freedom does not exist\nat all in capitalist countries.\nB. People do not have individual\nfreedom in communist countries.",
+  "options": [
+   "A is false, B is true.",
+   "A is true, B is false.",
+   "Both A and B are true.",
+   "Both A and B are false."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q125",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 125,
+  "part": "V",
+  "context": null,
+  "question": "Which word is most similar in\nmeaning to the word ‘endeavours’ as\nused in the passage ? (Para 1)",
+  "options": [
+   "movements",
+   "attempts",
+   "actions",
+   "challenges"
+  ],
+  "flags": [
+   "missing-passage"
+  ],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q126",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 126,
+  "part": "V",
+  "context": null,
+  "question": "Which word is the most opposite in\nmeaning to the word, ‘shun’ as used in\nthe passage ? (Para 2)",
+  "options": [
+   "prefer",
+   "rehabilitate",
+   "welcome",
+   "rejoice"
+  ],
+  "flags": [
+   "missing-passage"
+  ],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q127",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 127,
+  "part": "V",
+  "context": null,
+  "question": "Which part of the following sentence\ncontains an error ?\nThere is no doubt that hard work\n(a) (b)\npaves the way to success.\n(c) (d)",
+  "options": [
+   "(d)",
+   "(a)",
+   "(b)",
+   "(c)"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q128",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 128,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following statements is\nnot true ?",
+  "options": [
+   "Man can enjoy life only in an environment of freedom.",
+   "Material progress cannot be achieved without freedom.",
+   "Freedom is not one of the most important factors in life.",
+   "Freedom helps man evolve morally and spiritually."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q129",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 129,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following has not been\nmentioned in the passage ?",
+  "options": [
+   "The Himalayas provide us with highly productive eco-systems.",
+   "The Himalayas provide water to more than 1000 million people.",
+   "The Himalayas irrigate millions of hectares of land.",
+   "The Himalayas form the back bone of our tourism industry."
+  ],
+  "flags": [
+   "missing-passage"
+  ],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q130",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 130,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following is false ?",
+  "options": [
+   "The Himalayan mountains are a fragile resource.",
+   "Climate change has little effect on the Himalayas.",
+   "They bring prosperity to large parts of the world.",
+   "They have some of the longest glaciers."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q131",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 131,
+  "part": "V",
+  "context": null,
+  "question": "What is not so special about the\nHimalayas in the state of Uttarakhand ?\nThe Himalayan state has :",
+  "options": [
+   "many perennial streams.",
+   "huge mineral deposits.",
+   "many rain fed rivers.",
+   "numerous waterfalls and ponds."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q132",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 132,
+  "part": "V",
+  "context": null,
+  "question": "Which one of the following words is\nmost similar in meaning to the word,\n‘bounty’ ?",
+  "options": [
+   "generosity",
+   "assets",
+   "sympathy",
+   "abundance"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q133",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 133,
+  "part": "V",
+  "context": null,
+  "question": "Which word is opposite in meaning to\nthe word, ‘benevolent’ ?",
+  "options": [
+   "malevolent",
+   "rude",
+   "untruthful",
+   "indecent"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q134",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 134,
+  "part": "V",
+  "context": null,
+  "question": "Which part of speech is the underlined\nword in the following sentence ?\nThe area is home to dozens of\nperennial streams.",
+  "options": [
+   "Noun",
+   "Adverb",
+   "Adjective",
+   "Pronoun"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q135",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 135,
+  "part": "V",
+  "context": null,
+  "question": "In the context of the passage which of\nthe following is not true ?\nWater should be central to our\nthinking because :",
+  "options": [
+   "We cannot survive without water.",
+   "It is a life-line for our farmers.",
+   "It is considered holy by most religions.",
+   "It is the core of life."
+  ],
+  "flags": [
+   "missing-passage"
+  ],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q136",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 136,
+  "part": "V",
+  "context": null,
+  "question": "A teacher wants to create a language- 140.\nrich environment in her class. She\nshould :",
+  "options": [
+   "establish a language lab in her class.",
+   "motivate parents to buy language games and activities.",
+   "provide an opportunity where the language is seen, noticed and used by children.",
+   "ask students to use only English while communicating in the class with peers."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q137",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 137,
+  "part": "V",
+  "context": null,
+  "question": "Literature for children is considered\nas a/an _____ reading.",
+  "options": [
+   "additional burden on",
+   "authentic source of",
+   "hindrance material for",
+   "inspirational source of"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q138",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 138,
+  "part": "V",
+  "context": null,
+  "question": "Which one of the following is not a\nform of literature for children ?",
+  "options": [
+   "Picture books",
+   "Thesaurus",
+   "Myths and legends",
+   "Tales of heroes of history"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q139",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 139,
+  "part": "V",
+  "context": null,
+  "question": "Which one of the following statements\nis not correct about Print Rich\nEnvironment ?",
+  "options": [
+   "It consists of context-based relevant material for children such as pictures, rhymes, stories etc.",
+   "Once the material is pasted on walls, it should not be removed for the whole session.",
+   "Pictures / posters give children an opportunity to talk about things, persons and happenings.",
+   "Encourage children to create their own poems, posters, stories etc. and display them in the class. A A teacher gives a task of dialogue completion to class V students. The role of this task in language learning will be ________ (1) teaching of structures. (2) the separation of spoken and written forms of language. (3) to facilitate conversation by giving specific language practice using formulaic expressions. (4) to provide frequent feedback only on grammatical errors. Using ‘realia’ in the language class means bringing _____. (1) real life situations to communicate. (2) real objects as teaching aids. (3) realistic objectives and targets for the learners. (4) real level of child’s learning to the knowledge of parents. The multilingual nature of the Indian class-room must be used as a resource so that ________. (1) every child feels secure and accepted. (2) every child learns at the same pace. (3) children can learn many languages. (4) the teacher develops language proficiency."
+  ],
+  "flags": [
+   "merged-columns",
+   "too-long"
+  ],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q143",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 143,
+  "part": "V",
+  "context": null,
+  "question": "An English textbook for class I starts\nwith pictures, poems and stories and\nends with alphabets in the end. Which\napproach does this kind of\narrangement reflect in language\npedagogy ?",
+  "options": [
+   "Eclectic approach",
+   "Bottom-up approach",
+   "Top down approach",
+   "Language across curriculum approach"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q144",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 144,
+  "part": "V",
+  "context": null,
+  "question": "While checking the notebooks the\nteacher observed that a child has\nrepeatedly made some errors in\nwriting such as reverse image as b – d,\nm – w. The child is showing the signs\nof _____.",
+  "options": [
+   "learning preference",
+   "learning style",
+   "learning disability",
+   "learning differences"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q145",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 145,
+  "part": "V",
+  "context": null,
+  "question": "A teacher is telling a story with\nactions and gestures to class III\nstudents. After this she asked them to\ndraw pictures on the story in groups.\nWhy do you think she asked them to\ndraw pictures on the story ?",
+  "options": [
+   "She wanted to assess their colouring and drawing skills.",
+   "She had completed her lesson as per her lesson plan so, she engaged them in drawing.",
+   "She wanted to assess their comprehension of the story.",
+   "She wanted to see the participation of children while drawing."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q146",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 146,
+  "part": "V",
+  "context": null,
+  "question": "Active vocabulary consists of words\nwhich are _____.",
+  "options": [
+   "used occasionally",
+   "difficult to pronounce",
+   "used frequently",
+   "phonological and lexical"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q147",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 147,
+  "part": "V",
+  "context": null,
+  "question": "The major aim of teaching poetry is\n_____.",
+  "options": [
+   "vocabulary development.",
+   "enjoyment and appreciation.",
+   "development of grammar.",
+   "making learners to became poets."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q148",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 148,
+  "part": "V",
+  "context": null,
+  "question": "Morpheme is the",
+  "options": [
+   "smallest unit of a word.",
+   "smallest unit of meaning that cannot be broken up.",
+   "unit of a word that can be broken up into new meaning.",
+   "smallest unit of a phrase."
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q149",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 149,
+  "part": "V",
+  "context": null,
+  "question": "A teacher of class II uses learner’s\nknowledge and language to build a\nbridge between his mother tongue and\nEnglish language teaching. Here\nlearner’s language is used in teaching\nEnglish as a _____.",
+  "options": [
+   "hindrance",
+   "translation",
+   "resource",
+   "pattern"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2019-12-08-p1-a-v-q150",
+  "exam": "CTET",
+  "session": "Dec 2019",
+  "date": "2019-12-08",
+  "paper": "P1",
+  "set": "A",
+  "qno": 150,
+  "part": "V",
+  "context": null,
+  "question": "BICS stands for",
+  "options": [
+   "Bilingual Integrated Content and Syllabus",
+   "Bilingual Interdependent Course and Syllabus",
+   "Basic Interrelated Communication Strategies",
+   "Basic Interpersonal Communicative Skills P-I (49)  – V  – II  A  :   – V .. 121  150)           – II              ( . 121  128 )                             ,                            ,                         ,                ,                         ,       ,                         ,         :                 ,    -              ,      ,      121.        _____       (1)     (2)     (3)    (4)     122.     -  -    _____    (1)   (2)   (3)   (4)        _____ 123. (1)    (2)     (3)      (4)     124. ‘                       ’   (1)    (2)    (3)    (4)    A 125. ‘’            ? (1)  (2)  (3)  (4)  126. ‘’         (1)  (2)  (3)  (4)  127. ‘’  ‘’       (1)  (2)  (3)  (4)  128.          (1)      (2)       (3)  :     (4)      (50) P-I        ( . 129  135 )        :                                  -                 ?          ?                ?                                                 –                  ,         ?                ,                                                                                               P-I (51) 129.        (1)    (2)    (3)    (4)    130.          (1)         (2)        (3)         (4)         131.          (1)     (2)   ..   (3)      (4)     A 132.        ? (1)           (2)           (3)         (4)         133. ‘  ’    (1)       (2)        (3)        (4)      ,      134. ‘’     (1)  (2)  (3)  (4)  135.         ? (1)  (2)  (3)  (4)  A (52) 136.                  ? (1)     (2)   :   (3)        (4)      137.              ? (1)        (2)  -      (3)        (4)        138.                 ,            ? (1)   (2)   (3)   (4)     _____  _____    139.          (1) ,  (2) , - (3) , - (4) -,   P-I 140.   ‘’  ‘’      -            ? (1)     (2)     (3)     (4) -   141.         -        ? (1) -        (2)          ? (3)        ? (4)       ? ‘ :’   _____ 142.     (1)  (2)  (3)  (4)         _____  143.     (1) : (2)  (3)    (4)  P-I (53) 144.   -     _____     (1)      (2)       (3)        (4)         145.      -     ? (1)        ? (2)        ? (3)    -    ? (4)         146. ‘   ,                 ’ –    _____     (1)    (2) -   (3) -   (4)     A -     _____ 147. -     (1) - (2)  (3)  (4) - 148.        _____    _____   (1) ,  (2) ,  (3) ,  (4) ,  149.            ? (1)           (2)         (3)          (4)     :        _____   _____ 150.          (1) ,  (2) ,  (3)    ,  (4) ,  A (54) P-I P-I (55) A READ THE FOLLOWING INSTRUCTIONS CAREFULLY :"
+  ],
+  "flags": [
+   "merged-columns",
+   "merged-next-question",
+   "odd-chars",
+   "too-long"
+  ],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ }
+]

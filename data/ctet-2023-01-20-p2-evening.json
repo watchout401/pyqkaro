@@ -1,0 +1,4535 @@
+[
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "The period from years 6 till 11 is referred to as:",
+  "options": [
+   "infancy",
+   "early childhood",
+   "middle childhood",
+   "pre-operational"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "is used to refer to the time when children are particularly susceptible to certain kinds\nof stimuli in their environment.",
+  "options": [
+   "Sensitive periods",
+   "Schema",
+   "Emotional periods",
+   "Biological maturity"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A): Physical development of children does not have any influence on their social and\ncognitive development.\nReason (R): Aspects of development are not related to each other.\nChoose the correct option:",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "In middle schools family has _____ role and peers have _____ role in the development\nand socialization of children.",
+  "options": [
+   "no; no",
+   "important; significant",
+   "no; significant",
+   "significant; no"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "According to Piaget which of these factors does not play an important role in cognitive\ndevelopment ?",
+  "options": [
+   "Activity",
+   "Experience with the physical world",
+   "Conditioning",
+   "Maturation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "According to Piaget, at which stage of cognitive development children develop the abilities of\n‘conservation’ and ‘classification’ ?",
+  "options": [
+   "Sensori-motor",
+   "Pre-operational",
+   "Concrete operational",
+   "Formal operational"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is NOT an educational implications of Jean Piaget's theory ?",
+  "options": [
+   "Using appropriate rewards and punishment.",
+   "Sensitivity to children’s readiness to learn.",
+   "Acceptance of individual differences.",
+   "Discovery learning."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "The fourth stage ‘law and order orientation’ of conventional morality as given by Lawrence Kohlberg\nis marked by the belief that:",
+  "options": [
+   "The physical consequences of an action determine goodness or badness.",
+   "Obeying rules should bring some sort of benefit in return.",
+   "In order to maintain social order fixed rules must be established and obeyed.",
+   "Moral decisions should be made in terms of self-chosen ethical principles."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following strategies are in accordance with Lev Vygotsky's Principles ?\n(i) Scaffolding\n(ii) Conditioning\n(iii) Collaborative learning\n(iv) Modelling",
+  "options": [
+   "(i), @@)",
+   "(i), Gi)",
+   "@, Gti), Gv)",
+   "(i), (ii), (iii), (iv)"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "Seeing the challenges faced by Sona to solve a complex problems her teacher gives her some prompts\nand cues. In Lev Vygotsky's theory the teacher is providing scaffolding to help Sona reach:",
+  "options": [
+   "Biological Maturation",
+   "Egocentricism",
+   "Irreversible Thinking",
+   "Zone of Proximal Development"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "In a progressive classroom:",
+  "options": [
+   "_ the idea of discipline is of self-directed activity which comes from within the child herself.",
+   "the teacher transmits knowledge through the method of direct instruction.",
+   "the textbook is the only source of learning.",
+   "_ the child assumes a passive role who does not have any control over her learning."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "As per Howard Gardner, dancers and theatre artists people are known to demonstrate high:",
+  "options": [
+   "Logico-mathematical intelligence",
+   "Bodily-kinaesthetic intelligence",
+   "Naturalistic intelligence",
+   "Linguistic intelligence"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "The notion that Men are powerful, decision-makers, and head of the household while women are\nweak, submissive, tolerant, and can only do household chores, is an example of:",
+  "options": [
+   "Gender Stereotypes",
+   "Gender Equity",
+   "Gender Flexibility",
+   "Gender Equality"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following are key characteristics of a critical thinking learner ?\n(i) | Open-mindedness\n(ii) Curiosity and inquiry\n(iii) Asks questions and clarifies\n(iv) Follows instructions blindly\n(v) Formulates hypothesis and plans experiments",
+  "options": [
+   "(and Gi)",
+   "(i, (i), (ii), Gv)",
+   "(i), (i), (iii), (v)",
+   "@, (il), Gi), Gv), (W)"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statements about assessment of children is NOT correct ?",
+  "options": [
+   "Assessment should be only quantitative in the form of marks.",
+   "Assessment should be done during the classroom activities.",
+   "Observation of children is an important tool of assessment.",
+   "Assessment should focus on understanding children’s learning on a continuum."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "The guiding principle of the philosophy of inclusion is:",
+  "options": [
+   "Reasonable accommodation",
+   "Seggregation",
+   "Labelling",
+   "Stigmatisation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "Students from disadvantaged backgrounds:",
+  "options": [
+   "Should be made to study in different schools since their cognitive capabilities cannot match other students’.",
+   "Should be given vocation education so that they can pursue their parent's occupation.",
+   "Should be placed in regular schools and efforts should be made to adapt the curriculum and facilitate learning for all the students in the context of their social cultural context.",
+   "Should not be given any education at all."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is a correctly matched pair of appropriate accommodation strategy for\ninclusion of students with specified disability ?",
+  "options": [
+   "Learning disability - extra time to complete tasks.",
+   "Attention Deficit Hyperactivity Disorder - giving complex higher order tasks.",
+   "Visual impairment - provisioning for printed materials.",
+   "Speech impairment - use of lecture method."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A): Creativity is limited to only artists, scientists, and poets.\nReason (R): Manual work like carpentry, cooking does not have any scope of being creative.\nChoose the correct option:",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A): Teachers should be flexible in implementing curriculum and methods of assessment\nto cater to individual differences.\nReason (R): Individual differences among children should be accepted and respected.\nChoose the correct option:",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statements about school and communities is correct ?",
+  "options": [
+   "Schools and communities should work harmoniously for the well-being of the childrens.",
+   "Schools do not have any role in ensuring quality education for children belonging to disadvantaged communities.",
+   "Communities do not have any role in ensuring quality education of children belonging to disadvantaged communities.",
+   "It is best that there is not interaction between the schools and the community for the well- being of the children."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "Monu believes that he has a flair for languages but he got less marks in English test because he\ncould not study well. Monu is attributing his performance to :",
+  "options": [
+   "Environmental factors",
+   "Hereditary factors",
+   "Lack of ability",
+   "Lack of effort"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) : Overall physical and emotional well-being of the child greatly affects her learning.\nReason (R) : Academic learning is not influenced by personal emotional factors.\nChoose the correct option:",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "Tn a middle school classroom teachers should focus on encouraging students to set :",
+  "options": [
+   "mastery-oriented goals",
+   "failure-accepting goals",
+   "failure-avoiding goals",
+   "performance-oriented goals"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "‘Naive theories’ that children formulate about various phenomenon:",
+  "options": [
+   "depict how faulty and irrational children’s thinking is.",
+   "should be strongly discovered by punishing them.",
+   "offer an insight into the processes of children’s thinking.",
+   "are insignificant and should be ignored in the teaching-learning process."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "A step-by-step prescription for achieving a goal that is usually domain specific is called:",
+  "options": [
+   "Algorithm",
+   "Heuristic",
+   "Analogy",
+   "Means-end analysis"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "When students are learning new skills and concepts the teachers should:",
+  "options": [
+   "give complex and highly challenging tasks.",
+   "offer students choice to individually decide the difficulty level they wish to begin with.",
+   "present abstract concepts in a lecture mode.",
+   "discourage questioning and discussion amongst learners."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "Active engagement during learning is not promoted in:",
+  "options": [
+   "Enquiry and questioning",
+   "Rote memorization",
+   "Discussion and debate",
+   "Exploration and experimentation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "Children learn best through the processes of:",
+  "options": [
+   "conditioning",
+   "mechanical rehearsal",
+   "inquiry and collaboration",
+   "passive imitation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "What skills do contemporary policies of education such as National Education Policy 2020 propose\nshould be developed in children ?",
+  "options": [
+   "Critical thinking",
+   "Competitive spirit",
+   "Passive reception",
+   "Recall"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "The difference between the square root and the cube root of the number (729 x 64) is :",
+  "options": [
+   "252",
+   "225",
+   "216",
+   "180"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "If 2¥-4x 6y-4=12-4, then the value of (2y − 8) is :\n() -8\n(2) -4\n(3) -2\n@) 2\nafe v-4x6y-4=12-4%, H (Qy-8) WANE:\n(Ql) -8\n(2) -4\n(3) -2\n(4) 2",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "hindi-residue",
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "_75x 109 is not the same as :",
+  "options": [
+   "(-75) x9+(-75) x100",
+   "(—75) x9+100",
+   "-75x(100+9)",
+   "(—70-5) x109"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "m and n are two 2 - digit numbers, out of which one is even and the other is odd. If\nmn=180, then what is the least common multiple of m and n ?",
+  "options": [
+   "36",
+   "60",
+   "90",
+   "180"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "=\n2289\n(0.39 +2.15-+0.75 +(—1.001) AI Ashu TTA :\n2279\nQ ae\n1000\n2289\n2) =—\n1000\n1000\n8B) =\n2279\n1000\n4) =\n2289",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "Sum of the solutions of the equations 3x − 2(2x − 5) =2(x+3) − 8 and 3x = 5x — : is:\na 2\ne 2\ne 2\nw 2\nBRT 3x − 2(2x − 5) =2(x +3) − 8tt 3x = 5x − 2 eel ar ae :\nch\nQa) =\no\n24\n2) =\n5\n27\n¢ _____ 5\n3) =\n28\n4) =",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "hindi-residue",
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "The sum of the coefficients of x4 and x? in the product of (x2 − x +4) and (x3 − 2x?+3x +1)\nis:",
+  "options": [
+   "-13",
+   "13",
+   "-12",
+   "12"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "The compound interest on a sum of € 20000 for 1 3 years at 10% per annum, compounded\nsemi - annually, is :",
+  "options": [
+   "%3100",
+   "% 3152.50",
+   "&% 1576.25",
+   "% 6305"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "xy − 4xz + 10y − 2z is equal to :",
+  "options": [
+   "@y − z) (4x+1) Q) 26y-2z) (2x+1) (3) @Gy-2) @x-1) (4) 2(y − z) (2x-1) 20xy − 4xz + 10y − 22 ATA e: (1) @Gy-2z) (4x+1)",
+   "2(6y-z) (2x+1)",
+   "@y-2) @x-1)",
+   "26y − z) @x-1)"
+  ],
+  "flags": [
+   "merged-columns"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "(3x+8y)2+ (3x − 8y)? is equal to :",
+  "options": [
+   "18x?+128y?",
+   "18x2+48xy + 128y2",
+   "12x?+ 24xy + 64y?",
+   "12x2+ 64y?"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "ABCD is a quadrilateral in which AB=BC and CD=AD. This quadrilateral has :",
+  "options": [
+   "Two lines of symmetry",
+   "One line of symmetry BD",
+   "No line of symmetry",
+   "One line of symmetry AC"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "The sum of the complement and supplement of an angle y is 220\nis:",
+  "options": [
+   "25°",
+   "40°",
+   "70°",
+   "80°"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "Two sides AB and BC of a triangle ABC are of lengths 14 cm and 17 cm, respectively.\nThen, which of the following is true for the third side AC of the triangle ?",
+  "options": [
+   "3em<AC < 31cm",
+   "3ems AC<17cm",
+   "3em<AC<32cm",
+   "3cem<AC<31cm"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "Side DC of a parallelogram ABCD is produced to a point E such that ZBCE=70°.\nIf ZDAB=x, ZADB=40°, ZDBC=y and ZBDC =z, then value of x +y+z is equal to :",
+  "options": [
+   "140°",
+   "150°",
+   "180°",
+   "190°"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "Points P and S are two points lying on the same side of line segment QR such that M is the\nmid-point of both the line segments PR and SQ. Then,",
+  "options": [
+   "ZQPM=ZRSM",
+   "ZQPM=ZSRM",
+   "ZRSM=ZSRM",
+   "ZQPM=2ZPQM"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "Each side of a rhombus shaped field is 30 m and its one of the diagonals is 48 m. What is\nthe area of the field ?",
+  "options": [
+   "432 m2",
+   "864 m?",
+   "1296 m2",
+   "1440 m?"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "The area of a circle is equal to the area of a rectangle of dimensions 14 cm x 11cm. Then,\nthe circumference of the circle is [use T= 2) F",
+  "options": [
+   "22cm",
+   "28cm",
+   "44cm",
+   "56cm"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "Total surface area of a solid right circular cylinder is 462 cm2. If its curved surface area is\none - third of its total surface area, then the radius and height of the cylinder are (in cm)\nrespectively [use T= 2) :",
+  "options": [
+   "Zand 14",
+   "14and 7",
+   "35 and 7",
+   "Zand 35"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "The mean of the observations, 48, 42, x+17, x+15, x+20, 60 and 58 is 53. Then,\nthe median of these observations is :",
+  "options": [
+   "52",
+   "54",
+   "55",
+   "56"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "Numbers 12, 13, 14, . . ., 101, 102 and 103 are written on slips (one number on one slip)\nand put in a box. A slip is then taken out from the box at random. What is the probability\nthat the selected slip bears a number divisible by 7 ?\na =\n@ Z\n@ 2\na 2\nufdat a PEM 12,13, 14,..., 101, 102 sx 103 fora sie S (eH eT OR OH GT) SR SS OH\nfest 4 va fe srt 1 fire ga feed FOS um oe wh ahem |S Freoren Se @1 aT\nWier an fe ga a ee 7S foe UH SeT sie S?\n13\noO\n1 _____ − s\nvi\n6 46\n2) =\n1\n(3) =\nvf\n2\n4) =\n13",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "A child in class VI states that :\n1\n“The fraction greater than 5 is z i\nWhich of the following most appropriately describes the situation ?",
+  "options": [
+   "The response of the child is correct",
+   "The child is correctly extending the understanding of whole numbers to fractions",
+   "The child is incorrectly extending the understanding of natural numbers to fractions",
+   "The child is incorrectly extending the nominal aspect of numbers to fractions"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following represents the most desirable characteristics of an effective mathematics\nteacher ?",
+  "options": [
+   "Good at giving tricks and tips to memorize the formulae",
+   "Maintains strict discipline in the classroom",
+   "Good at fast calculations",
+   "Relates life experiences of children with mathematics"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "Patterns in mathematics can NOT be the representation of which of the following ?",
+  "options": [
+   "Conjectures",
+   "Verification",
+   "Hypotheses",
+   "Theorems"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "Resource(s) that can be most effectively used for demonstrating the derivation of formula of area\nof a trapezium is/are :",
+  "options": [
+   "A geoboard",
+   "A graph sheet and a pair of scissors",
+   "Chart paper, ruler and coloured pens",
+   "Chalk and blackboard"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is a demographic factor related to mathematics achivement ?",
+  "options": [
+   "Language of instruction",
+   "Motivation",
+   "Teacher competency",
+   "Curriculum"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following is/are most appropriate in a child-centered mathematics classroom ?",
+  "options": [
+   "Provide opportunities to the children to participate in different teaching-learning activities",
+   "Form different groups according to the learning achievements of children",
+   "Ask each child to solve problems individually",
+   "Encourage children to copy steps of solving problems from the text books"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "Euclidean postulates do not hold true for :",
+  "options": [
+   "Plane surfaces",
+   "Coordinate geometry",
+   "Irregular curved surfaces",
+   "Triangles"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "What is the difference between fractions and rational numbers ?",
+  "options": [
+   "There is no difference between them",
+   "Rational numbers are always positive while fractions can be formed by negative integers",
+   "Rational numbers are formed using integers with non-zero denominator while fractions are formed using natural numbers",
+   "There are infinite number of rational numbers while fractions are only finite"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following can be considered as a misconception about chance and probability\ncommonly held by learners in middle school ?",
+  "options": [
+   "Chance is a luck or fortune",
+   "Chance as a quantifiable favorable outcome",
+   "Probability can be empirically derived",
+   "Probability as a measure of certainty or uncertainty"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following tools and techniques are most appropriate to be used for summative\nassessment in mathematics ?",
+  "options": [
+   "Observations",
+   "Portfolios",
+   "Term-End Examination",
+   "Peer Assessment"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q61",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 61,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following process takes place in plants ?\n(A) Excretion\n(B) Transpiration\n(C) Absorption\n(D) Assimilation\n(E) Ingestion\n() (A), (C), (C), (C)\n(2) (A), (B), (C), (DB)\n(3) (B), (C), (D), @)\n(4) (A), (B), (2), ()\nfrafatad 8 a aS yan del Fo Sa E?\n(A) sash\n(B)  aTsqieasta\n(CQ) saxirer\n(D) Sarita\n(E) aeten",
+  "options": [
+   "(A), (C), (D), (E)",
+   "(A), (B), (C), (D)",
+   "(B), (C), (D), (B)",
+   "(A), (B), (D), (E)"
+  ],
+  "flags": [
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q62",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 62,
+  "part": "II",
+  "context": null,
+  "question": "Assertion : The leaves other than green also have chlorophyll.\nReason : Photosynthesis takes place in these leaves also.\nWhich one of the following option is correct ?",
+  "options": [
+   "Assertion is true, Reason is false",
+   "Reason is true, Assertion is false",
+   "Reason and assertion both are true",
+   "Reason and assertion both are false"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q63",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 63,
+  "part": "II",
+  "context": null,
+  "question": "Which one of the following option is incorrect about human digestive system ?",
+  "options": [
+   "Small intestine is highly coiled and contains thousands of villi.",
+   "Liver receives bile juices secreted by gall bladder.",
+   "Large intestine is wider and shorter than small intestine.",
+   "Waste products in digestion get collected in the rectum and removed through the anus."
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q64",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 64,
+  "part": "II",
+  "context": null,
+  "question": "The least count of clinical thermometer is X and of laboratory thermometer is Y. X and Y are :\nwc re\n(2) 0.1\n(3), TC, BC\n(4) 0.5\nSlee aatiiex St aan oT SX sie alee saisiex HIS YI XSI:",
+  "options": [
+   "0.2",
+   "0.1",
+   "1",
+   "0.5° Sfeaara, 2 Sierra"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-stem"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q65",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 65,
+  "part": "II",
+  "context": null,
+  "question": "Woolen clothes keep us warm in winter. Which one of the following is reason for this ?\n(A) Wool is a good conductor of heat.\n(B) Air is trapped in between wool fibres which keeps us warm.\n(C) Trapped air in woolen clothes prevents the heat transfer from our body to cold surrounding.\n(D) Trapped air in woolen clothes does not allow cold air to get inside us.",
+  "options": [
+   "(B) and (C)",
+   "(A) and (B)",
+   "(A) and (D)",
+   "(C) and (D)"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q66",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 66,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following substances are basic in nature ?\n(A) Curd\n(B) Vinegar\n(C) Lime water\n(D) Ant'’s sting\n(E) Milk of magnesia\n() (A) 8), (C)\n(2) (D) and (A)\n(3) (C) and (E)\n(4) B.,®\nfrrafafad 4 a am a vend anita 2?\n(A) et\n(B) faret\nQ wai\n(D) “Het a ga\n(E) face site Auten",
+  "options": [
+   "(A), BO",
+   "(D) aR (A)",
+   "(are 4 8 (C), ®",
+   ""
+  ],
+  "flags": [
+   "empty-option",
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q67",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 67,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is considered as a standard test for checking the release of carbon dioxide\nin a chemical reaction ?",
+  "options": [
+   "A ‘pop’ sound is heard",
+   "Vigorous burning of the flame",
+   "Change of colour of chemical solution from blue to green",
+   "Turning of lime water into milky"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q68",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 68,
+  "part": "II",
+  "context": null,
+  "question": "Column - I _____ Column - II\n(i) Red blood cells _____ (A) Help in fighting against germs that may enter our body\n(ii) White blood cells _____ (B) Help in clot formation during bleeding from a cut\n(iii) Platelets _____ (C) Transport oxygen to all body parts\nColumn - I lists different types of blood cells and Column - II list functions blood cells, Which one\nof the following option correctly matches Column - I to column - II ?\n@-O(C)  @-(A) @i)-@)\n(2) @-(A) @)-() fill) - (C)\n3) @-@®) G-(C)  ili)-(A)\n(4) @-(C)  @)-(B) iii) - (A)\nWu-I _____ Wa - I\nMGIGRCOROINCON _____ (A) MAR ek A wae He are slams 8 asa A vee wet S1\n(i) Raa Tae free _____ (B) fret ate 8 waa Fremont oe eee SA A nee ret SI\n(iii) Tefeary _____ (C) wait anifer siti ar atadioa daet wea 81\nwiv- 14 fafa wer at ta aif @ sik wie - A cae ifr & yard 21 Preafatad A a am a\nfancy WM - 1S Hi - 1 Vet fers I aan S?",
+  "options": [
+   "@-(C)  @)-(A) Gi) -@)",
+   "(i)-(A) (i)-(B) iii) -()",
+   "@-@) @-(C) _ @ii)-(A)",
+   "(@)-(C)  (i)-(B) iii) - (A)"
+  ],
+  "flags": [
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q69",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 69,
+  "part": "II",
+  "context": null,
+  "question": "Which one of the following option is incorrect about excretory system of animals ?",
+  "options": [
+   "Fishes excrete waste as ammonia which dissolves in water.",
+   "Birds excrete a semi-solid compound which contains uric acid.",
+   "The major excretary product in lizards is urea.",
+   "Humans excrete waste as water and semi-solid compound, which is majorly urea."
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q70",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 70,
+  "part": "II",
+  "context": null,
+  "question": "Column - I _____ Column - II\n(i) Xylem _____ (A) Evaporation of water\n(ii) Phloem _____ (B) Transport of nutrients and water\n(iii) Roots hair _____ (C) Absorption of water\n(iv) Stomata _____ (D) Transport of food materials\nWhich one of the following options correctly matches column - I to that of column - II ?",
+  "options": [
+   "@-(A) @-(C) (i) - (8) @)- )",
+   "(@)-(A) @)-() @i)- (C) Wy) -()",
+   "(i)- (B) Gi)- (DB) Gil) - (C) (iv) - (A)",
+   "@)-(B) (@)-(A) (aii) - (DB) Gv) - (C) Wu -I _____ Wa - I"
+  ],
+  "flags": [
+   "ocr-options",
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q71",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 71,
+  "part": "II",
+  "context": null,
+  "question": "Hemant drives a car from Delhi to chandigarh. He took 5 hours to cover the distance of 250 km\nand took 7hrs to reach back Delhi. What is the average speed of the car in this journey ?",
+  "options": [
+   "41.6 km/hr",
+   "50 km/hr",
+   "40 km/hr",
+   "60 km/hr"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q72",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 72,
+  "part": "II",
+  "context": null,
+  "question": "Which one of the following electric lighting devices contains mercury vapour and is toxic in\nnature ?",
+  "options": [
+   "Incandescent bulb",
+   "Compact Flourescent Lamps",
+   "Light emitting diodes",
+   "Tube lights"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q73",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 73,
+  "part": "II",
+  "context": null,
+  "question": "Which one of the following is incorrect about friction ?",
+  "options": [
+   "The sliding friction is slightly less than the static friction.",
+   "The rolling friction is less than sliding friction.",
+   "The frictional force is independent of the shape of the object in any fluid.",
+   "The friction force acts on both the surfaces in contact."
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q74",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 74,
+  "part": "II",
+  "context": null,
+  "question": "Calculate the frequency of a pendulum oscillating 80 times in 8 seconds.",
+  "options": [
+   "8 Hz",
+   "1/8 Hz",
+   "10 Hz",
+   "1/10 Hz"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q75",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 75,
+  "part": "II",
+  "context": null,
+  "question": "A coating of which material is commonly deposited on iron to protect it from corrosion and\nformation of rust ?",
+  "options": [
+   "Copper",
+   "Nickel",
+   "Tin",
+   "Zine"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q76",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 76,
+  "part": "II",
+  "context": null,
+  "question": "Which one of the following option is incorrect about earthquakes ?",
+  "options": [
+   "Earthquakes generally tend to occur in fault zones.",
+   "The energy of earthquakes is measured on richter scale.",
+   "Earthquakes is caused by disturbance inside the earth’s crust.",
+   "It is possible to predict earthquakes using sesimograph."
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q77",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 77,
+  "part": "II",
+  "context": null,
+  "question": "What is the angle of incidence of a ray if the reflected ray is at an angle of 90° to the incident\nray ?",
+  "options": [
+   "30°",
+   "45°",
+   "60°",
+   "90°"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q78",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 78,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is incorrect about human eye ?",
+  "options": [
+   "The iris controls the amount of light entering into eye",
+   "Cone cells are sensitive to bright light",
+   "Rod cells sense colour",
+   "At blind spot in eye, there is no vision"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q79",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 79,
+  "part": "II",
+  "context": null,
+  "question": "Column - I _____ Column - II\n(i) Fats _____ (A) Help in digestion\n(ii) Proteins _____ (B) Immunity building foods\n(iii) Vitamins _____ (C) Body building foods\n(iv) Dietary fibres _____ (D) Energy giving foods\nWhich one of the following option correctly matches column - I to that of II ?",
+  "options": [
+   "()- (C) (i)- (D) ii) - (A) Gv) - 8)",
+   "(@-() @i)-(C) Gi) -(B) (iv)- (A)",
+   "@)- (C) Gi) - (A) (Hi) - (B) (iv) - (B)",
+   "(i) - (A) Gi) - (C) (i) - (D) (iv) - (B) wy -1 _____ Ww -II"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q80",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 80,
+  "part": "II",
+  "context": null,
+  "question": "Which physical quantity is measured in light year ?",
+  "options": [
+   "Speed",
+   "Distance",
+   "Time",
+   "Brightness of star"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q81",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 81,
+  "part": "II",
+  "context": null,
+  "question": "Si: Scientific knowledge is value neutral.\nS, : Nuclear energy is used for making nuclear bombs,\nWhich one of the following is correct ?",
+  "options": [
+   "S, and S, both are true",
+   "$4 and S, both are false",
+   "S, is true and §, is false",
+   "S, is false and S, is true"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q82",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 82,
+  "part": "II",
+  "context": null,
+  "question": "(A): These are pieces of discrete information sustained through evidence - observation and\nmeasurement\n(B) : There are derived from generalization of observations and experiences\nWhich one of the following is correct ?",
+  "options": [
+   "(A) and (B) both explain facts in science",
+   "(A) and (B) both explain concepts in science",
+   "(A) is about concepts and (B) is about facts",
+   "(A) is about facts and (B) is about concepts"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q83",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 83,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not true about a model ?",
+  "options": [
+   "It is can be mental or physical",
+   "It is created for conceptual representation of phenomenen concepts",
+   "It explains a set of observations, inferences, ideas or events",
+   "It cannot represent a process"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q84",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 84,
+  "part": "II",
+  "context": null,
+  "question": "Consider the following task :\n“Mark two areas of volcanic and earthquake activity on the map given to you. Write your reasons\nfor selecting the areas and give a rationale for the earthquake in the areas you marked.”\nWhich of the following is not the purpose of this task ?",
+  "options": [
+   "Applying knowledge and finding out why earthquakes happen",
+   "Predicting areas where earthquake may happen",
+   "Building a rationale for earthquake activity",
+   "Explaining conceptual terms like magma, lava, voleanic plates, mantle etc."
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q85",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 85,
+  "part": "II",
+  "context": null,
+  "question": "(A) : It is an act of collecting and interpreting information about students.\n(B) : It is passing a judgement on quality of learning.\nWhich one of the following is correct ?",
+  "options": [
+   "(A) and (B) both explain evaluation",
+   "(A) and (B) both explain assessment",
+   "(A) is about assessment and (B) is about evaluation",
+   "(A) is about evaluation and (B) is about assessment"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q86",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 86,
+  "part": "II",
+  "context": null,
+  "question": "Gender equity is important in science classrooms. Which one of the following is correct ?\n(A) Gender stereotypes in schools can limit educational opportunities for students\n(B) Single sex schools are solution for Gender equity\n(C) Books under-represent females both in text and images\n(D) Boys are more comfortable with instruments as compared to girls",
+  "options": [
+   "(A) and (B)",
+   "(B) and (C)",
+   "(A) and (D)",
+   "(A) and (C)"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q87",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 87,
+  "part": "II",
+  "context": null,
+  "question": "A good instructional objective has performance, condition and criterion component.\nConsider the following instructional objective :\n“Given ten items (variety of magnet and non-magnetic) students will be able to sort items into two\ncategories with 80% accuracy.”\nColumn - I _____ Column - II\n(i) | Performance component _____ (A) Given 10 items\n(ii) Condition component _____ (B) 80% accuracy\n(iii) Criterion component _____ (C) Sorting of items\nWhich one of the following option matches column - I to that of II? (Column - I lists various\ncomponents of an instructional objective)",
+  "options": [
+   "(@)-(B) @-(C) @i)-)",
+   "@-(C) ()-(A) Gi) -",
+   "@)- (A) Gi) - (B) Fill) - (C)",
+   "(@)-(B) @i)- (A) Gai) - (GE"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q88",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 88,
+  "part": "II",
+  "context": null,
+  "question": "Rubric is an assessment tool created to analyse students work. Which one is not an advantage of\nusing rubrics ?",
+  "options": [
+   "It helps learners to judge their performance.",
+   "It makes clear what is expected through specific criteria.",
+   "It provides more feedback about learners to teachers.",
+   "It uses fuzzy terms to make clear and specific criterion."
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q89",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 89,
+  "part": "II",
+  "context": null,
+  "question": "Which one of the following is correct about self assessment ?\n(A) Students can compare with the quality of their peer’s work.\n(B) It is based on explicit criteria.\n(C) It can improve self confidence and motivation.\n(D) It is critical for developing independent and life long learners.",
+  "options": [
+   "(B), (C), ()",
+   "(A), 8), (C)",
+   "(A). (C)",
+   "(A), (C), @)"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics & Science",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-ii-q90",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 90,
+  "part": "II",
+  "context": null,
+  "question": "(A): Magnetic force can be attractive or repulsive in nature.\n(B) : The closer a piece of iron is to a magnet, the stronger is the attraction.\nWhich one of the following is correct ?",
+  "options": [
+   "(A) and (B) are observations",
+   "(A) and (B) are inferences",
+   "(A) is an observation and (B) is an inference",
+   "(A) is an inference and (B) is an observation"
+  ],
+  "flags": [],
+  "section": "Mathematics & Science",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q31",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 31,
+  "part": "III",
+  "context": null,
+  "question": "Ashokan inscriptions found in Kandhar (Afghanistan) are written in two scripts viz.,",
+  "options": [
+   "Greek and Aramic",
+   "Greek and Pali",
+   "Aramic and Pali",
+   "Aramic and Latin"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q32",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 32,
+  "part": "III",
+  "context": null,
+  "question": "Under which of the following Regulating Acts of India, the Supreme Court was\nestablished ?",
+  "options": [
+   "Regulating Act of 1784",
+   "Regulating Act of 1793",
+   "Government of India Act 1858",
+   "Regulating Act of 1773"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q33",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 33,
+  "part": "III",
+  "context": "Read the statements (A) and (R) and choose the correct option.\n(A): Accountants were appointed by the State to check the amount of revenue collected\nby muqtis.",
+  "question": "(R) : This was done so that the muqti collected only the taxes prescribed by the State and\nthat he kept the required number of soldiers.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q34",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 34,
+  "part": "III",
+  "context": null,
+  "question": "Temples were the prominent target for attacks by an enemy kingdom, because :",
+  "options": [
+   "Temples were easy to capture",
+   "Temples were very rich",
+   "Temples represented power and wealth",
+   "Temples were built on peripheries"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q35",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 35,
+  "part": "III",
+  "context": "Read the following statements (A) and (B) and choose the appropriate option :\n(A) : Ashoka’s ‘dhamma’ involve worship of a God and performance of sacrifice.",
+  "question": "(B) : Ashoka appointed officials, known as the ‘dhamma mahamatta’ who went\nfrom place to place teaching people about ‘dhamma’.",
+  "options": [
+   "Both (A) and (B) are true.",
+   "Both (A) and (B) are false.",
+   "(A) is true but (B) is false.",
+   "(A) is false, (B) is true."
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q36",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 36,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is TRUE about Chola dynasty ?",
+  "options": [
+   "Rajaraja Chola built a new capital city called Gangaikonda Cholapuram.",
+   "Rajendra Chola built the Brihadeshwar temple.",
+   "Chola temples were the centers of craft production.",
+   "| Association of traders was known as Sabha."
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q37",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 37,
+  "part": "III",
+  "context": null,
+  "question": "Consider the statements, (A) and (B) about Wood’s Despatch and choose the correct answer.\n(A): Wood's Despatch argued that European learning would improve the moral\ncharacter of Indians.\n(B) : The literature of the East was error free.",
+  "options": [
+   "Both (A) and (B) are true.",
+   "Both (A) and (B) are false.",
+   "(A) is true but (B) is false.",
+   "(A) is false, (B) is true."
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q38",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 38,
+  "part": "III",
+  "context": null,
+  "question": "Match the following in the context of Mughal Empire and choose the appropriate\noption :\nList I _____ List II\n(Battle) _____ (Year)\n(a) Battle of Chausa _____ (i) 1527\n(b) Battle of Kanauj _____ (ii) 1528\n(c) Battle of Khanwa _____ (iii) 1539\n(d) Battle of Chanderi _____ (iv) 1540\nCodes :",
+  "options": [
+   "@)-(i), ()-Gii), (€)-(iii), (d)-(iv)",
+   "(a}(4i), (b}-@), (C)-@v), (4)-(iit)",
+   "@)-Civ), (b)-Gii), (C)-(ii), (4)-@)",
+   "(@)-Giii), (b)-Gv), (C)-(i), (d)-Gi)"
+  ],
+  "flags": [
+   "merged-columns",
+   "ocr-options",
+   "ocr-noise"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q39",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 39,
+  "part": "III",
+  "context": null,
+  "question": "Match the following in the context of major Bhakti saints and choose the appropriate\noption.\n(A) Nammalvar _____ (i) | West India\n(B) Chaitanya Deva _____ (ii) South India\n(C) Surdas _____ (iii) North India\n(D) Narsi Mehta _____ (iv) East India",
+  "options": [
+   "(A)-Ciii), (B)-Gi), (C)-@), (D)-(iv)",
+   "(A)-(ii), (B)-(iii), (C)-(iv), (D)-@)",
+   "(A)-(i), (B)-(iv), (C)-Gt), (D)-(i)",
+   "(A)-(), (B)-(iii), (€)-(ii), (D)-(iv)"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q40",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 40,
+  "part": "III",
+  "context": null,
+  "question": "Who wrote the book ‘Ghulamgiri’ ?",
+  "options": [
+   "Jyotirao Phule",
+   "Haridas Thakur",
+   "Shri Narayan Guru",
+   "Mumtaz Ali"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q41",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 41,
+  "part": "III",
+  "context": null,
+  "question": "Who had coined the famous slogan of “One caste, One religion, one God for the\nhumankind” ?",
+  "options": [
+   "Jyotirao Phule",
+   "Dr, B.R. Ambedkar",
+   "Narayan Guru",
+   "E.V. Ramaswamy Naicker"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q42",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 42,
+  "part": "III",
+  "context": null,
+  "question": "The Swadeshi movement was strong in Bengal in 1905. In which region this particular\nmovement was known as Vandemataram Movement ?",
+  "options": [
+   "Bihar",
+   "Uttar Pradesh",
+   "Maharashtra",
+   "Andhra Pradesh"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q43",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 43,
+  "part": "III",
+  "context": "Read the following statements (A) and (R) and choose the appropriate option.\nAssertion (A): The state had a monopoly on the manufacture and sale of salt.\nReason (R) ¢ Mahatma Gandhi broke the law as it was sinful to tax salt, being\nessential food item.",
+  "question": "Options :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "(A) is false but (R) is true."
+  ],
+  "flags": [
+   "short-stem"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q44",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 44,
+  "part": "III",
+  "context": null,
+  "question": "In the Constituent Assembly, the famous statement “Political democracy had to be\naccompanied by economic and social democracy” was made by whom ?",
+  "options": [
+   "Dr. Rajendra Prasad",
+   "Jawaharlal Nehru",
+   "Dr. B.R. Ambedkar",
+   "Babu Jagjivan Ram"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q45",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 45,
+  "part": "III",
+  "context": null,
+  "question": "Read the following statements and choose the appropriate option :\n(A): Universe is made up of millions of galaxies.\n(B) : Galaxy is a huge system of billions of stars, clouds of dust and gases.",
+  "options": [
+   "_ Both (A) and (B) are true.",
+   "Both (A) and (B) are false.",
+   "(A) is true but (B) is false.",
+   "(A) is false, (B) is true."
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q46",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 46,
+  "part": "III",
+  "context": null,
+  "question": "TE we move away from the equator, the size of the",
+  "options": [
+   "_ parallels of latitude decreases.",
+   "_ parallels of latitude increases.",
+   "longitudes decreases.",
+   "longitude increases."
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q47",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 47,
+  "part": "III",
+  "context": null,
+  "question": "The earth has been divided into twenty four time zones of one hour each. Each zone\ncovers _____ of longitude.",
+  "options": [
+   "30°",
+   "25°",
+   "20°",
+   "15°"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q48",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 48,
+  "part": "III",
+  "context": null,
+  "question": "@ TI)\n(3) (b) FI (c)\n(4) @) aI)",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q50",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 50,
+  "part": "III",
+  "context": null,
+  "question": "(3) Set ata ierr\n(4) Spret",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "ocr-stem"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q51",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 51,
+  "part": "III",
+  "context": "Read the following statements (A) and (R) about stratosphere and choose the correct\noption,\nAssertion (A): It provides most ideal conditions for flying aeroplanes.\nReason (R) _____ : It is almost free from clouds and associated weather phenomenon.",
+  "question": "Options :",
+  "options": [
+   "Both (A) and (R) are correct and (R) is the correct explanation for (A).",
+   "Both (A) and (R) are correct and (R) is not the correct explanation for (A).",
+   "(A) is correct but (R) is not correct.",
+   "Both (A) and (R) are not correct."
+  ],
+  "flags": [
+   "short-stem"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q52",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 52,
+  "part": "III",
+  "context": null,
+  "question": "The best fishing grounds of the world are found",
+  "options": [
+   "where warm ocean current moves",
+   "where cold ocean current moves",
+   "equally in warm and cold ocean currents",
+   "in areas where warm and cold currents meet"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q53",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 53,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following regions is known as ‘Orchards of the world’ for their fruit\ncultivation ?",
+  "options": [
+   "Pampas",
+   "Mediterranean region",
+   "Tropical region",
+   "Steppe"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q54",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 54,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is the largest river basin in the world ?",
+  "options": [
+   "Indus River basin",
+   "Ganga Brahmaputra River basin",
+   "Amazon River basin",
+   "Nile River basin"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q55",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 55,
+  "part": "III",
+  "context": null,
+  "question": "Activity which changes natural goods into products of another form with more value is\ntermed as _____ sector.",
+  "options": [
+   "Quaternary",
+   "Tertiary",
+   "Secondary",
+   "Primary"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q56",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 56,
+  "part": "III",
+  "context": null,
+  "question": "Match the names given in column I with the associated activities given in the column II\nand choose the appropriate option.\nColumn I _____ Column II\n(a) Sericulture _____ (i) Breeding of fish\n(b)  Pisciculture _____ (ii) Cultivation of grapes\n(c) Viticulture _____ (iii) Growing fruits and flowers\n(d) Horticulture _____ (iv) Rearing of silk worms\nOptions :",
+  "options": [
+   "(@)-i), (b)-(), (C)-Cii), (d)-(iv)",
+   "(a)-iv), (b)-Gi), (C)-(@), (d)-(iii)",
+   "(a)-Giv), (b)-(@), (C)-(ii), (d)-(iii)",
+   "(a)-(aii), (b)-(iv), (€)-@), (d)-G)"
+  ],
+  "flags": [
+   "ocr-options",
+   "ocr-noise"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q57",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 57,
+  "part": "III",
+  "context": "Read the following statements (A) and (R) and choose the appropriate option.\n(A): Anand Milk Union Limited is a success story of a co-operative venture.\n(R) : Co-operative sector industries are owned and operated by the producers or suppliers\nof raw materials, workers or both.",
+  "question": "Options :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [
+   "short-stem"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q58",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 58,
+  "part": "III",
+  "context": "Read the following statements regarding socio-cultural diversity among learners and choose\nthe appropriate option.\n(A): The diversity among learners is not only in their social conditions or cultural\nbackgrounds but also in their learning styles, aspirations and attitude.\n(B) : Diversity in acommunity should be treated with suspicion as it affects learning\nnegatively.",
+  "question": "Options :",
+  "options": [
+   "| Both (A) and (B) are true.",
+   "Both (A) and (B) are false.",
+   "(A) is true but (B) is false.",
+   "(A) is false, (B) is true."
+  ],
+  "flags": [
+   "short-stem",
+   "ocr-noise"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q59",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 59,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is not an example of social advertisement ?",
+  "options": [
+   "Paying tax on time",
+   "Maintaining social distancing during Covid 19",
+   "Prevent wastage of water",
+   "Use of a particular brand of toothpaste"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q60",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 60,
+  "part": "III",
+  "context": null,
+  "question": "Parliament of India consists of :",
+  "options": [
+   "The Lok Sabha and the Rajya Sabha",
+   "The Rajya Sabha and the President",
+   "The Lok Sabha and the President",
+   "The Lok Sabha, the Rajya Sabha and the President"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "How does the opposition ensures accountability of the government ?\n(A) Through constructive criticism of the government policies and programmes\n(B) Through expression of public opinion\n(C) Putting restriction on arbitrariness of ruling party\n(D) By causing parliamentary disruptions\nChoose the correct option :\n@) (A), (B) and (C)\n(2) @),(C) and (D)\n(3) (A), (C) and (D)\n(4) (A), (B), (C) and (D)\nfava fara Yar Gea al Sarat al afaiead Heat S?\n(A) Bear at Aferal a priest Al Tah STAT SRT\n(B)  SH-aIta Wea Al Sat HI\n(CQ) Baad ca at frigpeansi ox ten cae |\n(D) dae A sent ser\nWat francs a ara aif :",
+  "options": [
+   "(A), (B) FIC)",
+   "(B), (C) a1 (D)",
+   "(A), (CQ t(D)",
+   "(A), (B), (C) FH (D)"
+  ],
+  "flags": [
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "India has become a preferred destination for establishing call centres in the big cities both\nby Indian and Foreign companies, The probable reasons behind it are :\n(A) Low labor costs\n(B) English speaking population\n(C) Convenient time - zones\n(D) Provision of special economic zones\nChoose the correct answer :",
+  "options": [
+   "@),(B) and (C)",
+   "(C), (C) and (D)",
+   "(A), (C) and (C)",
+   "(A), (B), (C) and ()"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "Identify the correct grouping of non-farm activities in a rural area.",
+  "options": [
+   "Pottery, basket weaving, brick making",
+   "Basket weaving, Harvesting, Pottery",
+   "Cycle repair, weeding, Pottery",
+   "Paddy transplanting, weeding, Basket weaving"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "Identify the key feature of democracies :",
+  "options": [
+   "Conflict resolution",
+   "Equality",
+   "Justice",
+   "Reservation"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is a valid objective of a Constitution ?",
+  "options": [
+   "Define the social structure of the subjects",
+   "Protect rights of its ruling elites",
+   "Direct the private life of the citizens",
+   "Safeguard the rights of its citizens"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "Constitutional safeguards are provided to the minorities in the Indian Constitution on the\nbasis of :\n(A) Language\n(B) Religion\n(C) Culture\n(D) Region\nChoose the correct option.",
+  "options": [
+   "(A), (B) and (C)",
+   "(A), (B) and (D)",
+   "(A), (C) and (D)",
+   "(B), (C) and (D)"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is the correct ascending order of appellate system in Indian\njudiciary ?",
+  "options": [
+   "Supreme Court-+High Court—Sessions Court",
+   "Sessions Court>High Court—Supreme Court",
+   "Civil Court>High Court—Sessions Court",
+   "Metropolitan Court->High Court—Sessions Court"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "Om Prakash Valmiki’s famous autobiography “Joothan” highlights :",
+  "options": [
+   "Caste discrimination",
+   "Gender inequalities",
+   "Region based discrimination",
+   "Religious differences"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 70,
+  "part": "III",
+  "context": "Read the following statements :\n(A) Indian freedom fighters protested against the arbitrary British laws from time to\ntime.\n(B) Irom Sharmila went on an indefinite fast against a controversial law in Manipur.",
+  "question": "Above statements illustrate",
+  "options": [
+   "People’s role in law making",
+   "People’s role in governance",
+   "People’s protests against repressive laws",
+   "People’s protests to draw media attention"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following principles is essential to the pedagogical approach of the political\nscience or social and political life ?",
+  "options": [
+   "Children learn best by memorizing facts",
+   "Children learn best by experiential understanding of concepts",
+   "Children learn best only when they read textbooks",
+   "Children learn best when facts are simplified in codes"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "All the dates before the birth of Jesus Christ are counted",
+  "options": [
+   "onwards",
+   "backwards",
+   "in decimals",
+   "in Roman numbers"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Inviting a freedom fighter during discussion of National Movement topic comes under\nwhich teaching strategy ?\n(A) Autocratic\n(B) Discussion\n(C) Demonstration\n(D) Question - Answer\nChoose the appropriate option :",
+  "options": [
+   "(A) and (B)",
+   "®) and (C)",
+   "(C) and (C)",
+   "(8) and (D)"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following are common methods used in social sciences for understanding\nknowledge ?\n(A) Coercive\n(B) Participatory\n(C) Thematic\n(D) Historical\nChoose the correct option.",
+  "options": [
+   "(A), (B) and (C)",
+   "(A), (B) and (D)",
+   "(A), (C) and (D)",
+   "(8), (C) and (D)"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "More effective learning opportunities can be provided to students during the teaching of\nsocial sciences by :",
+  "options": [
+   "giving detailed explanation of all topics",
+   "using more teaching aids",
+   "conducting periodical tests",
+   "basing the teaching on real-life situations"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "*ae (B) KO)\n(3) (A), 8) aRO\n(4) *aet (A) HRC)",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "A teacher asks her students to do an assignment on the need to generate awareness\nregarding a new law. She can :\n(A) Ask students to write about it in the daily newspaper.\n(B) Ask students to do a project about it with peers.\n(C) Ask students to learn the provisions and participate in a test.\nWhich of following is appropriate option ?",
+  "options": [
+   "(A) and (B)",
+   "(A) and (C)",
+   "(B) and (C)",
+   "Only (C)"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following may be suitable to teach as ‘Youth Parliament Session’ ?",
+  "options": [
+   "Unit method",
+   "Demonstration method",
+   "Inductive method",
+   "Dramatization technique"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "The following are statements about critical thinking.\n(A) Detect bias and unsubstantiated statements.\n(B) Closed mindedness and dismissive of others and their ideas.\n(C) Gain as much knowledge as possible on an issue before beginning evaluation.\n(D) Distinguish between what is known and what is suspected.\nChoose the option containing appropriate statements.",
+  "options": [
+   "(A), (B) and (C)",
+   "(A), (C) and (D)",
+   "(A), (B) and (D)",
+   "(B), (C) and (D)"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "Data collected from different regions of geographical territory are analyzed and interpreted\nin order to propound economic principles and laws under.",
+  "options": [
+   "Problem solving method",
+   "Inductive method",
+   "Laboratory method",
+   "Project method"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "For a social science teacher to enhance his/her competencies and skills, which of the\nfollowing is useful ?\n(A) _ By sticking to teach in a particular manner.\n(B) Using community resources\n(C) Watching films and documentaries\n(D) Discussing formally and informally with colleagues\nChoose the appropriate Option :",
+  "options": [
+   "(A), (B) and (C)",
+   "(A), (C) and ()",
+   "(B), (C) and (D)",
+   "(A), (B) and (D)"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 83,
+  "part": "III",
+  "context": "Read the following statement/s and identify the correct one.\n(A) Archives is the place where documents and manuscripts are stored.\n(B) The manuscripts provide a lot of detailed information to historians.\n(C) Manuscripts were collected by wealthy people, rulers, monasteries and temples.\n(D) Manuscripts are easy to handle and use.",
+  "question": "Which of following is correct option ?",
+  "options": [
+   "Only (A)",
+   "(A) and (B)",
+   "(A), (B) and (C)",
+   "(A), (B), (C) and (D)"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is not an example of a project work ?",
+  "options": [
+   "Doing a survey of migrants in a new industrial town asking where do they come from, where are they employed etc.",
+   "Constructing a working model of the irrigation system through canals.",
+   "Enlisting and memorizing the list of projects made by senior classes.",
+   "Recreating a time line of historical events."
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "A student - teacher writes one of the lesson objectives as ‘Students shall be able to describe\nthe meaning of democracy’. In which domain shall this objective fall ?\n(A) Analysis\n(B) Synthesis\n(C) Remember\n(D) Comprehension\nChoose the appropriate option :",
+  "options": [
+   "(A) and (B)",
+   "(A) and (C)",
+   "(B) and (C)",
+   "(C) and (D)"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "8), (QC a)\n(3) ae (A) ai (B)\n(4) at (A) aC)",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "When students are engaged in evaluating other student's answer scripts, this becomes\npart of :",
+  "options": [
+   "Summative assessment",
+   "| Assessment as learning",
+   "Diagnostic assessment",
+   "Formative assessment"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following questions promote critical thinking ?\n(A) What are the roles of World Trade Organisation ?\n(B) It is impossible to promote fair trade amongst the countries. Justify.\n(C) Green Revolution has made India self-sufficient in food grains. Explain.\n(D) Green Revolution has led to soil degradation in India. Do you agree with this\nview ? Explain.\nOption :",
+  "options": [
+   "(A), (B) and (C)",
+   "(B), (C) and (D)",
+   "(A) and (D)",
+   "(B) and (D)"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following aspects a social science teacher should take into cognizance to\nformulate evaluation and assessment activities as part of Right to Education Act 2009 ?\n(A) Allow children to learn through activities, discovery and exploration in a child-\nfriendly and child-centered manner.\n(B) Allow children to learn at their own pace without any interference.\n(C) Build up child’s knowledge, potentiality and talent.\n(D) Develop physical and mental abilities to the fullest extent.\nOptions :",
+  "options": [
+   "(A), (B) and (C)",
+   "(A), (C) and (D)",
+   "(B), (C) and (D)",
+   "(A), (B) and (D)"
+  ],
+  "flags": [],
+  "section": "Social Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 91,
+  "part": "IV",
+  "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\n1. Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It’s\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let's keep reading. It’s one of the most marvellous adventures that\nanyone can have.",
+  "question": "Which word in para 1 means the same as ‘busy’ ?",
+  "options": [
+   "hardly",
+   "ritual",
+   "contemplates",
+   "preoccupied"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 92,
+  "part": "IV",
+  "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\n1. Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It’s\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let’s keep reading. It’s one of the most marvellous adventures that\nanyone can have.",
+  "question": "In para 3 the expression ‘great command’ means :",
+  "options": [
+   "direction",
+   "position",
+   "mastery",
+   "order"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 93,
+  "part": "IV",
+  "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\na Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It's\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let's keep reading. It’s one of the most marvellous adventures that\nanyone can have.",
+  "question": "The word ‘retain’ in para 2 is a/an:",
+  "options": [
+   "noun",
+   "adjective",
+   "adverb",
+   "verb"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 94,
+  "part": "IV",
+  "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\nies Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It’s\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let's keep reading. It’s one of the most marvellous adventures that\nanyone can have.",
+  "question": "‘Sometimes don’t we feel like just getting away’ in this sentence, the underlined word is a/an :",
+  "options": [
+   "adverb",
+   "conjunction",
+   "adjective",
+   "verb"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 95,
+  "part": "IV",
+  "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\n1. Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It’s\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let’s keep reading. It’s one of the most marvellous adventures that\nanyone can have.",
+  "question": "What is NOT true about reading books ?",
+  "options": [
+   "improves writing skills",
+   "keeps mind healthy and sound",
+   "temporary knowledge is acquired",
+   "helps in professional life"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 96,
+  "part": "IV",
+  "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\n1. Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It’s\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let’s keep reading. It’s one of the most marvellous adventures that\nanyone can have.\nRead the following statements carefully :\n(A) Reading cannot provide solutions to everyday problems.",
+  "question": "(B) Reading ensures that knowledge you acquire remains with you.",
+  "options": [
+   "(A) is true, but (B) is false",
+   "(B) is true, but (A) is false",
+   "Both (A) and (B) are false",
+   "Both (A) and (B) are true"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 97,
+  "part": "IV",
+  "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\n1. Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It’s\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let's keep reading. It’s one of the most marvellous adventures that\nanyone can have.",
+  "question": "Before the electronic era, everyday reading was a/an :",
+  "options": [
+   "contemplative activity",
+   "common routine",
+   "healthy exercise",
+   "social preoccupation"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 98,
+  "part": "IV",
+  "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\n1. Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It’s\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let's keep reading. It’s one of the most marvellous adventures that\nanyone can have.",
+  "question": "According to the writer, self confidence in life can be achieved by :",
+  "options": [
+   "_ sitting with knowledge people",
+   "planning a trip",
+   "vocabulary knowledge",
+   "gaining tranquility"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 99,
+  "part": "IV",
+  "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\n1. Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It’s\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let's keep reading. It’s one of the most marvellous adventures that\nanyone can have.",
+  "question": "Study the following statements carefully :\n(A) Reading takes us on a marvellous adventure\n(B) The knowledge we gain is like other worldly possessions\n(C) Reading a book allows us moments of peace\n(D) It’s always possible to plan a trip for peace of mind",
+  "options": [
+   "Both (A) and (C) are correct",
+   "Both (B) and (C) are incorrect",
+   "Both (C) and (D) are correct",
+   "Both (A) and (B) are incorrect"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 100,
+  "part": "IV",
+  "context": "Read the poetic lines given below and answer that follow by selecting the correct/most\nappropriate option :\nNature! Nature! So lush and green,\nThe wonder of wonder anyone has seen.\nSo cool, calm and full of life, makes us forget all our strife.\nThink of a forest full of trees, fluttering and dancing in the breeze.\nCut them down and construct towers,\nWait for ages to get a shower.\nThe birds that soar high in the sky,\nCan we imitate them however hard we try ?\nLearn to wonder and gape at things and see the happiness it brings.\nWe have got such wonderful things, do what you can and save a wing.\nSo that our children in future can see the things we have nurtured.",
+  "question": "Which of the following ideas is NOT suggested by the poet ?",
+  "options": [
+   "protect flora and fauna",
+   "wonder at nature’s beauty",
+   "cut trees and costruct towers",
+   "nurture the future of children"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 101,
+  "part": "IV",
+  "context": "Read the poetic lines given below and answer that follow by selecting the correct/most\nappropriate option :\nNature! Nature! So lush and green,\nThe wonder of wonder anyone has seen.\nSo cool, calm and full of life, makes us forget all our strife.\nThink of a forest full of trees, fluttering and dancing in the breeze.\nCut them down and construct towers,\nWait for ages to get a shower.\nThe birds that soar high in the sky,\nCan we imitate them however hard we try ?\nLearn to wonder and gape at things and see the happiness it brings.\nWe have got such wonderful things, do what you can and save a wing.\nSo that our children in future can see the things we have nurtured.",
+  "question": "Read the following statements :\n(A) Protect nature to nurture future\n(B) Protect nature to protect posterity",
+  "options": [
+   "(A) and (B) are both correct",
+   "(A) is correct and (B) is incorrect",
+   "(A) and (B) are both incorrect",
+   "(A) is incorrect and (B) is correct"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 102,
+  "part": "IV",
+  "context": "Read the poetic lines given below and answer that follow by selecting the correct/most\nappropriate option :\nNature! Nature! So lush and green,\nThe wonder of wonder anyone has seen.\nSo cool, calm and full of life, makes us forget all our strife.\nThink of a forest full of trees, fluttering and dancing in the breeze.\nCut them down and construct towers,\nWait for ages to get a shower.\nThe birds that soar high in the sky,\nCan we imitate them however hard we try ?\nLearn to wonder and gape at things and see the happiness it brings.\nWe have got such wonderful things, do what you can and save a wing.\nSo that our children in future can see the things we have nurtured.",
+  "question": "What, according to the poet, is beyond the capacity of humans ?",
+  "options": [
+   "gape at things",
+   "save a wing",
+   "construct towers",
+   "bring a shower"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 103,
+  "part": "IV",
+  "context": "Read the poetic lines given below and answer that follow by selecting the correct/most\nappropriate option :\nNature! Nature! So lush and green,\nThe wonder of wonder anyone has seen.\nSo cool, calm and full of life, makes us forget all our strife.\nThink of a forest full of trees, fluttering and dancing in the breeze.\nCut them down and construct towers,\nWait for ages to get a shower.\nThe birds that soar high in the sky,\nCan we imitate them however hard we try ?\nLearn to wonder and gape at things and see the happiness it brings.\nWe have got such wonderful things, do what you can and save a wing.\nSo that our children in future can see the things we have nurtured.",
+  "question": "The figure of speech in line 2 is a:",
+  "options": [
+   "hyperbole",
+   "simile",
+   "personification",
+   "metaphor"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 104,
+  "part": "IV",
+  "context": "Read the poetic lines given below and answer that follow by selecting the correct/most\nappropriate option :\nNature! Nature! So lush and green,\nThe wonder of wonder anyone has seen.\nSo cool, calm and full of life, makes us forget all our strife.\nThink of a forest full of trees, fluttering and dancing in the breeze.\nCut them down and construct towers,\nWait for ages to get a shower.\nThe birds that soar high in the sky,\nCan we imitate them however hard we try ?\nLearn to wonder and gape at things and see the happiness it brings.\nWe have got such wonderful things, do what you can and save a wing.\nSo that our children in future can see the things we have nurtured.",
+  "question": "The figure of speech used in the line ‘Think of a frest ful of trees, fluttering and dancing in the\nbreeze’ is :",
+  "options": [
+   "personification",
+   "metaphor",
+   "alliteration",
+   "allegory"
+  ],
+  "flags": [
+   "needs-visual",
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 105,
+  "part": "IV",
+  "context": "Read the poetic lines given below and answer that follow by selecting the correct/most\nappropriate option :\nNature! Nature! So lush and green,\nThe wonder of wonder anyone has seen.\nSo cool, calm and full of life, makes us forget all our strife.\nThink of a forest full of trees, fluttering and dancing in the breeze.\nCut them down and construct towers,\nWait for ages to get a shower.\nThe birds that soar high in the sky,\nCan we imitate them however hard we try ?\nLearn to wonder and gape at things and see the happiness it brings.\nWe have got such wonderful things, do what you can and save a wing.\nSo that our children in future can see the things we have nurtured.",
+  "question": "What is the poet's last thought ?",
+  "options": [
+   "We should cut trees and wait for showers",
+   "We can imitate birds soaring in the sky",
+   "Nature should be nurtured for posterity",
+   "Human should gape at nature for happiness"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "Multilingualism in education is",
+  "options": [
+   "three language formula",
+   "using the languages of learners in teaching - learning",
+   "language-in-education policy in school education",
+   "learning of many languages by all learners"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is known as ‘bottom up processing model’ to teaching-learning\nof listening ?",
+  "options": [
+   "Process of moving beyond the linguistic features to decode meaning.",
+   "| Process which involves both the linear fashion and using prior knowledge.",
+   "Process of constructing the original meaning using the prior knowledge of the context and clues.",
+   "| Process of decoding the sounds that one hears in a linear fashion from the smallest meaningful unit ( phonemes) to complex texts."
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher of class VI asks her learners to find words related to food and later display the\nwords on chart papers on the wall . What is this strategy known as ?",
+  "options": [
+   "Thematic approach",
+   "Word web",
+   "Collocations",
+   "Word clusters approach"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "What is language ?",
+  "options": [
+   "Language is a scientific system",
+   "Language is a social system",
+   "Language is a system of systems",
+   "Language is communication system"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "As per National Education Policy 2020 which of the following is covered at the\nfoundational stage.",
+  "options": [
+   "First five years of schooling",
+   "First three years of schooling",
+   "Classes I to V",
+   "Classes I and II"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "While reading a short paragraph a learner of class VI maps the letters in words to its\nequivalent sound . What is this skill called ?",
+  "options": [
+   "Phonics",
+   "Whole word",
+   "Top down",
+   "Spelling to meaning approach"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "In a language class, a child of class VI answered the teacher in Hindi and in between he\nused one sentence in English. What is this known as ?",
+  "options": [
+   "Code switching",
+   "Code mixing",
+   "Code transfer",
+   "Code changing"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "Learning Outcomes in language learning must aim to achieve :",
+  "options": [
+   "learning to use language for purposes",
+   "learning language rules first",
+   "learning language through memorization",
+   "language as instrument for writing"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "What is Language-in-education policy known as ?",
+  "options": [
+   "Multilingual education",
+   "| No-detention policy",
+   "Mother tongue based multilingualism",
+   "Three language formula"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "” “What does formative assessment refer to ?",
+  "options": [
+   "Continuous assessment with multiple mechanisms .",
+   "Portfolio assessment",
+   "Year-end written examination for promotion to next class",
+   "One time test with multiple choice questions"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": ", Rhymes and songs are",
+  "options": [
+   "language inputs for exposure to language .",
+   "for memorization",
+   "for learning the morals",
+   "learning vocabulary"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher of class one asks her learners to scribble, draw and write whatever children\nwant on the walls. What does she encourage here ?",
+  "options": [
+   "emergent literacy development",
+   "joy and humour",
+   "writing skill development",
+   "_ initiation to writing the letters of alphabets"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q118",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following is the Government of India’s programme to promote Indian\nlanguages and culture among school students ?",
+  "options": [
+   "Ek Bharat Shrestha Bharat",
+   "Bhasha Sangam",
+   "Multilingual education",
+   "Bhasha Bharat"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q119",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher of class VI divides her class into groups of five and reads out a paragraph of six\nsentences. Learners have to listen to the paragraph twice and work together to recreate\nthe paragraph, not the exact one but nearer to the meaning of the paragraph read out.\nWhat is this activity known as ?",
+  "options": [
+   "Listening activity",
+   "Dictation of sentences",
+   "Paragraph dictation",
+   "| Writing activity"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p2-evening-iv-q120",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P2",
+  "set": "Evening",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "Keeping a record of all the learning activities and learners performance to account for the\noverall achievement of learners is known as",
+  "options": [
+   "continuous assessment",
+   "portfolio assessment",
+   "summative assessment",
+   "assessment of learning"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ }
+]

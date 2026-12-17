@@ -1,0 +1,3054 @@
+[
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "Principle of cephalocaudal development suggests that :",
+  "options": [
+   "Rate of development is uniform across all cultures.",
+   "Development is discontinuous.",
+   "Development proceeds from head to toe.",
+   "Development proceeds from center to extremes."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is an example of gross motor skill ?",
+  "options": [
+   "Kicking a football",
+   "Threading a needle",
+   "Holding a pencil to write",
+   "Putting bead in a thread"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nSchool plays an important role in the socialization of the child.\nReason (R):\nReligious organisation is a primary agent of socialization.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true, but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "According to Jean Piaget's theory of cognitive development, at which stage most children\nbecome capable of applying logic in solving complex problems ?",
+  "options": [
+   "Sensorimotor",
+   "Preoperational",
+   "Concrete operational",
+   "Formal operational"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "Children modify their mental schemas when they encounter new infromation. In Jean Piaget's\nterms, this process is called",
+  "options": [
+   "Imitation",
+   "Accommodation",
+   "Assimilation",
+   "Verbalisation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "Which one of the following concepts is not explained by Lev Vygotsky ?",
+  "options": [
+   "The Social Contract orientation",
+   "Zone of proximal development",
+   "Private speech",
+   "Scaffolding"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "According to Lev Vygotsky,\nand thinking processes.",
+  "options": [
+   "Schemas",
+   "Social interactions",
+   "Genetic predispositions",
+   "Reflexes"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Thecorrect squence of levels of moral development according to Lawrence Kohlberg is :",
+  "options": [
+   "Pre-conventional, Conventional, Post-conventional",
+   "Pre-conventional, Non-conventional, Post-conventional",
+   "Post-conventional, Conventional, Pre-conventional",
+   "Conventional, Pre-conventional, Post-conventional"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "Progressive education suggests that______—_—_— should be the centre of educational planning.",
+  "options": [
+   "Exams",
+   "Teachers",
+   "Parents",
+   "Students"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "According to Howard Gardner, which type of intelligence an individual should possess to be a\nsuccessful poet and writer ?",
+  "options": [
+   "Intrapersonal",
+   "Linguistic",
+   "Bodily kinaesthetic",
+   "Spatial"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nA teacher should encourage her students to verbalise their thoughts while working on a given\nproblem.\nReason (R):\nLanguage and thought develop independent to each other.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true, but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "In your class, whenever a boy cries, other students tease him by saying, ‘Do not behave like\ngirls, boys do not cry’. Their statement reflects",
+  "options": [
+   "Gender Equity",
+   "Gender Equality",
+   "Gender Constancy",
+   "Gender Stereotype"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "Individual differences in preferred learning styles of students should be considered as",
+  "options": [
+   "hinderance to teaching-learning process",
+   "natural and obvious process of development",
+   "a kind of ‘abnormal behaviour’",
+   "a result of convergent thinking"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statement is not correct in context of ‘assessment for learning’ ?",
+  "options": [
+   "Assessment should be comprehensive.",
+   "Assessment should be continuous.",
+   "Assessment should be done using standardised tests.",
+   "Self-assessment by students should be a part of assessment for learning."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Which one of the following question asked by the teacher promotes creativity and\nproblem-solving attitude among children ?",
+  "options": [
+   "What is your name ?",
+   "How can you reduce pollution in your city ?",
+   "Where do you live ?",
+   "When did India get independence ?"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "Socio-cultural knowledge carried by students belonging to marginalised groups should be",
+  "options": [
+   "considered irrelevant to the teaching-learning process.",
+   "valued and considered important for teaching-learning process.",
+   "ignored and avoided to be included in teaching-learning process.",
+   "considered ‘inferior’ than socio-cultural knowledge carried by other studetns."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "While students with Autism face challenges in certain domains, they typically carry strength for",
+  "options": [
+   "attention to minute detail",
+   "effective communication",
+   "cognitive flexibility",
+   "accurately understanding social situations"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "Dyslexia is a",
+  "options": [
+   "specific learning difficulty",
+   "sensory impairment",
+   "part of Autism Spectrum Disorder",
+   "hearing disability"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following factor becomes a barrier for the inclusion of students with visual\nimpairment ?",
+  "options": [
+   "Tactile pictures",
+   "Hand-written notes",
+   "Audio-taped lectures",
+   "Braille books"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "Students with Attention Deficit Hyperactivity Disorder (ADHD) typically exhibit :",
+  "options": [
+   "High concentration",
+   "Impulsivity",
+   "Organised workspace",
+   "Ability to be still for long hours"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nFor meaningful learning, students should be provided with ample opportunities to actively\nconstruct knowledge.\nReason (R):\nLearning is a process of passive acquisition of knowledge.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true, but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "What should be the nature of subject content to make learning effective ?",
+  "options": [
+   "Very abstract and complex",
+   "Presented in disconnected chunks",
+   "Related to students’ socio-cultural context",
+   "Too easy and over-simplified"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "Reflecting on one’s own thinking process is called",
+  "options": [
+   "Memorisation",
+   "Metacognition",
+   "Conditioning",
+   "Assimilation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "As per social-constructivism approach of learning, which of the following is not an effective way\nof meaningful learning ?",
+  "options": [
+   "Self-initiated enquiry",
+   "Active engagement in discussions",
+   "Discovery learning",
+   "Passive imitation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "To develop problem-solving skills among students, it is important to foster\namong them.",
+  "options": [
+   "functional fixedness",
+   "convergent thinking",
+   "divergent thinking",
+   "egocentricism"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "Alternative conceptions held by students should be _____ by the teacher because they are",
+  "options": [
+   "ignored, extremely erroneous",
+   "attended properly, significant in the process of learning",
+   "dealt strictly, result of highly irrational thinking",
+   "promoted, significant in labelling of students"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Students are likely to experience _____ when they believe that their efforts will not make\nany difference to the outcome of task.",
+  "options": [
+   "learned helplessness",
+   "intrinsic motivation",
+   "pride",
+   "relief"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is an example of intrinsic motivation ?",
+  "options": [
+   "Participation in discussions to gain knowledge.",
+   "Participation in discussions to win cash prize.",
+   "Participation discussions to influence peers.",
+   "Participating in discussions to avoid punishment."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "What kind of goals should a teacher promote among her learners ?",
+  "options": [
+   "Approach-oriented mastery goals",
+   "Avoidance-oriented mastery goals",
+   "Approach-oriented performance goals",
+   "Avoidance-oriented performance goals"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following skill should notbe promoted among students ?",
+  "options": [
+   "Metacognition",
+   "Reflection",
+   "Creativity",
+   "Docility"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "IfA and B are digits and\n623\n-41A\nBos\nthen which of the following is true ?",
+  "options": [
+   "A=5,B=2",
+   "A=1,B=2",
+   "A=5,B=1",
+   "A=5,B=0"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "James arranged some flowers in 4 columns such that each column has 6 flowers in it. If Jaleel\nwants to arrange these flowers in 8 columns, how many flowers should be there in each\ncolumn so that each column contains equal number of flowers ?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "Three friends visited a sweetshop, where the shopkeeper gave them ‘Vadas’ in three plates.\nTotal number of ‘Vadas’ was 12. The number of vadas of these plates, if arranged properly,\nwere consecutive three even numbers. What was the maximum number of Vadas kept in a\nplate ?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "Latheef wrote numbers 2 to 50 on a sheet of paper. He encircled 2 and struck of all multiples of\n2. Then, he encircled the least number which was not encircled or struck off. Then, he struck of\nall multiples of that least number, He repeats this process until all the numbers are over. Then,\n|. 17 is encircled.\nll. 17 is a prime number.\nNow, which of the following options is correct ?",
+  "options": [
+   "Lis true and II is a correct explanation for it.",
+   "| is not true, but Il is true.",
+   "| is true, but II is not a correct explanation for it.",
+   "| is not true and Il is not a correct explanation for it."
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "Hanna has 10 cards on which digits 0 to 9 are written. She wants to make a three-digit number\nusing these cards without repetition. If she used cards bearing 4 and 5, then the number of\nthree-digit numbers she can form, which are divisible by 9, is",
+  "options": [
+   "2",
+   "6",
+   "10",
+   "12"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "Three cups A, B and C can have pebbles of equal size in the following manner :\nA has a capacity of 4 pebbles.\nB has a capacity of 6 pebbles.\nC has a capacity of 12 pebbles.\nTo fill a pit, C has to be used 2 times. Suppose that pit has to be filled, using A and B only. If\ncup B is used 2 times, then how many times does cup A have to be used ?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "Value of 53 tight angles is equal to",
+  "options": [
+   "450°",
+   "480°",
+   "485°",
+   "495°"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-stem"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "A parallelogram has following number of lines of symmetry :",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "Identify the shape with the following properties :\nA. It has 4 sides.\nB. Itisa closed figure.\nC. Opposite sides are parallel.\nD. Allangles are equal.",
+  "options": [
+   "Only rectangle",
+   "Only square",
+   "Rectangle or square",
+   "Only kite"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "The following letters represent money :\nA=2 10.00; B= 220.00; C=25.00;\nD=22.00;E=20.50.\nWhich of the following combination is not equal to 45.50 ?",
+  "options": [
+   "A=4,B=0,C=0,D=2,E=3",
+   "A=0,B=2,C=1,D=0,E=1",
+   "A=2,B=1,C=1,D=0,E=1",
+   "A=1,B=2,C=0,D=0,E=1"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "Arectangular sheet of paper of sides 4 cm and 6 cm is divided into 4 equal small rectangles.\nThen, area of each small rectangle will be",
+  "options": [
+   "4 cm?",
+   "6 cm*",
+   "12cm",
+   "24m"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "Teacher gives the following objects to keep in two pans of the balance such that first object in\nfirst pan and second object in second pan.\nChoose the correct option from the following, in which the first pan is down :",
+  "options": [
+   "1 Notebook, School bag with all books",
+   "1 Notebook, 1 Chalk",
+   "1 Geometry box, 5 Text books",
+   "1 Pencil, 1 Geometry box"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "The number of students in different sections A, B, C, D and E, of a class are given in the\nfollowing table :\nSection _____ A B Cc D E\nNumber of, 40 43 42 32 36\nStudents\nIn which pairs of sections is the difference between number of students the same ?",
+  "options": [
+   "A, C and D, E",
+   "A, B andC, D",
+   "A, EandD,E",
+   "A, C andB, E"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "What is the average of first five prime numbers ?",
+  "options": [
+   "5",
+   "5.2",
+   "5.5",
+   "5.6"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "Identify the next two entries in the following pattern :\n1,273,.F, 5; 6.7) EOI. n 5",
+  "options": [
+   "11, T",
+   "T, 12",
+   "E, 12",
+   "E,T"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "The sum of any two Natural Numbers is a Natural number - this property of Natural numbers is\nreferred to as",
+  "options": [
+   "Closure property",
+   "Distributive property",
+   "Commutative property",
+   "Associative property"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "Ateacher asks a child to draw a quadrilateral and then to convert it into a parallelogram. The\nchild is able to do it. At which level of Van-Hiele’s theory of geometric thinking is the child ?",
+  "options": [
+   "Axiomatic",
+   "Visualization",
+   "Analysis",
+   "Formal deduction"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework 2005, for children to enjoy mathematics",
+  "options": [
+   "Extra questions for practice should be included in each chapter.",
+   "Students should solve unit-end exercises.",
+   "Difficult topics should not be included in mathematics assessment.",
+   "Real life experiences of students should be a part of mathematics textbooks."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "Ms. Roohi, a primary class Mathematics teacher asks her students to explain their answers\nafter solving a given problem. She does the same for every correct or incorrect answer given\nby the student. The purpose of Ms. Roohi is to",
+  "options": [
+   "understand the thinking process of her students while solving the problem to arrive at an answer.",
+   "save her time of checking the answers of the students.",
+   "integrate English language class with Mathematics class.",
+   "prepare her students for the upcoming school inspection"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following is/are way(s) to enhance the skill of mathematical communication\namong primary school children ?\nA. Provide opportunities to solve problems based on a model problem solved by\nthe teacher.\nB. Ask the children to represent the given information in a clear and an organised\nway.\nC. Provide opportunities to children to draw simple conclusions on their own and\nexplain their reasoning.\nChoose the correct option :",
+  "options": [
+   "AandB",
+   "B and Cc",
+   "A andc",
+   "Only B"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework 2005, one of the main goals of Mathematics\neducation is mathematisation of the child’s thought process. Which of the following reflects the\nmeaning of above statement most appropriately ?",
+  "options": [
+   "It is more important to know how to develop mathematical thinking and ability to handle abstractions in children than to focus on how much mathematics a child knows.",
+   "Mathematics education should focus on including only those topics in Mathematics curriculum which are useful in daily life.",
+   "Mathematics is useful in daily life hence solving problems in mathematics will mathematize the child’s mind.",
+   "Itis important to know how to solve various problems in mathematics, hence focus should be on including maximum topics in mathematics curriculum."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "Achild solved the problem on addition of fractions in the following way :\n1.1.2\nogee\n2\nWhich of the following is least appropriate in the given context ?",
+  "options": [
+   "The child does not know the algorithm of addition of two fractions.",
+   "The child does not know how to find L.C.M.",
+   "The child does not know equivalent fractions.",
+   "The child does not know addition of numbers."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "As aprimary class Mathematics teacher, which of the following examples would you consider\nmost appropriate to assess students’ ability for mathematical representation ?\nA. Ability to use numerals to represent numbers\nB. Ability to draw a histrogram to represent frequency distribution\nC. Ability to draw pictographs to represent data\nChoose the correct option :",
+  "options": [
+   "AandB",
+   "B and C",
+   "A and C",
+   "Only A"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "When asked to write 109, a primary grade student wrote the number as 19. Which of the\nfollowing is most appropriate in the context of error made by the student ?",
+  "options": [
+   "Revisit the concept of place value with a focus on zero as a place-holder.",
+   "Ask the child to memorise the counting from 1 to 150 and then write in his notebook.",
+   "Write the numbers from 99 to 110 on blackboard and underline",
+   "Ask the child to see the correct answer from the notebook of his peers."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "The statement “Opportunities for children to engage with the cultural and historical significance\nof Mathematics could be seen as a potential for building their interest and positive attitudes\ntowards Mathematics”",
+  "options": [
+   "is true, but cannot be used for primary school curriculum as primary school children are too young to appreciate cultural and historical values of Mathematics.",
+   "is true and such opportunities are needed to be provided to the primary school children to promote their interest in Mathematics.",
+   "is not true as it can be a part of History or Social Science but not Mathematics curriculum.",
+   "is not true as it will divert children’s thinking from Mathematics to History and Culture."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "The contrapositive of the statement “If 10 is greater than 7, then 11 is greater than 8 is”",
+  "options": [
+   "If 11 is greater than 8, then 10 is greater than",
+   "If 11 is not greater than 8, then 10 is not greater than",
+   "If 11 is not greater than 8, then 10 is greater than",
+   "If 11 is greater than 8, then 10 is not greater than"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "Arrange the following in the most appropriate sequence to teach the concept of place value of\ntwo-digit numbers to Class-l learners :\nA. Use picture chart to pictorially represent a number in terms of tens and ones\nB. Write the number in the expanded form\nC. Use base 10 blocks, beads, tokens, etc. for bundling activities to represent\ntwo-digit numbers\nD. Represent tens and ones in each number as T and O\nChoose the correct option :",
+  "options": [
+   "D,A,C,B",
+   "C,B,D,A",
+   "A, D, B,C",
+   "C,A,D,B"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "As per Fundamental Principles of National Education Policy (NEP) 2020, the achievement of\nfoundational literacy and numeracy by all students needs to be ensured by",
+  "options": [
+   "Grade 1",
+   "Grade 2",
+   "Grade 3",
+   "Grade 5"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is the most appropriate activity to introduce the concept of measurement\namong primary grade learners ?",
+  "options": [
+   "Giving a meter scale to children to measure the length of their mathematics textbook.",
+   "Asking the children to use a wooden duster as a weight on a balance to find out which objects are heavier or lighter than the duster.",
+   "Asking children to approximate the sum of two numbers, 38 and",
+   "Asking children to estimate the weight of their peers."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "Mr. Jafar, a Class-| teacher prefers to use oral questioning over paper-pencil test to assess\nchildren’s learning in Mathematics. Which among the following is/are most appropriate in the\ngiven context ?\nA. He can gather information about the children’s learning and can use it for\nmodifying his pedagogy\nB. He can save a lot of time checking the notebooks and test papers of the\nchildren\nC. It will help in enhancing children’s mathematical communication skills\nChoose the correct option :",
+  "options": [
+   "AandB",
+   "Only (C)",
+   "B andC",
+   "A andC"
+  ],
+  "flags": [
+   "ocr-options",
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "You are at the railway station and you have to go to your hotel. You follow the route suggested\nby the map. As per map you first go 60 m due East, then 200 m due North, then 350 m due\nWest and then finally 40 m due North to reach the hotel. With respect to the hotel the direction\nof the railway station is",
+  "options": [
+   "North-East",
+   "North-West",
+   "South-East",
+   "South-West"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "Meena rushed to the rooftop to see the sighting of moon in order to celebrate",
+  "options": [
+   "Nuakhai",
+   "Pongal",
+   "Karwa Chauth",
+   "Basant Panchami"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "aA boy boarded a train on 3\" September, 2022 at Surat for Nagercoil. The train started at 16:15\nhours from Surat and reached Nagercoil on 5\" September, 2022 at 04:45 hours. If the distance\ncovered by the train is 2119 km during this time-interval, the average speed of the train is",
+  "options": [
+   "56.1 km/h",
+   "58.3 km/h",
+   "59.2 km/h",
+   "62.4 km/h"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "The first Indian woman who has spent more than six months in space is",
+  "options": [
+   "Wahida Prism",
+   "Karnam Malleswari",
+   "Bachendri Pal",
+   "Sunita Williams"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q65",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "The sanitation facilites created by the Sulabh are used by over 10 million people everyday.\nWho is the founder of Sulabh International ?",
+  "options": [
+   "Bindeshwar Pathak",
+   "Vinoba Bhave",
+   "Baba Amte",
+   "Anna Hazare"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "The process of cooling due to evaporation is slow when the atmospheric temperature",
+  "options": [
+   "increases and the wind speed is high.",
+   "increases and the wind speed is low.",
+   "decreases and the wind speed is low.",
+   "decreases and the wind speed is high."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "An EVS teacher of class V asked the students to list the anthropogenic causes of earthquake.\nRavi wrote the correct cause as",
+  "options": [
+   "Voleanic eruption",
+   "Mining activities",
+   "Movement of tectonic plates",
+   "Landslide induced earthquake"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "House protects us from heat, cold, rain and dust. Caravan is a house on",
+  "options": [
+   "Wheels",
+   "Boats",
+   "Snow",
+   "Railway tracks"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "Select a pair of Union Territories of India from the following :",
+  "options": [
+   "Nagaland and Mizoram",
+   "Tripura and Jharkhand",
+   "Jharkhand and Chandigarh",
+   "Ladakh and Jammu and Kashmir"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is ‘Gender parity’ ?\nA. Absence of discrimination on the basis of a person’s sex\nB. Understanding socially determined differences between men and women\nC. Ability to perceive existing gender differences and issues\nD. Same educational sources received by persons of any gender",
+  "options": [
+   "AandB",
+   "C andD",
+   "B andC",
+   "A and D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "With respect to the location of the capital of India, the directions of Lucknow (capital of Uttar\nPradesh) and Chandigarh (capital of Punjab) respectively are",
+  "options": [
+   "North-East and South-West",
+   "North-West and South-East",
+   "South-West and North-East",
+   "South-East and North-West"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "In separation process, what part of bajra is used in the mortar for crushing ?",
+  "options": [
+   "Stems",
+   "Seeds",
+   "Cobs",
+   "Flowers"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Places where the temperature does not usually drop below 0°C are",
+  "options": [
+   "Kanpur, Raipur",
+   "Leh, Ladakh",
+   "Joshimath, Manali",
+   "Kedarnath, Amarnath"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "A cook is making biryani and he wants to separate the rice and water. What method will he use\n2",
+  "options": [
+   "Evaporation",
+   "Winnowing",
+   "Decantation",
+   "Hand Picking"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following are omnivores ?",
+  "options": [
+   "Crow, Pig, Human",
+   "Rabbit, Cow, Horse",
+   "Tiger, Lion, Wolf",
+   "Goat, Elephant, Pig"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "EVS curriculum at the primary level follows an environmental approach. This means that EVS\ncurriculum is\nA. forthe environment\nB. through the environment\nC. about the environment\nD._ by the environment",
+  "options": [
+   "B, C andD",
+   "A, B andD",
+   "A, B and C",
+   "A, C andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following terms describe EVS ?\nA. Exploration of environment\nB. Interaction with environment\nC. Information about environment",
+  "options": [
+   "A, B and C",
+   "AandB",
+   "A and C",
+   "B andC"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "The purpose of conducting ‘Observation’ activities in EVS is to\nA. Collect random similarities and differences\nB. Create awareness about objects around us\nC. Seek information from children about their previous knowledge\nD. Seek information from the object to extend children’s ideas and understanding",
+  "options": [
+   "AandD",
+   "A andB",
+   "B andC",
+   "A andc"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "In the EVS book of class V, an example of a plant that hunts ‘Nepenthes’ has been given.\nWhat will be most suitable for a teacher to do while discussing this ?",
+  "options": [
+   "To explain to students why this plant hunts.",
+   "Ask students why this plant hunts.",
+   "To ask students to search reason why this plant hunts.",
+   "Ask students to think why some animals hunt."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "Raziya is performing an experimental activity which was performed by her teacher earlier. She\ncommits a mistake. What should her teacher Roshan do ?",
+  "options": [
+   "He should correct the mistake.",
+   "He should not correct the mistake.",
+   "He should point out her mistake and explore the correct answer for her.",
+   "He should point out the mistake and let her explore the correct answer."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "EVS curriculum follows a thematic approach because",
+  "options": [
+   "One teacher can teach all EVS topics easily.",
+   "Thematic approach develops a differentiated understanding of EVS topics.",
+   "Thematic approach breaks the barriers of subject boundaries.",
+   "A subject-centred approach will have thick text books."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q82",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following themes/subthemes could be related to the competency given below ?\n“Evaluates various forms of discrimination in society.”",
+  "options": [
+   "Environment",
+   "Fuel",
+   "Work and play",
+   "Plants"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "Binu, an EVS teacher of class V asks students to conduct survey in their neighbourhood about\nwater consumption and family size. What process skills is being promoted by this activity ?\nA. Questioning\nB. Measuring\nC. Communicating\nD._ Inferring\nE. Making and using models",
+  "options": [
+   "A, Band Cc",
+   "B, C andD",
+   "C, DandE",
+   "A, C andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "Gopaba asks students to bring rose flowers to teach the process of making Gulkand. Hetal\ncomplains to Gopaba that Rashi has stolen rose from the neighbouring house. What should\nGopaba do ?\nA. He should teach the students the process of making Gulkand.\nB. He should make a plan to develop a school garden with the help of gardener\nto plant flowering plants.\nC. He should make a plan to develop a school garden with the help of students\nto plant flowering plants.\nD. He should ask Hetal to plant a rose plant in school garden and take its care\nuntill it flowers.",
+  "options": [
+   "AandB",
+   "A and C",
+   "AandD",
+   "C and D"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q85",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "Nature of EVS at Primary level is",
+  "options": [
+   "Integrated",
+   "Intradisciplinary",
+   "Correlation of subjects",
+   "Combination of subjects"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Gul took the students of class III for a visit to a garden. There were several plants and trees\nthere. Which of the following will be most appropriate for the EVS ?",
+  "options": [
+   "Names of trees and plants",
+   "Scientific characteristics of trees and plants",
+   "Medicinal names of trees and plants",
+   "Environmental situations in which trees and plants grow"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "EVS classroom will need to provide opportunities to children to be able to progressively ask",
+  "options": [
+   "Lower order questions",
+   "Higher order questions",
+   "Simple questions",
+   "Complex questions"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "Rezi holds a bangle before moon and says, “My bangle is larger than the moon since it fits\ninside the bangle.” The following processes are involved in her statement in which sequence ?\nA. Comparison\nB. Logic\nC. Observation\nD. Inference\n(V/A B'- 5 Gi_y D\n2)D.C_,B_4A\n3)C _,A − _,B—.D\n(4)B_.D-,A—,C\nTaft ate FH arast et wad & ate Hed Z, “A aT ale a aT Z, PTH Ate\net F at tal el” Sah ae F Perit wise eer aa Haat = ?\nA. qt\nB. ah\nC. aarirrt\nD. front\n()A—+B—C—D\n(2)D-4C—+B-—GA\n3)C_+A—.B—.D\nBir — Aree",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "What will be the correct sequence of following components of CCE ?\nA. Continuous observation, classroom teaching review and planning\nB. Wide range of teaching-learning experiences to be provided to children\nC. Continuous improvement in teaching-learning process\nD. Determination of levels of development with desired skills\nMA − 4,B—,C—,D\n(2)B4A − 4C—, D\n3)D_, C_,B_4A\n4) c _,D—,A − 4B\naaa Ua Fae yeaa Tha oh eater has wet a Tel AA AT STAT ?\nA. aad aac, Ha fren after wa Pater\nB. Feat at Soest Here ort art Prasanna aarat Ft sara\nC. fererm-aferrs sitar 4 freaz Fare\nD. wafer eaarat & ara are eae at Fao\n()Ac+iBi+ 6 oD\n@Q)Bi+y A+ OC eeD\n(3)D-4C4B-4A\n(4)C _+D—+A-+B",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "The most appropriate strategy for teaching water availability and its reuse or recycling in EVS\ncanbe",
+  "options": [
+   "Discussion",
+   "Projects and discussion",
+   "Interview",
+   "Experiment"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 91,
+  "part": "IV",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie’s amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "question": "Marie was a bright child and had a/an _____ personality.",
+  "options": [
+   "reserved",
+   "introvert",
+   "cheerful",
+   "emotional"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 92,
+  "part": "IV",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "question": "Marie was _____ when she could not study at the University in Warsaw.",
+  "options": [
+   "dejected",
+   "angry",
+   "anxious",
+   "worried"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 93,
+  "part": "IV",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "question": "Marie _____ when she left Poland and travelled to France to enter the Sorbonne, a\nFrench University.",
+  "options": [
+   "respected the authorities",
+   "challenged the authorities",
+   "acted submissively",
+   "acted remorsefully"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 94,
+  "part": "IV",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "question": "The Curies’ _____ collaboration helped unlock the secrets of the atom.",
+  "options": [
+   "competitive",
+   "ferocious",
+   "strained",
+   "friendly"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 95,
+  "part": "IV",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "question": "Pierre was Marie's",
+  "options": [
+   "friend",
+   "father",
+   "husband",
+   "competitor"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 96,
+  "part": "IV",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "question": "Pierre died due to",
+  "options": [
+   "a fatal illness",
+   "an accident",
+   "long exposure to radium",
+   "old age"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 97,
+  "part": "IV",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.\nRead the following statements :\n(A) Marie was disappointed when she was not admitted to the University in Warsaw\nbecause of her poor grades.",
+  "question": "(B) Radium is the only radioactive substance and is thus in high demand.",
+  "options": [
+   "(A) is true and (B) is false",
+   "(A) is false and (B) is true",
+   "Both (A) and (B) are true",
+   "Both (A) and (B) are false"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 98,
+  "part": "IV",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "question": "‘Exuberance’ in para 2 is used as a/an",
+  "options": [
+   "Noun",
+   "Verb",
+   "Adverb",
+   "Adjective"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 99,
+  "part": "IV",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "question": "Marie is remembered to this day because she _____ radium, a radioactive substance.",
+  "options": [
+   "designed",
+   "imagined",
+   "invented",
+   "discovered"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 100,
+  "part": "IV",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nItis the loveliest gift of all.",
+  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. _____ 13\nAccording to the poet the best gift is the gift of _____ P",
+  "options": [
+   "wealth",
+   "customs",
+   "health",
+   "education"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 101,
+  "part": "IV",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nItis the loveliest gift of all.",
+  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. _____ 13\nWhich of the following is the main idea of this poem?",
+  "options": [
+   "To spread light amongst people",
+   "To spread literacy",
+   "To achieve economic independence as a nation",
+   "To give beautiful gifts to needy persons"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 102,
+  "part": "IV",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nIt is the loveliest gift of all.",
+  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. 13\nThe inability to read or write is known as",
+  "options": [
+   "famine",
+   "ignorance",
+   "illiteracy",
+   "desperation"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 103,
+  "part": "IV",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nItis the loveliest gift of all.",
+  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. _____ 13\nAccording to the poet, which of the following statements is not true ?",
+  "options": [
+   "We should teach at least one person.",
+   "We should advertise about our coaching centres.",
+   "Literacy can awaken the people from ignorance.",
+   "The gift of knowledge is the best gift of all."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 104,
+  "part": "IV",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nItis the loveliest gift of all.",
+  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. _____ 13\n‘deed’ in line 13 relates to something that you",
+  "options": [
+   "speak",
+   "write",
+   "read",
+   "do"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 105,
+  "part": "IV",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nIt is the loveliest gift of all.",
+  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. 13\nThe rhyme pattern in the second stanza is",
+  "options": [
+   "abeb",
+   "abab",
+   "abca",
+   "aabe"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "According to Noam Chomsky, Language Acquisition Device (LAD) helps children to",
+  "options": [
+   "imitate the language spoken by adults.",
+   "generate grammar rules.",
+   "learn a second language easily.",
+   "interact with other children."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "While teaching language to class-V, Mr. Lal relates the text to the child’s background, customs,\nand traditions. Which principle of language teaching is Mr. Lal applying?",
+  "options": [
+   "Principle of accuracy",
+   "Principle of grouping",
+   "Principle of practice",
+   "Principle of linking with life"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "The languages spoken in Goa are Konkani, Marathi, English, Hindi and Portuguese.\nThis means that Goa is a",
+  "options": [
+   "multilingual State",
+   "monolingual State",
+   "bilingual State",
+   "State where languages are taught"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "While teaching grammar at the primary level, a teacher should use _____ method to make\nthe class engaging and interactive.",
+  "options": [
+   "Textbook",
+   "Translation",
+   "Inductive",
+   "Deductive"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "Passive vocabulary consists of words that are",
+  "options": [
+   "used occasionally",
+   "used frequently",
+   "words used by linguists",
+   "words used by authors"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "What is nottrue about errors in the following statement?",
+  "options": [
+   "Errors hinder the language learning process.",
+   "Errors are not always bad.",
+   "Errors are crucial aspects of the language learning process.",
+   "Errors help to understand the process of second language acquisition."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "Imagine that you are the secretary of an activity club interviewing a linguist who is invited to\nchair a seminar in your school. Ask him about his profession, his hobbies, and his future plans.\nThis kind of activity can be",
+  "options": [
+   "listening and writing activity",
+   "speaking and writing activity",
+   "reading and listening activity",
+   "listening and speaking activity"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "Writing to provide factual information such as ‘Why the Earth revolves around the Sun’ can be\ncategorised under",
+  "options": [
+   "expository writing",
+   "persuasive writing",
+   "narrative writing",
+   "descriptive writing"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following statement is not true?\nLiterature should be used with students because",
+  "options": [
+   "itis very motivating.",
+   "itis not found in the syllabus.",
+   "it helps students to understand another culture.",
+   "itis the basis for language acquisition."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "The purpose of a diagnostic test in language learning is to",
+  "options": [
+   "plan and prepare a question paper for summative assessment.",
+   "know the gaps in the learner’s understanding.",
+   "test the language proficiency of students for providing them jobs.",
+   "assess the suitability of a candidate for a specific programme."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "Which language is regarded as a second language in India?",
+  "options": [
+   "Sanskrit",
+   "Hindi",
+   "English",
+   "Urdu"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "‘There is no inherent relationship between the words of a language and their meaning.’ This\nstatement refers to",
+  "options": [
+   "Language is unique.",
+   "Language is vocal.",
+   "Language is arbitrary.",
+   "Language is dynamic."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q118",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "Which is the best method to teach grammar?",
+  "options": [
+   "Lecture",
+   "Practice drill",
+   "Translation",
+   "Inductive - Deductive"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q119",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "A‘Sight word’ is a vocabulary item that",
+  "options": [
+   "is to be learnt by heart.",
+   "the reader recognises and finds meaningful when seen, without a complicated analysis.",
+   "helps in judging the effectiveness of the author's style.",
+   "is less encountered."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-20-p1-morning-iv-q120",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-20",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "In aclassroom based on emergent literacy approach, children should use",
+  "options": [
+   "conventional primers.",
+   "interact with different kinds of written and spoken material.",
+   "worksheets containing drill exercises.",
+   "oral drill practices."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ }
+]

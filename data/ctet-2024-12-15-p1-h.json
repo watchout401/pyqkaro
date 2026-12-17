@@ -1,0 +1,3817 @@
+[
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "Mastery Oriented learners typically attribute success to __________ and failure to __________.",
+  "options": [
+   "ability and good luck; task difficulty",
+   "ability and effort; bad luck",
+   "ability and good luck; low ability",
+   "ability and effort; insufficient effort"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statement represents ‘Proximodistal’ principle of development ?",
+  "options": [
+   "Development is multidirectional and multidimensional.",
+   "Identical twins living in different cultures can develop at different rates.",
+   "Children develop ability to grasp the ball before putting beads in thread.",
+   "Children develop ability to sit up before standing."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "According to Vygotsky children speak to themselves :",
+  "options": [
+   "To aid thought and for self-regulation.",
+   "To provide self-reinforcement when adults are ignoring them.",
+   "Because they are egocentric.",
+   "Because their thought is illogical. ﬂ"
+  ],
+  "flags": [
+   "odd-chars"
+  ],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "Challenges in social communication are evident in :",
+  "options": [
+   "Attention deficit hyperactivity disorder",
+   "Cerebral palsy",
+   "Autism Spectrum Disorder",
+   "Learning Disabilities"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "According to Vygotsky’s theory of learning and development, which of the following is an example\nof scaffolding ?",
+  "options": [
+   "Breaking a task down into smaller steps and providing support as needed.",
+   "Providing a student with a grade for their work as motivation.",
+   "Providing a student with a reading assignment and asking them to answer questions independently.",
+   "Demonstrating a skill to a student and then having them master it on their own."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "Dysgraphia is characterised by :",
+  "options": [
+   "Delayed motor skills",
+   "Difficulties in writing",
+   "Lack of reading fluency",
+   "Repetitive behavioural patterns"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "In order to help students to become good problem solvers, a teacher should emphasize on the\npractice of :",
+  "options": [
+   "focusing on information that confirms existing beliefs and preconceptions.",
+   "approaching problems in a particular fixed fashion.",
+   "breaking large complex problems into smaller manageable problems.",
+   "centering only on one particular piece of information related to problem."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) : Teachers should use multisensory materials to cater to needs of students in an\ninclusive classroom.\nReason (R) : Inclusive classrooms should adopt standardization of curricular materials as well\nas assessment strategies.\nChoose the correct option :",
+  "options": [
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "In the constructivist view :",
+  "options": [
+   "Individuals are passively influenced by environmental events.",
+   "Individuals are conditioned to learn new behaviours.",
+   "Learning is extending and transforming the current understanding.",
+   "Learning is simply writing associations on the blank slates of our brains."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) : Effective teachers familiarize themselves with daily lives and socio-cultural\nbackgrounds of learners.\nReason (R) : Learning takes place in a social context.\nChoose the correct option.",
+  "options": [
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Meaningful learning is primarily NOT about :",
+  "options": [
+   "memorizing information",
+   "understanding the concept",
+   "constructing knowledge",
+   "developing skills"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) : Teacher should encourage boys of her class to participate in sports while assigning\nart decoration to girls.\nReason (R) : Children acquire gender roles primarily because of the underlying biological\ndifferences.\nChoose the correct option.",
+  "options": [
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "Kinesthetic learners prefer to learn through __________.",
+  "options": [
+   "seeing",
+   "touching",
+   "doing and moving",
+   "listening"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "According to Howard Gardner while a scientist would exhibit high __________ Intelligence, a\nsculptor would have high __________ Intelligence.",
+  "options": [
+   "Naturalistic; Spatial",
+   "Transductive; Spatial",
+   "Logical-mathematical; Bodily Kinesthetic",
+   "Spatial; Bodily Kinesthetic"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Inclusion needs to be promoted through :\n(i) Flexible curriculum (ii) Cooperative learning\n(iii) Segregation and labelling (iv) Accessibility of building",
+  "options": [
+   "(ii) (iii) (iv)",
+   "(i) (ii) (iii) (iv)",
+   "(i) (ii) (iii)",
+   "(i) (ii) (iv)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "Children learn better if they experience :",
+  "options": [
+   "Low level of alertness during activity",
+   "Moderate level of excitement to learn",
+   "High degree of anxiety to perform",
+   "Learned helplessness"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) : Children below the age of 5 - 6 years should not be pressurized to write ‘properly’\nand ‘within the lines’.\nReason (R) : Children gain a control of finer motor skills from 5 - 6 years onwards.\nChoose the correct option.",
+  "options": [
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "Children often come up with their own explanations of events around them. On being probed as\nto why does it rain Sia says - “God was tired of carrying the buckets of water on his shoulders”.\nSuch explanations :",
+  "options": [
+   "Depict that children have an egocentric view and cannot consider other’s viewpoint.",
+   "Illustrate that children are not capable of any reasoning.",
+   "Prove that children’s thinking is much lesser than adults quantitively.",
+   "Indicate that children have naïve understanding rooted in their cultural context with which they try to understand events."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Piaget described cognitive development as occurring in :",
+  "options": [
+   "A continuous continuum",
+   "Four overlapping culture specific stages",
+   "Four qualitatively different stages",
+   "Three progressive levels"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "During play time at school, Rishab, a 7-year-old boy picked a doll to play with. Some of his peers\nmade fun of him for his choice of toy. As a teacher who wants his students to grow up with gender\nrole flexibility, which of the following would be the best response to the situation by the teacher ?",
+  "options": [
+   "Talk to Rishabh that dolls are suitable for girls and boys should not play with dolls.",
+   "Tell Rishabh that he should play with something else because his friends won’t approve of him playing with doll.",
+   "Let Rishabh play with doll and tell other children that they can also choose any toy of their choice.",
+   "Quitely take away the doll and give a car toy to Rishabh without saying anything."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "In developmental terms, a time frame where an individual upholds an amplified sensitivity to\nparticular incentives for developing particular skills to function in an efficient manner is referred\nto as __________ of development.",
+  "options": [
+   "Incentive period",
+   "Stimulus period",
+   "Critical period",
+   "Encoding period"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "In order to cater to needs of students struggling with Attention Deficit Hyperactivity Disorder\nteachers should avoid :",
+  "options": [
+   "Creating distractions and making noises",
+   "Flexibility in curricular materials and instructions",
+   "Breaking the task into small easily manageable parts",
+   "Using multi-sensory materials"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "Lawrence Kohlberg argued that :",
+  "options": [
+   "moral development in children occurs in a continuous manner.",
+   "there are cultural differences in moral reasoning of children.",
+   "moral development occurs progressively in stages.",
+   "there are gender differences in moral reasoning of children. ‹"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "At which level of Kohlberg’s moral development does individual’s ethical behavior mainly depends\non the mindset that “what do people think of me”?",
+  "options": [
+   "Postconventional",
+   "Non-conventional",
+   "Preconventional",
+   "Conventional"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "According to Jean Piaget a child who is unable to understand the logic behind simple mathematical\nreversals such as 4+5=9 so 9−5=4, it is because of :",
+  "options": [
+   "animistic thinking",
+   "irreversibility",
+   "egocentrism",
+   "perceptual centration"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) : Teachers should distance themselves from students and place primary\nresponsibility for learning on them only.\nReason (R) : Learning takes place affectively in an authoritative rather than a democratic\nenvironment.\nChoose the correct option.",
+  "options": [
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) : Scaffolding provided by the teachers hinders the learning process of children.\nReason (R) : Lev Vygotsky proposed that children learn independently by acting upon and\nmanipulating the environment.\nChoose the correct option :",
+  "options": [
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following correctly describes extrinsic motivation ?",
+  "options": [
+   "Motivation that comes from environmental consequences.",
+   "Motivation that comes from a sense of personal satisfaction.",
+   "Motivation that comes from personal enjoyment of the task.",
+   "Motivation that comes from internal factors."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "Two important cognitive development milestones of sensorimotor stage of Piaget’s theory of cognitive\ndevelopment are :",
+  "options": [
+   "Animism and Transformation",
+   "Classification and seriation",
+   "Object permanence and deferred imitation",
+   "Reversibility of thought and hypothetic-deductive reasoning"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "Children -",
+  "options": [
+   "Are born unruly and need to be socialized.",
+   "Come into this world with genetic codes that determine their destiny.",
+   "Are greatly influenced by the social cultural context they grow up in.",
+   "Come into this world as tabula rasa or blank slate. ’ìÊ -"
+  ],
+  "flags": [
+   "hindi-residue",
+   "odd-chars"
+  ],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "What is the result when 7 kg 7 g is subtracted from 9 kg ?\n9 kg",
+  "options": [
+   "1.93 kg",
+   "1.093 kg",
+   "1.3 kg",
+   "1.993 kg"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "In class III, 150 children were asked to name their one favourite fruit and results for 5 favourite\nfruits were written in the form of the following table :\nName of the Fruit Number of Children\nApple 28\nGuava 26\nMangoes 44\nBanana 14\nGrapes 28\nChoose the correct option :",
+  "options": [
+   "Equal number of children have Apple and Guava as their favourite fruit.",
+   "The difference between the number of childrens who like grapes and those who like bananas is",
+   "The number of children who like Mangoes and Banana is two times the number of children who like Guava.",
+   "Ten children do not like any fruit given in the table."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is least appropriate about Formative Assessment in mathematics\nclassrooms ?",
+  "options": [
+   "It helps to identify students’ misconceptions",
+   "It provides cumulative evaluations that helps to rank children",
+   "To check the progress of students during instructional activities",
+   "To identify students’ conceptual understanding"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "A person withdrew ` 4,560 from his bank account on 4th of a month and deposited ` 2,567 on 20th\nof the same month. If at the end of the month, balance is ` 3,125, then money (in `) at the start of\nthe month in his account was :",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "A primary class mathematics teacher gave his students the following problem to solve :\n“How many classes of 28 pupils would be needed for a school of 616 pupils ?”\nOne of the student solved the problem in the following way :\n1 Class=28 Pupils\n10 → 2 8 0\n10 → 2 8 0\n560\n2→ 56 → 10+10+2=22 Classes\n616\nWhich of the following is most appropriate for the algorithm used by the student ?",
+  "options": [
+   "The student has used both the distributive and associative laws of division to solve the problem",
+   "The student has used an incorrect algorithm to solve the problem",
+   "The student has used the associative law of division across addition to solve the problem",
+   "The student has used the distributive law of division across addition to solve the problem"
+  ],
+  "flags": [
+   "math-layout"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "A triangle having all sides of different lengths is called :",
+  "options": [
+   "A scalene triangle",
+   "A right triangle",
+   "An equilateral triangle",
+   "An isosceles triangle"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "The sum of the prime numbers between 31 and 60 is :\n31",
+  "options": [
+   "280",
+   "311",
+   "221",
+   "227"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "The product of the predecessor of 201 and the successor of 4781 is :",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "What is the most appropriate cognitive skill that help students to recognize and group shapes\naccording to their attributes and properties ?",
+  "options": [
+   "Conservation",
+   "Decomposition",
+   "Classification",
+   "Seriation"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "Students feel difficulty in solving division problems because :",
+  "options": [
+   "Division problems have no utility in daily life.",
+   "There are no informal ways of solving division problems",
+   "For solving division problems students need to know addition, subtraction and multiplication thoroughly .",
+   "Students do not like the sign of division."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "Most II graders are able to add two quantities like four candies and three candies, but when asked\nto do 4+5 on a worksheet a large number of the same set of learners is unable to do so. What is the\nmost appropriate explanation of this observation according to National Curriculum Framework\n2005 ?",
+  "options": [
+   "Learners are not interested in learning real-life mathematics",
+   "The learners are not ready for the use of abstract mathematical symbols",
+   "Learners are not taught addition properly",
+   "Some learners are poor in mathematical skills"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "A 3rd standard student, when asked to write one hundred and five in numeral form, s/he writes it\nas ‘1005’. This indicates that :",
+  "options": [
+   "s/he needs more help in understanding the concept of place value",
+   "s/he is unfit to learn mathematics",
+   "The student is a slow learner",
+   "s/he is mischievous"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is NOT true with respect to the concept of Fractions ?",
+  "options": [
+   "It represents a part of a collection of same objects",
+   "The mathematical notation of a fraction can be represented as a ratio",
+   "It represents a part of a whole which is greater than 1",
+   "The mathematical notation of a fraction can be represented as a division problem"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "Radha walks 3 km 725 m per day on Monday, Wednesday and Friday, whereas she walks\n2 km 9 m per day on Tuesday and Thursday. Total distance covered by her from Monday to Friday\nis :",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "Jasmine said, “A rectangle has two pairs of opposite sides parallel; a square also has two pairs of\nopposite sides parallel and so does a parallelogram. So, both rectangle and square are also\nparallelograms.”\nJasmine is at _________ stage of Van Hieles theory of geometric thinking.",
+  "options": [
+   "Formal Deduction",
+   "Visualization",
+   "Analysis",
+   "Relationships"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "The sum of the greatest and smallest six digit numbers that can be formed from the digits 5, 9, 0, 2,\n8 and 6 (without repetition) is :",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "The missing numbers in the pattern 12, 14, 17, 13, 8, 14, 21, _, _ are respectively :",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "The smallest four-digit number which is a multiple of 6, 7 and 4 is :",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following has a definite length ?",
+  "options": [
+   "a ray",
+   "a plane",
+   "a line",
+   "a line segment"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is most appropriate for including open ended questions in mathematics\nclass ?",
+  "options": [
+   "These questions develop critical thinking in students",
+   "Answers to these questions are not given in the book",
+   "These questions take more time to solve",
+   "These questions are not easy to copy from each other"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements are true with respect to ‘Data handling’ ?",
+  "options": [
+   "A line graph is used to show comparison among categories of data.",
+   "A histogram is used to compare the parts of a whole.",
+   "A graphical representation of data is easier to understand when there is a trend or comparison to be shown.",
+   "A bar graph displays data that changes continuously over periods of time."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "How many planks of size 2 m ×35 cm × 8 cm can be made from a wooden block 8 m long, 70 cm\nwide and 40 cm thick ?",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "A child solved a problem : + = . What is the most appropriate inference drawn from the\n2 3 5\nsolution ?",
+  "options": [
+   "Child does not know how to represent fractions on number line",
+   "Child has extended the concept of addition of natural numbers to addition of fractions",
+   "Child does not know addition of numbers",
+   "Child does not know how to take L.C.M. 1 1 2"
+  ],
+  "flags": [
+   "math-layout"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "According to National Education Policy 2020 Mathematics and Computational Thinking is to be\ngiven increased importance as :",
+  "options": [
+   "It is foundational to evolving technologies like Artificial Intelligence (AI), machine learning and Data Science etc",
+   "It can be a substitute for a teacher",
+   "It is the most difficult aspect of learning in school",
+   "It is foundational to human survival"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework 2005 mathematics teachers need to shift\ntowards :\n(a) Promoting memorization and rigorous algorithms\n(b) Mathematical reasoning and logic\n(c) Becoming sole authority for right answers\nChoose the correct option :",
+  "options": [
+   "Only (b)",
+   "(b) and (c)",
+   "Only (a)",
+   "(a) and (b)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "Which one of the following is the most effective way to introduce the concept of area to fourth\ngraders ?",
+  "options": [
+   "Formula based method",
+   "Approximation and Estimation",
+   "Tessellations",
+   "Abacus"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "The value of + − is :\n7 14 8\n4 5 7",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "math-layout",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following letters has two lines of symmetry ?",
+  "options": [
+   "E",
+   "U",
+   "H",
+   "B"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is NOT related to Indian mathematics ?",
+  "options": [
+   "Surya Siddhant",
+   "Baudhayan Sulba Sutra",
+   "Lilavati",
+   "Charak Samhita"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "The difference of the place values of 5 and 7 in the number 352876 is :",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "Read the Assertion and Reason properly.\nAssertion : An elephant herd has only female and baby elephants.\nReason : Male elephants leave their herd after 14 - 15 years and move around alone.\nChoose the correct answer from the following :",
+  "options": [
+   "Assertion is true but Reason is false",
+   "Assertion is false but Reason is true",
+   "Both Assertion and Reason are true and Reason is the correct explanation of Assertion",
+   "Both Assertion and Reason are true but Reason is not the correct explanation of Assertion"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "Chapter 4 “Mangoes Round the Year” of NCERT Environmental Studies textbook has a story on\nmaking mango papad so that children not only understand the process and technique but also\nappreciate the skills of cooking and preservation. As per NCF 2005, which general objective of\nteaching EVS is being achieved through this lesson ?",
+  "options": [
+   "To explain how much labor is needed to make an object.",
+   "To discuss how various things can be made from the natural environment.",
+   "To develop understanding with the help of observation and examples related to our experiences in place of abstraction.",
+   "To develop an understanding of how Aam papad is made."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "Mohan is a class V teacher of Environmental Studies. He writes the following activity on the\nblackboard in his class. “Find out about the availability of water at the time of your parents and\ngrandparents and compare it with the current situation.” For the above activity, which of the\nfollowing strategies would be most appropriate ?",
+  "options": [
+   "Role Play",
+   "Project",
+   "Discussion",
+   "Interview"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "Archana is a teacher of Environmental Studies teaching class IV. She forms two groups of children\nin her class and conducts a debate activity on the topic “Should the school have uniforms or not”.\nWhy did Archana organize a debate in her class ? Which of the following may not be the most\nappropriate reason ?\n(A) Debate gives children an opportunity to think about and understand different aspects of a\ntopic.\n(B) Children are encouraged to express their views in the classroom.\n(C) Children get an opportunity to share their experiences in the classroom.\n(D) Children assess the knowledge of their peers through debate.",
+  "options": [
+   "(A), (C) and (D)",
+   "(B) and (D)",
+   "(B), (C) and (D)",
+   "(A), (B) and (C)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q65",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "Child describes different skilled work related to farming and their inheritance (from elders) in\ndaily life.\nThe above statement is :",
+  "options": [
+   "Learning indicator",
+   "Learning objective",
+   "Statement of competency",
+   "Learning outcome"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "The state/union territory having coast on the Bay of Bengal is :",
+  "options": [
+   "Karnataka",
+   "Kerala",
+   "Telangana",
+   "Andhra Pradesh"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "Lesson 13 in NCERT’s Class V Environmental Studies textbook describes the amazing journey of\n“Gaurav Jani”. This lesson is a part of which of the following themes ?",
+  "options": [
+   "Interrelationship",
+   "Work and Play",
+   "Family and Friends",
+   "Shelter"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "In a constructivist EVS classroom, which of the following is NOT seen to be happening ?",
+  "options": [
+   "Children are just solving familiar problems.",
+   "Children are using their experiences to make new connections between concepts.",
+   "Children are learning by doing activities with concrete objects.",
+   "Children’s experiences are being respected."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "Siddhi is a teacher of class 4. She takes all the children of her class to the playground to play\nKabbadi, while teaching them lesson 10 “Hu tu tu, hu tu tu” of the NCERT Environmental Studies\ntextbook. Before playing the game, she also explains the rules of this game to all the children. Why\ndoes the teacher tell the children the rules before playing this game ? Which of the following may\nbe the most appropriate reason ?\n(A) She wants to draw the attention of the children that in life like in sports, we make rules.\n(B) So that all the work is done properly.\n(C) We are all bound by the rules in the same way in the society by which we settle differences\nand conflicts among ourselves.\n(D) By making rules, the attention of all children is much more on the rules than on the game.",
+  "options": [
+   "(C) and (D)",
+   "(A) and (D)",
+   "(A), (B) and (C)",
+   "(A) and (B)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "Read the following statements and choose the correct option.\nAssertion (A) : Biomass and Fossil Fuels are the two main conventional sources of energy.\nReason (R) : Conventional sources are those which are renewable in nature.",
+  "options": [
+   "(A) is true, but (R) is false",
+   "(A) is false, but (R) is true",
+   "Both (A) and (R) are true",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements A and B.\nStatement A : In 1969, Neil Armstrong was the first man to walk on the moon.\nStatement B : In 2007, Kalpana Chawla set a new record for the longest space flight by a woman.\nSelect the correct code from the following :",
+  "options": [
+   "A is correct but B is wrong",
+   "A is wrong but B is correct",
+   "A and B both are correct",
+   "A and B both are wrong"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "It has been observed that some mistakes are made while observing the learning and progress of\nchildren. These mistakes may be the result of our biases. Which of the following information should\nnot be recorded as a bias ?",
+  "options": [
+   "Samples of the children’s work in the portfolio.",
+   "Prior experiences regarding the ability and performance of the children.",
+   "Previous results related to the examination of any one subject and any area thereof.",
+   "Social background of the child."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Read the Assertion (A) and Reason (R) carefully -\nAssertion (A) : The goats from which the soft pashmina wool is collected are found on very high\naltitudes of 5000 meters in extreme cold.\nReason (R) : A coat of warm hair grows on goats body which protects it from extreme cold.\nChoose the correct option from the following :",
+  "options": [
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true",
+   "Both (A) and (R) are true and (R) explains (A)",
+   "Both (A) and (R) are true but (R) does not explain (A)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "Read the statements I and II.\nStatement I : Due to anaemia, children do not grow well, and their energy levels are low.\nStatement II : Anaemia affects both, children’s physical as well as mental health.\nChoose the correct answer from the following :",
+  "options": [
+   "I is true but II is false",
+   "I is false but II is true",
+   "Both I and II are true",
+   "Both I and II are false"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "Select the correct match from the following :",
+  "options": [
+   "Lavani - Tamil nadu",
+   "Bharatnatyam - Odisha",
+   "Kathak - Karnataka",
+   "Bihu - Assam"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "Cows have Short front teeth and Large and flat side teeth for which one of the following ?",
+  "options": [
+   "Cutting grass and gnawing grass respectively",
+   "Gnawing grass and cutting grass respectively",
+   "Snipping grass and chewing grass respectively",
+   "Chewing grass and snipping grass respectively"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "What is the reason why tales and stories have been given an important place in the textbooks of\nEnvironmental Studies ? Which of the following may be the most appropriate reason ?\n(A) At the primary level, the teachers of Environmental Studies narrate tales and stories with\ninterest, that is why they have been given an important place.\n(B) The use of stories has often been considered important in developing children’s sensitivity to\nenvironmental issues.\n(C) Because children easily relate themselves to the characters of the story, that is why they have\nbeen given an important place in the textbooks.\n(D) Tales and stories are liked by the society, that is why they have been given an important\nplace in the textbooks of the environment.",
+  "options": [
+   "(C) and (D)",
+   "(A) and (B)",
+   "(A) and (D)",
+   "(B) and (C)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "In the following question, Assertion and Reason are followed. Read the statements carefully and\nchoose the correct option from the following :\nAssertion : In the lessons of NCERT’s Environmental Studies textbook, real incidents of\ncommon life, everyday problems and some burning problems related to today\nhave been kept.\nReason : Children can debate openly on all these problems, be aware of the problems, be\nsensitive to them and make correct understanding.",
+  "options": [
+   "Assertion is true but Reason is false.",
+   "Assertion is false but Reason is true.",
+   "Both Assertion and Reason are correct and Reason is the correct explanation of Assertion.",
+   "Assertion and Reason are correct but Reason is not the correct explanation of Assertion."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "How much time ‘boiled milk’ takes for digestion in the stomach ? Choose the correct answer from\nthe following :",
+  "options": [
+   "4 hours",
+   "5 hours",
+   "2 hours",
+   "3 hours"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "A person would not drown in the dead sea or a salty lake even if the person does not know how to\nswim. This is due to :",
+  "options": [
+   "neither high nor low density of sea water",
+   "volume of sea water",
+   "high density of sea water",
+   "low density of sea water"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "Which one of the following is a group consisting of elements only ?",
+  "options": [
+   "Steel, Iron, Zinc",
+   "Tin, Lithium, Sodium",
+   "Sodium, Brass, Potassium",
+   "Bronze, Copper, Aluminium"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q82",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "A teacher of Environmental Studies, while conducting an activity with some children, observes\nsome important incidents and also makes a descriptive note of the same. Which of the following\nmay be the tool of assessment ?",
+  "options": [
+   "Observation List",
+   "Anecdotal Records",
+   "Rating Scale",
+   "Portfolio"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "Two Indian birds make nests which hang from the branches of trees or bushes. These two birds\nare :",
+  "options": [
+   "Barbet and Sun-bird",
+   "Tailor bird and Indian Robin",
+   "Indian Robin and Weaver bird",
+   "Sun-bird and Tailor bird"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "Read the statements A and B carefully -\nStatement A : During the cold season lizards go into a long and deep sleep.\nStatement B : Some animals go into a long, deep sleep in certain seasons.\nChoose the correct answer from the following :",
+  "options": [
+   "‘A’ is correct but ‘B’ is incorrect.",
+   "‘A’ is incorrect but ‘B’ is correct.",
+   "Both ‘A’ and ‘B’ are correct and ‘B’ explains ‘A’.",
+   "Both ‘A’ and ‘B’ are correct but ‘B’ does not explain ‘A’."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q85",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "A teacher in his environmental studies class, divides the children into groups and asks them to\ncollect some objects present in the school. After that he sits with the children and asks them to\ndistribute those objects into different groups. Children divide objects into different groups on the\nbasis of their properties. What could be the most appropriate purpose for the teacher to conduct\nthis activity ?",
+  "options": [
+   "Activity strengthens the cognitive domain to a greater extent than the other domains of learning in children.",
+   "The activity develops the child’s understanding of all the concepts.",
+   "At the primary stage, children learn better by interacting with each other.",
+   "By doing the activity, children make very few mistakes in understanding the definition and facts."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Rakesh is a teacher of Environmental Studies of class V. He asks the children in his class to do an\nactivity. In which, all children observe which “object floats in water and which sinks in water” ?\nAfter the activity some children ask the teacher why some objects sink in water and some objects\nfloat in water. What is the most appropriate thing a teacher should do in the following situation ?\n(A) The teacher should tell the children that this is happening because of the density.\n(B) Give each child the freedom to observe, record their observations, and interpret those\nobservations.\n(C) Provide opportunity to each child to hypothesize, test and make activity based generalizations.\n(D) Teacher should say that the main reason for this you will understand in your higher classes.",
+  "options": [
+   "(C) and (D)",
+   "(A) only",
+   "(A), (B) and (C)",
+   "(B) and (C)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "It is 10 A.M. now in India today, it is around noon of today in _________.",
+  "options": [
+   "Japan",
+   "Singapore",
+   "London",
+   "Karachi"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "In a child centered EVS classroom, which of the following activities would be LEAST likely to occur ?",
+  "options": [
+   "Children will also be seen sharing their experiences while discussing in the class.",
+   "Children will be seen in the classroom, listening to the teacher.",
+   "Children will be seen actively working in a variety of activities.",
+   "The seating arrangement will be seen to change according to the activity of the children."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "A person boarded an express train on 30 January 2023 at New Delhi for Bangalore. The train\ndeparted from New Delhi at 17 : 00 hours and reached Bangalore at 17 : 00 hours on 31st January\n2023. If the distance between New Delhi and Bangalore by train route is nearly 1776 km. The\naverage speed of the train during this Journey was :",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "In the following question, Assertion and Reason are followed. Read the statements carefully and\nchoose the correct option from the following :\nAssertion : The curriculum of Environmental Studies is theme-based and each theme is\ninterreleted.\nReason : The main reason for keeping the syllabus of Environmental Studies theme-based\nis that it creates a deep understanding of each theme and each theme begins with\nquestions.",
+  "options": [
+   "Assertion is true but Reason is false.",
+   "Assertion is false but Reason is true.",
+   "Both Assertion and Reason are correct and Reason is the correct explanation of Assertion.",
+   "Assertion and Reason are correct but Reason is not the correct explanation of Assertion."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 91,
+  "part": "IV",
+  "context": "Read the passage given below and answer the questions that follow : (91-99)\nShreeram Lagoo was acting in a play staged at Ambernath’s Gandhi School. We had managed to\nget the tickets for the play after much running around. We left the hostel quietly after eating dinner in\nthe mess. The play started at 9.30 p.m. and it was already 9.15 p.m. Patil and I were rushing along the\nroad to the station. Suddenly we saw Upadhyayji coming from the opposite direction. He had seen us.\n‘Maharshi, where are you off to at this time ?’ he said reprovingly.\nWe looked at each other’s face. Suddenly Patil spoke up, ‘Sir, I have a headache. We are going to\nthe station to have some tea or coffee. We will be back right after drinking a cup.’\n‘Why, don’t you get tea and coffee in the mess ?’\n‘We do, Sir. But today there wasn’t any milk in the mess. That’s why we are going to the station’,\nPatil improvised.\nUpadhyay said, ‘Come with me. I’ll get you some coffee.’ He brought us to his home. The tickets\nfor the play were squirming in our pockets. We couldn’t work out how to get him off our backs.\nAfter seating us in the drawing room, he asked his wife to make the coffee and sat on the sofa\nacross from us.\nAs soon as Mrs. Upadhyay entered the kitchen, I got up and said, ‘Ammaji, Warden Saheb is\nbothering you unnecessarily. I will make the coffee’.\nShe was pleased to see me. ‘Maharshi, you go sit ... I will make it.’\nI went up to her and whispered, ‘Ammaji, both of us were going to the Gandhi School to see a\nplay. Warden Saheb waylaid us and brought us here. See, here are the tickets, but he doesn’t know\nanything.’\nAmmaji examined me from head to toe. ‘I see. Is it a good play ?’\nI said , ‘Ammaji, it is very good.’\n‘Then why don’t you go ?’ she said with a laugh.\n‘How can we go ? Warden Saheb won’t give us permission’, I whispered.\nShe came into the drawing room. Listen, what kind of a warden are you ? Why don’t you let the\nchildren go and have some fun ? Go, Maharshi, but don’t be too late.",
+  "question": "Mr. Upadhyay’s professional role in the institution was that of ...",
+  "options": [
+   "a teacher",
+   "the hostel warden",
+   "an administrator",
+   "the principal"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 92,
+  "part": "IV",
+  "context": "Read the passage given below and answer the questions that follow : (91-99)\nShreeram Lagoo was acting in a play staged at Ambernath’s Gandhi School. We had managed to\nget the tickets for the play after much running around. We left the hostel quietly after eating dinner in\nthe mess. The play started at 9.30 p.m. and it was already 9.15 p.m. Patil and I were rushing along the\nroad to the station. Suddenly we saw Upadhyayji coming from the opposite direction. He had seen us.\n‘Maharshi, where are you off to at this time ?’ he said reprovingly.\nWe looked at each other’s face. Suddenly Patil spoke up, ‘Sir, I have a headache. We are going to\nthe station to have some tea or coffee. We will be back right after drinking a cup.’\n‘Why, don’t you get tea and coffee in the mess ?’\n‘We do, Sir. But today there wasn’t any milk in the mess. That’s why we are going to the station’,\nPatil improvised.\nUpadhyay said, ‘Come with me. I’ll get you some coffee.’ He brought us to his home. The tickets\nfor the play were squirming in our pockets. We couldn’t work out how to get him off our backs.\nAfter seating us in the drawing room, he asked his wife to make the coffee and sat on the sofa\nacross from us.\nAs soon as Mrs. Upadhyay entered the kitchen, I got up and said, ‘Ammaji, Warden Saheb is\nbothering you unnecessarily. I will make the coffee’.\nShe was pleased to see me. ‘Maharshi, you go sit ... I will make it.’\nI went up to her and whispered, ‘Ammaji, both of us were going to the Gandhi School to see a\nplay. Warden Saheb waylaid us and brought us here. See, here are the tickets, but he doesn’t know\nanything.’\nAmmaji examined me from head to toe. ‘I see. Is it a good play ?’\nI said , ‘Ammaji, it is very good.’\n‘Then why don’t you go ?’ she said with a laugh.\n‘How can we go ? Warden Saheb won’t give us permission’, I whispered.\nShe came into the drawing room. Listen, what kind of a warden are you ? Why don’t you let the\nchildren go and have some fun ? Go, Maharshi, but don’t be too late.",
+  "question": "‘We had managed ... ’ Identify the tense of the underlined expression.",
+  "options": [
+   "Past Indefinite",
+   "Present Continuous",
+   "Present Perfect",
+   "Past Perfect P-I !"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 93,
+  "part": "IV",
+  "context": "Read the passage given below and answer the questions that follow : (91-99)\nShreeram Lagoo was acting in a play staged at Ambernath’s Gandhi School. We had managed to\nget the tickets for the play after much running around. We left the hostel quietly after eating dinner in\nthe mess. The play started at 9.30 p.m. and it was already 9.15 p.m. Patil and I were rushing along the\nroad to the station. Suddenly we saw Upadhyayji coming from the opposite direction. He had seen us.\n‘Maharshi, where are you off to at this time ?’ he said reprovingly.\nWe looked at each other’s face. Suddenly Patil spoke up, ‘Sir, I have a headache. We are going to\nthe station to have some tea or coffee. We will be back right after drinking a cup.’\n‘Why, don’t you get tea and coffee in the mess ?’\n‘We do, Sir. But today there wasn’t any milk in the mess. That’s why we are going to the station’,\nPatil improvised.\nUpadhyay said, ‘Come with me. I’ll get you some coffee.’ He brought us to his home. The tickets\nfor the play were squirming in our pockets. We couldn’t work out how to get him off our backs.\nAfter seating us in the drawing room, he asked his wife to make the coffee and sat on the sofa\nacross from us.\nAs soon as Mrs. Upadhyay entered the kitchen, I got up and said, ‘Ammaji, Warden Saheb is\nbothering you unnecessarily. I will make the coffee’.\nShe was pleased to see me. ‘Maharshi, you go sit ... I will make it.’\nI went up to her and whispered, ‘Ammaji, both of us were going to the Gandhi School to see a\nplay. Warden Saheb waylaid us and brought us here. See, here are the tickets, but he doesn’t know\nanything.’\nAmmaji examined me from head to toe. ‘I see. Is it a good play ?’\nI said , ‘Ammaji, it is very good.’\n‘Then why don’t you go ?’ she said with a laugh.\n‘How can we go ? Warden Saheb won’t give us permission’, I whispered.\nShe came into the drawing room. Listen, what kind of a warden are you ? Why don’t you let the\nchildren go and have some fun ? Go, Maharshi, but don’t be too late.",
+  "question": "How did Mrs. Upadhyay receive the boys at home ?",
+  "options": [
+   "She received them coldly.",
+   "She was displeased with her husband for bringing them home.",
+   "She welcomed them.",
+   "She was unhappy to see them."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 94,
+  "part": "IV",
+  "context": "Read the passage given below and answer the questions that follow : (91-99)\nShreeram Lagoo was acting in a play staged at Ambernath’s Gandhi School. We had managed to\nget the tickets for the play after much running around. We left the hostel quietly after eating dinner in\nthe mess. The play started at 9.30 p.m. and it was already 9.15 p.m. Patil and I were rushing along the\nroad to the station. Suddenly we saw Upadhyayji coming from the opposite direction. He had seen us.\n‘Maharshi, where are you off to at this time ?’ he said reprovingly.\nWe looked at each other’s face. Suddenly Patil spoke up, ‘Sir, I have a headache. We are going to\nthe station to have some tea or coffee. We will be back right after drinking a cup.’\n‘Why, don’t you get tea and coffee in the mess ?’\n‘We do, Sir. But today there wasn’t any milk in the mess. That’s why we are going to the station’,\nPatil improvised.\nUpadhyay said, ‘Come with me. I’ll get you some coffee.’ He brought us to his home. The tickets\nfor the play were squirming in our pockets. We couldn’t work out how to get him off our backs.\nAfter seating us in the drawing room, he asked his wife to make the coffee and sat on the sofa\nacross from us.\nAs soon as Mrs. Upadhyay entered the kitchen, I got up and said, ‘Ammaji, Warden Saheb is\nbothering you unnecessarily. I will make the coffee’.\nShe was pleased to see me. ‘Maharshi, you go sit ... I will make it.’\nI went up to her and whispered, ‘Ammaji, both of us were going to the Gandhi School to see a\nplay. Warden Saheb waylaid us and brought us here. See, here are the tickets, but he doesn’t know\nanything.’\nAmmaji examined me from head to toe. ‘I see. Is it a good play ?’\nI said , ‘Ammaji, it is very good.’\n‘Then why don’t you go ?’ she said with a laugh.\n‘How can we go ? Warden Saheb won’t give us permission’, I whispered.\nShe came into the drawing room. Listen, what kind of a warden are you ? Why don’t you let the\nchildren go and have some fun ? Go, Maharshi, but don’t be too late.",
+  "question": "Which of the following statements is True/False ?\n(A) The boys had purchased the tickets in advance.\n(B) Mrs. Upadhyay supported the boys in their endeavour.",
+  "options": [
+   "(A) is True but (B) is False.",
+   "(B) is True but (A) is False.",
+   "Both (A) and (B) are True.",
+   "Both (A) and (B) are False."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 95,
+  "part": "IV",
+  "context": "Read the passage given below and answer the questions that follow : (91-99)\nShreeram Lagoo was acting in a play staged at Ambernath’s Gandhi School. We had managed to\nget the tickets for the play after much running around. We left the hostel quietly after eating dinner in\nthe mess. The play started at 9.30 p.m. and it was already 9.15 p.m. Patil and I were rushing along the\nroad to the station. Suddenly we saw Upadhyayji coming from the opposite direction. He had seen us.\n‘Maharshi, where are you off to at this time ?’ he said reprovingly.\nWe looked at each other’s face. Suddenly Patil spoke up, ‘Sir, I have a headache. We are going to\nthe station to have some tea or coffee. We will be back right after drinking a cup.’\n‘Why, don’t you get tea and coffee in the mess ?’\n‘We do, Sir. But today there wasn’t any milk in the mess. That’s why we are going to the station’,\nPatil improvised.\nUpadhyay said, ‘Come with me. I’ll get you some coffee.’ He brought us to his home. The tickets\nfor the play were squirming in our pockets. We couldn’t work out how to get him off our backs.\nAfter seating us in the drawing room, he asked his wife to make the coffee and sat on the sofa\nacross from us.\nAs soon as Mrs. Upadhyay entered the kitchen, I got up and said, ‘Ammaji, Warden Saheb is\nbothering you unnecessarily. I will make the coffee’.\nShe was pleased to see me. ‘Maharshi, you go sit ... I will make it.’\nI went up to her and whispered, ‘Ammaji, both of us were going to the Gandhi School to see a\nplay. Warden Saheb waylaid us and brought us here. See, here are the tickets, but he doesn’t know\nanything.’\nAmmaji examined me from head to toe. ‘I see. Is it a good play ?’\nI said , ‘Ammaji, it is very good.’\n‘Then why don’t you go ?’ she said with a laugh.\n‘How can we go ? Warden Saheb won’t give us permission’, I whispered.\nShe came into the drawing room. Listen, what kind of a warden are you ? Why don’t you let the\nchildren go and have some fun ? Go, Maharshi, but don’t be too late.",
+  "question": "Choose the expression similar in meaning to ‘improvised’ as used in the passage.",
+  "options": [
+   "to make it up",
+   "to declare",
+   "to tell the truth",
+   "to shout"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 96,
+  "part": "IV",
+  "context": "Read the passage given below and answer the questions that follow : (91-99)\nShreeram Lagoo was acting in a play staged at Ambernath’s Gandhi School. We had managed to\nget the tickets for the play after much running around. We left the hostel quietly after eating dinner in\nthe mess. The play started at 9.30 p.m. and it was already 9.15 p.m. Patil and I were rushing along the\nroad to the station. Suddenly we saw Upadhyayji coming from the opposite direction. He had seen us.\n‘Maharshi, where are you off to at this time ?’ he said reprovingly.\nWe looked at each other’s face. Suddenly Patil spoke up, ‘Sir, I have a headache. We are going to\nthe station to have some tea or coffee. We will be back right after drinking a cup.’\n‘Why, don’t you get tea and coffee in the mess ?’\n‘We do, Sir. But today there wasn’t any milk in the mess. That’s why we are going to the station’,\nPatil improvised.\nUpadhyay said, ‘Come with me. I’ll get you some coffee.’ He brought us to his home. The tickets\nfor the play were squirming in our pockets. We couldn’t work out how to get him off our backs.\nAfter seating us in the drawing room, he asked his wife to make the coffee and sat on the sofa\nacross from us.\nAs soon as Mrs. Upadhyay entered the kitchen, I got up and said, ‘Ammaji, Warden Saheb is\nbothering you unnecessarily. I will make the coffee’.\nShe was pleased to see me. ‘Maharshi, you go sit ... I will make it.’\nI went up to her and whispered, ‘Ammaji, both of us were going to the Gandhi School to see a\nplay. Warden Saheb waylaid us and brought us here. See, here are the tickets, but he doesn’t know\nanything.’\nAmmaji examined me from head to toe. ‘I see. Is it a good play ?’\nI said , ‘Ammaji, it is very good.’\n‘Then why don’t you go ?’ she said with a laugh.\n‘How can we go ? Warden Saheb won’t give us permission’, I whispered.\nShe came into the drawing room. Listen, what kind of a warden are you ? Why don’t you let the\nchildren go and have some fun ? Go, Maharshi, but don’t be too late.",
+  "question": "Why were the boys sneaking away from the hostel ?",
+  "options": [
+   "To have a stroll",
+   "To play football",
+   "To watch a movie",
+   "To see a play"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 97,
+  "part": "IV",
+  "context": "Read the passage given below and answer the questions that follow : (91-99)\nShreeram Lagoo was acting in a play staged at Ambernath’s Gandhi School. We had managed to\nget the tickets for the play after much running around. We left the hostel quietly after eating dinner in\nthe mess. The play started at 9.30 p.m. and it was already 9.15 p.m. Patil and I were rushing along the\nroad to the station. Suddenly we saw Upadhyayji coming from the opposite direction. He had seen us.\n‘Maharshi, where are you off to at this time ?’ he said reprovingly.\nWe looked at each other’s face. Suddenly Patil spoke up, ‘Sir, I have a headache. We are going to\nthe station to have some tea or coffee. We will be back right after drinking a cup.’\n‘Why, don’t you get tea and coffee in the mess ?’\n‘We do, Sir. But today there wasn’t any milk in the mess. That’s why we are going to the station’,\nPatil improvised.\nUpadhyay said, ‘Come with me. I’ll get you some coffee.’ He brought us to his home. The tickets\nfor the play were squirming in our pockets. We couldn’t work out how to get him off our backs.\nAfter seating us in the drawing room, he asked his wife to make the coffee and sat on the sofa\nacross from us.\nAs soon as Mrs. Upadhyay entered the kitchen, I got up and said, ‘Ammaji, Warden Saheb is\nbothering you unnecessarily. I will make the coffee’.\nShe was pleased to see me. ‘Maharshi, you go sit ... I will make it.’\nI went up to her and whispered, ‘Ammaji, both of us were going to the Gandhi School to see a\nplay. Warden Saheb waylaid us and brought us here. See, here are the tickets, but he doesn’t know\nanything.’\nAmmaji examined me from head to toe. ‘I see. Is it a good play ?’\nI said , ‘Ammaji, it is very good.’\n‘Then why don’t you go ?’ she said with a laugh.\n‘How can we go ? Warden Saheb won’t give us permission’, I whispered.\nShe came into the drawing room. Listen, what kind of a warden are you ? Why don’t you let the\nchildren go and have some fun ? Go, Maharshi, but don’t be too late.",
+  "question": "Which of the following statements is True/False ?\n(A) Mr. Upadhyay met the boys inside the hostel.\n(B) The boys were already getting late for the play.",
+  "options": [
+   "(A) is True but (B) is False.",
+   "(B) is True but (A) is False.",
+   "Both (A) and (B) are False.",
+   "Both (A) and (B) are True."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 98,
+  "part": "IV",
+  "context": "Read the passage given below and answer the questions that follow : (91-99)\nShreeram Lagoo was acting in a play staged at Ambernath’s Gandhi School. We had managed to\nget the tickets for the play after much running around. We left the hostel quietly after eating dinner in\nthe mess. The play started at 9.30 p.m. and it was already 9.15 p.m. Patil and I were rushing along the\nroad to the station. Suddenly we saw Upadhyayji coming from the opposite direction. He had seen us.\n‘Maharshi, where are you off to at this time ?’ he said reprovingly.\nWe looked at each other’s face. Suddenly Patil spoke up, ‘Sir, I have a headache. We are going to\nthe station to have some tea or coffee. We will be back right after drinking a cup.’\n‘Why, don’t you get tea and coffee in the mess ?’\n‘We do, Sir. But today there wasn’t any milk in the mess. That’s why we are going to the station’,\nPatil improvised.\nUpadhyay said, ‘Come with me. I’ll get you some coffee.’ He brought us to his home. The tickets\nfor the play were squirming in our pockets. We couldn’t work out how to get him off our backs.\nAfter seating us in the drawing room, he asked his wife to make the coffee and sat on the sofa\nacross from us.\nAs soon as Mrs. Upadhyay entered the kitchen, I got up and said, ‘Ammaji, Warden Saheb is\nbothering you unnecessarily. I will make the coffee’.\nShe was pleased to see me. ‘Maharshi, you go sit ... I will make it.’\nI went up to her and whispered, ‘Ammaji, both of us were going to the Gandhi School to see a\nplay. Warden Saheb waylaid us and brought us here. See, here are the tickets, but he doesn’t know\nanything.’\nAmmaji examined me from head to toe. ‘I see. Is it a good play ?’\nI said , ‘Ammaji, it is very good.’\n‘Then why don’t you go ?’ she said with a laugh.\n‘How can we go ? Warden Saheb won’t give us permission’, I whispered.\nShe came into the drawing room. Listen, what kind of a warden are you ? Why don’t you let the\nchildren go and have some fun ? Go, Maharshi, but don’t be too late.",
+  "question": "What did Mr. Upadhyay do after hearing the boys ?",
+  "options": [
+   "He talked to them and walked away.",
+   "He took them home for coffee.",
+   "He did not react at all.",
+   "He allowed them to go."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 99,
+  "part": "IV",
+  "context": "Read the passage given below and answer the questions that follow : (91-99)\nShreeram Lagoo was acting in a play staged at Ambernath’s Gandhi School. We had managed to\nget the tickets for the play after much running around. We left the hostel quietly after eating dinner in\nthe mess. The play started at 9.30 p.m. and it was already 9.15 p.m. Patil and I were rushing along the\nroad to the station. Suddenly we saw Upadhyayji coming from the opposite direction. He had seen us.\n‘Maharshi, where are you off to at this time ?’ he said reprovingly.\nWe looked at each other’s face. Suddenly Patil spoke up, ‘Sir, I have a headache. We are going to\nthe station to have some tea or coffee. We will be back right after drinking a cup.’\n‘Why, don’t you get tea and coffee in the mess ?’\n‘We do, Sir. But today there wasn’t any milk in the mess. That’s why we are going to the station’,\nPatil improvised.\nUpadhyay said, ‘Come with me. I’ll get you some coffee.’ He brought us to his home. The tickets\nfor the play were squirming in our pockets. We couldn’t work out how to get him off our backs.\nAfter seating us in the drawing room, he asked his wife to make the coffee and sat on the sofa\nacross from us.\nAs soon as Mrs. Upadhyay entered the kitchen, I got up and said, ‘Ammaji, Warden Saheb is\nbothering you unnecessarily. I will make the coffee’.\nShe was pleased to see me. ‘Maharshi, you go sit ... I will make it.’\nI went up to her and whispered, ‘Ammaji, both of us were going to the Gandhi School to see a\nplay. Warden Saheb waylaid us and brought us here. See, here are the tickets, but he doesn’t know\nanything.’\nAmmaji examined me from head to toe. ‘I see. Is it a good play ?’\nI said , ‘Ammaji, it is very good.’\n‘Then why don’t you go ?’ she said with a laugh.\n‘How can we go ? Warden Saheb won’t give us permission’, I whispered.\nShe came into the drawing room. Listen, what kind of a warden are you ? Why don’t you let the\nchildren go and have some fun ? Go, Maharshi, but don’t be too late.",
+  "question": "‘The tickets for the play were squirming in our pockets .’\nWhat literary device has been used in the underlined expression.",
+  "options": [
+   "Personification",
+   "Simile",
+   "Alliteration",
+   "Oxymoron P-I !"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 100,
+  "part": "IV",
+  "context": "Read the extract given below and answer the questions that follow : (100-105)\nO what is that sound which so thrills the ear\nDown in the valley drumming, drumming ?\nOnly the scarlet soldiers, dear,\nThe soldiers coming.\nO what is that light I see flashing so clear\nOver the distance brightly, brightly ?\nOnly the sun on their weapons, dear,\nAs they step lightly.\nO what are they doing with all that gear,\nWhat are they doing this morning, this morning ?\nOnly the usual manoeuvres, dear,\nOr perhaps a warning.\nO why have they left the road down there,\nWhy are they suddenly wheeling, wheeling ?\nPerhaps a change in the orders, dear,\nWhy are you kneeling ?",
+  "question": "Where is the ‘sound’ coming from ?",
+  "options": [
+   "From a crowded street",
+   "From a group of commoners",
+   "From a contingent of soldiers",
+   "From a market place"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 101,
+  "part": "IV",
+  "context": "Read the extract given below and answer the questions that follow : (100-105)\nO what is that sound which so thrills the ear\nDown in the valley drumming, drumming ?\nOnly the scarlet soldiers, dear,\nThe soldiers coming.\nO what is that light I see flashing so clear\nOver the distance brightly, brightly ?\nOnly the sun on their weapons, dear,\nAs they step lightly.\nO what are they doing with all that gear,\nWhat are they doing this morning, this morning ?\nOnly the usual manoeuvres, dear,\nOr perhaps a warning.\nO why have they left the road down there,\nWhy are they suddenly wheeling, wheeling ?\nPerhaps a change in the orders, dear,\nWhy are you kneeling ?",
+  "question": "The poem presents itself as a conversation...",
+  "options": [
+   "among three persons",
+   "in a crowd",
+   "among a group of people",
+   "between two persons"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 102,
+  "part": "IV",
+  "context": "Read the extract given below and answer the questions that follow : (100-105)\nO what is that sound which so thrills the ear\nDown in the valley drumming, drumming ?\nOnly the scarlet soldiers, dear,\nThe soldiers coming.\nO what is that light I see flashing so clear\nOver the distance brightly, brightly ?\nOnly the sun on their weapons, dear,\nAs they step lightly.\nO what are they doing with all that gear,\nWhat are they doing this morning, this morning ?\nOnly the usual manoeuvres, dear,\nOr perhaps a warning.\nO why have they left the road down there,\nWhy are they suddenly wheeling, wheeling ?\nPerhaps a change in the orders, dear,\nWhy are you kneeling ?",
+  "question": "Which literary device has been used in the expression ‘scarlet soldiers’ ?",
+  "options": [
+   "simile",
+   "metonymy",
+   "alliteration",
+   "transferred epithet"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 103,
+  "part": "IV",
+  "context": "Read the extract given below and answer the questions that follow : (100-105)\nO what is that sound which so thrills the ear\nDown in the valley drumming, drumming ?\nOnly the scarlet soldiers, dear,\nThe soldiers coming.\nO what is that light I see flashing so clear\nOver the distance brightly, brightly ?\nOnly the sun on their weapons, dear,\nAs they step lightly.\nO what are they doing with all that gear,\nWhat are they doing this morning, this morning ?\nOnly the usual manoeuvres, dear,\nOr perhaps a warning.\nO why have they left the road down there,\nWhy are they suddenly wheeling, wheeling ?\nPerhaps a change in the orders, dear,\nWhy are you kneeling ?",
+  "question": "The poem has been written in the form of ...",
+  "options": [
+   "an elegy",
+   "an epic",
+   "a ballad",
+   "a lyric"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 104,
+  "part": "IV",
+  "context": "Read the extract given below and answer the questions that follow : (100-105)\nO what is that sound which so thrills the ear\nDown in the valley drumming, drumming ?\nOnly the scarlet soldiers, dear,\nThe soldiers coming.\nO what is that light I see flashing so clear\nOver the distance brightly, brightly ?\nOnly the sun on their weapons, dear,\nAs they step lightly.\nO what are they doing with all that gear,\nWhat are they doing this morning, this morning ?\nOnly the usual manoeuvres, dear,\nOr perhaps a warning.\nO why have they left the road down there,\nWhy are they suddenly wheeling, wheeling ?\nPerhaps a change in the orders, dear,\nWhy are you kneeling ?",
+  "question": "Identify the rhyme scheme of these lines.",
+  "options": [
+   "abcb",
+   "abdc",
+   "baba",
+   "abab"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 105,
+  "part": "IV",
+  "context": "Read the extract given below and answer the questions that follow : (100-105)\nO what is that sound which so thrills the ear\nDown in the valley drumming, drumming ?\nOnly the scarlet soldiers, dear,\nThe soldiers coming.\nO what is that light I see flashing so clear\nOver the distance brightly, brightly ?\nOnly the sun on their weapons, dear,\nAs they step lightly.\nO what are they doing with all that gear,\nWhat are they doing this morning, this morning ?\nOnly the usual manoeuvres, dear,\nOr perhaps a warning.\nO why have they left the road down there,\nWhy are they suddenly wheeling, wheeling ?\nPerhaps a change in the orders, dear,\nWhy are you kneeling ?",
+  "question": "What emotional state does ‘kneeling’ reflect ?",
+  "options": [
+   "indifference",
+   "anger",
+   "anxiety",
+   "jubilation P-I !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "Mother tongue based multilingualism advocates that __________.",
+  "options": [
+   "all children begin their schooling in English medium and in home language",
+   "all children study Hindi as their first language",
+   "all children begin their schooling in their mother tongue or home language",
+   "all children begin their schooling in the language of the State"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "Mark the INCORRECT statement among the following, regarding text-comprehension\nstrategies :",
+  "options": [
+   "Skimming is more apt for reviewing while scanning helps more with answering particular questions.",
+   "Both skimming and scanning involve rapid eye movement through the text.",
+   "Skimming involves going through the text rapidly while scanning involves looking for specific facts.",
+   "Skimming is more about in-depth reading while scanning is more of cursory reading."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "When children start using language to ask about things, events and phenomenon around them,\nwhich of the following functions of language is used more than the others ?",
+  "options": [
+   "Informative.",
+   "Heuristic.",
+   "Imaginative.",
+   "Regulatory."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following features of human language enables humans to talk about things which\nare not present in immediate time and space ?",
+  "options": [
+   "Structure Dependence.",
+   "Discreteness.",
+   "Displacement.",
+   "Arbitrariness."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following skills is NOT considered as a mark of reading with comprehension ?",
+  "options": [
+   "Organizing and assessing the sequence of events or ideas.",
+   "Mentally summarising the text read till now.",
+   "Focusing on individual letters/ alphabets.",
+   "Anticipating the content ahead."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following is NOT a feature of the Grammar translation method of second language\nteaching ?",
+  "options": [
+   "Communicating directly in second language and then comparing the rules of grammar of the two languages.",
+   "Focusing more on the form than the function of language.",
+   "Comparing the grammatical rules of first and second language.",
+   "Learning and practicing the rules of grammar of the second language."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher asks her students to reflect on how they have answered an experience-based question\nshe gave them and what and how they were thinking when they wrote that answer. This is an\nexample of :",
+  "options": [
+   "Metalingualism.",
+   "Metasemiotics.",
+   "Metacognition.",
+   "Metaphor."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following among Krashen’s hypotheses is similar to Vygotsky’s ZPD ?",
+  "options": [
+   "Natural order hypothesis",
+   "Affective filter hypothesis",
+   "Input hypothesis",
+   "Monitor hypothesis P-I !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "According to Cummins’ interdependence hypothesis, which of these are interdependent on each\nother :",
+  "options": [
+   "Reading and writing in second language.",
+   "Basic interpersonal skills in first and second language.",
+   "Comprehension and production in second language.",
+   "Cognitive academic proficiency in first and second language."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following DOES NOT justify starting reading skills with words and short story texts\ninstead of letters and alphabets ?",
+  "options": [
+   "Words and texts are more interesting but letters are not.",
+   "Separate letters are more difficult to memorise than words.",
+   "Beginner readers can focus better on bigger units than smaller units.",
+   "Words and texts create meaningful associations which letters fail to do."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following is linguistically CORRECT about languages and dialects ?",
+  "options": [
+   "Languages have their own script but dialects do not have their own script.",
+   "There is no well-defined linguistic difference between a language and dialect.",
+   "Languages have written literature but dialects are only based on oral traditions.",
+   "Languages and dialects are linguistically different but geographically same."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "Veera is a seven month old infant. She is now making vocalizations that combine consonants and\nvowels. She is communicating using which of the following ?",
+  "options": [
+   "Cooing.",
+   "Linguistic speech.",
+   "Phonemes.",
+   "Babbling."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q118",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "What is productive vocabulary ?",
+  "options": [
+   "Words that we use in writing and speaking.",
+   "Words which are new to the reader.",
+   "Words which are recognized as we hear.",
+   "Words noticed when we read beyond the lines."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q119",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following is NOT explained by the concept of Language Acquisition Device (LAD) ?",
+  "options": [
+   "How children learn figurative language.",
+   "Why the linguistic output of children is more than the input they get.",
+   "How children learn their first language.",
+   "How children are able to learn language within a short span of 4-5 years."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-iv-q120",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "In a speech community, it is observed that ‘s’ is pronounced differently by two different socio-\neconomic groups of speakers. This difference is an example of :",
+  "options": [
+   "A socio-cultural variable",
+   "A socio-psychological variable",
+   "A socio-linguistic variable",
+   "A pragmatic variable P-I !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q121",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 121,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (121-128)\nA couple of days later, there was a music recital in the Bharatendu Auditorium, one of the two\nlargest auditoriums in town. One of the performers was Ustad Majeed Khan.\nLata and Malati both managed to get tickets. So did Hema, a tall, thin and high-spirited friend of\ntheirs who lived with innumerable cousins–boys and girls–in a house not far from Nabiganj. They were\nall under the care of a strict elder member of the family who was referred to by everyone as Tauji.\nHema’s Tauji had quite a job on his hands, as he was not only responsible for the well-being and\nreputation of the girls of the family but also had to make sure that the boys did not get into the countless\nkinds of mischief that boys are prone to. He had often cursed his luck that he was the sole representative\nin a university town of a large and far-flung family. He had on occasions threatened to send everyone\nstraight back home when they had caused him more trouble than he could bear. But his wife, Taiji to\neveryone, thought she herself had been brought up with almost no liberty or latitude, felt it was a great\npity that her nieces and grandnieces should be similarly constrained. She managed to obtain for the girls\nwhat they could not obtain by a more direct approach.\nThis evening Hema and her cousin had thus succeeded in reserving the use of Tauji’s large maroon\nPackard car and went around town collecting their friends for the concert. No sooner was Tauji out of\nsight than they had entirely forgotten his outraged parting comment. “Flowers ? Flowers in your hair ?\nRushing off in exam time- and listening to all this pleasure - music! Everyone will think you are completely\ndissolute–you will never get married.”",
+  "question": "State which of the following statements is True/False.\n(A) Taiji was relatively liberal in her approach.\n(B) Lata and Malati could not obtain tickets for the recital.",
+  "options": [
+   "(A) is True but (B) is False.",
+   "(B) is True but (A) is False.",
+   "Both (A) and (B) are True.",
+   "Both (A) and (B) are False."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q122",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 122,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (121-128)\nA couple of days later, there was a music recital in the Bharatendu Auditorium, one of the two\nlargest auditoriums in town. One of the performers was Ustad Majeed Khan.\nLata and Malati both managed to get tickets. So did Hema, a tall, thin and high-spirited friend of\ntheirs who lived with innumerable cousins–boys and girls–in a house not far from Nabiganj. They were\nall under the care of a strict elder member of the family who was referred to by everyone as Tauji.\nHema’s Tauji had quite a job on his hands, as he was not only responsible for the well-being and\nreputation of the girls of the family but also had to make sure that the boys did not get into the countless\nkinds of mischief that boys are prone to. He had often cursed his luck that he was the sole representative\nin a university town of a large and far-flung family. He had on occasions threatened to send everyone\nstraight back home when they had caused him more trouble than he could bear. But his wife, Taiji to\neveryone, thought she herself had been brought up with almost no liberty or latitude, felt it was a great\npity that her nieces and grandnieces should be similarly constrained. She managed to obtain for the girls\nwhat they could not obtain by a more direct approach.\nThis evening Hema and her cousin had thus succeeded in reserving the use of Tauji’s large maroon\nPackard car and went around town collecting their friends for the concert. No sooner was Tauji out of\nsight than they had entirely forgotten his outraged parting comment. “Flowers ? Flowers in your hair ?\nRushing off in exam time- and listening to all this pleasure - music! Everyone will think you are completely\ndissolute–you will never get married.”",
+  "question": "What does the underlined expression 'the boys are prone to' mean ?",
+  "options": [
+   "impossible to have/get",
+   "likely to have/get",
+   "sure to have/get",
+   "not likely to have/get"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q123",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 123,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (121-128)\nA couple of days later, there was a music recital in the Bharatendu Auditorium, one of the two\nlargest auditoriums in town. One of the performers was Ustad Majeed Khan.\nLata and Malati both managed to get tickets. So did Hema, a tall, thin and high-spirited friend of\ntheirs who lived with innumerable cousins–boys and girls–in a house not far from Nabiganj. They were\nall under the care of a strict elder member of the family who was referred to by everyone as Tauji.\nHema’s Tauji had quite a job on his hands, as he was not only responsible for the well-being and\nreputation of the girls of the family but also had to make sure that the boys did not get into the countless\nkinds of mischief that boys are prone to. He had often cursed his luck that he was the sole representative\nin a university town of a large and far-flung family. He had on occasions threatened to send everyone\nstraight back home when they had caused him more trouble than he could bear. But his wife, Taiji to\neveryone, thought she herself had been brought up with almost no liberty or latitude, felt it was a great\npity that her nieces and grandnieces should be similarly constrained. She managed to obtain for the girls\nwhat they could not obtain by a more direct approach.\nThis evening Hema and her cousin had thus succeeded in reserving the use of Tauji’s large maroon\nPackard car and went around town collecting their friends for the concert. No sooner was Tauji out of\nsight than they had entirely forgotten his outraged parting comment. “Flowers ? Flowers in your hair ?\nRushing off in exam time- and listening to all this pleasure - music! Everyone will think you are completely\ndissolute–you will never get married.”",
+  "question": "Identify the tense of the given expression ‘...... had thus succeeded...’",
+  "options": [
+   "Simple Present Tense",
+   "Present Perfect Tense",
+   "Simple Past Tense",
+   "Past Perfect Tense"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q124",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 124,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (121-128)\nA couple of days later, there was a music recital in the Bharatendu Auditorium, one of the two\nlargest auditoriums in town. One of the performers was Ustad Majeed Khan.\nLata and Malati both managed to get tickets. So did Hema, a tall, thin and high-spirited friend of\ntheirs who lived with innumerable cousins–boys and girls–in a house not far from Nabiganj. They were\nall under the care of a strict elder member of the family who was referred to by everyone as Tauji.\nHema’s Tauji had quite a job on his hands, as he was not only responsible for the well-being and\nreputation of the girls of the family but also had to make sure that the boys did not get into the countless\nkinds of mischief that boys are prone to. He had often cursed his luck that he was the sole representative\nin a university town of a large and far-flung family. He had on occasions threatened to send everyone\nstraight back home when they had caused him more trouble than he could bear. But his wife, Taiji to\neveryone, thought she herself had been brought up with almost no liberty or latitude, felt it was a great\npity that her nieces and grandnieces should be similarly constrained. She managed to obtain for the girls\nwhat they could not obtain by a more direct approach.\nThis evening Hema and her cousin had thus succeeded in reserving the use of Tauji’s large maroon\nPackard car and went around town collecting their friends for the concert. No sooner was Tauji out of\nsight than they had entirely forgotten his outraged parting comment. “Flowers ? Flowers in your hair ?\nRushing off in exam time- and listening to all this pleasure - music! Everyone will think you are completely\ndissolute–you will never get married.”",
+  "question": "What was Tauji’s duty as a family patriarch ?",
+  "options": [
+   "To get the youngsters married",
+   "To cook for the youngsters",
+   "To teach the youngsters",
+   "To keep a strict watch on the youngsters’ activities"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q125",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 125,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (121-128)\nA couple of days later, there was a music recital in the Bharatendu Auditorium, one of the two\nlargest auditoriums in town. One of the performers was Ustad Majeed Khan.\nLata and Malati both managed to get tickets. So did Hema, a tall, thin and high-spirited friend of\ntheirs who lived with innumerable cousins–boys and girls–in a house not far from Nabiganj. They were\nall under the care of a strict elder member of the family who was referred to by everyone as Tauji.\nHema’s Tauji had quite a job on his hands, as he was not only responsible for the well-being and\nreputation of the girls of the family but also had to make sure that the boys did not get into the countless\nkinds of mischief that boys are prone to. He had often cursed his luck that he was the sole representative\nin a university town of a large and far-flung family. He had on occasions threatened to send everyone\nstraight back home when they had caused him more trouble than he could bear. But his wife, Taiji to\neveryone, thought she herself had been brought up with almost no liberty or latitude, felt it was a great\npity that her nieces and grandnieces should be similarly constrained. She managed to obtain for the girls\nwhat they could not obtain by a more direct approach.\nThis evening Hema and her cousin had thus succeeded in reserving the use of Tauji’s large maroon\nPackard car and went around town collecting their friends for the concert. No sooner was Tauji out of\nsight than they had entirely forgotten his outraged parting comment. “Flowers ? Flowers in your hair ?\nRushing off in exam time- and listening to all this pleasure - music! Everyone will think you are completely\ndissolute–you will never get married.”",
+  "question": "How did Taiji manage to get concessions for the girls ?",
+  "options": [
+   "By fighting with Tauji",
+   "By adopting an indirect approach",
+   "By arguing with Tauji",
+   "By persuading Tauji P-I !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q126",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 126,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (121-128)\nA couple of days later, there was a music recital in the Bharatendu Auditorium, one of the two\nlargest auditoriums in town. One of the performers was Ustad Majeed Khan.\nLata and Malati both managed to get tickets. So did Hema, a tall, thin and high-spirited friend of\ntheirs who lived with innumerable cousins–boys and girls–in a house not far from Nabiganj. They were\nall under the care of a strict elder member of the family who was referred to by everyone as Tauji.\nHema’s Tauji had quite a job on his hands, as he was not only responsible for the well-being and\nreputation of the girls of the family but also had to make sure that the boys did not get into the countless\nkinds of mischief that boys are prone to. He had often cursed his luck that he was the sole representative\nin a university town of a large and far-flung family. He had on occasions threatened to send everyone\nstraight back home when they had caused him more trouble than he could bear. But his wife, Taiji to\neveryone, thought she herself had been brought up with almost no liberty or latitude, felt it was a great\npity that her nieces and grandnieces should be similarly constrained. She managed to obtain for the girls\nwhat they could not obtain by a more direct approach.\nThis evening Hema and her cousin had thus succeeded in reserving the use of Tauji’s large maroon\nPackard car and went around town collecting their friends for the concert. No sooner was Tauji out of\nsight than they had entirely forgotten his outraged parting comment. “Flowers ? Flowers in your hair ?\nRushing off in exam time- and listening to all this pleasure - music! Everyone will think you are completely\ndissolute–you will never get married.”",
+  "question": "What cultural show was being held in the town ?",
+  "options": [
+   "A classical music recital",
+   "A blockbuster movie",
+   "A popular play",
+   "A dance performance"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q127",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 127,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (121-128)\nA couple of days later, there was a music recital in the Bharatendu Auditorium, one of the two\nlargest auditoriums in town. One of the performers was Ustad Majeed Khan.\nLata and Malati both managed to get tickets. So did Hema, a tall, thin and high-spirited friend of\ntheirs who lived with innumerable cousins–boys and girls–in a house not far from Nabiganj. They were\nall under the care of a strict elder member of the family who was referred to by everyone as Tauji.\nHema’s Tauji had quite a job on his hands, as he was not only responsible for the well-being and\nreputation of the girls of the family but also had to make sure that the boys did not get into the countless\nkinds of mischief that boys are prone to. He had often cursed his luck that he was the sole representative\nin a university town of a large and far-flung family. He had on occasions threatened to send everyone\nstraight back home when they had caused him more trouble than he could bear. But his wife, Taiji to\neveryone, thought she herself had been brought up with almost no liberty or latitude, felt it was a great\npity that her nieces and grandnieces should be similarly constrained. She managed to obtain for the girls\nwhat they could not obtain by a more direct approach.\nThis evening Hema and her cousin had thus succeeded in reserving the use of Tauji’s large maroon\nPackard car and went around town collecting their friends for the concert. No sooner was Tauji out of\nsight than they had entirely forgotten his outraged parting comment. “Flowers ? Flowers in your hair ?\nRushing off in exam time- and listening to all this pleasure - music! Everyone will think you are completely\ndissolute–you will never get married.”",
+  "question": "By nature and beliefs, Tauji can be described as a/an...",
+  "options": [
+   "anarchist",
+   "agnostic",
+   "conservative",
+   "liberal"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q128",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 128,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (121-128)\nA couple of days later, there was a music recital in the Bharatendu Auditorium, one of the two\nlargest auditoriums in town. One of the performers was Ustad Majeed Khan.\nLata and Malati both managed to get tickets. So did Hema, a tall, thin and high-spirited friend of\ntheirs who lived with innumerable cousins–boys and girls–in a house not far from Nabiganj. They were\nall under the care of a strict elder member of the family who was referred to by everyone as Tauji.\nHema’s Tauji had quite a job on his hands, as he was not only responsible for the well-being and\nreputation of the girls of the family but also had to make sure that the boys did not get into the countless\nkinds of mischief that boys are prone to. He had often cursed his luck that he was the sole representative\nin a university town of a large and far-flung family. He had on occasions threatened to send everyone\nstraight back home when they had caused him more trouble than he could bear. But his wife, Taiji to\neveryone, thought she herself had been brought up with almost no liberty or latitude, felt it was a great\npity that her nieces and grandnieces should be similarly constrained. She managed to obtain for the girls\nwhat they could not obtain by a more direct approach.\nThis evening Hema and her cousin had thus succeeded in reserving the use of Tauji’s large maroon\nPackard car and went around town collecting their friends for the concert. No sooner was Tauji out of\nsight than they had entirely forgotten his outraged parting comment. “Flowers ? Flowers in your hair ?\nRushing off in exam time- and listening to all this pleasure - music! Everyone will think you are completely\ndissolute–you will never get married.”",
+  "question": "Identify the word nearest in meaning to ‘constrained’.",
+  "options": [
+   "confined",
+   "laid",
+   "arrested",
+   "caught"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q129",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 129,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (129-135)\nI designed, after my first voyage, to spend the rest of my days at Baghdad, but it was not long ere\nI grew weary of an indolent life and I put to sea a second time with merchants of known probity. We\nembarked on board of a good ship and set sail. One day we landed on an island covered with several\nsorts of fruit trees, but we could see neither man nor animal. While some diverted themselves with\ngathering flowers, and other fruits, I took my wine and provisions and sat down near a stream betwixt\ntwo high trees, which afforded a delightful shade. I made a good meal and afterwards fell asleep. When\nI woke up, the ship was no longer in view.\nIn this sad condition, I was ready to die with grief. When I gazed towards the sea, I could discern\nnothing but sky and water, but looking over the land I beheld something white, and coming down, I\ntook what provision I had left and went towards the object which was so distant that at first could not\ndistinguish what it was.\nAs I approached, I thought it to be a white dome of a prodigious height and extent. I drew near to\nit, and walked round it and found no door to it. I found that I had not strength nor activity to climb it on\naccount of its exceeding smoothness. I went round the dome measuring its circumference. I meditated\nupon some means of gaining an entrance into it but no means of accomplishing this occurred to me.\nBy this time the sun was about to set, and all of a sudden the sky became as dark as if it had been\ncovered with a thick cloud. I was much astonished at this sudden darkness but much more when I\nfound it occasioned by a bird of a most extraordinary size that came flying towards me. I remembered\nthat I had often heard mariners speak of a miraculous bird called the roc, and conceived that the great\ndome which I so much admired must be her egg. Shortly afterwards the bird alighted and sat over the\negg.",
+  "question": "The narrator left Baghdad because....",
+  "options": [
+   "He was weary of the city",
+   "He was keen to visit another city",
+   "He did not want to live a lazy life",
+   "Both (1) and"
+  ],
+  "flags": [
+   "merged-columns"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q130",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 130,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (129-135)\nI designed, after my first voyage, to spend the rest of my days at Baghdad, but it was not long ere\nI grew weary of an indolent life and I put to sea a second time with merchants of known probity. We\nembarked on board of a good ship and set sail. One day we landed on an island covered with several\nsorts of fruit trees, but we could see neither man nor animal. While some diverted themselves with\ngathering flowers, and other fruits, I took my wine and provisions and sat down near a stream betwixt\ntwo high trees, which afforded a delightful shade. I made a good meal and afterwards fell asleep. When\nI woke up, the ship was no longer in view.\nIn this sad condition, I was ready to die with grief. When I gazed towards the sea, I could discern\nnothing but sky and water, but looking over the land I beheld something white, and coming down, I\ntook what provision I had left and went towards the object which was so distant that at first could not\ndistinguish what it was.\nAs I approached, I thought it to be a white dome of a prodigious height and extent. I drew near to\nit, and walked round it and found no door to it. I found that I had not strength nor activity to climb it on\naccount of its exceeding smoothness. I went round the dome measuring its circumference. I meditated\nupon some means of gaining an entrance into it but no means of accomplishing this occurred to me.\nBy this time the sun was about to set, and all of a sudden the sky became as dark as if it had been\ncovered with a thick cloud. I was much astonished at this sudden darkness but much more when I\nfound it occasioned by a bird of a most extraordinary size that came flying towards me. I remembered\nthat I had often heard mariners speak of a miraculous bird called the roc, and conceived that the great\ndome which I so much admired must be her egg. Shortly afterwards the bird alighted and sat over the\negg.",
+  "question": "After realising that the ship had left, the narrator.....",
+  "options": [
+   "was relieved",
+   "did not react",
+   "felt amused",
+   "was shocked"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q131",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 131,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (129-135)\nI designed, after my first voyage, to spend the rest of my days at Baghdad, but it was not long ere\nI grew weary of an indolent life and I put to sea a second time with merchants of known probity. We\nembarked on board of a good ship and set sail. One day we landed on an island covered with several\nsorts of fruit trees, but we could see neither man nor animal. While some diverted themselves with\ngathering flowers, and other fruits, I took my wine and provisions and sat down near a stream betwixt\ntwo high trees, which afforded a delightful shade. I made a good meal and afterwards fell asleep. When\nI woke up, the ship was no longer in view.\nIn this sad condition, I was ready to die with grief. When I gazed towards the sea, I could discern\nnothing but sky and water, but looking over the land I beheld something white, and coming down, I\ntook what provision I had left and went towards the object which was so distant that at first could not\ndistinguish what it was.\nAs I approached, I thought it to be a white dome of a prodigious height and extent. I drew near to\nit, and walked round it and found no door to it. I found that I had not strength nor activity to climb it on\naccount of its exceeding smoothness. I went round the dome measuring its circumference. I meditated\nupon some means of gaining an entrance into it but no means of accomplishing this occurred to me.\nBy this time the sun was about to set, and all of a sudden the sky became as dark as if it had been\ncovered with a thick cloud. I was much astonished at this sudden darkness but much more when I\nfound it occasioned by a bird of a most extraordinary size that came flying towards me. I remembered\nthat I had often heard mariners speak of a miraculous bird called the roc, and conceived that the great\ndome which I so much admired must be her egg. Shortly afterwards the bird alighted and sat over the\negg.",
+  "question": "What did the narrator do after reaching the island ?",
+  "options": [
+   "He chatted with his colleagues.",
+   "He sat down for a filling meal.",
+   "He took endless strolls around the island.",
+   "He gathered fruits and flowers. P-I !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q132",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 132,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (129-135)\nI designed, after my first voyage, to spend the rest of my days at Baghdad, but it was not long ere\nI grew weary of an indolent life and I put to sea a second time with merchants of known probity. We\nembarked on board of a good ship and set sail. One day we landed on an island covered with several\nsorts of fruit trees, but we could see neither man nor animal. While some diverted themselves with\ngathering flowers, and other fruits, I took my wine and provisions and sat down near a stream betwixt\ntwo high trees, which afforded a delightful shade. I made a good meal and afterwards fell asleep. When\nI woke up, the ship was no longer in view.\nIn this sad condition, I was ready to die with grief. When I gazed towards the sea, I could discern\nnothing but sky and water, but looking\nover the land I beheld something white, and coming down, I\ntook what provision I had left and went towards the object which was so distant that at first could not\ndistinguish what it was.\nAs I approached, I thought it to be a white dome of a prodigious height and extent. I drew near to\nit, and walked round it and found no door to it. I found that I had not strength nor activity to climb it on\naccount of its exceeding smoothness. I went round the dome measuring its circumference. I meditated\nupon some means of gaining an entrance into it but no means of accomplishing this occurred to me.\nBy this time the sun was about to set, and all of a sudden the sky became as dark as if it had been\ncovered with a thick cloud. I was much\nastonished at this sudden darkness but much more when I\nfound it occasioned by a bird of a most extraordinary size that came flying towards me. I remembered\nthat I had often heard mariners speak of a miraculous bird called the roc, and conceived that the great\ndome which I so much admired must be her egg. Shortly afterwards the bird alighted and sat over the\negg.",
+  "question": "Choose the word nearest in meaning to\nextent.’",
+  "options": [
+   "narrow",
+   "marvellous the underlined word : ‘...... of a prodigious height and",
+   "tall",
+   "large"
+  ],
+  "flags": [],
+  "source": "bbox",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q133",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 133,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (129-135)\nI designed, after my first voyage, to spend the rest of my days at Baghdad, but it was not long ere\nI grew weary of an indolent life and I put to sea a second time with merchants of known probity. We\nembarked on board of a good ship and set sail. One day we landed on an island covered with several\nsorts of fruit trees, but we could see neither man nor animal. While some diverted themselves with\ngathering flowers, and other fruits, I took my wine and provisions and sat down near a stream betwixt\ntwo high trees, which afforded a delightful shade. I made a good meal and afterwards fell asleep. When\nI woke up, the ship was no longer in view.\nIn this sad condition, I was ready to die with grief. When I gazed towards the sea, I could discern\nnothing but sky and water, but looking over the land I beheld something white, and coming down, I\ntook what provision I had left and went towards the object which was so distant that at first could not\ndistinguish what it was.\nAs I approached, I thought it to be a white dome of a prodigious height and extent. I drew near to\nit, and walked round it and found no door to it. I found that I had not strength nor activity to climb it on\naccount of its exceeding smoothness. I went round the dome measuring its circumference. I meditated\nupon some means of gaining an entrance into it but no means of accomplishing this occurred to me.\nBy this time the sun was about to set, and all of a sudden the sky became as dark as if it had been\ncovered with a thick cloud. I was much astonished at this sudden darkness but much more when I\nfound it occasioned by a bird of a most extraordinary size that came flying towards me. I remembered\nthat I had often heard mariners speak of a miraculous bird called the roc, and conceived that the great\ndome which I so much admired must be her egg. Shortly afterwards the bird alighted and sat over the\negg.",
+  "question": "Identify the tense of the underlined word in : ‘I drew near to it....’",
+  "options": [
+   "Simple Present",
+   "Future Perfect",
+   "Past Perfect",
+   "Simple Past"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q134",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 134,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (129-135)\nI designed, after my first voyage, to spend the rest of my days at Baghdad, but it was not long ere\nI grew weary of an indolent life and I put to sea a second time with merchants of known probity. We\nembarked on board of a good ship and set sail. One day we landed on an island covered with several\nsorts of fruit trees, but we could see neither man nor animal. While some diverted themselves with\ngathering flowers, and other fruits, I took my wine and provisions and sat down near a stream betwixt\ntwo high trees, which afforded a delightful shade. I made a good meal and afterwards fell asleep. When\nI woke up, the ship was no longer in view.\nIn this sad condition, I was ready to die with grief. When I gazed towards the sea, I could discern\nnothing but sky and water, but looking over the land I beheld something white, and coming down, I\ntook what provision I had left and went towards the object which was so distant that at first could not\ndistinguish what it was.\nAs I approached, I thought it to be a white dome of a prodigious height and extent. I drew near to\nit, and walked round it and found no door to it. I found that I had not strength nor activity to climb it on\naccount of its exceeding smoothness. I went round the dome measuring its circumference. I meditated\nupon some means of gaining an entrance into it but no means of accomplishing this occurred to me.\nBy this time the sun was about to set, and all of a sudden the sky became as dark as if it had been\ncovered with a thick cloud. I was much astonished at this sudden darkness but much more when I\nfound it occasioned by a bird of a most extraordinary size that came flying towards me. I remembered\nthat I had often heard mariners speak of a miraculous bird called the roc, and conceived that the great\ndome which I so much admired must be her egg. Shortly afterwards the bird alighted and sat over the\negg.",
+  "question": "Identify the Part of Speech of the underlined word in the expression : ‘.... to die with grief.’",
+  "options": [
+   "Conjunction",
+   "Preposition",
+   "Adverb",
+   "Adjective"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q135",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 135,
+  "part": "V",
+  "context": "Read the passage given below and answer the questions that follow : (129-135)\nI designed, after my first voyage, to spend the rest of my days at Baghdad, but it was not long ere\nI grew weary of an indolent life and I put to sea a second time with merchants of known probity. We\nembarked on board of a good ship and set sail. One day we landed on an island covered with several\nsorts of fruit trees, but we could see neither man nor animal. While some diverted themselves with\ngathering flowers, and other fruits, I took my wine and provisions and sat down near a stream betwixt\ntwo high trees, which afforded a delightful shade. I made a good meal and afterwards fell asleep. When\nI woke up, the ship was no longer in view.\nIn this sad condition, I was ready to die with grief. When I gazed towards the sea, I could discern\nnothing but sky and water, but looking over the land I beheld something white, and coming down, I\ntook what provision I had left and went towards the object which was so distant that at first could not\ndistinguish what it was.\nAs I approached, I thought it to be a white dome of a prodigious height and extent. I drew near to\nit, and walked round it and found no door to it. I found that I had not strength nor activity to climb it on\naccount of its exceeding smoothness. I went round the dome measuring its circumference. I meditated\nupon some means of gaining an entrance into it but no means of accomplishing this occurred to me.\nBy this time the sun was about to set, and all of a sudden the sky became as dark as if it had been\ncovered with a thick cloud. I was much astonished at this sudden darkness but much more when I\nfound it occasioned by a bird of a most extraordinary size that came flying towards me. I remembered\nthat I had often heard mariners speak of a miraculous bird called the roc, and conceived that the great\ndome which I so much admired must be her egg. Shortly afterwards the bird alighted and sat over the\negg.",
+  "question": "The ‘White dome’ finally turned out to be...",
+  "options": [
+   "a place of worship",
+   "a luxurious mansion",
+   "a massive egg",
+   "a royal palace"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q136",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 136,
+  "part": "V",
+  "context": null,
+  "question": "Which one of the following is NOT true about an assessment ?",
+  "options": [
+   "It helps to evaluate the pace of a student’s progress.",
+   "It can only be done by the teacher.",
+   "It provides a holistic view of the student’s progress.",
+   "It presents concrete evidence of the student’s performance."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q137",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 137,
+  "part": "V",
+  "context": null,
+  "question": "Error-analysis is important in order to look at the gaps in learning because :",
+  "options": [
+   "Errors indicate a lack in the understanding of the learners.",
+   "Errors show extent of concept development and motivation.",
+   "Most errors are caused by callous attitude of the learners.",
+   "Errors are a window into the minds of the learners and their stage of learning."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q138",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 138,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following is NOT true regarding the Monitor Hypothesis given by Stephen\nKrashen ?",
+  "options": [
+   "What is ‘acquired’ helps in monitoring what is ‘learnt’.",
+   "The learner can only monitor if s/he has enough time and enough knowledge of the rules.",
+   "It is used in the context of second language acquisition.",
+   "It is based on the relationship between acquisition and learning."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q139",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 139,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following is NOT an example of formative assessment ?",
+  "options": [
+   "A combination of a comprehensive written test and few other tasks scattered over a period of time.",
+   "Assessment strategies ranging from short tests to peer-reviews throughout the session.",
+   "A series of oral and written tasks, role-play etc. throughout the session.",
+   "A term-paper at the end of the session."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q140",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 140,
+  "part": "V",
+  "context": null,
+  "question": "When a beginner reader uses his/her general knowledge about the text theme, cultural aspects\netc. to make sense of the specific textual content, it is called :",
+  "options": [
+   "Bottom-up approach.",
+   "Bottom-down approach.",
+   "Top-down approach.",
+   "Top-up approach. P-I !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q141",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 141,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following would not help in textual comprehension and vocabulary development ?",
+  "options": [
+   "Theme-maps.",
+   "Picture dictionaries.",
+   "Word-maps.",
+   "Alphabet charts."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q142",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 142,
+  "part": "V",
+  "context": null,
+  "question": "Which of these statements is CORRECT regarding the two major types of assessment ?",
+  "options": [
+   "Formative assessment goes on continuously through the learning phase.",
+   "Summative assessment is done before and during the learning phase.",
+   "Formative assessment focuses on the form rather than function of learning.",
+   "Summative assessment is about the sum total of every form of assessment through the year."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q143",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 143,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following DOES NOT help in creating an inclusive classroom ?",
+  "options": [
+   "Adopting a multilingual approach.",
+   "Having some students as monitors in the class.",
+   "Peer-group interaction and feedback system.",
+   "Giving team-tasks."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q144",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 144,
+  "part": "V",
+  "context": null,
+  "question": "Reading or writing ‘p’ as ‘b’ or ‘6’ as ‘9’ is a common error among children with :",
+  "options": [
+   "Anomia.",
+   "Dyslexia.",
+   "Stuttering.",
+   "Aphasia."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q145",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 145,
+  "part": "V",
+  "context": null,
+  "question": "Basic Interpersonal Communicative Skills is known as :",
+  "options": [
+   "Language used for day-to-day communication.",
+   "Interlanguage.",
+   "Higher order language skills.",
+   "Language of abstraction."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q146",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 146,
+  "part": "V",
+  "context": null,
+  "question": "A teacher teaching English as second language to Hindi-speaking students provides them contexts\nand opportunities to engage in little conversations in English without telling them explicit rules.\nShe presents examples before them which they use in their conversations. Gradually, they come\nup with rules on their own with the help of the teacher. Which model/ approach do you think the\nteacher is following ?",
+  "options": [
+   "Communicative approach.",
+   "Direct method.",
+   "Grammar translation method.",
+   "Audio-lingual method."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q147",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 147,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following is NOT a feature of communicative approach ?",
+  "options": [
+   "Discovering rules of grammar instead of teaching explicitly.",
+   "Developing communicative competence.",
+   "More focus on form than function.",
+   "Contextualised use of language."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q148",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 148,
+  "part": "V",
+  "context": null,
+  "question": "Which genre of stories are the most relevant to propagate multilingualism and multiculturalism ?",
+  "options": [
+   "Science fiction.",
+   "Lengthy tale.",
+   "Folktales.",
+   "Autobiographies."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q149",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 149,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following is NOT a desirable feature in children’s literature ?",
+  "options": [
+   "Big font size and familiar words.",
+   "Attractive pictures.",
+   "Animal characters.",
+   "Explicit moral values."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2024-12-15-p1-h-v-q150",
+  "exam": "CTET",
+  "session": "Dec 2024",
+  "date": "2024-12-15",
+  "paper": "P1",
+  "set": "H",
+  "qno": 150,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following is NOT considered a major domain of learning ?",
+  "options": [
+   "Affective",
+   "Psychomotor",
+   "Cognitive",
+   "Socio-cultural P-I !"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ }
+]

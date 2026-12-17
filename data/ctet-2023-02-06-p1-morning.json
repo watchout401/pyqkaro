@@ -1,0 +1,3034 @@
+[
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "While at times, different domains of development intersect in explaining human capabilities, yet\nwhich of the following domain of development explicitly discusses intellectual abilities such as\nproblem solving, critical thinking and logical reasoning ?",
+  "options": [
+   "Physical",
+   "Motor",
+   "Social",
+   "Cognitive"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Development proceeds from _____ to",
+  "options": [
+   "head, toe",
+   "complex, simple",
+   "extremities, centre",
+   "specific, general"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "During early childhood, _____ is the primary agent of socialisation and _____ is the\nsecondary agent of socialisation.",
+  "options": [
+   "Mass media, Family",
+   "School, Family",
+   "Family, School",
+   "Print media, Mass media"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "As per Jean Piaget's theory, if a scheme does not produce a satisfying result, then\ntakes place.",
+  "options": [
+   "Imitation",
+   "Disequilibration",
+   "Conservation",
+   "Zone of proximal development"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "According to Jean Piaget's theory of cognitive development, at which stage do children begin\nto understand object permanence ?",
+  "options": [
+   "Sensorimotor",
+   "Preoperational",
+   "Concrete operational",
+   "Formal operational"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "When Raman was presented with ‘Heinz’ dilemma’, he responded that Heinz should not steal\nthe money because stealing is a crime and doing so will cause disturbance in society. At which\nstage of moral reasoning is Raman at present ?",
+  "options": [
+   "Obedience and punishment orientation",
+   "Instrumental purpose orientation",
+   "Good boy-Good girl orientation",
+   "Law and Order orientation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statement is correct as per Lev Vygotsky's ideas ?",
+  "options": [
+   "Social isolation contributes to learning.",
+   "Children learn best without support of others.",
+   "Cues and hints impede pace of learning.",
+   "Cultural tools contribute to the learning process."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "In accordance with Lev Vygotsky, which of the following method of teaching-learning promotes\nlearning ?",
+  "options": [
+   "Passive imitation",
+   "Cooperative learning",
+   "Expository teaching",
+   "Stimulus-response conditioning"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "Child-centered education advocates for",
+  "options": [
+   "standardised curriculum",
+   "use of rewards and punishment",
+   "consideration of individual differences",
+   "inculcating entity belief of ability"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "As per Howard Gardner's theory of intelligence, intelligence",
+  "options": [
+   "levels are same among all children.",
+   "is a ‘general’ ability which has no biological base.",
+   "is fixed from the birth and does not get impacted by environmental factors.",
+   "is of many kinds and individuals possess different levels of different intelligences."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nSocio-constructivist theories of learning emphasize on creating print-rich environment in the\nclass to facilitate learning process.\nReason (R):\nSchool climate does not play any role in language development and language development is\nentirely dependent on biological maturation.\nChoose the correct option.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "Boys are very powerful and tough, and girls are soft and sensitive. Such statements strengthen",
+  "options": [
+   "Gender equality",
+   "Gender equity",
+   "Gender empowerment",
+   "Gender stereotypes"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "Individual differences in preferred learning styles of children should not be addressed by",
+  "options": [
+   "presenting information to them in multiple ways",
+   "giving them chances to act on information in multiple ways",
+   "providing them opportunities to engage in work using multiple ways",
+   "labelling and segregating them in multiple ways"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "Assessment should be done mainly to",
+  "options": [
+   "induce fear among students for exams.",
+   "identify their strengths and challenges to optimise learning.",
+   "promote and detain students as per their performance.",
+   "assign ranks and classify students in a hierarchical manner."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "You want to promote critical thinking among your students. To do so, which of the following\nskills should you enhance ?",
+  "options": [
+   "Convergent thinking",
+   "Self-reflection",
+   "Rote memorisation",
+   "Passive imitation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "Low performance of children from disadvantaged backgrounds in schools indicates that",
+  "options": [
+   "school caters to the needs of all students.",
+   "their parents do not understand the importance of education.",
+   "school is not responsive to needs and abilities of all children.",
+   "social environment of child is solely responsible for child's learning."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "Disability is a result of impaired interaction between individual and social factors. Which\nmodel of disability supports this view ?",
+  "options": [
+   "Medical",
+   "Charity",
+   "Social",
+   "Human right"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "In order to ensure successful inclusion of students with hearing impairment, a teacher should",
+  "options": [
+   "extensively use lecture method for presenting information.",
+   "use oral tests for assessment of learning.",
+   "restrict the use of sign language in class.",
+   "ensure that oral communication is supplemented with visual representation."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Students with giftedness are likely to",
+  "options": [
+   "lack intuitive understanding of the basics",
+   "respond much slower than their peers",
+   "withdraw very quickly if task is challenging",
+   "show eagerness to find solutions"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following provision will cause challenges to a student having Attention Deficit\nHyperactivity Disorder ?",
+  "options": [
+   "Access to assistive technology for written assignments",
+   "Stimulating a range of senses",
+   "breaking assignments into small and manageable chunks",
+   "lecturing for long duration without any breaks"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nA teacher should encourage students to collaborate, do group work and actively participate in\ncooperative learning.\nReason (R):\nLearning is a social activity and students construct knowledge collectively.\nChoose the correct option.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following method of teaching-learning does not value active role of students in\nknowledge construction ?",
+  "options": [
+   "Behaviour conditioning",
+   "Peer collaboration",
+   "Discovery learning",
+   "Reciprocal teaching"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "Students learn better and effectively by",
+  "options": [
+   "Passive imitation",
+   "Rewards and Punishments",
+   "Inquiry and discovery",
+   "Rote memorisation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following hinders development of problem-solving skills among students ?",
+  "options": [
+   "Analogical thinking",
+   "Functional fixedness",
+   "Representation of problem in multiple ways",
+   "Focus on relevant information"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "In what ways should alternative conceptions carried by students be addressed by the teacher ?",
+  "options": [
+   "Alternative conceptions should be ignored without any discussion.",
+   "Students should not be allowed to share any alternative conceptions.",
+   "Students should be encouraged to share their ideas and these should be discussed thoroughly.",
+   "Students should be punished for carrying alternative conceptions."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is an example of extrinsic motivation ?",
+  "options": [
+   "Learning to satisfy curiosity",
+   "Learning to improve understanding",
+   "Learning to win a cash prize",
+   "Learning to master a skill"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Saima attributes her failure to lack of ability and considers ability as fixed. Experiencing\nrepeated failure will lead to the development of _____ in her.",
+  "options": [
+   "Curiosity",
+   "Learned helplessness",
+   "Pride",
+   "Hope"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "You want your students to remember certain information. For this purpose, which of the\nfollowing strategy should be avoided ?",
+  "options": [
+   "Asking them to passively recite the same many times.",
+   "Making connections with their previous knowledge.",
+   "Giving opportunities to apply knowledge to real-life problems.",
+   "Providing examplars and non-examplars for that concept."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following factor is personal factor which influences learning ?",
+  "options": [
+   "School climate",
+   "Heredity",
+   "Cultural context",
+   "Teacher’s pedagogy"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "Learning is negatively influenced by",
+  "options": [
+   "scaffolding provided by teacher",
+   "feeling of hopelessness",
+   "print-rich environment in school",
+   "individualised instructions as per students’ needs"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "2,7.\n7+ is equal to",
+  "options": [
+   "1",
+   "51 14",
+   "311 314",
+   "55 14"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following represents descending order arrangement of the numbers ?",
+  "options": [
+   "20-2, 2:20, 2-022, 2:02, 2:002, 0-222",
+   "20-2, 2:20, 2-02, 2.022, 2:002, 0-222",
+   "20-2, 2-02, 2-022, 2:20, 2:002, 0-222",
+   "2-02, 2-002, 2-20, 2-022, 20-2, 0-222"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "Difference between the least common multiple of 4, 5 and 6 and the least common multiple of\n5, 6 and 10is:",
+  "options": [
+   "30",
+   "60",
+   "15",
+   "45"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "The difference between the smallest 5-digit number and the greatest 3-digit number is :",
+  "options": [
+   "90001",
+   "901",
+   "9001",
+   "9000"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "What should be added to the sum of 7077, 7707 and 7007 to obtain 27777 ?",
+  "options": [
+   "7777",
+   "5986",
+   "5968",
+   "5698"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "In a school, there are 320 students, out of which one-fourth are girls and the rest are boys.\nTwo-third of the number of boys are players. The number of boys who are not players is :",
+  "options": [
+   "80",
+   "160",
+   "40",
+   "90"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "Ataxi meter shows charges of = 40 for the first two km of journey and 2 15 for every\nsubsequent km travelled. Mohan pays 2 190 as fare to travel from his house to his office. How\nfar is his office from his house ?",
+  "options": [
+   "12km",
+   "13 km",
+   "14. km",
+   "10 km"
+  ],
+  "flags": [
+   "merged-next-question"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "A bucket is 2e filled with water. Another 15 L of water is needed to fill the bucket to its brim.\nWhat is the capacity of the bucket ?",
+  "options": [
+   "24L",
+   "14L",
+   "28L",
+   "7L"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "Atrain started from station A at 17:40 and reached station B at 22:15 on the same day. The\ntime taken by the train for the journey is",
+  "options": [
+   "2 hours 35 minutes",
+   "3 hours 35 minutes",
+   "4 hours 35 minutes",
+   "5 hours 35 minutes"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "A90 cm long wire is bent to form a rectangle. If the width of this rectangle is 15 cm, whatis its\narea?",
+  "options": [
+   "300 cm?",
+   "450 cm?",
+   "240 cm*",
+   "480 cm?"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "The number of degrees in four and two-third right-angles is how much more than 395 ?",
+  "options": [
+   "35",
+   "40",
+   "20",
+   "25"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "Identify the shape with the following properties :\n(a) Ithas 4 sides.\n(b) Itis a closed figure.\n(c) Ithas opposite sides parallel and equal.\n(d) Allits angles are of 90°.",
+  "options": [
+   "Rectangle only",
+   "Square only",
+   "Rectangle or Square",
+   "Rhombus only"
+  ],
+  "flags": [
+   "hindi-residue",
+   "needs-visual"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "Following are the marks obtained by 25 students in Mathematics :\n16, 36, 45, 47, 30, 22, 34, 35, 39, 40, 37, 28, 47, 31, 33, 38, 42, 44, 49, 39, 27, 40, 35, 43, 33\nHow many students obtained marks between 32 and 42 ?",
+  "options": [
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "The following table shows the number of computers sold by a dealer in six days :\nDay _____ No. of computers sold\nMonday _____ 28\nTuesday _____ 25\nWednesday _____ 37\nThursday _____ 23\nFriday _____ 38\nSaturday _____ 25\nThe difference between the total number of computers sold by the dealer on Monday,\nWednesday and Saturday and the total number of computers sold on Tuesday, Thursday and\nFriday is",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "Observe the following pattern :\n1=1\n3+5=8\n7+9+11=27\n134+ 15+17+19=64\nWhat will be the number on the right hand side in the next row ?",
+  "options": [
+   "81",
+   "100",
+   "125",
+   "216"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "According to the National Curriculum Framework, 2005, one of the major systemic problems in\nteaching-learning of mathematics is that of compartmentalization. What does it imply ?",
+  "options": [
+   "There is systematic division of students in different sections in the same class on the basis of their abilities.",
+   "There is little systematic communication between primary school and high school teachers of mathematics.",
+   "There is a systematic appointment of teachers at different levels for the school system.",
+   "There is a systematic division of the school and college curriculum for mathematics."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is most appropriate for standardized tests in mathematics ?",
+  "options": [
+   "The subjectivity of these tests make them contextual.",
+   "These tests can be administered on small populations only.",
+   "They are highly biased.",
+   "They do not give an overall picture of child’s ability."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "Acchild performs the subtraction and addition problems in the following way :\n6-3=4\n6+4=10\n2+7=9\n9-7=3\nWhich of the following concepts are being incorrectly applied by the child in the above\nsituations ?",
+  "options": [
+   "Place value",
+   "Proportionality",
+   "Counting backward",
+   "Numerals and sense of the numbers"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is least relevant for assessment in mathematics ?",
+  "options": [
+   "Check for just separate components of mathematical proficiency rather than its valued aspects.",
+   "Measure what is important, not just what is easy to measure.",
+   "Open-ended questions are also important in assessing mathematical understanding.",
+   "Assessments should provide feedback to the learners and teacher."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "What would be the best example for the use of mathematical games in teaching of\nmathematics at the primary stage ?",
+  "options": [
+   "Children are given some toys showing numbers and are allowed to play freely.",
+   "Teacher including mathematical puzzles and mathematical games using materials like shapes, pebbles, sticks in everyday lessons to build concepts.",
+   "Teacher teaching mathematics in a playground.",
+   "Teaching children to play video games as these enhance mathematical thinking."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "At primary level, a textbook in mathematics must provide scope for",
+  "options": [
+   "integrating many complex concepts in a single question.",
+   "a lot of exercises for practice.",
+   "contextual problems in mathematics.",
+   "practicing the formal algroithms."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "“National Textbooks with local content and flavour.” In the light of National Education Policy,\n2020, which of the following represents/represent the meaning of the given statement ?\n(a) Teachers should ask only oral questions in local language of children.\n(b) All school textbooks should be translated in Hindi language.\n(c) Textbooks to be prepared in a way that is best suited to needs of the students and\ncommunities.\n(d) Textbooks shall contain desired nuances and supplementary material as per local\ncontexts and needs.\nChoose the correct option :",
+  "options": [
+   "(a) and (c)",
+   "Only (d)",
+   "(b) and (c)",
+   "(c) and (d)"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "A class V student, when asked to convert fractions like ~~ _____ etc. into decimal\n10’ 10\nnumbers, writes them as :\n3 _____ 7 _____ 15\noe A ag Mtg 28\nWhich is the best explanation of his/her misconception ?",
+  "options": [
+   "He/she has a careless attitude in the class.",
+   "He/she is adding numerator and denominator and placing the decimal in the middle of two digits of the number thus obtained.",
+   "He/she is using different kind of a mathematical algorithm.",
+   "He/she is scared of mathematics hence doing this mistake."
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following is the most appropriate method for explaining, “A remainder is\nalways less than the divisor’, to primary grade students ?",
+  "options": [
+   "Use manipulatives like pebbles, balls, tokens etc. as dividends to be grouped equally in different ways and let the students establish the required relationship.",
+   "Give only two digit division problems based on getting different remainders.",
+   "Solve one or two division problems on blackboard and show the required relationship.",
+   "Use multiplication and addition to prove the relationship."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "According to Van Hiele’s theory of geometric thinking, which of the following is true about the\nbasic level of “visualization” present in children of primary grades ?",
+  "options": [
+   "Children are able to recognize geometrical shapes by their properties.",
+   "At this level, the geometrical thinking is concerned with deduction of theorems.",
+   "Children are able to recognize geometrical figures by their appearance and form.",
+   "At this level, geometrical thinking is concerned with definitions of regular geometrical shapes."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "According to National Education Policy (NEP), 2020, the motivation and empowerment of\nteachers is required to ensure the best possible future for children and nation. To envison this,\nit suggests to start opportunities like CPD.CPD stands for",
+  "options": [
+   "Central Professional Development",
+   "Core Principle Development",
+   "Curricular Professional Development",
+   "Continuous Professional Development"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "Evaluation helps _____ in diagnosing the general and specific learning difficulties of students\nand planning remedial teaching accordingly.",
+  "options": [
+   "Teachers",
+   "Parents",
+   "Educational authorities",
+   "School Inspector"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following are not the learning outcomes for class | students as per the\nNCERT ?",
+  "options": [
+   "Recognizes and writes numbers up to 50",
+   "Adds and subtracts numbers up to 20 without regrouping",
+   "Extends the concept of addition to multiplication",
+   "Recognizes the place value of a digit in a two-digit number"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "Mr. Joseph, a class V teacher has given an activity of drawing the picture of a circle and\nshading it to represent a fraction.\nWhich mode of Bruner’s theory of learning is Mr. Joseph using here ?",
+  "options": [
+   "Abstract",
+   "Iconic",
+   "Enactive",
+   "Symbolic"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is not true ?",
+  "options": [
+   "Shapes can have same perimeter but different areas.",
+   "Shapes can have same area but different perimeters.",
+   "More than one figure can have same area.",
+   "Volume can not be estimated without knowing the dimensions of a figure."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "Select from the following a group comprising one state and one union territory of our country.",
+  "options": [
+   "Manipur and Jammu and Kashmir",
+   "Assam and Odisha",
+   "Uttarakhand and Meghalaya",
+   "Telangana and Arunachal Pradesh"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "Three coastal states of India are",
+  "options": [
+   "Telangana, Maharashtra, Odisha",
+   "Jharkhand, Gujarat, West Bengal",
+   "Assam, Odisha, Karnataka",
+   "Tripura, Kerala, Andhra Pradesh"
+  ],
+  "flags": [
+   "no-official-key"
+  ],
+  "section": "Environmental Studies",
+  "answer": null,
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "Three neighboring states of Madhya Pradesh are",
+  "options": [
+   "Gujarat, Maharashtra, Chhattisgarh",
+   "Uttar Pradesh, Rajasthan, Bihar",
+   "Gujarat, Uttar Pradesh, Telangana",
+   "Rajasthan, Jharkhand, Odisha"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "A student boarded an express train on 29\" November 2022 at Surat for Nagercoil. The train\ndeparted at 20:30 hours and reached Nagercoil at 13:00 hours on 1°' December 2022. If the\ntrain covers a distance of 2119 kilometers, the average speed of the train is approximately",
+  "options": [
+   "51 kmv/h",
+   "52 km/h",
+   "53 knv/h",
+   "54 knvh"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q65",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "Your house is located at X and your school is located at Y and there is a busy highway in\nbetween X and Y. So, in order to reach the school you first go 200 m due West, then cross a\n80 m long subway which is due North and finally reach your school which is 200 m due East.\nWith respect to your school your house is",
+  "options": [
+   "480 m due North",
+   "280 m North-West",
+   "80 m due North",
+   "80 m due South"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "Jhoom farming is practised by the people of the forest on the hills of",
+  "options": [
+   "Jharkhand",
+   "Mizoram",
+   "Assam",
+   "Chhattisgarh"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "Select from the following a pair of most common birds found in our country having excellent\nsight and can distinctly see things four times as far as we can.",
+  "options": [
+   "Pigeon and Parrot",
+   "Crow and Koel",
+   "Vulture and Dove",
+   "Kite and Eagle"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "Select from the following, a set of two diseases spread/caused due to mosquitoes.",
+  "options": [
+   "Cholera and Typhoid",
+   "Cholera and Malaria",
+   "Typhoid and Malaria",
+   "Dengue and Chikungunya"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "Following scale is printed at one of the corners of a map of the Union Territory of Delhi :\nScale 1 cm = 960 metres\nIf on this map the measured distance between any two places is 39-8 cm, the actual distance\nbetween the two places is approximately",
+  "options": [
+   "36 kilometres",
+   "37 kilometres",
+   "38 kilometres",
+   "39 kilometres"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "Agirl from a hilly area gave the following description of most of the houses of her state :\n“At our place it rains heavily and snows as well. When it is very cold we like to sit in the sun.\nOur houses are made of stone or wood. The roofs of our houses are made sloping.”\nThis state must be",
+  "options": [
+   "Himachal Pradesh",
+   "Assam",
+   "Bihar",
+   "Ladakh"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "Dal Lake is a famous tourist place of our country. In this lake there are houseboats in which\npeople (visitors) like to live. They also like to sit in shikara and move the oars.\nThis lake is located in",
+  "options": [
+   "Udaipur",
+   "Jaipur",
+   "Hyderabad",
+   "Srinagar"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "Mosquitoes often trouble us. Even in the dark they can find us by the",
+  "options": [
+   "vibrations of our breath.",
+   "heat of the exhaled air.",
+   "smell of exhaled air.",
+   "smell of the sole of our feet and the heat of our body."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Solve the following riddle :\n“| can be powdered fine\nTo make food hot and spicy\nIf too much of me is added\n| make you gasp, shhee, shhee ...\nYour eyes and nose begin to water\nAnd you cry\nThink and tell me who am |\nTell me quickly, who am | ?”\nThe solution is",
+  "options": [
+   "Turmeric",
+   "Clove",
+   "Cardamom",
+   "Red chilli"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements about “Khejadi trees” which are mainly found in the desert\narea of Rajasthan :\nA. This tree can grow without much water.\nB. This tree is very useful as its bark is used for making medicines and people like to\neat its fruits.\nC. The wood of this tree is readily affected by insects hence not used as timber.\nD. It is not ashady tree.\nE. Animals in this area like to eat the leaves of this tree.\nThe correct statements are",
+  "options": [
+   "A, Band",
+   "B, CandD",
+   "C, DandE",
+   "A, BandE"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "Select from the following a state where people like to eat sea fish cooked in coconut.",
+  "options": [
+   "Goa",
+   "Telangana",
+   "Chhattisgarh",
+   "Jharkhand"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "Teaching of EVS would be more effective if the teacher",
+  "options": [
+   "has command on his/her subject.",
+   "tells objectives to students at the beginning of topic.",
+   "uses various meaningful, illustrative and relevant learning resources.",
+   "gives home assignment after finishing the topic."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "Whyis it essential to integrate Environmental Studies ?",
+  "options": [
+   "Because a child learns in whole rather than in parts.",
+   "Because child can connect his/her experiences with abstract.",
+   "Because child can memorize easily from ‘whole’.",
+   "Because child can easily develop understanding from parts."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following technique is used in rating scale ?",
+  "options": [
+   "Assignments",
+   "Checklist",
+   "Observation",
+   "Written questions"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is nota tool for formative assessment of learning in EVS ?",
+  "options": [
+   "Annual Achievement Test",
+   "Anecdotal records",
+   "Portfolio",
+   "Rating Scale"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "Reading maps in Environment Studies develops an important skill in students. That skill is",
+  "options": [
+   "Measuring globe and using positions of lines.",
+   "Drawing and painting skills.",
+   "Good communication skills to develop meaningful skills.",
+   "Understanding place, distance and direction in relation to each other."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "An EVS teacher conducts an experiment related to “what floats and what sinks in water”.\nWhich process skill will be developed in the student ?",
+  "options": [
+   "Observation",
+   "Recognition",
+   "Sensitivity towards water",
+   "Understanding"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q82",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "EVS teaching should encourage process skills, which are the core of inquiry-based hands-on\nlearning. Which of the following is nota skill ?",
+  "options": [
+   "Observing",
+   "Inferring",
+   "Determining",
+   "Predicting"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "An educational activity for EVS should",
+  "options": [
+   "be real-life-based and enjoyable for students.",
+   "be of any time duration.",
+   "only be teacher-directed in nature.",
+   "focus on prescribed content of textbook only."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "Arrange the following steps involved in practising activity-based learning in proper sequence :\nA. Conducting the activity\nB. Revising\nC. Planning\nD. Reflecting on the process\nChoose the correct sequence",
+  "options": [
+   "A-B-C-D",
+   "C-A-D-B",
+   "C-A-B-D",
+   "D-C-A-B"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q85",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "The premise of the EVS curriculum is",
+  "options": [
+   "Constructivist theory",
+   "Cognitive theory",
+   "Social-Constructivist theory",
+   "Behaviourist learning theory"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Project method in teaching-learning of EVS is useful because",
+  "options": [
+   "it enables a teacher to be a guide and facilitator.",
+   "it requires a variety of resources.",
+   "children are overwhelmed with ‘the doing and the action’ part of project.",
+   "it provides an opportunity for work experience and divergent thinking."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "Arrange the steps involved in problem-solving in correct sequence :\n(A) Define the problem\n(B) Discuss possible strategy for action\n(C) Evaluate the result\n(D) Analyse the problem\nChoose the correct sequence",
+  "options": [
+   "(A) - (D) - (B) - (C)",
+   "(A) - (B)-(C) - (D)",
+   "(D) - (C) - (B) - (A)",
+   "(A) - (DB) - (C)- (B)"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following are examples of community resources of learning in EVS ?\nChoose the correct group of resources :",
+  "options": [
+   "University, River, Radio, Computer",
+   "Carpenter, Shopkeeper, Teachers, Parents",
+   "University, Waste material, Parents, Office",
+   "Mobile phone, Newspaper, Jingle, Radio"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements is true regarding ‘Assignments’ ?",
+  "options": [
+   "Family can contribute in it according to their potential.",
+   "Assignment is the only way of evaluation.",
+   "Assignment shall be given as homework on daily basis.",
+   "Assignments help in creating ideas and develop clarity."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "If you find that some students of your class are very bright and intelligent, then how will you\nteach such students ?",
+  "options": [
+   "No special strategy will be used.",
+   "They will be made to sit with higher-class students.",
+   "They will be taught separately.",
+   "They will be taught using enriched curriculum."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 91,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the most\nappropriate option.\nHe changed the world I\nSix dots. Six bumps. Six bumps in different patterns, like constellations, spreading out over the\npage. What are they ? Numbers, letters, words ? Who made this code ?\nNone other than Louis Braille, a French twelve-year-old boy, who was blind, and his work\nchanged the world of reading and writing forever.\nLouis was from a small town near Paris. He was born on 4” January, 1809. Louis became\nblind by accident, when he was three years old. He was playing in his dad’s workshop with a\nsharp tool that accidentally hurt his eye. The wound got infected, and the infection spread, and\nsoon, Louis was blind in both the eyes.\nNow Louis needed a new way to learn. He studied at his old school for two more years, but he\ncouldn't learn everything just by listening. Things became better when Louis got a scholarship\nto the Royal Institution for Blind Youth in Paris, when he was ten. But even there, most of the\nteachers just talked to the students. The library had fourteen huge books with raised letters but\nthey were very difficult to read.\nIn 1821, a former soldier named Charles Barbier visited the school. Barbier shared his\ninvention, called ‘night writing’, a code of twelve raised dots that let soldiers share top-secret\ninformation on the battlefield without even having to speak.\nUnfortunately, the code was not easy for the soldiers.\nThe young Louis Braille quickly realized how useful this system of raised dots could be,\nprovided it was simplified.\nLouis trimmed Barbier’s twelve dots into six, and improved the system by the time he was\nfifteen. He published the first-ever Braille book in 1829. But did he stop there? No way! In\n1837, he added symbols for maths and music. Louis Braille eventually became a teacher in the\nschool where he had been a student.",
+  "question": "Louis Braille had to change his school when he was young because he",
+  "options": [
+   "did not like the school.",
+   "was finding it difficult to learn only by listening.",
+   "his parents had to go abroad.",
+   "could not get along with the students there."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 92,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the most\nappropriate option.\nHe changed the world I\nSix dots. Six bumps. Six bumps in different patterns, like constellations, spreading out over the\npage. What are they ? Numbers, letters, words ? Who made this code ?\nNone other than Louis Braille, a French twelve-year-old boy, who was blind, and his work\nchanged the world of reading and writing forever.\nLouis was from a small town near Paris. He was born on 4” January, 1809. Louis became\nblind by accident, when he was three years old. He was playing in his dad’s workshop with a\nsharp tool that accidentally hurt his eye. The wound got infected, and the infection spread, and\nsoon, Louis was blind in both the eyes.\nNow Louis needed a new way to learn. He studied at his old school for two more years, but he\ncouldn't learn everything just by listening. Things became better when Louis got a scholarship\nto the Royal Institution for Blind Youth in Paris, when he was ten. But even there, most of the\nteachers just talked to the students. The library had fourteen huge books with raised letters but\nthey were very difficult to read.\nIn 1821, a former soldier named Charles Barbier visited the school. Barbier shared his\ninvention, called ‘night writing’, a code of twelve raised dots that let soldiers share top-secret\ninformation on the battlefield without even having to speak.\nUnfortunately, the code was not easy for the soldiers.\nThe young Louis Braille quickly realized how useful this system of raised dots could be,\nprovided it was simplified.\nLouis trimmed Barbier’s twelve dots into six, and improved the system by the time he was\nfifteen. He published the first-ever Braille book in 1829. But did he stop there? No way! In\n1837, he added symbols for maths and music. Louis Braille eventually became a teacher in the\nschool where he had been a student.",
+  "question": "Charles Barbier’s invention, ‘night writing’ was useful for",
+  "options": [
+   "Doctors",
+   "Sailors",
+   "Soldiers",
+   "Night-watchmen"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 93,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the most\nappropriate option.\nHe changed the world I\nSix dots. Six bumps. Six bumps in different patterns, like constellations, spreading out over the\npage. What are they ? Numbers, letters, words ? Who made this code ?\nNone other than Louis Braille, a French twelve-year-old boy, who was blind, and his work\nchanged the world of reading and writing forever.\nLouis was from a small town near Paris. He was born on 4” January, 1809. Louis became\nblind by accident, when he was three years old. He was playing in his dad’s workshop with a\nsharp tool that accidentally hurt his eye. The wound got infected, and the infection spread, and\nsoon, Louis was blind in both the eyes.\nNow Louis needed a new way to learn. He studied at his old school for two more years, but he\ncouldn't learn everything just by listening. Things became better when Louis got a scholarship\nto the Royal Institution for Blind Youth in Paris, when he was ten. But even there, most of the\nteachers just talked to the students. The library had fourteen huge books with raised letters but\nthey were very difficult to read.\nIn 1821, a former soldier named Charles Barbier visited the school. Barbier shared his\ninvention, called ‘night writing’, a code of twelve raised dots that let soldiers share top-secret\ninformation on the battlefield without even having to speak.\nUnfortunately, the code was not easy for the soldiers.\nThe young Louis Braille quickly realized how useful this system of raised dots could be,\nprovided it was simplified.\nLouis trimmed Barbier’s twelve dots into six, and improved the system by the time he was\nfifteen. He published the first-ever Braille book in 1829. But did he stop there? No way! In\n1837, he added symbols for maths and music. Louis Braille eventually became a teacher in the\nschool where he had been a student.\nRead the following statements A and B and infer the correct answer from the options that\nfollow :\n(A) Louis Braille published his first Braille Book in 1829.",
+  "question": "(B) ‘Night writing’ was difficult for soldiers to use.",
+  "options": [
+   "(A) is the effect of (B).",
+   "(B) is the reason for (A).",
+   "(A) and (B) have no connection with each other.",
+   "(B) is followed by (A)."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 94,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the most\nappropriate option.\nHe changed the world I\nSix dots. Six bumps. Six bumps in different patterns, like constellations, spreading out over the\npage. What are they ? Numbers, letters, words ? Who made this code ?\nNone other than Louis Braille, a French twelve-year-old boy, who was blind, and his work\nchanged the world of reading and writing forever.\nLouis was from a small town near Paris. He was born on 4” January, 1809. Louis became\nblind by accident, when he was three years old. He was playing in his dad’s workshop with a\nsharp tool that accidentally hurt his eye. The wound got infected, and the infection spread, and\nsoon, Louis was blind in both the eyes.\nNow Louis needed a new way to learn. He studied at his old school for two more years, but he\ncouldn't learn everything just by listening. Things became better when Louis got a scholarship\nto the Royal Institution for Blind Youth in Paris, when he was ten. But even there, most of the\nteachers just talked to the students. The library had fourteen huge books with raised letters but\nthey were very difficult to read.\nIn 1821, a former soldier named Charles Barbier visited the school. Barbier shared his\ninvention, called ‘night writing’, a code of twelve raised dots that let soldiers share top-secret\ninformation on the battlefield without even having to speak.\nUnfortunately, the code was not easy for the soldiers.\nThe young Louis Braille quickly realized how useful this system of raised dots could be,\nprovided it was simplified.\nLouis trimmed Barbier’s twelve dots into six, and improved the system by the time he was\nfifteen. He published the first-ever Braille book in 1829. But did he stop there? No way! In\n1837, he added symbols for maths and music. Louis Braille eventually became a teacher in the\nschool where he had been a student.",
+  "question": "Which of the following statements is true in reference to the passage ?",
+  "options": [
+   "Louis Braille was blind since birth.",
+   "Louis Braille was blind by accident.",
+   "Louis Braille was blind due to his father’s negligence.",
+   "Louis Braille became blind in a train accident."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 95,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the most\nappropriate option.\nHe changed the world |\nSix dots. Six bumps. Six bumps in different patterns, like constellations, spreading out over the\npage. What are they ? Numbers, letters, words ? Who made this code ?\nNone other than Louis Braille, a French twelve-year-old boy, who was blind, and his work\nchanged the world of reading and writing forever.\nLouis was from a small town near Paris. He was born on 4” January, 1809. Louis became\nblind by accident, when he was three years old. He was playing in his dad’s workshop with a\nsharp tool that accidentally hurt his eye. The wound got infected, and the infection spread, and\nsoon, Louis was blind in both the eyes.\nNow Louis needed a new way to learn. He studied at his old school for two more years, but he\ncouldn't learn everything just by listening. Things became better when Louis got a scholarship\nto the Royal Institution for Blind Youth in Paris, when he was ten. But even there, most of the\nteachers just talked to the students. The library had fourteen huge books with raised letters but\nthey were very difficult to read.\nIn 1821, a former soldier named Charles Barbier visited the school. Barbier shared his\ninvention, called ‘night writing’, a code of twelve raised dots that let soldiers share top-secret\ninformation on the battlefield without even having to speak.\nUnfortunately, the code was not easy for the soldiers.\nThe young Louis Braille quickly realized how useful this system of raised dots could be,\nprovided it was simplified.\nLouis trimmed Barbier's twelve dots into six, and improved the system by the time he was\nfifteen. He published the first-ever Braille book in 1829. But did he stop there? No way! In\n1837, he added symbols for maths and music. Louis Braille eventually became a teacher in the\nschool where he had been a student.\nLouis Braille quickly realised how useful this system of raised dots could be, provided it was\nsimplified.",
+  "question": "Identify the clause in the underlined part of the above sentence.",
+  "options": [
+   "Principal clause",
+   "Noun clause",
+   "Adverb clause",
+   "Adjective clause"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 96,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the most\nappropriate option.\nHe changed the world I\nSix dots. Six bumps. Six bumps in different patterns, like constellations, spreading out over the\npage. What are they ? Numbers, letters, words ? Who made this code ?\nNone other than Louis Braille, a French twelve-year-old boy, who was blind, and his work\nchanged the world of reading and writing forever.\nLouis was from a small town near Paris. He was born on 4” January, 1809. Louis became\nblind by accident, when he was three years old. He was playing in his dad’s workshop with a\nsharp tool that accidentally hurt his eye. The wound got infected, and the infection spread, and\nsoon, Louis was blind in both the eyes.\nNow Louis needed a new way to learn. He studied at his old school for two more years, but he\ncouldn't learn everything just by listening. Things became better when Louis got a scholarship\nto the Royal Institution for Blind Youth in Paris, when he was ten. But even there, most of the\nteachers just talked to the students. The library had fourteen huge books with raised letters but\nthey were very difficult to read.\nIn 1821, a former soldier named Charles Barbier visited the school. Barbier shared his\ninvention, called ‘night writing’, a code of twelve raised dots that let soldiers share top-secret\ninformation on the battlefield without even having to speak.\nUnfortunately, the code was not easy for the soldiers.\nThe young Louis Braille quickly realized how useful this system of raised dots could be,\nprovided it was simplified.\nLouis trimmed Barbier's twelve dots into six, and improved the system by the time he was\nfifteen. He published the first-ever Braille book in 1829. But did he stop there? No way! In\n1837, he added symbols for maths and music. Louis Braille eventually became a teacher in the\nschool where he had been a student.\nRead the following facts from A to E and rearrange them in chronological order.\nA, Louis Braille published his first book.\nB. A soldier Charles Barbier visited the Royal Institution for Blind Youth.\nC. Louis Braille became blind.\nD. Louis got a scholarship.",
+  "question": "E. Louis added symbols for maths and music in his Braille Book.",
+  "options": [
+   "A,B, C,D,E",
+   "B,D,C,A,E",
+   "C,D,B,A,E",
+   "E, A, B,D, C"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 97,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the most\nappropriate option.\nHe changed the world I\nSix dots. Six bumps. Six bumps in different patterns, like constellations, spreading out over the\npage. What are they ? Numbers, letters, words ? Who made this code ?\nNone other than Louis Braille, a French twelve-year-old boy, who was blind, and his work\nchanged the world of reading and writing forever.\nLouis was from a small town near Paris. He was born on 4” January, 1809. Louis became\nblind by accident, when he was three years old. He was playing in his dad’s workshop with a\nsharp tool that accidentally hurt his eye. The wound got infected, and the infection spread, and\nsoon, Louis was blind in both the eyes.\nNow Louis needed a new way to learn. He studied at his old school for two more years, but he\ncouldn't learn everything just by listening. Things became better when Louis got a scholarship\nto the Royal Institution for Blind Youth in Paris, when he was ten. But even there, most of the\nteachers just talked to the students. The library had fourteen huge books with raised letters but\nthey were very difficult to read.\nIn 1821, a former soldier named Charles Barbier visited the school. Barbier shared his\ninvention, called ‘night writing’, a code of twelve raised dots that let soldiers share top-secret\ninformation on the battlefield without even having to speak.\nUnfortunately, the code was not easy for the soldiers.\nThe young Louis Braille quickly realized how useful this system of raised dots could be,\nprovided it was simplified.\nLouis trimmed Barbier's twelve dots into six, and improved the system by the time he was\nfifteen. He published the first-ever Braille book in 1829. But did he stop there? No way! In\n1837, he added symbols for maths and music. Louis Braille eventually became a teacher in the\nschool where he had been a student.",
+  "question": "Which one of the following words is most similar in meaning to the word ‘invention’ as used in\nthe passage ?",
+  "options": [
+   "Realism",
+   "Creation",
+   "Misconception",
+   "Imitation"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 98,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the most\nappropriate option.\nHe changed the world I\nSix dots. Six bumps. Six bumps in different patterns, like constellations, spreading out over the\npage. What are they ? Numbers, letters, words ? Who made this code ?\nNone other than Louis Braille, a French twelve-year-old boy, who was blind, and his work\nchanged the world of reading and writing forever.\nLouis was from a small town near Paris. He was born on 4” January, 1809. Louis became\nblind by accident, when he was three years old. He was playing in his dad’s workshop with a\nsharp tool that accidentally hurt his eye. The wound got infected, and the infection spread, and\nsoon, Louis was blind in both the eyes.\nNow Louis needed a new way to learn. He studied at his old school for two more years, but he\ncouldn't learn everything just by listening. Things became better when Louis got a scholarship\nto the Royal Institution for Blind Youth in Paris, when he was ten. But even there, most of the\nteachers just talked to the students. The library had fourteen huge books with raised letters but\nthey were very difficult to read.\nIn 1821, a former soldier named Charles Barbier visited the school. Barbier shared his\ninvention, called ‘night writing’, a code of twelve raised dots that let soldiers share top-secret\ninformation on the battlefield without even having to speak.\nUnfortunately, the code was not easy for the soldiers.\nThe young Louis Braille quickly realized how useful this system of raised dots could be,\nprovided it was simplified.\nLouis trimmed Barbier's twelve dots into six, and improved the system by the time he was\nfifteen. He published the first-ever Braille book in 1829. But did he stop there? No way! In\n1837, he added symbols for maths and music. Louis Braille eventually became a teacher in the\nschool where he had been a student.",
+  "question": "Which one of the following words is most opposite in meaning to the word ‘simplified’ as used\nin the passage ?",
+  "options": [
+   "Popularized",
+   "Rationalised",
+   "Complicated",
+   "Clarified"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 99,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the most\nappropriate option.\nHe changed the world I\nSix dots. Six bumps. Six bumps in different patterns, like constellations, spreading out over the\npage. What are they ? Numbers, letters, words ? Who made this code ?\nNone other than Louis Braille, a French twelve-year-old boy, who was blind, and his work\nchanged the world of reading and writing forever.\nLouis was from a small town near Paris. He was born on 4” January, 1809. Louis became\nblind by accident, when he was three years old. He was playing in his dad’s workshop with a\nsharp tool that accidentally hurt his eye. The wound got infected, and the infection spread, and\nsoon, Louis was blind in both the eyes.\nNow Louis needed a new way to learn. He studied at his old school for two more years, but he\ncouldn't learn everything just by listening. Things became better when Louis got a scholarship\nto the Royal Institution for Blind Youth in Paris, when he was ten. But even there, most of the\nteachers just talked to the students. The library had fourteen huge books with raised letters but\nthey were very difficult to read.\nIn 1821, a former soldier named Charles Barbier visited the school. Barbier shared his\ninvention, called ‘night writing’, a code of twelve raised dots that let soldiers share top-secret\ninformation on the battlefield without even having to speak.\nUnfortunately, the code was not easy for the soldiers.\nThe young Louis Braille quickly realized how useful this system of raised dots could be,\nprovided it was simplified.\nLouis trimmed Barbier's twelve dots into six, and improved the system by the time he was\nfifteen. He published the first-ever Braille book in 1829. But did he stop there? No way! In\n1837, he added symbols for maths and music. Louis Braille eventually became a teacher in the\nschool where he had been a student.\nLouis Braille eventually became a teacher in the school where he had been a student.",
+  "question": "Which part of speech is the underlined word in the above sentence ?",
+  "options": [
+   "Noun",
+   "Verb",
+   "Adjective",
+   "Adverb"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 100,
+  "part": "IV",
+  "context": "Directions ; Read the poem given below and answer the questions by choosing the most\nappropriate option.\nRiches | hold in light esteem,\nAnd Love | laugh to scorn;\nAnd lust of Fame was but a dream\nThat vanished with the morn;\nAnd if | pray, the only prayer\nThat moves my lips for me\nIs, “Leave the heart that now | bear,\nAnd give me liberty!”\nYes, as my swift days near their goal,\nIt is all that | implore:\nIn life and death a chainless soul,\nWith courage to endure.",
+  "question": "On the basis of the above poem, answer the following questions by choosing the most\nappropriate option given below :\nWhat is the verse scheme in the first four lines ?",
+  "options": [
+   "aabb",
+   "abba",
+   "abab",
+   "abbb"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 101,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions by choosing the most\nappropriate option.\nRiches | hold in light esteem,\nAnd Love | laugh to scorn;\nAnd lust of Fame was but a dream\nThat vanished with the morn;\nAnd if | pray, the only prayer\nThat moves my lips for me\nIs, “Leave the heart that now | bear,\nAnd give me liberty!”\nYes, as my swift days near their goal,\nIt is all that | implore:\nIn life and death a chainless soul,\nWith courage to endure.",
+  "question": "The poet says ‘Love | laugh to scorn’. This means",
+  "options": [
+   "She does not believe in love.",
+   "She feels the whole world is in love.",
+   "She believes in the value of materialistic possessions.",
+   "She makes fun of everything."
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 102,
+  "part": "IV",
+  "context": "Directions ; Read the poem given below and answer the questions by choosing the most\nappropriate option.\nRiches | hold in light esteem,\nAnd Love | laugh to scorn;\nAnd lust of Fame was but a dream\nThat vanished with the morn;\nAnd if | pray, the only prayer\nThat moves my lips for me\nIs, “Leave the heart that now | bear,\nAnd give me liberty!”\nYes, as my swift days near their goal,\nIt is all that | implore:\nIn life and death a chainless soul,\nWith courage to endure.",
+  "question": "In the line ‘And give me liberty’ the word ‘liberty’ refers to",
+  "options": [
+   "Life",
+   "Death",
+   "Riches",
+   "Freedom"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 103,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions by choosing the most\nappropriate option.\nRiches | hold in light esteem,\nAnd Love | laugh to scorn;\nAnd lust of Fame was but a dream\nThat vanished with the morn;\nAnd if | pray, the only prayer\nThat moves my lips for me\nIs, “Leave the heart that now | bear,\nAnd give me liberty!”\nYes, as my swift days near their goal,\nItis all that | implore:\nIn life and death a chainless soul,\nWith courage to endure.",
+  "question": "The ‘lust of Fame’ _____ in the long run.",
+  "options": [
+   "Multiplies",
+   "Vanishes",
+   "Sharpens",
+   "Diminishes"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 104,
+  "part": "IV",
+  "context": "Directions ; Read the poem given below and answer the questions by choosing the most\nappropriate option.\nRiches | hold in light esteem,\nAnd Love | laugh to scorn;\nAnd lust of Fame was but a dream\nThat vanished with the morn;\nAnd if | pray, the only prayer\nThat moves my lips for me\nIs, “Leave the heart that now | bear,\nAnd give me liberty!”\nYes, as my swift days near their goal,\nIt is all that | implore:\nIn life and death a chainless soul,\nWith courage to endure.",
+  "question": "What does the ‘Voice’ in the poem want ?",
+  "options": [
+   "To berrich",
+   "To be free of spirit and soul",
+   "To be free of dreams",
+   "To be famous"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 105,
+  "part": "IV",
+  "context": "Directions ; Read the poem given below and answer the questions by choosing the most\nappropriate option.\nRiches | hold in light esteem,\nAnd Love | laugh to scorn;\nAnd lust of Fame was but a dream\nThat vanished with the morn;\nAnd if | pray, the only prayer\nThat moves my lips for me\nIs, “Leave the heart that now | bear,\nAnd give me liberty!”\nYes, as my swift days near their goal,\nIt is all that | implore:\nIn life and death a chainless soul,\nWith courage to endure.",
+  "question": "Which poetic device is used in ‘a chainless soul’ ?",
+  "options": [
+   "Imagery",
+   "Metaphor",
+   "Simile",
+   "Personification"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following is true for ‘Dialect and Accent’ ?",
+  "options": [
+   "Dialect relates to the actual language used whereas accent refers to the way the language is spoken.",
+   "Accent relates to the actual language used whereas dialect refers to the way the language is spoken.",
+   "Accents are varieties of the same language that differ in their grammar.",
+   "Dialect is a manner of pronunciation particular to an individual."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "The objectives of NIPUN Bharat Mission are set in the form of lakshya or targets to be\nachieved by the year 2026 - 27. The targets for literacy in class-1 are that the child",
+  "options": [
+   "Reads simple words comprising of at least 2 to 3 alphabets.",
+   "Reads small sentences consisting of at least 4 to 5 simple words in an age appropriate unknown text.",
+   "Reads with meaning, 45 - 60 words per minute.",
+   "Reads with meaning, at least 60 words per minute."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "Agrade-3 teacher has to assess the listening skill of her students. Which activity should she\nconduct for the same ?",
+  "options": [
+   "Ask the children to tell the meanings of the words from the text read.",
+   "Ask the children to draw a story as she narrates it.",
+   "Ask the child to introduce himself in 4-5 sentences.",
+   "Ask the child to describe the picture shown to him/her in three sentences."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "Achild reads a story book of her interest. This type of reading is referred to as",
+  "options": [
+   "Scanning",
+   "Intensive reading",
+   "Skimming",
+   "Extensive reading"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher of grade-4 follows Process Writing approach with her children. Which of the following\nstrategy can she adopt during pre-writing ?",
+  "options": [
+   "Brainstorming",
+   "Reviewing",
+   "Editing",
+   "Revising"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher of grade-3 is practicing reading comprehension with her students. Which of the\nfollowing strategy can she follow ?",
+  "options": [
+   "Giving dictation of the difficult words that they read in the text.",
+   "Ask students questions on the text they have read.",
+   "Ask students to memorise and write the meanings of difficult words that they came across while reading a text.",
+   "Ask students to underline nouns that they came across while reading the text."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "A reading activity in which learners hear or read different parts of a text, then exchange\ninformation with others in order to complete a task is referred to as",
+  "options": [
+   "Running text",
+   "Running dictation",
+   "Dumb charades",
+   "Jigsaw dictation"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "NIPUN Bharat Mission launched by the Government of India focuses on strengthening\nfoundational skills in language. It stands for",
+  "options": [
+   "National Intervention for Proficiency in Understanding and Numeracy",
+   "National Initiative for Proficiency in Reading with Understanding and Numeracy",
+   "National Initiative for Proficiency in Understanding and Numeracy",
+   "National Intervention for Proficiency in Reading with Understanding and Numeracy"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "Alearner is given a language task which she/he tries to accomplish with the support of peers or\nadults. The space between what they can do without assistance and what they can do with\nadult guidance or in collaboration with more capable peers is referred to as",
+  "options": [
+   "Language Acquisition Device",
+   "Emergent literacy",
+   "Assimilation",
+   "Zone of Proximal Development"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "Creating a print rich environment helps in language learning. To create such an environment in\nclass a teacher should",
+  "options": [
+   "expose children to books and other reading material.",
+   "help children learn the print handwriting.",
+   "help the children learn hand printing.",
+   "ask the children to learn new words for the unknown printed text."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following is the correct sequence for stages of first language acquisition ?",
+  "options": [
+   "Babbling, Two-word stage, Holophrastic stage, Telegraphic stage",
+   "Babbling, Holophrastic stage, Two-word stage, Telegraphic stage",
+   "Holophrastic stage, Babbling, Two-word stage, Telegraphic stage",
+   "Holophrastic stage, Two-word stage, Babbling, Telegraphic stage"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "The idea that humans are born with Language Acquisition device is given by",
+  "options": [
+   "Lev Vygotsky",
+   "Noam Chomsky",
+   "Jean Piaget",
+   "Jerome Bruner"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q118",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "“Understands and uses new words’ can be a rubric for assessing",
+  "options": [
+   "pronunciation",
+   "grammar",
+   "fluency",
+   "vocabulary"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q119",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following activity should not be conducted for assessing speaking skills of children\n2",
+  "options": [
+   "Tell the meanings of the words from the text read",
+   "Tell about the dress you like most",
+   "Introduce yourself in 4-5 sentences",
+   "Describe the picture shown in three sentences"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-02-06-p1-morning-iv-q120",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-02-06",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "_____ is a language disorder in which a person is not able to put words in proper\norder. It affects the way you speak and understand language.",
+  "options": [
+   "Dyspraxia",
+   "Dysphrasia",
+   "Dysarthria",
+   "Dyscalculia"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ }
+]

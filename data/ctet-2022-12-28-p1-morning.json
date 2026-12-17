@@ -1,0 +1,3058 @@
+[
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "Which period marks the transition from childhood to adulthood ?",
+  "options": [
+   "Early childhood",
+   "Middle childhood",
+   "Preoperational period",
+   "Adolescence"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following would require use of gross motor skills ?",
+  "options": [
+   "Painting on a paper using brush",
+   "Cutting and pasting bits of paper",
+   "Threading the needle",
+   "Walking and running"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "The first primary agent of socialization is",
+  "options": [
+   "family",
+   "school",
+   "friends",
+   "media"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "The belief that physical objects such as dolls, cars, etc have life-like qualities is called -",
+  "options": [
+   "animistic thinking",
+   "hierarchical thinking",
+   "centration",
+   "categorization"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nFour-year-old Riya cannot take into consideration the height and width of the two beakers at\nthe same time while pouring the same amount of water into tall and wide beakers.\nReason (R):\nRiya is at Preoperational stage of cognitive development as per Jean Piaget.\nChoose the correct option.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "Giving cues and offering support to children as and when required is an example of",
+  "options": [
+   "Scaffolding",
+   "Reinforcement",
+   "Conditioning",
+   "Cognitive conflict"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "The application of Vygotsky's theory to children’s education proposes",
+  "options": [
+   "collaborative learning",
+   "operant learning",
+   "rote learning",
+   "passive learning"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "In Kohlberg’s _____ of moral development the individual strives to maintain the\nexpectations of others rather than focus on the consequences of one’s actions.",
+  "options": [
+   "Preoperational level",
+   "Pre-conventional level",
+   "Conventional level",
+   "Post-conventional level"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "A progressive classroom is",
+  "options": [
+   "Examination-centric",
+   "Textbook-centric",
+   "Teacher-centric",
+   "Learner-centric"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "Renu is a counsellor at a school. Which intelligence should she have to be an effective\ncounsellor as per Howard Gardner's theory ?",
+  "options": [
+   "Linguistic",
+   "Spatial",
+   "Interpersonal",
+   "Intrapersonal"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "According to NEP 2020, which language should a teacher use for interacting with primary\nschool children during the teaching-learning process ?",
+  "options": [
+   "Only the regional language",
+   "Only Hindi language",
+   "Only English language",
+   "Mother tongue of the children"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "Five-year-old Vaishali told her mother. “Mother, | want a football like Amit.” Responding to\nVaishali, her mother said, ‘Only boys play with football, | will bring a small cute doll for you.”\nThe mother's response illustrates",
+  "options": [
+   "Gender Role Flexibility",
+   "Gender Equity",
+   "Gender Stereotyping",
+   "Gender Relevance"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "Labelling of children and placing them in categories",
+  "options": [
+   "enhances and facilitates meaningful learning.",
+   "creates a sense of helplessness and inferiority amongst a group of children.",
+   "is a positive strategy to manage the learning needs of all children.",
+   "does not have any impact on the self-esteem and performance of children."
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "Continuous and comprehensive evaluation means",
+  "options": [
+   "comparing the students with each other",
+   "assessment covering all aspects of school activities related to child's overall development",
+   "evaluation of child’s performance on the basis of scholastic activities only",
+   "evaluation of the children at the end of the year to determine promotion to the next class"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Effective teachers often use probing questions during the course of teaching-learning\nprocesses in the classroom. This would enable the teacher to undertake",
+  "options": [
+   "Summative assessment",
+   "Formative assessment",
+   "Standardised assessment",
+   "Norm-referenced assessment"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "Role of teacher in an inclusive classroom is to",
+  "options": [
+   "address and respond to the diverse needs of all children",
+   "give attention to some special students ony",
+   "identify and segregate children based on their academic abilities",
+   "refer special needs children to a specialist and ensure that they are taught in a separate section"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "What should a teacher keep in mind while teaching a diverse group of learners ?\n(i) Acknowledge and respect every student\n(ii) Ignore cultural differences\n(iii), Maintain consistent communication\n(iv) Give indirect instructions\n(v) Give students autonomy and flexibility",
+  "options": [
+   "(i) (ii) (ii)",
+   "(ii) (ili) (iv)",
+   "(i) (iti) (v)",
+   "(ill) (iv) (v)"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "To cater to the specific needs of child with visual disability, the teacher should",
+  "options": [
+   "focus on a variety of visual presentations",
+   "use a variety of tactile manipulative and materials",
+   "show a lot of silent films",
+   "give a lot of structured worksheets with pictures"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Difficulties in social interaction and verbal communication is a typical characteristics of",
+  "options": [
+   "Autism",
+   "Attention Deficit Hyperactivity Disorder",
+   "Dyslexia",
+   "Dyscalculia"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "The teacher gives clays of different colours to the children and asks them to make whatever\ncomes to their mind from that clay. Through this, she wants to promote _____ in children.",
+  "options": [
+   "Creativity",
+   "Rote memorisation",
+   "Non-cooperation",
+   "Indiscipline"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "The early primary years of childhood should focus on the development of\n(i) physical skills\n(ii) social skills\n(iii) cognitive capabilities\n(iv) emotional skills\n(v) abstract reasoning",
+  "options": [
+   "(i) Gi)",
+   "(i) (ill",
+   "(i) (ii) (ill) (iv)",
+   "(i) (ii) (ill) (iv) (v)"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "In a constructivist classroom, meaningful learning",
+  "options": [
+   "refers to the storage and retrieval of information.",
+   "is the process of discovery through exploration and interaction.",
+   "occurs through the use of rewards and punishment.",
+   "takes place through repeated practice and drill."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "A teacher begins to works together, by giving cues and prompts, with a student who is unable\nto understand a concept. This process is referred to as",
+  "options": [
+   "scaffolding",
+   "teacher-centered pedagogy",
+   "maintainance rehearsal",
+   "direct instruction"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nA teacher tries to include examples from the immediate environment of children to make the\nclasses interactive.\nReason (R):\nSocio-cultural context plays an important role in learning.\nChoose the correct option.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "What will pose as a hindrance to a child in solving a problem ?",
+  "options": [
+   "Identifying the problem correctly",
+   "Defining the problem clearly",
+   "Thinking of similar problems that one has solved",
+   "Remaining fixed at using objects in a conventional manner"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nMistakes and errors made by the students are indicative of the failure of the teachers and the\nstudents.\nReason (R):\nChildren do not have the ability to think on their own and need to be constantly instructed to\nensure learning.\nChoose the correct option.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is notan emotion ?",
+  "options": [
+   "Memory",
+   "Anger",
+   "Love",
+   "Fear"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "What strategies can a teacher use to increase intrinsic motivation in her primary grade\nstudents ?",
+  "options": [
+   "Praise each and every effort made by every student",
+   "Punish undesirable behaviour",
+   "Promote competition amongst students",
+   "Encourage children to experience joy of learning"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "Overall physical and mental well-being of the child _____ learning.",
+  "options": [
+   "does not affect",
+   "hinders",
+   "is not related to",
+   "facilitates"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "Ruhi believes that she did not study properly which is why she did not get good marks in her\nscience test though she can do science quite well. She is attributing her performance to",
+  "options": [
+   "environmental factors",
+   "lack of ability",
+   "lack of effort",
+   "tough luck"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "The difference between the greatest four-digit number and the smallest four-digit number,\nwhen divided by 15, leaves the remainder :",
+  "options": [
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "(11 ones + 10 tens + 12 hundreds − one thousand) is equal to",
+  "options": [
+   "310",
+   "311",
+   "312",
+   "313"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "The difference between the Smallest Common Multiple and the Highest Common Factor of 15,\n20 and 25 is",
+  "options": [
+   "115",
+   "140",
+   "275",
+   "295"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "What should be added to the product 201 x 105 to get 21171 ?",
+  "options": [
+   "65",
+   "66",
+   "67",
+   "68"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "In a school, there are 1260 students, out of which two-third are boys and the rest are girls.\nThree-fourth of the number of boys are players and half of the number of girls are also players.\nThe number of students who are not players in the school\nis:",
+  "options": [
+   "380",
+   "400",
+   "420",
+   "450"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "How many 5 are there in a ?",
+  "options": [
+   "3",
+   "6",
+   "9",
+   "12"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "Neena bought 3 kg 650 g onions and 1 kg 800 g tomatoes from a vegetable shop. By what\namount does the weight of onions exceed the weight of tomatoes ?",
+  "options": [
+   "1 kg 150g",
+   "2 kg 650g",
+   "2 kg 150g",
+   "1 kg 850g"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "Ona map, half centimetre shows 225 km on the ground. If two cities are 1800 km apart on the\nground, then the distance between them on the map is :",
+  "options": [
+   "3 cm",
+   "4 cm",
+   "6 cm",
+   "8 cm"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "The number of minutes in 7 days is equal to the number of seconds in",
+  "options": [
+   "3 hours",
+   "as hours",
+   "4 hours ( das hours (A) 4 4 _____ − _____ a _____ . _____ Sa _____ - 75 Peat H Pret Ht cer fret Ae At ear wh aera F (1) 3 Fe (2) 34 2 (3)4 42",
+   "44 gz 2"
+  ],
+  "flags": [
+   "merged-columns",
+   "ocr-options"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "The number of cubes of side 30 cm which can be fitted in a cubical box with measurements 7-2\nmx 54m 18mis:",
+  "options": [
+   "2592",
+   "2594",
+   "2596",
+   "2598"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "The total number of right angles in the English letters 'H’ and ‘E’ is",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "The perimeter of a square is 120 cm. The length of a rectangle is two times the side of the\nsquare. The perimeter of the rectangle is 156 cm. What is the difference between the areas of\nthe rectangle and the square ?",
+  "options": [
+   "90 cm*",
+   "145 cm®",
+   "150 cm*",
+   "180 cm?"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "The marks obtained by 25 students in a test are given below :\n54, 68, 42, 71, 56, 62, 71, 78, 51, 72, 53, 44, 58, 47, 64, 41, 57, 89, 53, 84, 57, 45, 48, 52, 62\nHow many students obtained marks between 55 and 75 ?",
+  "options": [
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "The following table shows the number of books sold by a shopkeeper in 6 days of a week :\nDays Sunday | Monday | Tuesday |Wednesday| Thursday Friday\nNumber of 65 _____ 40 _____ 30 _____ 50 _____ 20 _____ 70\nbooks sold\nWhat is the difference between the total number of books sold by the shopkeeper on Sunday,\nMonday and Thursday, and the total number of books sold on Friday and Wednesday ?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "6"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "Observe the pattern below :\n2*1=2\n3*2=6\n§*3=15\n7x4=28\n11% 5 = 55\n13x 6 = 78\n17x 7 = 119\n19x 8 = 152\nood G/F,\nIdentify the missing numbers respectively in the above pattern.",
+  "options": [
+   "21 and 189",
+   "23 and 207",
+   "25 and 225",
+   "29 and 261"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "For primary grade children an understanding of ‘approximation and estimation’ would lead to\nthe development of which of the following concepts ?\n(a) Transitivity\n(b) Measurement\n(c) Patterns\n(d) Calculations\nChoose the correct options :",
+  "options": [
+   "(a), () and (d)",
+   "(a), (b) and (c)",
+   "(b), (¢) and (d)",
+   "(a), (6) and (d)"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "When asked to write five hundred sixty seven a child writes it as 50067. What could be the\nmost appropriate reason for this error ?",
+  "options": [
+   "Child is not attentive in the class and is a careless listener.",
+   "Child is a careful listener but has not establised the concept of place value.",
+   "Child recognizes only two-digit numbers.",
+   "Teacher's inability to teach the concept of place value."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is an example of cultural specific knowledge that is displayed in early\nmathematics learning by very young children ?",
+  "options": [
+   "Number words used by the learners",
+   "Number operations",
+   "Spatial understanding",
+   "Solving mathematical puzzels etc."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "Which one of the following statements is true with respect to mathematics learning ?",
+  "options": [
+   "Boys are better at learning mathematics as compared to girls",
+   "There must be separate classrooms for children with special needs as they cannot learn with other children",
+   "Everybody can learn mathematics",
+   "Procedural fluency in mathematics will always lead to conceptual clarity"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "National Curriculum Framework, 2005 argues for a mathematics curriculum which is\n“ambitious”. Which among the following is/are most appropriate to represent this vision ?\n(a) Curriculum needs to develop students’ capabilities in numeracy.\n(b) Curriculum needs to develop students’ inner resources to think and reason\nmathematically.\n(c) Curriculum needs to develop students’ ability in solving mathematical puzzles.\nChoose the correct option :",
+  "options": [
+   "(a) and (c)",
+   "Only (b)",
+   "(b) and (c)",
+   "(a) and (b)"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework 2005, primary stage mathematics curriculum\nshould least focus on",
+  "options": [
+   "development of relevant mathematical vocabulary",
+   "development of spatial understanding",
+   "identification of patterns",
+   "use of standard algorithms to solve problems"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is notan objective of formative assessment ?",
+  "options": [
+   "To know about child’s misconceptions",
+   "To assess the child’s understanding in construction of knowledge",
+   "To introduce a new concept based on the previous concept",
+   "To know if a teaching strategy is appropriate or not"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "A primary teacher is focusing on the development of mathematical reasoning skills in her\nstudents.\nWhich of the following tasks may help her in the most appropriate manner ?",
+  "options": [
+   "Using mathematical games and puzzles in her class",
+   "Giving a lot of questions, based on a given formula, to practice",
+   "Conducting regular class tests",
+   "Solving textbook questions on the blackboard"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following represents the recommendations of National Education Policy (NEP)\n2020, for curriculum and pedagogy in school ?\n(a) Learning should be holistic and integrated\n(b) Restructuring school curriculum and pedagogy in a new 5+3+3+4 design\n(c) Restructuring school curriculum and pedagogy in a new 5+2+3+3 design\n(d) Foundational stage should include learning from formal textbooks\nChoose the correct option :",
+  "options": [
+   "(a) and (c)",
+   "(a) and (b)",
+   "(b) and (d)",
+   "(c) and (d)"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "A teacher uses manipulatives such as blocks, marbles, etc. for developing the concept of\nmultiplication. Use of such mainpulatives :",
+  "options": [
+   "creates confusion among learners",
+   "hinders the understanding of the formal algorithms",
+   "provides leisure time to young children",
+   "helps in conceptual learning"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is used to analyze the misconceptions and learning difficulties of\nchildren in a particular concept ?",
+  "options": [
+   "Norm-Referenced test",
+   "Criterion-referenced test",
+   "Diagnostic test",
+   "Remedial teaching"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "On the basis of the information given in the statement, which of the following teaching strategy\ngives first-hand experience to the learner to construct mathematical knowledge ?\nStatement : A teacher wants to teach the concept that sum of the angles in a quadrilateral is\n360°.\nTeaching strategies :\n|. Teacher draws a quadrilateral on blackboard and measures its angles using\nprotractor and shows that sum of the angles is equal to 360°.\nll. Teacher draws a quadrilateral on a piece of paper and draws its diagonal to\ndivide it in to two triangles. He uses angle sum property of triangles to show that\nsum of the angles of a quadrilateral is 360°.\nlll. Teacher asks students to construct various types of quadrilaterals on a piece of\npaper and measure their interior angles and find out the sum of the angles in\neach type of quadrilateral.\nChoose the correct option :",
+  "options": [
+   "Only |",
+   "Only Ill",
+   "! and Il",
+   "land Ill"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework, 2005, which of the following is not true for\nincluding mathematics used in various cultures by street vendors and common people in a\nprimary grade mathematics curriculum ?",
+  "options": [
+   "There is no linkage between formal mathematics and the one used by street vendors and common people.",
+   "There are immensely rich mathematical activities performed by common people which can be included in classroom discussions.",
+   "Inclusion of diverse mathematical practices of various cultures can be utilized to make mathematics learning interesting and relevant.",
+   "Children from diverse cultural backgrounds can bring different ways of dealing with numbers, calculations and counting in classroom discussions."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "Acommon error that a mathematics teacher often encounters when children are asked to add\ntwo fractions is; Adding the numerator with the numerator and denominator with the\ndenominator. What could be the most probable reason for such error ?",
+  "options": [
+   "Lack of written practice",
+   "Lack of attention in the class",
+   "Prior understanding of children related to addition of natural numbers",
+   "Non-availability of teaching-learning material"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following assessment techniques will help to reduce the fear and anxiety in\nmathematics among learners ?\n(a) — Project\n(b) | Cooperative learning tasks\n(c) Paper-pencil test\n(d) | Summative assessment\nChoose the correct option :",
+  "options": [
+   "(b) and (c)",
+   "(a) and (d)",
+   "(b) and (d)",
+   "(a) and (b)"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statement of a teacher reflects ‘Gender Bias’ ?",
+  "options": [
+   "“Students ! All of you have done well !”",
+   "“Boys ! you always make noise !”",
+   "“Boys and girls, lets all play a game.”",
+   "“Students, | am not happy with your performance.”"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "Which material is used for making solar cell ?",
+  "options": [
+   "Lead",
+   "Sodium",
+   "Copper",
+   "Silicon"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statement reflects ‘Gender stereotyping’ ?",
+  "options": [
+   "Generally girls are better cooks than boys.",
+   "Asians are not good in sports.",
+   "Generally girls have less muscle mass compared to boys.",
+   "Boys and girls took part in wrestling."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "The male bird makes many beautiful woven nests and the female bird chooses, the best one to\nlay her eggs. The bird is",
+  "options": [
+   "Weaver bird",
+   "Dove",
+   "Tailor bird",
+   "Sunbird"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q65",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following insects live in a group and have specific role allocation ?",
+  "options": [
+   "Honeybees, Ants, Spiders",
+   "Wasps, Termites, Ants",
+   "Ants, Mosquitoes, Spiders",
+   "Honeybees, Housefly, Termites"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "Identify the flowers.\nA- bloom only at night\nB - used for making medicines\nC - used for making dyes\nD - bloom all the year round\nA, B, C and D respectively are",
+  "options": [
+   "Hibiscus, Marigold, Rose, Datura",
+   "Night queen, Hibiscus, Marigold, Rose",
+   "Jasmine, Rose, Datura, Chrysanthemum",
+   "Vinca, Datura, Rose, Chrysanthemum"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements is not correct in the context of honeybees in a beehive ?",
+  "options": [
+   "Only queen bee lays eggs.",
+   "Worker bees are male bees.",
+   "There are only few male bees in a hive.",
+   "There is only one queen bee in a hive."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following set is of fruits ?",
+  "options": [
+   "Potato, Brinjal, Mango",
+   "Banana, Brinjal, Radish",
+   "Tomato, Banana, Ginger",
+   "Banana, Ladyfinger (okra), Potato"
+  ],
+  "flags": [
+   "no-official-key"
+  ],
+  "section": "Environmental Studies",
+  "answer": null,
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "Which of the statements is not correct regarding stepwells found in many parts of India ?",
+  "options": [
+   "They are traditional systems of water conservation.",
+   "The water in stepwells cannot be used for drinking.",
+   "They are based on principle of rainwater harvesting and recharging.",
+   "They are used as community resource."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "A train travelling from Ahmedabad in Trivandrum crosses many tunnels. These tunnels are in\nthe hills of",
+  "options": [
+   "Eastern Ghats",
+   "Western Ghats",
+   "Himalayas",
+   "Aravalli"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements is true regarding elephants ?\nAssertion (A) : An elephant herd has only female elephants and baby elephants.\nReason (R) : Male elephants move around alone.",
+  "options": [
+   "Both A and R are true and R is the correct explanation for A",
+   "Both A and R are true but R is not correct explanation for A",
+   "Ais correct but R is not correct",
+   "Both A and R are not correct"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "The Haemoglobin level in the blood test reports of four class V children is given below :\nAman - 8 g/dl\nRadhika - 10 g/dl\nSurjeet - 14 g/dl\nMaria - 6 g/dl\nWhich of these children are anaemic ?",
+  "options": [
+   "Aman and Maria",
+   "Radhika and Surjeet",
+   "Aman, Radhika and Surjeet",
+   "Aman, Radhika and Maria"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements regarding eyes in birds is/are true ?\nS71: All birds have eyes on either side of their head.\n$2: Birds cannot focus on two different things at a time.",
+  "options": [
+   "$1 is true and S2 is false",
+   "S1 is false and S2 is true",
+   "Both S1 and S2 are true",
+   "Both S1 and S2 are false"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following features of tigers do not help them move in dark and find the prey ?",
+  "options": [
+   "Sensitive whiskers",
+   "Movement of ears in different directions",
+   "Loud roar",
+   "Sharp sense of hearing"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "Match the following correctly :\nNational Park _____ State in India\nA. Jim Corbett _____ i. Assam\nB. Kaziranga _____ ii. Uttarakhand\nC. Ranthambore _____ iii. Gujarat\nD. Gir _____ iv. Rajasthan",
+  "options": [
+   "A- ii, B -iv, C-i, D- ii",
+   "A-ii, B-i, Civ, D- ii",
+   "A -iv, B-ii, C-i, D- ii",
+   "A-i, B -ili, C-iv, D-ii"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "When an EVS teacher takes his/her students to a zoo, he/she intends to",
+  "options": [
+   "Sensitize students for animal protection",
+   "Give exposure to students to make teaching enjoyable",
+   "Correlate classroom learning to real-life situation",
+   "Develop skills in students to domesticate animals"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "Ramesh frequently asks probing questions in his class V EVS class. The appropriate aim is not\nat improving students’",
+  "options": [
+   "Demonstration skills",
+   "Observation skills",
+   "Creative skills",
+   "Listening skills"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "In environmental studies, which of the following are characteristics of problem solving ?\nA. Construction\nB. Selection\nC. Declamation\nD. Writing\nChoose the correct option -",
+  "options": [
+   "AandB",
+   "C andD",
+   "A andD",
+   "B andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "The language that has to be used by an EVS teacher should be",
+  "options": [
+   "formal with emphasis on definition.",
+   "difficult for children to comprehend.",
+   "related to everyday language of the child.",
+   "technical in nature."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "Use of attractive and relevant instructional materials are helpful because they",
+  "options": [
+   "Activate all senses.",
+   "Make learning more meaningful.",
+   "Help teachers in teaching-learning process.",
+   "Attract students’ attention."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "Identify the least important activity in teaching of EVS.",
+  "options": [
+   "Discussion with students",
+   "Drawing diagrams and sketches on worksheets",
+   "Punishing disobedient students",
+   "Taking students outside for nature walk"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q82",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "Identify the objective behind including riddles in environmental studies.",
+  "options": [
+   "To confuse students",
+   "To develop logical skills in students",
+   "To confuse students and derive pleasure from it",
+   "To make students play"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "Questioning by students is important in teaching-learning of Environmental Studies because it\nreflects\nA. students’ curiosity\nB. gap in students’ understanding\nC. capability of teacher",
+  "options": [
+   "AandB",
+   "B and Cc",
+   "C only",
+   "A, B and"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "Choose the incorrect statement.",
+  "options": [
+   "EVS is an interdisciplinary subject.",
+   "EVS should be learnt through local resources.",
+   "EVS primarily deals with the study of biodiversity.",
+   "EVS should be learnt through language and mathematics in class | and Il."
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q85",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "In case of below average students in class what would you do as an EVS teacher ?",
+  "options": [
+   "Make them write concepts many times",
+   "Make them sit in the first row and guide them constantly",
+   "Identify their weak areas and design remedial measures for them",
+   "Give them additional tasks for home for practice"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "The area of environmental studies includes",
+  "options": [
+   "Formal Education",
+   "Non-Formal Education",
+   "Formal and Non-Formal Education",
+   "School Education"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "Conceptual understanding in students’ improves when teacher emphasizes upon",
+  "options": [
+   "Dialogue",
+   "Written and oral tests",
+   "Textbooks",
+   "Competition"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "An anecdotal record should not\nA. focus on problems\nB. make judgments\nC. identify children’s strengths and weaknesses\nD.._ identify children’s interest and curiosity\nChoose the correct pair",
+  "options": [
+   "AandB",
+   "C andD",
+   "B and C",
+   "B and D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "In an EVS class, a teacher discusses that houseflies spread diseases. The most appropriate\nlearning resource for discussion will be",
+  "options": [
+   "Newspaper",
+   "Flashcards",
+   "Slogans",
+   "Posters"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "Sarita teaches the topic ‘Games we play’ by taking students to the playfield and making them\nplay different games on different days. Meenu teaches the same topic by showing\npicture-cards of different games to students.\nWho is using a more effective strategy for maximum involvement of students ?",
+  "options": [
+   "Sarita",
+   "Meenu",
+   "Depends on the situation",
+   "Both Sarita and Meenu"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 91,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by selecting the correct /\nmost appropriate options.\n1. Ruskin Bond, the famous Anglo-Indian writer worked for a while in a photo studio in England\nwhile trying to find a publisher for his works. Once he started earning money from his writing,\nhe moved back to India and settled in Dehradun.\n2. He spent the next few years earning his living as a freelance writer, penning short stories\nand poems for newspapers and magazines. In 1963, he went to live in Mussoorie where he\nfurthered his writing career.\n3. By this time he was a popular writer and his essays and articles were published in numerous\nmagazines and newspapers, such as ‘The Pioneer’, ‘The Leader’, ‘TheTribune’, and ‘The\nTelegraph’. He also edited a magazine for four years.\n4. In 1980, one of his most popular novels, ‘The Blue Umbrella’ was published. His increasing\nfame as a writer caught the attention of Penguin Books. The publishers approached Bond in\nthe 1980s and asked him to write a few books. Two of his previous novels, ‘The Room on the\nRoof’ and its sequel ‘Vagrants in the Valley’ were published in one volume by Penguin India in\n1993.\n5. Over the ensuing years several of his works including a collection of his non-fiction writings,\n‘The Best of Ruskin Bond’, and collections of short stories ‘The Night Train at Deoli’, ‘Time\nStops At Shamil’, ‘Our Trees Still Grow In Dehra’ were published. Some of his popular titles in\nthe supernatural genre are ‘Ghost Stories from the Raj’, ‘A Season of Ghosts’, and ‘A Face in\nthe Dark and Other Hauntings’.\n6. Ruskin Bond has experimented with different genres including fiction, essays,\nautobiographical, non-fiction, romance, and books for children. He has authored over 500 short\nstories, essays and novels, more than 50 books for children, and two volumes of\nautobiography, ‘Scenes from a Writer's Life’ and ‘The Lamp is Lit’.",
+  "question": "The paragraph expresses the fact that",
+  "options": [
+   "moving to UK was a profitable decision for Bond.",
+   "returning to India from the UK was a profitable decision for Bond.",
+   "spending money in UK was not difficult for Bond.",
+   "moving to Dehradun turned out to be disastrous for Bond."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 92,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by selecting the correct /\nmost appropriate options.\n1. Ruskin Bond, the famous Anglo-Indian writer worked for a while in a photo studio in England\nwhile trying to find a publisher for his works. Once he started earning money from his writing,\nhe moved back to India and settled in Dehradun.\n2. He spent the next few years earning his living as a freelance writer, penning short stories\nand poems for newspapers and magazines. In 1963, he went to live in Mussoorie where he\nfurthered his writing career.\n3. By this time he was a popular writer and his essays and articles were published in numerous\nmagazines and newspapers, such as ‘The Pioneer’, ‘The Leader’, ‘TheTribune’, and ‘The\nTelegraph’. He also edited a magazine for four years.\n4. In 1980, one of his most popular novels, ‘The Blue Umbrella’ was published. His increasing\nfame as a writer caught the attention of Penguin Books. The publishers approached Bond in\nthe 1980s and asked him to write a few books. Two of his previous novels, ‘The Room on the\nRoof’ and its sequel ‘Vagrants in the Valley’ were published in one volume by Penguin India in\n1993.\n5. Over the ensuing years several of his works including a collection of his non-fiction writings,\n‘The Best of Ruskin Bond’, and collections of short stories ‘The Night Train at Deoli’, ‘Time\nStops At Shamil’, ‘Our Trees Still Grow In Dehra’ were published. Some of his popular titles in\nthe supernatural genre are ‘Ghost Stories from the Raj’, ‘A Season of Ghosts’, and ‘A Face in\nthe Dark and Other Hauntings’.\n6. Ruskin Bond has experimented with different genres including fiction, essays,\nautobiographical, non-fiction, romance, and books for children. He has authored over 500 short\nstories, essays and novels, more than 50 books for children, and two volumes of\nautobiography, ‘Scenes from a Writer's Life’ and ‘The Lamp is Lit’.",
+  "question": "In the phrase ‘freelance writer’, the underlined word is a/an",
+  "options": [
+   "Adverb",
+   "Noun",
+   "Adjective",
+   "Preposition"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 93,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by selecting the correct /\nmost appropriate options.\n1. Ruskin Bond, the famous Anglo-Indian writer worked for a while in a photo studio in England\nwhile trying to find a publisher for his works. Once he started earning money from his writing,\nhe moved back to India and settled in Dehradun.\n2. He spent the next few years earning his living as a freelance writer, penning short stories\nand poems for newspapers and magazines. In 1963, he went to live in Mussoorie where he\nfurthered his writing career.\n3. By this time he was a popular writer and his essays and articles were published in numerous\nmagazines and newspapers, such as ‘The Pioneer’, ‘The Leader’, ‘TheTribune’, and ‘The\nTelegraph’. He also edited a magazine for four years.\n4. In 1980, one of his most popular novels, ‘The Blue Umbrella’ was published. His increasing\nfame as a writer caught the attention of Penguin Books. The publishers approached Bond in\nthe 1980s and asked him to write a few books. Two of his previous novels, ‘The Room on the\nRoof’ and its sequel ‘Vagrants in the Valley’ were published in one volume by Penguin India in\n1993.\n5. Over the ensuing years several of his works including a collection of his non-fiction writings,\n‘The Best of Ruskin Bond’, and collections of short stories ‘The Night Train at Deoli’, ‘Time\nStops At Shamil’, ‘Our Trees Still Grow In Dehra’ were published. Some of his popular titles in\nthe supernatural genre are ‘Ghost Stories from the Raj’, ‘A Season of Ghosts’, and ‘A Face in\nthe Dark and Other Hauntings’.\n6. Ruskin Bond has experimented with different genres including fiction, essays,\nautobiographical, non-fiction, romance, and books for children. He has authored over 500 short\nstories, essays and novels, more than 50 books for children, and two volumes of\nautobiography, ‘Scenes from a Writer's Life’ and ‘The Lamp is Lit’.",
+  "question": "The phrase ‘caught the attention of in this context, means",
+  "options": [
+   "the publishers were impressed by Ruskin’s popularity as a writer and his writing style.",
+   "the publishers were happy with the popularity that Ruskin enjoyed.",
+   "the publishers were disinterested in meeting Ruskin.",
+   "the publishers were looking forward to reading his next publication."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 94,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by selecting the correct /\nmost appropriate options.\n1. Ruskin Bond, the famous Anglo-Indian writer worked for a while in a photo studio in England\nwhile trying to find a publisher for his works. Once he started earning money from his writing,\nhe moved back to India and settled in Dehradun.\n2. He spent the next few years earning his living as a freelance writer, penning short stories\nand poems for newspapers and magazines. In 1963, he went to live in Mussoorie where he\nfurthered his writing career.\n3. By this time he was a popular writer and his essays and articles were published in numerous\nmagazines and newspapers, such as ‘The Pioneer’, ‘The Leader’, ‘TheTribune’, and ‘The\nTelegraph’. He also edited a magazine for four years.\n4. In 1980, one of his most popular novels, ‘The Blue Umbrella’ was published. His increasing\nfame as a writer caught the attention of Penguin Books. The publishers approached Bond in\nthe 1980s and asked him to write a few books. Two of his previous novels, ‘The Room on the\nRoof’ and its sequel ‘Vagrants in the Valley’ were published in one volume by Penguin India in\n1993.\n5. Over the ensuing years several of his works including a collection of his non-fiction writings,\n‘The Best of Ruskin Bond’, and collections of short stories ‘The Night Train at Deoli’, ‘Time\nStops At Shamil’, ‘Our Trees Still Grow In Dehra’ were published. Some of his popular titles in\nthe supernatural genre are ‘Ghost Stories from the Raj’, ‘A Season of Ghosts’, and ‘A Face in\nthe Dark and Other Hauntings’.\n6. Ruskin Bond has experimented with different genres including fiction, essays,\nautobiographical, non-fiction, romance, and books for children. He has authored over 500 short\nstories, essays and novels, more than 50 books for children, and two volumes of\nautobiography, ‘Scenes from a Writer's Life’ and ‘The Lamp is Lit’.",
+  "question": "The fact that Ruskin Bond has been a versatile writer is evident from the",
+  "options": [
+   "number of publishers who were interested in publishing his books.",
+   "variety of themes on which he has written his books.",
+   "variety of places described in his books.",
+   "richness of the language he has used in his books."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 95,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by selecting the correct /\nmost appropriate options.\n1. Ruskin Bond, the famous Anglo-Indian writer worked for a while in a photo studio in England\nwhile trying to find a publisher for his works. Once he started earning money from his writing,\nhe moved back to India and settled in Dehradun.\n2. He spent the next few years earning his living as a freelance writer, penning short stories\nand poems for newspapers and magazines. In 1963, he went to live in Mussoorie where he\nfurthered his writing career.\n3. By this time he was a popular writer and his essays and articles were published in numerous\nmagazines and newspapers, such as ‘The Pioneer’, ‘The Leader’, ‘TheTribune’, and ‘The\nTelegraph’. He also edited a magazine for four years.\n4. In 1980, one of his most popular novels, ‘The Blue Umbrella’ was published. His increasing\nfame as a writer caught the attention of Penguin Books. The publishers approached Bond in\nthe 1980s and asked him to write a few books. Two of his previous novels, ‘The Room on the\nRoof’ and its sequel ‘Vagrants in the Valley’ were published in one volume by Penguin India in\n1993.\n5. Over the ensuing years several of his works including a collection of his non-fiction writings,\n‘The Best of Ruskin Bond’, and collections of short stories ‘The Night Train at Deoli’, ‘Time\nStops At Shamil’, ‘Our Trees Still Grow In Dehra’ were published. Some of his popular titles in\nthe supernatural genre are ‘Ghost Stories from the Raj’, ‘A Season of Ghosts’, and ‘A Face in\nthe Dark and Other Hauntings’.\n6. Ruskin Bond has experimented with different genres including fiction, essays,\nautobiographical, non-fiction, romance, and books for children. He has authored over 500 short\nstories, essays and novels, more than 50 books for children, and two volumes of\nautobiography, ‘Scenes from a Writer's Life’ and ‘The Lamp is Lit’.",
+  "question": "Apart from writing, Ruskin spent four years as a/an",
+  "options": [
+   "shopkeeper in the UK.",
+   "writer in Dehradun.",
+   "painter in Mussoorie.",
+   "editor of a magazine."
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 96,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by selecting the correct /\nmost appropriate options.\n1. Ruskin Bond, the famous Anglo-Indian writer worked for a while in a photo studio in England\nwhile trying to find a publisher for his works. Once he started earning money from his writing,\nhe moved back to India and settled in Dehradun.\n2. He spent the next few years earning his living as a freelance writer, penning short stories\nand poems for newspapers and magazines. In 1963, he went to live in Mussoorie where he\nfurthered his writing career.\n3. By this time he was a popular writer and his essays and articles were published in numerous\nmagazines and newspapers, such as ‘The Pioneer’, ‘The Leader’, ‘TheTribune’, and ‘The\nTelegraph’. He also edited a magazine for four years.\n4. In 1980, one of his most popular novels, ‘The Blue Umbrella’ was published. His increasing\nfame as a writer caught the attention of Penguin Books. The publishers approached Bond in\nthe 1980s and asked him to write a few books. Two of his previous novels, ‘The Room on the\nRoof’ and its sequel ‘Vagrants in the Valley’ were published in one volume by Penguin India in\n1993.\n5. Over the ensuing years several of his works including a collection of his non-fiction writings,\n‘The Best of Ruskin Bond’, and collections of short stories ‘The Night Train at Deoli’, ‘Time\nStops At Shamil’, ‘Our Trees Still Grow In Dehra’ were published. Some of his popular titles in\nthe supernatural genre are ‘Ghost Stories from the Raj’, ‘A Season of Ghosts’, and ‘A Face in\nthe Dark and Other Hauntings’.\n6. Ruskin Bond has experimented with different genres including fiction, essays,\nautobiographical, non-fiction, romance, and books for children. He has authored over 500 short\nstories, essays and novels, more than 50 books for children, and two volumes of\nautobiography, ‘Scenes from a Writer's Life’ and ‘The Lamp is Lit’.",
+  "question": "‘Autobiographical’ means",
+  "options": [
+   "writing about someone else’s life.",
+   "writing about someone famous.",
+   "writing about one’s own life.",
+   "writing about one’s family."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 97,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by selecting the correct /\nmost appropriate options.\n1. Ruskin Bond, the famous Anglo-Indian writer worked for a while in a photo studio in England\nwhile trying to find a publisher for his works. Once he started earning money from his writing,\nhe moved back to India and settled in Dehradun.\n2. He spent the next few years earning his living as a freelance writer, penning short stories\nand poems for newspapers and magazines. In 1963, he went to live in Mussoorie where he\nfurthered his writing career.\n3. By this time he was a popular writer and his essays and articles were published in numerous\nmagazines and newspapers, such as ‘The Pioneer’, ‘The Leader’, ‘TheTribune’, and ‘The\nTelegraph’. He also edited a magazine for four years.\n4. In 1980, one of his most popular novels, ‘The Blue Umbrella’ was published. His increasing\nfame as a writer caught the attention of Penguin Books. The publishers approached Bond in\nthe 1980s and asked him to write a few books. Two of his previous novels, ‘The Room on the\nRoof’ and its sequel ‘Vagrants in the Valley’ were published in one volume by Penguin India in\n1993.\n5. Over the ensuing years several of his works including a collection of his non-fiction writings,\n‘The Best of Ruskin Bond’, and collections of short stories ‘The Night Train at Deoli’, ‘Time\nStops At Shamil’, ‘Our Trees Still Grow In Dehra’ were published. Some of his popular titles in\nthe supernatural genre are ‘Ghost Stories from the Raj’, ‘A Season of Ghosts’, and ‘A Face in\nthe Dark and Other Hauntings’.\n6. Ruskin Bond has experimented with different genres including fiction, essays,\nautobiographical, non-fiction, romance, and books for children. He has authored over 500 short\nstories, essays and novels, more than 50 books for children, and two volumes of\nautobiography, ‘Scenes from a Writer's Life’ and ‘The Lamp is Lit’.",
+  "question": "Ruskin became famous after the publication of his book",
+  "options": [
+   "The Blue Umbrella",
+   "The Room on the Roof",
+   "The Night Train at Deoli",
+   "A Season of Ghosts"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 98,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by selecting the correct /\nmost appropriate options.\n1. Ruskin Bond, the famous Anglo-Indian writer worked for a while in a photo studio in England\nwhile trying to find a publisher for his works. Once he started earning money from his writing,\nhe moved back to India and settled in Dehradun.\n2. He spent the next few years earning his living as a freelance writer, penning short stories\nand poems for newspapers and magazines. In 1963, he went to live in Mussoorie where he\nfurthered his writing career.\n3. By this time he was a popular writer and his essays and articles were published in numerous\nmagazines and newspapers, such as ‘The Pioneer’, ‘The Leader’, ‘TheTribune’, and ‘The\nTelegraph’. He also edited a magazine for four years.\n4. In 1980, one of his most popular novels, ‘The Blue Umbrella’ was published. His increasing\nfame as a writer caught the attention of Penguin Books. The publishers approached Bond in\nthe 1980s and asked him to write a few books. Two of his previous novels, ‘The Room on the\nRoof’ and its sequel ‘Vagrants in the Valley’ were published in one volume by Penguin India in\n1993.\n5. Over the ensuing years several of his works including a collection of his non-fiction writings,\n‘The Best of Ruskin Bond’, and collections of short stories ‘The Night Train at Deoli’, ‘Time\nStops At Shamil’, ‘Our Trees Still Grow In Dehra’ were published. Some of his popular titles in\nthe supernatural genre are ‘Ghost Stories from the Raj’, ‘A Season of Ghosts’, and ‘A Face in\nthe Dark and Other Hauntings’.\n6. Ruskin Bond has experimented with different genres including fiction, essays,\nautobiographical, non-fiction, romance, and books for children. He has authored over 500 short\nstories, essays and novels, more than 50 books for children, and two volumes of\nautobiography, ‘Scenes from a Writer's Life’ and ‘The Lamp is Lit’.",
+  "question": "The word ‘sequel’ means",
+  "options": [
+   "the second part of a book.",
+   "the third part of a book.",
+   "the first part of a book.",
+   "a book that has many parts."
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 99,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions by selecting the correct /\nmost appropriate options.\n1. Ruskin Bond, the famous Anglo-Indian writer worked for a while in a photo studio in England\nwhile trying to find a publisher for his works. Once he started earning money from his writing,\nhe moved back to India and settled in Dehradun.\n2. He spent the next few years earning his living as a freelance writer, penning short stories\nand poems for newspapers and magazines. In 1963, he went to live in Mussoorie where he\nfurthered his writing career.\n3. By this time he was a popular writer and his essays and articles were published in numerous\nmagazines and newspapers, such as ‘The Pioneer’, ‘The Leader’, ‘TheTribune’, and ‘The\nTelegraph’. He also edited a magazine for four years.\n4. In 1980, one of his most popular novels, ‘The Blue Umbrella’ was published. His increasing\nfame as a writer caught the attention of Penguin Books. The publishers approached Bond in\nthe 1980s and asked him to write a few books. Two of his previous novels, ‘The Room on the\nRoof’ and its sequel ‘Vagrants in the Valley’ were published in one volume by Penguin India in\n1993.\n5. Over the ensuing years several of his works including a collection of his non-fiction writings,\n‘The Best of Ruskin Bond’, and collections of short stories ‘The Night Train at Deoli’, ‘Time\nStops At Shamil’, ‘Our Trees Still Grow In Dehra’ were published. Some of his popular titles in\nthe supernatural genre are ‘Ghost Stories from the Raj’, ‘A Season of Ghosts’, and ‘A Face in\nthe Dark and Other Hauntings’.\n6. Ruskin Bond has experimented with different genres including fiction, essays,\nautobiographical, non-fiction, romance, and books for children. He has authored over 500 short\nstories, essays and novels, more than 50 books for children, and two volumes of\nautobiography, ‘Scenes from a Writer's Life’ and ‘The Lamp is Lit’.",
+  "question": "A word in the passage that means ‘following’ as used in this passage is",
+  "options": [
+   "increasing",
+   "ensuing",
+   "including",
+   "haunting"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 100,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
+  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\n‘The wind lies asleep in the arms of the dawn’ suggests that",
+  "options": [
+   "itis a sunny morning.",
+   "itis a windy morning.",
+   "itis a calm morning.",
+   "itis a stormy morning."
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 101,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
+  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\nThe ‘leaping wealth of the tide’ refers to",
+  "options": [
+   "the sea plants.",
+   "the sea animals.",
+   "the pearl in the oyster.",
+   "the fishes."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 102,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
+  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\n‘The sea is our mother, the cloud is our brother, the waves are our comrades’, refers to",
+  "options": [
+   "the close connect between all the elements of nature.",
+   "the close connect between the fishermen and the forces of nature.",
+   "the close connect between the fishermen and the sea.",
+   "the close connect between the fishermen and the fishes."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 103,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
+  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\n‘He who holds the storm by hair’ is an example of",
+  "options": [
+   "Simile",
+   "Personification",
+   "Metaphor",
+   "Hyperbole"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 104,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
+  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\nThe last stanza (lines 9-12) is a description of the seaside at",
+  "options": [
+   "dawn.",
+   "afternoon.",
+   "dusk.",
+   "night."
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 105,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
+  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\n‘Edge of the verge where the low sky mates with the sea’, suggests",
+  "options": [
+   "the horizon.",
+   "the golden beach.",
+   "the deep ocean.",
+   "the trackless sky."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "In Sudha’s classroom she uses her students’ first or main language to explain the grammar\nand vocabulary of the text and then she helps them translate it. Sudha is relying on\nmethod to help her students learn English.",
+  "options": [
+   "Structural Method",
+   "Communicative Language Teaching",
+   "Grammar Translation",
+   "Direct"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "According to Cummins, social language is also known as the language of",
+  "options": [
+   "The playground",
+   "The classroom",
+   "The language laboratory",
+   "The newsroom"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "Phonemic awareness is the understanding that",
+  "options": [
+   "language has phonemes.",
+   "sounds of a language can be identified, isolated and manipulated.",
+   "sounds of a language need to be memorised.",
+   "sounds of a language cannot be identified and manipulated."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "Rekha is getting her students to isolate beginning, middle and ending sounds. By doing so she\nis strengthening their",
+  "options": [
+   "phonological awareness",
+   "morphological awareness",
+   "graphological awareness",
+   "grammar awareness"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "Samina uses a lot of visualization while reading with her students. How does visualization help\nstudents while reading ?",
+  "options": [
+   "It helps them draw an idea that they are thinking about.",
+   "It helps them create a picture of what they are reading so as to understand the text better.",
+   "It helps them understand the movie about the text better.",
+   "It helps them plan their reading homework well."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "Guided reading helps students develop greater control over the reading process through the\ndevelopment of reading strategies which assist in",
+  "options": [
+   "decoding and construct meaning",
+   "decoding and encoding",
+   "decoding and visualization",
+   "decoding and reading"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "After telling her students a story, Rosy gives them flashcards. She wants them to arrange the\nflashcards in the sequence of the story. What skill is she testing ?",
+  "options": [
+   "Reading",
+   "Listening",
+   "Speaking",
+   "Visualization"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "Sadhna is calculating the difficulty level of the test questions. In one of her questions she\nnotices the difficulty level has a value of 90. What should Sadhna do to the item ?",
+  "options": [
+   "The item should the kept in the test",
+   "The item should be discarded from the test.",
+   "The item is moderately difficult for the test",
+   "The item is a good question for the test."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "The concept of BICS - Basic Interpersonal Communication Skills was given by",
+  "options": [
+   "Stephen Krashen",
+   "Lev Vygotsky",
+   "B.F. Skinner",
+   "Jim Cummins"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "Gurjeet wants to teach her students social skills and social language. Which strategy would\nbest suit her ?",
+  "options": [
+   "Drama",
+   "Plays",
+   "Role play",
+   "Debates"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "Silent period is critical in language learning. This statement is",
+  "options": [
+   "True",
+   "Partially true",
+   "False",
+   "Factually incorrect"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following is true for BICS (Basic Interpersonal Communication Skills) and CALP\n(Cognitive Academic Language Proficiency) ?",
+  "options": [
+   "CALP is another word for BICS",
+   "CALP is different from BICS",
+   "CALP is not related to BICS",
+   "CALP is an extension of BICS"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q118",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "Language students who favour _____ learning can recall what they hear, prefer oral\ninstruction and learn by listening and speaking.",
+  "options": [
+   "Visual",
+   "Auditory",
+   "Kinaesthetic",
+   "Spatial"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q119",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "Which among these are the process of word formation ?\na. Coinage\nb. Borrowing\né. Compoundng\nd. Blending",
+  "options": [
+   "a, b and c",
+   "b,d andc",
+   "a,c andd",
+   "a,b, candd"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2022-12-28-p1-morning-iv-q120",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2022-12-28",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "Which of these is based on the premise that teacher should be silent as much as possible and\nlearners should be encouraged to produce language as much as possible ?",
+  "options": [
+   "Suggestopedia",
+   "Total Physical Response",
+   "The Silent Way",
+   "The Whole Language"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ }
+]

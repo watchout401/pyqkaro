@@ -1,0 +1,3046 @@
+[
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "Which domain of development discusses aspects related to display of self-control, expression\nand understanding of feelings ?",
+  "options": [
+   "Emotional",
+   "Moral",
+   "Physical",
+   "Motor"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statement about development is correct ?",
+  "options": [
+   "Development is purely erratic.",
+   "Development is highly discontinuous.",
+   "Rate of development varies across individuals.",
+   "Development proceeds from toe to head."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statement is correct regarding influence of heredity and environment on\ndevelopment ?",
+  "options": [
+   "Impact of heredity and environment on development is fixed and cannot be altered.",
+   "Only environment impacts development not heredity.",
+   "Only heredity impacts development not environment.",
+   "Both heredity and environment impact development in a complex manner."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is the earliest stage in Jean Piaget's theory of cognitive development ?",
+  "options": [
+   "Pre-operational",
+   "Formal operational",
+   "Sensorimotor",
+   "Concrete operational"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statement is correct as per Jean Piaget's theory of cognitive\ndevelopment ?",
+  "options": [
+   "Language facilitates cognitive development.",
+   "Biological maturation has no influence on development.",
+   "Children in preoperational stage are capable of hypothetico-deductive reasoning.",
+   "Children in concrete operational stage understand classification and seriation."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "Anil directs most of his actions in a way that earns him rewards from his parents. As per\nLawrence Kohlberg’s theory at which level of moral reasoning, Anil is likely to be ?",
+  "options": [
+   "Pre-conventional",
+   "Conventional",
+   "Post-conventional",
+   "Formal conventional"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following has been emphasised by Lev Vygotsky for development of thought\namong children ?",
+  "options": [
+   "Social interactions",
+   "Genetic maturation",
+   "Classical conditioning of behaviour",
+   "Drill and Practice"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statement is correct as per Lev Vygotsky's theory ?",
+  "options": [
+   "Discussions and debates hinders learning.",
+   "Providing cues and hints fosters learning.",
+   "Private speech among children represents their egocentrism.",
+   "Learning is an individualised passive process."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "In order to shift practices of your school from behaviourism to constructivism which of the\nfollowing move you will choose ?",
+  "options": [
+   "From flexible curriculum to standardised curriculum.",
+   "From teacher-centric pedagogy to exam-centric pedagogy.",
+   "From formative assessment to summative assessment.",
+   "From rote memorisation to discovery learning."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "A student is very good at interpreting the intentions, motivation level and moods of the\nclassmates. According to Gardner's theory of multiple intelligences, this student has\nintelligence.",
+  "options": [
+   "Naturalist",
+   "Interpersonal",
+   "Logical",
+   "Spiritual"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Jean Piaget used the term __to refer to the actions that are carried out and reversed\nmentally.",
+  "options": [
+   "Functions",
+   "Equilibration",
+   "Egocentrism",
+   "Operations"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "‘Boys are always good at mechanics and girls are good at embroidery’ represents",
+  "options": [
+   "Gender equity",
+   "Gender equality",
+   "Gender parity",
+   "Gender stereotyping"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is correct about individual differences in learning preferences ?",
+  "options": [
+   "All learners prefer same style of acquiring skills.",
+   "Learning preferences are not impacted by socio-cultural factors.",
+   "Standardised curriculum comprehensively accounts for individual differences in learning preferences.",
+   "Teacher-centric pedagogies do not cater to individual differences of students’ learning preferences."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "lram a primary school teacher. She monitors students’ progress throughout the school year by\nusing projects, group assignments, written assignments and open book exams. Iram practices\nassessment.",
+  "options": [
+   "Summative",
+   "Formative",
+   "Rigid",
+   "Discontinuous"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "To promote critical thinking among students, a teacher should promote a learning environment\nwhere :",
+  "options": [
+   "students can formulate plausible hypothesis.",
+   "convergent thinking is promoted.",
+   "tendency of asking questions is negatively reinforced.",
+   "rote memorisation is preferred over experimentation."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following need to be promoted for creating an inclusive culture which successfully\nincludes students from diverse socio-economic backgrounds ?\n(i) | Respect for diversity\n(ii) Ignorance of individual differences\n(iii) Focus on performance-oriented goals\n(iv) Flexible curriculum",
+  "options": [
+   "(i), (ii)",
+   "(i), (ili)",
+   "(ii), (iii)",
+   "(i), (iv)"
+  ],
+  "flags": [
+   "ocr-options",
+   "ocr-noise"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1,
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "‘Dyspraxia’ causes direct challenges in",
+  "options": [
+   "Social interactions",
+   "Physical coordination",
+   "Regulating emotions",
+   "Storing information"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following should be avoided to promote the inclusion of students with visual\nimpairment ?",
+  "options": [
+   "Frequent changes in arrangement of furniture and other physical objects.",
+   "Providing microphone for voice clarity.",
+   "Use of multimedia teaching.",
+   "Use of tactile teaching aids."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Students with Autism are likely to have",
+  "options": [
+   "Advance communication skills.",
+   "Extraordinarily good social relationships.",
+   "Urge for frequent changes in their routine.",
+   "High sensitivity to sensory information."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is a characteristic of a student with giftedness ?",
+  "options": [
+   "Tendency to opt for easy tasks",
+   "Slow comprehension",
+   "Inclination for precision in thinking",
+   "Lack of curiosity"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "While teaching a concept in primary grades, which of the following sequence a teacher should\nchoose to represent the teaching-learning materials ?",
+  "options": [
+   "First present pictures of objects then concrete objects",
+   "First present symbols then pictures of objects",
+   "First present concrete objects then pictures of objects",
+   "First present symbols then concrete objects"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following should not be emphasised to enhance students’ engagement in learning\n2?",
+  "options": [
+   "Relevance of content",
+   "Competition among students",
+   "Peer collaboration",
+   "Contextualisation of information"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following approach of learning considers learners as active beings who are\ncapable of constructing new knowledge through explorations and interactions with their\nsurroundings ?",
+  "options": [
+   "Constructivist",
+   "Psychoanalytic",
+   "Behaviourist",
+   "Functionalist"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following strategy does not facilitate learning ?",
+  "options": [
+   "Making predictions",
+   "Concept mapping",
+   "Functional fixedness",
+   "Creating non-examplars"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "In order to facilitate problem solving skills among students, a teacher should",
+  "options": [
+   "discourage students to use heuristics.",
+   "encourage students to explore multiple possible solutions.",
+   "avoid providing scaffolding to activate required schemas.",
+   "avoid giving opportunities to students for reflecting on their thinking process."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "When asked about the sources of water, Seema, a 6-year-old insists to consider ‘tap’ as\nforemost source of water. Her alternative conception about source of water",
+  "options": [
+   "is highly erroneous",
+   "has no basis and is purely irrational",
+   "represents her ‘naive’ theory as per her experience",
+   "should be discarded by the teacher without any discussion"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nA teacher should consider the emotional state of students in the process of teaching-learning\nat school.\nReason (R):\nEmotions are inextricably intertwined with motivation and cognition.\nChoose the correct opotion.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "‘Learning to prove superiority over peers’ represents _____ goal orientation.",
+  "options": [
+   "Mastery-approach",
+   "Mastery-avoidance",
+   "Performance-approach",
+   "Performance-avoidance"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "To create a conducive learning environment, it is important for a teacher to",
+  "options": [
+   "strictly follow time table and avoid flexibility in routine.",
+   "know and express respect for students’ socio-cultural background.",
+   "avoid giving agency and freedom to students for expressing their opinions.",
+   "focus on conditioning of behaviour over conceptual understanding."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statement is not correct about learning ?",
+  "options": [
+   "Learning is an active process of knowledge construction.",
+   "For learning to take place, some level of readiness among students is required.",
+   "Social interactions do not play any role in learning process.",
+   "Learning is effective when acquired through active involvement of learner."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "What should be subtracted from the sum of eleven thousand, eleven hundred and eleven to\nobtain ten thousand ?",
+  "options": [
+   "101111",
+   "10111",
+   "2011",
+   "2111"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "What should be added to the sum of 8668, 6888 and 8868 to obtain 33110 ?",
+  "options": [
+   "6688",
+   "6868",
+   "8686",
+   "8866"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "Red and Green dots are marked on the floor. Red dots are bigger than Green dots. Shweta\nand Kanta throw rings on that floor. For each red dot inside the ring they will get 5 points and\nfor each green dot 1 point. The one getting more points will be the winner. Shweta has 5 red\ndots and 7 green dots inside her ring and Kanta has 4 red dots and 12 green dots inside her\nting. Identify the winner and state the reason.",
+  "options": [
+   "Kanta, as she gets more points than Shweta",
+   "Shweta, as she gets more points than Kanta",
+   "Winner cannot be determined as data is incomplete",
+   "Game is draw as both of them earn equal points"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is false ?",
+  "options": [
+   "There are infinitely many prime numbers.",
+   "All prime numbers are odd numbers.",
+   "A prime number has only two factors.",
+   "There is only one prime number between 90 and"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "How many quarters are there in 93 + 34 2!",
+  "options": [
+   "35",
+   "26",
+   "62",
+   "53"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "12 millions can be written in Indian Number System as :",
+  "options": [
+   "1 crore 20 lakh",
+   "12 lakh",
+   "1 lakh 20 thousand",
+   "12 crores"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following letters does nothave any line symmetry ?",
+  "options": [
+   "B",
+   "x",
+   "S",
+   "T"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "A polygon is called regular when its :",
+  "options": [
+   "All sides are equal",
+   "All angles are equal",
+   "Opposite sides are equal",
+   "All sides and all angles are equal"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following angles is traced by minute hand of a correct clock in 45 minutes ?",
+  "options": [
+   "45°",
+   "90°",
+   "180°",
+   "270°"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "The price list of vegetables in a market is given as follows :\nItem Quantity Price (2)\nPotato 2kg _____ 60\nOnion _____ 1kg _____ 35\nTomato 1kg _____ 40\nChillies 50g _____ 10\nCarrot 250g _____ 25\nLemon 2 pieces 10\nTapan buys 1 kg potatoes, a kg onion, $ kg tomatoes, 250 g carrot, 100 g chillies and 4\nlemons. He gives a note of 2 500 to the shopkeeper. How much money will he get back ?",
+  "options": [
+   "% 231-50",
+   "= 367-50",
+   "= 132-50",
+   "= 376-50"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "_____ rd\nA bottle is filled x with milk. Another packet of 500 mL of milk is needed to fill this bottle\ncompletely. What is the capacity of the bottle ?",
+  "options": [
+   "500 mL",
+   "750 mL",
+   "1L",
+   "1 L250 mL"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "Richa started her journey at 16:45 and finished at 23:10. The time taken by her in completing\nthe journey is",
+  "options": [
+   "5 hours 55 minutes",
+   "6 hours 45 minutes",
+   "5 hours 35 minutes",
+   "6 hours 25 minutes"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "What is the next number :\n8x64,7*49,6x36, =?",
+  "options": [
+   "184",
+   "156",
+   "125",
+   "100"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "Tally marks are used to find",
+  "options": [
+   "Mean",
+   "Median",
+   "Maximum and Minimum Number",
+   "Frequency"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "The table given below shows the growth of rabbits every year in a forest :\nTime Number of rabbits\nStart _____ 10\n1 year _____ 18\n2 year _____ 32\n3 year _____ 58\n4 year _____ 108\nAfter each year the number of rabbits was :",
+  "options": [
+   "More than double the number of rabbits in the last year",
+   "8 more than the number in the last year",
+   "Double the number in the last year",
+   "A little less than double the number of rabbits in the last year"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following does notcome under pre-number skills ?",
+  "options": [
+   "Classification",
+   "Ordering",
+   "One to one correspondence",
+   "Reciting tables"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is the most appropriate strategy to introduce the concept of Equivalent\nFractions at primary level ?",
+  "options": [
+   "Using circular cut-outs and rectangular strips",
+   "Using algorithm of multiplication of fractions",
+   "Using algorithm of division of fractions",
+   "Using the concept of LCM"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following contexts is least appropriate to introduce the concept of negative\nnumbers to learners ?",
+  "options": [
+   "Temperature going down below 0°C",
+   "Floors in a multi-storey building below ground level",
+   "Showing the subtraction of two numbers as 12- 28 =- 16",
+   "Account of a shopkeeper which shows profit and loss"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is nota characteristic of mathematics language ?",
+  "options": [
+   "Precise",
+   "Concise",
+   "Symbolic",
+   "Ambiguous"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework, 2005, school mathematics should take place ina\nsituation where :\n(a) a teacher engages every child in posing and solving meaningful problems in\nmathematics.\n(b) children see mathematics as a part of their daily lives and something to discuss\nabout.\n(c) every child is capable of solving all the textbook questions without taking help from\na teacher.\n(d) focus is only on creating great mathematicians for the country.\nChoose the correct option :",
+  "options": [
+   "(a) and (c)",
+   "(c) and (d)",
+   "(a) and (b)",
+   "only (d)"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "A student writes three hundred six as 3006.\nWhich of the following is most appropriate for the above situation ?",
+  "options": [
+   "The answer given by the child is correct",
+   "He/she lacks the understanding of place value concept",
+   "He/she does not know counting",
+   "He/she cannot read"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "Aprimary class teacher gave a collection of shapes to the students and asked them to sort\nthem into different groups based on the properties of the shapes. She is assessing her\nstudents at _____ level of geometric thinking according to Van-Hiele’s theory.",
+  "options": [
+   "Visualization",
+   "Axiomatic",
+   "Formal Deduction",
+   "Analysis"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "The focus of mathematics learning should be on",
+  "options": [
+   "Conceptual learning and logical reasoning",
+   "Solving questions from mathematics textbook",
+   "Getting good marks in examination",
+   "Memorizing formulae and shortcuts of mathematics"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "Students’ learning difficulties can be assessed by conducting achievement test followed by",
+  "options": [
+   "Criterion referenced test",
+   "Norm referenced test",
+   "Diagnostic test",
+   "Oral test"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "According to National Education Policy (NEP) 2020, Universal Foundational Literacy and\nNumeracy in primary school has to be achieved by",
+  "options": [
+   "2024",
+   "2025",
+   "2026",
+   "2027"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "When asked to draw an angle of 120\nWhat would be the most appropriate remediation for the error made by the child ?",
+  "options": [
+   "Place the protractor correctly on zero and now ask the child to draw the angle again.",
+   "Tell the child the rule how to use the protractor.",
+   "Ask the child to draw the same angle using a compass if he/she is unable to use the protractor.",
+   "Ask the child to draw a rough estimate of the angle first and then the actual angle using the protractor and compare the two."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "A teacher brings in time tables of different classes, railway charts of train arrivals and\ndepartures, surveys published in newspaper in her mathematics class. The intention of the\nteacher is to :",
+  "options": [
+   "give the real life context of ‘Data-Handling’ to children.",
+   "help them make tables for tabulating the data.",
+   "introduce the concept of probability.",
+   "teach them how to make time tables for classes and railways."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "What should be the remedy for a child if he/she writes i> ?\n3",
+  "options": [
+   "Teacher should ask the child _____ + and + inth i eacher should ask the child to repersent > and = in the same picture.",
+   "Teacher should give the definition of unit fractions.",
+   "Teacher should teach the child how to calculate L.C.M.",
+   "Teacher should teach the comparison of natural numbers."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is least appropriate to develop mathematical reasoning among learners\n2",
+  "options": [
+   "Making and testing generalizations",
+   "Solving a problem using a given formula",
+   "Exploring different ways to solve a problem",
+   "Comparing and ordering"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "Howcan a teacher address a student's misconceptions of a mathematical concept ?",
+  "options": [
+   "Asking the parents to arrange home tuitions for the student.",
+   "Giving worksheets and focusing on learning procedures to solve the problem.",
+   "Ignoring the student's misconceptions as the student will learn the concept eventually.",
+   "Understanding student’s reasoning towards the concept and then facilitating him/her accordingly."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "In order to prevent breeding of mosquitoes it is advised to put kerosene on the surface of\nstagnant water. The advantage of this action is that the",
+  "options": [
+   "mosquitoes are repelled by kerosene.",
+   "mosquitoes are killed by kerosene.",
+   "mosquitoes get stuck in the layer of kerosene.",
+   "the layer of kerosene cuts the oxygen supply and thereby stops the mosquito breeding."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "Solve the following riddle :\n“Dead animals | do eat\nMaking places clean and neat\nHigh up in the sky | fly\nTell the name | am called by”\nThe solution is",
+  "options": [
+   "Crow",
+   "Pigeon",
+   "Woodpecker",
+   "Vulture"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements regarding bee-keeping in Bihar :\nA. The best time to start bee-keeping is October to December.\nB. Most of the bees in the hive are worker bees and they do most of the\nimportant work for the hive.\nC. Every beehive has only one queen bee that lays eggs.\nD. There are only a few males in the hive. They make the hive and also look\nafter the baby bees.\nThe correct statements are",
+  "options": [
+   "A, B and C",
+   "B, C andD",
+   "Only A and C",
+   "Only B and D"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "We celebrate different festivals during different phases of moon. Which of the following festival\nis celebrated on a new moon day ?",
+  "options": [
+   "Diwali",
+   "Holi",
+   "Eid",
+   "Raksha Bandhan"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q65",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "Select from the following a group of all poisonous snakes found in India :",
+  "options": [
+   "Indian rat snake, Cobra, Python",
+   "Cobra, Common krait, Russel’s viper, Sand boa",
+   "Cobra, Common krait, Russel’s viper, Saw scaled viper",
+   "Russel’s viper, Saw scaled viper, Common krait, Indian rock python"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements about “Khejadi” tree :\nA. This tree is mainly found in hilly areas.\nB. This grows without much water.\nC.  Itis a shady tree and the children like to play in its shade.\nD. This tree stores water in its trunk and people use thin pipes to drink this water.\nE. People cook and eat its fruits (beans) and use its bark for making medicines.\nThe correct statements are :",
+  "options": [
+   "A, BandE",
+   "B, CandE",
+   "A, DandE",
+   "B, Cand D"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "Select a group of three petroleum products from the following :",
+  "options": [
+   "Diesel, Petrol, Ethanol",
+   "Plastics, Paints, LPG",
+   "Wax, Grease, Rayon",
+   "LPG, Coaltar, Wax"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "You are ata railway station and want to reach your hotel. There is a busy highway between the\nrailway station and the hotel. In order to reach the hotel you first go 100 m due west, then cross\na 50 m long zebra-crossing, towards due north, then 500 m due east, and then finally 70 m due\nnorth to reach the hotel. With respect to the hotel the direction of the railway station is",
+  "options": [
+   "North-East",
+   "North-West",
+   "South-East",
+   "South-West"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "An EVS teacher asked her students to drink water that is safe. She is talking about",
+  "options": [
+   "Fresh water",
+   "Ground water",
+   "Potable water",
+   "Tap water"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "Who among the following got the Nobel Prize in Medicine in December 1902, for his work on\nMalaria ?",
+  "options": [
+   "Ronald Ross",
+   "Alexander Fleming",
+   "Leeuwenhoek",
+   "Robert Hooke"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "The process of cooling due to evaporation is slow when the wind speed",
+  "options": [
+   "increases and the amount of moisture in air (humidity) is high.",
+   "increases and the amount of moisture in air (humidity) is low.",
+   "decreases and the amount of moisture in air (humidity) is low.",
+   "decreases and the amount of moisture in air (humidity) is high."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "Select from the following a pair of Union Territories of India :",
+  "options": [
+   "Goa, Puducherry",
+   "Mizoram, Ladakh",
+   "Delhi, Lakshdweep",
+   "Nagaland, Jammu and Kashmir"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Lunar eclipse occurs ona _____ day.",
+  "options": [
+   "Cresent moon",
+   "Quarter moon",
+   "Full moon",
+   "New moon"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "Which among the following practices of rainwater harvesting originated in Rajasthan ?",
+  "options": [
+   "Guls",
+   "Kuls",
+   "Bavdis",
+   "Naulas"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "With respect to the location of the capital of India, the directions of the capital of Odisha\n(Bhubaneshwar) and the capital of Karnataka (Bangaluru) respectively are",
+  "options": [
+   "South-East and South",
+   "South-West and South-East",
+   "South-East and North-West",
+   "North-East and South"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "Shahmir takes the students of his class to the museum. During the visit, they observe an old\npainting showing construction of a fort. Shahmir asks students to see how many men and\nwomen are working and the type of work they are doing ? What is Shahmir trying to develop in\nstudents ?\nA. Observation\nB. Analysis\nC. Comparison\nD. Appreciation",
+  "options": [
+   "AandB",
+   "B andC",
+   "C andD",
+   "A and D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "Thavari was delighted to inform Aparna that this Akha Teej, she is being married, she will get\nnew lehnga sadi, lots of sweets and jewellery and go to another village. Aparna is concerned\nabout this girl studying in class III being married at such a tender age. This usually happens in\nthe village. What should Aparna do to prevent child marriage in her village ?",
+  "options": [
+   "Inform police and prevent marriage.",
+   "Talk to her parents and prevent marriage.",
+   "Contact village panchayat representative and prevent marriage.",
+   "Invite village community to a school play showing drawbacks of child marriage."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is not an appropriate approach to teach EVS ?\nA. — Experimentation\nB. _ Instruction through lectures\nC. — Story-telling\nD. Guided inquiry\nE. Discussions",
+  "options": [
+   "AandC",
+   "B",
+   "D ()E faeaferfae 3 ater o.dtoa. & forearm fore Sas STA aS ? A. ant aa B.  =arerat art ferent C. FIAT D. « frafre ator E. farefaast (1)AazC (2)B",
+   "E"
+  ],
+  "flags": [
+   "hindi-residue",
+   "merged-columns",
+   "ocr-options",
+   "ocr-noise"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "A student finds any EVS topic taught in the class difficult to understand and is unable to\nprocess it for assessment later. How will you help him/her to learn topics ?\nA. Make a mixed peer group while learning.\nB. Break the tasks into parts and teach the parts separately.\nC. Develop braille lessons for all lessons for him/her.\nD. Develop audio lessons for all lessons for him/her.\nChoose the correct option.",
+  "options": [
+   "A and B",
+   "B andC",
+   "C andD",
+   "A andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is the most important objective of EVS teaching ?",
+  "options": [
+   "Developing conceptual knowledge.",
+   "Developing procedural knowledge.",
+   "Developing higher order thinking skills.",
+   "Developing conceptual understanding."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "Which amongst the following represents the learning indicators of EVS learning ?",
+  "options": [
+   "Observation and reporting",
+   "Synthesising",
+   "Concern for shared vision",
+   "Researching"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q82",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "Which NCF recommended that is the first two years i.e. classes | and || Environmental Studies\nwill look at both the natural and social environment, while in classes III to V there would be\nseparate portion for social studies and general science called Part | and Part Il.",
+  "options": [
+   "NCF 2000",
+   "NCF 1988",
+   "NCF 1975",
+   "NCF 2005"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "As soon as the interval bell rings, children are filled with joy thinking the mid-day meal to be\nserved and their mouth waters.\nThis is an example of which of the following types of learning ?",
+  "options": [
+   "Observational learning",
+   "Classical conditioning",
+   "Operant conditioning",
+   "Instrumental conditioning"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "In EVS class V chapter “Super senses’, it is given that birds give different warning calls. Which\nof the following will be the most suitable approach for teaching this ?",
+  "options": [
+   "Imitating different calls by teachers.",
+   "Imitating different calls by students.",
+   "Asking students to identify recorded calls.",
+   "Taking students to a field visit and listening calls by birds."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q85",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is/are true with respect to the School Based Assessment ?\nA. It is learner-centred.\nB. It is teacher-centred.\nC. It is diagnostic in nature.\nD. Its focus is on evaluation of achievement.",
+  "options": [
+   "A and C",
+   "B andD",
+   "A andB",
+   "C andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is applicable for Unit Plan ?",
+  "options": [
+   "It is planning for a subject matter which is a cohesive whole.",
+   "It is planning for more than 10 lessons.",
+   "It consists of detailing learning activities for each lesson plan.",
+   "Itis planning teaching-learning for an academic year."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "Which of these is an integral component of Environmental Education at the primary level ?",
+  "options": [
+   "Children’s environment",
+   "Textbooks",
+   "Linguistic proficiency",
+   "Teacher"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "According to NCF 2005 objectives of teaching EVS at the primary level are :\nA. Todevelop an awareness about environmental issues.\nB. To nurture the curiosity and creativity of the child particularly in relation to the\nnatural environment.\nC. To enhance children’s learning capabilities by providing a concrete learning\nexperience.\nD. To provide linear exposure to students.\nChoose the correct option :",
+  "options": [
+   "A, B and C",
+   "B, C andD",
+   "A, C andD",
+   "A, B and D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is a characteristic of discussion method ?\nA. Categorizing students.\nB. Improving writing skills of students.\nC. Involving interchange of ideas among peers.\nD. Enhancing self-confidence is students.\nChoose the correct option :",
+  "options": [
+   "AandB",
+   "B and C",
+   "C andD",
+   "A and D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following will be suitable for transacting the theme “Relationships” in EVS class ?",
+  "options": [
+   "Role play",
+   "Conducting lecture",
+   "Experiments",
+   "Demonstrations"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 91,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. You should feel beautiful and you should feel safe, what you surround yourself with should\nbring you peace of mind and peace of spirit.\n2. Mental peace refers to the deliberate state of spiritual calm and the potential of stressors\nsuch as the burden arising from pretending to perform at an optimal level with a positive mind\n(inner peace). Peace of mind is generally associated with joy, happiness, calmness, prayer,\nyoga, meditation, etc. Many spiritual practices refer to this peace as an experience of knowing\noneself. But we all know that inner peace is important for mental health. The human beings\nwho are mentally strong are confident that they can handle whatever life throws their way.\n3. The people you surround yourself with affect the way you think, feel and behave. Mentally\nstrong people don’t waste their time or energy trying to change toxic people. They establish\nhealthy emotional and physical boundaries.\n4. These people take appropriate accountability. They recognize the responsibility for their\nchoice, but they acknowledge factors beyond their control, like the state of the economy, the\nweather and other people’s choice.\n5. Mentally strong people are willing to put in the hard work it takes to gain contentment. They\ntefuse to give in to instant gratification or temporary attachment. They look for ways to build a\nbrighter future by creating long-term goals. People face their fear, venture into unknown areas\nand test their limits. They know that being uncomfortable is tolerable and allowing themselves\nto experience discomfort is the key to living a better life.\n6. Finally, further reflection on the nature of basic human needs in relationship to self and\nidentity can provide the means to address the most deep rooted of inner conflicts. Just find\ninner peace and unwrap your best self.\n7. “Peace begins with a smile!”",
+  "question": "According to the passage, which of the following is not associated with peace of mind?",
+  "options": [
+   "Joy and calmness",
+   "Happiness and prayer",
+   "Yoga and meditation",
+   "Meditation and stoicism"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 92,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. You should feel beautiful and you should feel safe, what you surround yourself with should\nbring you peace of mind and peace of spirit.\n2. Mental peace refers to the deliberate state of spiritual calm and the potential of stressors\nsuch as the burden arising from pretending to perform at an optimal level with a positive mind\n(inner peace). Peace of mind is generally associated with joy, happiness, calmness, prayer,\nyoga, meditation, etc. Many spiritual practices refer to this peace as an experience of knowing\noneself. But we all know that inner peace is important for mental health. The human beings\nwho are mentally strong are confident that they can handle whatever life throws their way.\n3. The people you surround yourself with affect the way you think, feel and behave. Mentally\nstrong people don’t waste their time or energy trying to change toxic people. They establish\nhealthy emotional and physical boundaries.\n4. These people take appropriate accountability. They recognize the responsibility for their\nchoice, but they acknowledge factors beyond their control, like the state of the economy, the\nweather and other people’s choice.\n5. Mentally strong people are willing to put in the hard work it takes to gain contentment. They\nrefuse to give in to instant gratification or temporary attachment. They look for ways to build a\nbrighter future by creating long-term goals. People face their fear, venture into unknown areas\nand test their limits. They know that being uncomfortable is tolerable and allowing themselves\nto experience discomfort is the key to living a better life.\n6. Finally, further reflection on the nature of basic human needs in relationship to self and\nidentity can provide the means to address the most deep rooted of inner conflicts. Just find\ninner peace and unwrap your best self.\n7. “Peace begins with a smile!”",
+  "question": "The human beings who are mentally strong",
+  "options": [
+   "can accept anything.",
+   "are narcissists.",
+   "can handle any situation.",
+   "are multi-taskers."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 93,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. You should feel beautiful and you should feel safe, what you surround yourself with should\nbring you peace of mind and peace of spirit.\n2. Mental peace refers to the deliberate state of spiritual calm and the potential of stressors\nsuch as the burden arising from pretending to perform at an optimal level with a positive mind\n(inner peace). Peace of mind is generally associated with joy, happiness, calmness, prayer,\nyoga, meditation, etc. Many spiritual practices refer to this peace as an experience of knowing\noneself. But we all know that inner peace is important for mental health. The human beings\nwho are mentally strong are confident that they can handle whatever life throws their way.\n3. The people you surround yourself with affect the way you think, feel and behave. Mentally\nstrong people don’t waste their time or energy trying to change toxic people. They establish\nhealthy emotional and physical boundaries.\n4. These people take appropriate accountability. They recognize the responsibility for their\nchoice, but they acknowledge factors beyond their control, like the state of the economy, the\nweather and other people’s choice.\n5. Mentally strong people are willing to put in the hard work it takes to gain contentment. They\nrefuse to give in to instant gratification or temporary attachment. They look for ways to build a\nbrighter future by creating long-term goals. People face their fear, venture into unknown areas\nand test their limits. They know that being uncomfortable is tolerable and allowing themselves\nto experience discomfort is the key to living a better life.\n6. Finally, further reflection on the nature of basic human needs in relationship to self and\nidentity can provide the means to address the most deep rooted of inner conflicts. Just find\ninner peace and unwrap your best self.\n7. “Peace begins with a smile!”",
+  "question": "How are mentally strong people able to survive toxic people?",
+  "options": [
+   "They avoid them in all circumstances and become introverts.",
+   "They establish and maintain distance from negativities around.",
+   "They try to reason and are empathetic towards toxic people.",
+   "They try to cut them off from their lives and live freely."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 94,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. You should feel beautiful and you should feel safe, what you surround yourself with should\nbring you peace of mind and peace of spirit.\n2. Mental peace refers to the deliberate state of spiritual calm and the potential of stressors\nsuch as the burden arising from pretending to perform at an optimal level with a positive mind\n(inner peace). Peace of mind is generally associated with joy, happiness, calmness, prayer,\nyoga, meditation, etc. Many spiritual practices refer to this peace as an experience of knowing\noneself. But we all know that inner peace is important for mental health. The human beings\nwho are mentally strong are confident that they can handle whatever life throws their way.\n3. The people you surround yourself with affect the way you think, feel and behave. Mentally\nstrong people don’t waste their time or energy trying to change toxic people. They establish\nhealthy emotional and physical boundaries.\n4. These people take appropriate accountability. They recognize the responsibility for their\nchoice, but they acknowledge factors beyond their control, like the state of the economy, the\nweather and other people’s choice.\n5. Mentally strong people are willing to put in the hard work it takes to gain contentment. They\nrefuse to give in to instant gratification or temporary attachment. They look for ways to build a\nbrighter future by creating long-term goals. People face their fear, venture into unknown areas\nand test their limits. They know that being uncomfortable is tolerable and allowing themselves\nto experience discomfort is the key to living a better life.\n6. Finally, further reflection on the nature of basic human needs in relationship to self and\nidentity can provide the means to address the most deep rooted of inner conflicts. Just find\ninner peace and unwrap your best self.\n7. “Peace begins with a smile!”\nWhich of the following are the habits of mentally strong people? Choose their priorities\ngrade-wise.",
+  "question": "A. Accountable\nB. Responsible\nC. Hard-working\nD. Face fear\nE. Discomforting others",
+  "options": [
+   "B,C,D,E",
+   "A,B, C,E",
+   "A,B, C,D",
+   "A,B, C,D,E"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 95,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. You should feel beautiful and you should feel safe, what you surround yourself with should\nbring you peace of mind and peace of spirit.\n2. Mental peace refers to the deliberate state of spiritual calm and the potential of stressors\nsuch as the burden arising from pretending to perform at an optimal level with a positive mind\n(inner peace). Peace of mind is generally associated with joy, happiness, calmness, prayer,\nyoga, meditation, etc. Many spiritual practices refer to this peace as an experience of knowing\noneself. But we all know that inner peace is important for mental health. The human beings\nwho are mentally strong are confident that they can handle whatever life throws their way.\n3. The people you surround yourself with affect the way you think, feel and behave. Mentally\nstrong people don’t waste their time or energy trying to change toxic people. They establish\nhealthy emotional and physical boundaries.\n4. These people take appropriate accountability. They recognize the responsibility for their\nchoice, but they acknowledge factors beyond their control, like the state of the economy, the\nweather and other people’s choice.\n5. Mentally strong people are willing to put in the hard work it takes to gain contentment. They\nrefuse to give in to instant gratification or temporary attachment. They look for ways to build a\nbrighter future by creating long-term goals. People face their fear, venture into unknown areas\nand test their limits. They know that being uncomfortable is tolerable and allowing themselves\nto experience discomfort is the key to living a better life.\n6. Finally, further reflection on the nature of basic human needs in relationship to self and\nidentity can provide the means to address the most deep rooted of inner conflicts. Just find\ninner peace and unwrap your best self.\n7. “Peace begins with a smile!”",
+  "question": "How can we find the most deep-rooted inner conflict, according to the passage?",
+  "options": [
+   "With reflection",
+   "With meditation",
+   "With discussion",
+   "With cognizance"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 96,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. You should feel beautiful and you should feel safe, what you surround yourself with should\nbring you peace of mind and peace of spirit.\n2. Mental peace refers to the deliberate state of spiritual calm and the potential of stressors\nsuch as the burden arising from pretending to perform at an optimal level with a positive mind\n(inner peace). Peace of mind is generally associated with joy, happiness, calmness, prayer,\nyoga, meditation, etc. Many spiritual practices refer to this peace as an experience of knowing\noneself. But we all know that inner peace is important for mental health. The human beings\nwho are mentally strong are confident that they can handle whatever life throws their way.\n3. The people you surround yourself with affect the way you think, feel and behave. Mentally\nstrong people don’t waste their time or energy trying to change toxic people. They establish\nhealthy emotional and physical boundaries.\n4. These people take appropriate accountability. They recognize the responsibility for their\nchoice, but they acknowledge factors beyond their control, like the state of the economy, the\nweather and other people’s choice.\n5. Mentally strong people are willing to put in the hard work it takes to gain contentment. They\nrefuse to give in to instant gratification or temporary attachment. They look for ways to build a\nbrighter future by creating long-term goals. People face their fear, venture into unknown areas\nand test their limits. They know that being uncomfortable is tolerable and allowing themselves\nto experience discomfort is the key to living a better life.\n6. Finally, further reflection on the nature of basic human needs in relationship to self and\nidentity can provide the means to address the most deep rooted of inner conflicts. Just find\ninner peace and unwrap your best self.\n7. “Peace begins with a smile!”\nWhich part of the following sentence contains an error?\nThey establishes healthy, emotional andphysical boundaries for them.",
+  "question": "(a) _____ (b) _____ (c) _____ (d)",
+  "options": [
+   "(d)",
+   "(¢)",
+   "(b)",
+   "(a)"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-noise"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 97,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. You should feel beautiful and you should feel safe, what you surround yourself with should\nbring you peace of mind and peace of spirit.\n2. Mental peace refers to the deliberate state of spiritual calm and the potential of stressors\nsuch as the burden arising from pretending to perform at an optimal level with a positive mind\n(inner peace). Peace of mind is generally associated with joy, happiness, calmness, prayer,\nyoga, meditation, etc. Many spiritual practices refer to this peace as an experience of knowing\noneself. But we all know that inner peace is important for mental health. The human beings\nwho are mentally strong are confident that they can handle whatever life throws their way.\n3. The people you surround yourself with affect the way you think, feel and behave. Mentally\nstrong people don’t waste their time or energy trying to change toxic people. They establish\nhealthy emotional and physical boundaries.\n4. These people take appropriate accountability. They recognize the responsibility for their\nchoice, but they acknowledge factors beyond their control, like the state of the economy, the\nweather and other people’s choice.\n5. Mentally strong people are willing to put in the hard work it takes to gain contentment. They\nrefuse to give in to instant gratification or temporary attachment. They look for ways to build a\nbrighter future by creating long-term goals. People face their fear, venture into unknown areas\nand test their limits. They know that being uncomfortable is tolerable and allowing themselves\nto experience discomfort is the key to living a better life.\n6. Finally, further reflection on the nature of basic human needs in relationship to self and\nidentity can provide the means to address the most deep rooted of inner conflicts. Just find\ninner peace and unwrap your best self.\n7. “Peace begins with a smile!”",
+  "question": "Which of the following is not an appropriate synonym of ‘burden’ as used in para 2 of the\npassage?",
+  "options": [
+   "onus",
+   "load",
+   "gist",
+   "weight"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 98,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. You should feel beautiful and you should feel safe, what you surround yourself with should\nbring you peace of mind and peace of spirit.\n2. Mental peace refers to the deliberate state of spiritual calm and the potential of stressors\nsuch as the burden arising from pretending to perform at an optimal level with a positive mind\n(inner peace). Peace of mind is generally associated with joy, happiness, calmness, prayer,\nyoga, meditation, etc. Many spiritual practices refer to this peace as an experience of knowing\noneself. But we all know that inner peace is important for mental health. The human beings\nwho are mentally strong are confident that they can handle whatever life throws their way.\n3. The people you surround yourself with affect the way you think, feel and behave. Mentally\nstrong people don’t waste their time or energy trying to change toxic people. They establish\nhealthy emotional and physical boundaries.\n4. These people take appropriate accountability. They recognize the responsibility for their\nchoice, but they acknowledge factors beyond their control, like the state of the economy, the\nweather and other people’s choice.\n5. Mentally strong people are willing to put in the hard work it takes to gain contentment. They\nrefuse to give in to instant gratification or temporary attachment. They look for ways to build a\nbrighter future by creating long-term goals. People face their fear, venture into unknown areas\nand test their limits. They know that being uncomfortable is tolerable and allowing themselves\nto experience discomfort is the key to living a better life.\n6. Finally, further reflection on the nature of basic human needs in relationship to self and\nidentity can provide the means to address the most deep rooted of inner conflicts. Just find\ninner peace and unwrap your best self.\n7. “Peace begins with a smile!”\nWhich part of speech is the underlined in the following sentence?",
+  "question": "“They refuse to give in to instant gratification or temporary attachment.”",
+  "options": [
+   "Auxillary verb",
+   "Phrasal verb",
+   "Principal verb",
+   "Linking verb"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 99,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. You should feel beautiful and you should feel safe, what you surround yourself with should\nbring you peace of mind and peace of spirit.\n2. Mental peace refers to the deliberate state of spiritual calm and the potential of stressors\nsuch as the burden arising from pretending to perform at an optimal level with a positive mind\n(inner peace). Peace of mind is generally associated with joy, happiness, calmness, prayer,\nyoga, meditation, etc. Many spiritual practices refer to this peace as an experience of knowing\noneself. But we all know that inner peace is important for mental health. The human beings\nwho are mentally strong are confident that they can handle whatever life throws their way.\n3. The people you surround yourself with affect the way you think, feel and behave. Mentally\nstrong people don’t waste their time or energy trying to change toxic people. They establish\nhealthy emotional and physical boundaries.\n4. These people take appropriate accountability. They recognize the responsibility for their\nchoice, but they acknowledge factors beyond their control, like the state of the economy, the\nweather and other people’s choice.\n5. Mentally strong people are willing to put in the hard work it takes to gain contentment. They\nrefuse to give in to instant gratification or temporary attachment. They look for ways to build a\nbrighter future by creating long-term goals. People face their fear, venture into unknown areas\nand test their limits. They know that being uncomfortable is tolerable and allowing themselves\nto experience discomfort is the key to living a better life.\n6. Finally, further reflection on the nature of basic human needs in relationship to self and\nidentity can provide the means to address the most deep rooted of inner conflicts. Just find\ninner peace and unwrap your best self.\n7. “Peace begins with a smile!”",
+  "question": "Which of the following words means the same as ‘liability’ (para 4) ?",
+  "options": [
+   "Accountability",
+   "Acknowledgement",
+   "Appropriateness",
+   "Control"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 100,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options out of those that follow.\nLEISURE\nWhat is this life if, full of care,\nWe have no time to stand and stare.\nNo time to stand beneath the boughs\nAnd stare as long as sheep or cows.\nNo time to see, when woods we pass,\nWhere squirrels hide their nuts in grass.\nNo time to see, in broad daylight,\nStreams full of stars, like skies at night.\nNo time to turn at Beauty's glance,\nAnd watch her feet, how they can dance.\nNo time to wait till her mouth can\nEnrich that smile her eyes began.\nA poor life this if, full of care,\nWe have no time to stand and stare.",
+  "question": "According to the poem, which of the following is nota leisure activity?",
+  "options": [
+   "Watching cattle grazing",
+   "Observing rodents hide nuts",
+   "Appreciating the streams as they flow",
+   "Reading a course book"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 101,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options out of those that follow.\nLEISURE\nWhat is this life if, full of care,\nWe have no time to stand and stare.\nNo time to stand beneath the boughs\nAnd stare as long as sheep or cows.\nNo time to see, when woods we pass,\nWhere squirrels hide their nuts in grass.\nNo time to see, in broad daylight,\nStreams full of stars, like skies at night.\nNo time to turn at Beauty's glance,\nAnd watch her feet, how they can dance.\nNo time to wait till her mouth can\nEnrich that smile her eyes began.\nA poor life this if, full of care,\nWe have no time to stand and stare.",
+  "question": "The poet calls life poor because we",
+  "options": [
+   "are always stressed out all the time.",
+   "have no time to relax and enjoy.",
+   "are fidgeting over inconsequentials.",
+   "have several responsibilities in life."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 102,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options out of those that follow.\nLEISURE\nWhat is this life if, full of care,\nWe have no time to stand and stare.\nNo time to stand beneath the boughs\nAnd stare as long as sheep or cows.\nNo time to see, when woods we pass,\nWhere squirrels hide their nuts in grass.\nNo time to see, in broad daylight,\nStreams full of stars, like skies at night.\nNo time to turn at Beauty's glance,\nAnd watch her feet, how they can dance.\nNo time to wait till her mouth can\nEnrich that smile her eyes began.\nA poor life this if, full of care,\nWe have no time to stand and stare.",
+  "question": "What does the poet mean by ‘streams full of stars’?",
+  "options": [
+   "Water is clear and sparkling.",
+   "Stars are reflected in the stream.",
+   "Stones and pebbles look like stars.",
+   "Scales of trout are glittering."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 103,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options out of those that follow.\nLEISURE\nWhat is this life if, full of care,\nWe have no time to stand and stare.\nNo time to stand beneath the boughs\nAnd stare as long as sheep or cows.\nNo time to see, when woods we pass,\nWhere squirrels hide their nuts in grass.\nNo time to see, in broad daylight,\nStreams full of stars, like skies at night.\nNo time to turn at Beauty's glance,\nAnd watch her feet, how they can dance.\nNo time to wait till her mouth can\nEnrich that smile her eyes began.\nA poor life this if, full of care,\nWe have no time to stand and stare.",
+  "question": "Which of the following closely captures the essence of the poem?",
+  "options": [
+   "Nothing worthwhile can be done without being idle.",
+   "In our leisure, we realise what kind of people we are.",
+   "Leisure is a necessity of life.",
+   "Leisure is time for doing something useful."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 104,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options out of those that follow.\nLEISURE\nWhat is this life if, full of care,\nWe have no time to stand and stare.\nNo time to stand beneath the boughs\nAnd stare as long as sheep or cows.\nNo time to see, when woods we pass,\nWhere squirrels hide their nuts in grass.\nNo time to see, in broad daylight,\nStreams full of stars, like skies at night.\nNo time to turn at Beauty's glance,\nAnd watch her feet, how they can dance.\nNo time to wait till her mouth can\nEnrich that smile her eyes began.\nA poor life this if, full of care,\nWe have no time to stand and stare.\n‘And watch her feet how they can dance.’",
+  "question": "Identify the figure of speech.",
+  "options": [
+   "Simile",
+   "Personification",
+   "Metaphor",
+   "Hyperbole"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 105,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options out of those that follow.\nLEISURE\nWhat is this life if, full of care,\nWe have no time to stand and stare.\nNo time to stand beneath the boughs\nAnd stare as long as sheep or cows.\nNo time to see, when woods we pass,\nWhere squirrels hide their nuts in grass.\nNo time to see, in broad daylight,\nStreams full of stars, like skies at night.\nNo time to turn at Beauty's glance,\nAnd watch her feet, how they can dance.\nNo time to wait till her mouth can\nEnrich that smile her eyes began.\nA poor life this if, full of care,\nWe have no time to stand and stare.\nIdentify the poetic device in the given line.",
+  "question": "“streams full of stars, like skies at night.”",
+  "options": [
+   "Simile",
+   "Metaphor",
+   "Onomatopoeia",
+   "Synecdoche"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "Communicative Language Teaching in language stresses on giving opportunities to learners",
+  "options": [
+   "to use the mother tongue freely in the classroom.",
+   "to repeat the memorized dialogue with correct pronunciation.",
+   "to participate in a purposeful talk in the target language.",
+   "to practise the pattern of structure in the target language."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "Storytelling as a strategy for language learning does not aim at",
+  "options": [
+   "giving opportunity to create your own version of the story.",
+   "teaching morals to learners.",
+   "allowing children to experience diverse cultures.",
+   "encouraging the use of imagination and creativity."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "After reading a text the child is reflecting on the content in relation to his own knowledge of the\nworld. The subskill of reading used by the child is",
+  "options": [
+   "global comprehension",
+   "local comprehension",
+   "skimming the text",
+   "interpretation of the text"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following will be the more appropriate assessment of language learning for\nclass-V at a HOTS level?",
+  "options": [
+   "Analyse the sentence - “Rahim is having breakfast’.",
+   "Write a paragraph on Saving Trees.",
+   "Imagine you are a reporter visiting the villages suffering from scarcity of water. Research and write a report in 300 words.",
+   "Write the words related to food in the word web."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher analyses that many of the students are unable to articulate the similar sounds of the\nEnglish alphabets. As the teacher believes that it is interference of language 1, so",
+  "options": [
+   "nothing is to be done about it.",
+   "ear-training and practice is needed.",
+   "it will affect understanding.",
+   "it will affect the usage of English."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "As per NIPUN Bharat Mission, lakshayas (targets) i.e. the learning goals of FLN mission for\nliteracy at the end of grade-3 are",
+  "options": [
+   "read with meaning at least 100 words per minute.",
+   "read simple words comprising of at least 2 - 3 alphabets.",
+   "read small sentences consisting of at least 4 - 5 simple words in an age-appropriate unknown text.",
+   "read with meaning at least 60 words per minute."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "Teaching second language with the support of mother tongue in the classroom is the\ncharacteristic feature of _____ method.",
+  "options": [
+   "Direct",
+   "Bilingual",
+   "Grammar translation",
+   "Art Integrated Learning"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "Believing that social interaction is an important stimulus for language learning, a teacher\norganizes tasks and activities in pairs and group work. Her thought aligns with",
+  "options": [
+   "Piaget",
+   "Chomsky",
+   "Skinner",
+   "Vygotsky"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is nota subskill of reading?",
+  "options": [
+   "Predicting",
+   "Editing",
+   "Skimming",
+   "Scanning"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "A child in a class is not able to write properly, teacher provides her individual attention and\nhelps her to build hand-eye coordination by practising and handholding. This assistance by the\nteacher is",
+  "options": [
+   "Reinforcement",
+   "Scaffolding",
+   "Conditioning",
+   "Modelling"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following is the first decision that needs to be made while developing a portfolio?",
+  "options": [
+   "What goes in it?",
+   "How and when are the entries selected?",
+   "What should it look like?",
+   "How is the portfolio evaluated?"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "A3-year-old child started telling a story based on the pictures in a book. The child is a/an",
+  "options": [
+   "emergent reader.",
+   "storyteller.",
+   "picture reader.",
+   "conventional reader."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q118",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "A language teacher places more emphasis on repetition of sentence patterns rather than\nunderstanding their meaning. She is following",
+  "options": [
+   "Grammar translation method",
+   "Audio-lingual method",
+   "Situational approach",
+   "Communicative approach"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q119",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "Achild learns his or her first language in",
+  "options": [
+   "Hospitable environment",
+   "Tutored environment",
+   "Formal environment",
+   "Natural environment"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-29-p1-morning-iv-q120",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-29",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "While teaching new vocabulary, a teacher should",
+  "options": [
+   "write the meaning in the first language of learners.",
+   "give them opportunities to utilise the words in context.",
+   "practise words by substituting them in various pattern drills.",
+   "ask learners to memorise them and reproduce them whenever required."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ }
+]

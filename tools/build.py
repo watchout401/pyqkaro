@@ -15,10 +15,14 @@ NOINDEX = "--index" not in sys.argv
 
 PAPERS = {
     "P1": {"slug": "paper-1", "name": "Paper 1 (Classes I–V)"},
-    "P2": {"slug": "paper-2", "name": "Paper 2 (Classes VI–VIII), Maths & Science"},
+    "P2": {"slug": "paper-2", "name": "Paper 2 (Classes VI–VIII)"},
 }
-SECTION_ORDER = ["Child Development & Pedagogy", "Mathematics", "Mathematics & Science",
+SECTION_ORDER = ["Child Development & Pedagogy", "Mathematics", "Mathematics & Science", "Social Studies",
                  "Environmental Studies", "English (Language I)", "English (Language II)"]
+
+
+def setlabel(s):
+    return f"{s} shift (computer-based test)" if s in ("Morning", "Evening") else f"Set {s}"
 
 
 def esc(t):
@@ -95,10 +99,10 @@ def qblock(q, i, link=None, show_qno=True):
     ans = ",".join(str(a) for a in q["answer"])
     badge = ('<span class="badge ok" title="Official key and our independent solve agree">✓ Double-checked</span>'
              if q["status"] == "verified" else
-             '<span class="badge" title="Matches the official CBSE key; our independent solve differed and a human review is pending">Official key</span>')
+             '<span class="badge" title="Answer from CBSE\'s final answer key">Official CBSE key</span>')
     multi = ('<p class="note">CBSE accepted more than one option for this question.</p>' if len(q["answer"]) > 1 else "")
     head = f'<a href="{link}">Q{q["qno"]}</a>' if link else f"Q{q['qno']}"
-    return f"""<article class="q" id="q{q['qno']}" data-ans="{ans}">
+    return f"""<article class="q" id="{anchor(q)}" data-ans="{ans}">
 <div class="qhead"><span class="qno">{head if show_qno else ''}</span><span class="sec">{esc(q['section'])}</span>{badge}</div>
 <div class="qtext">{para(q['question'])}</div>
 <ol class="opts">{opts}</ol>
@@ -109,7 +113,12 @@ def qblock(q, i, link=None, show_qno=True):
 
 
 def qslug(q):
-    return f"ctet-{q['date']}-{PAPERS[q['paper']]['slug']}-q{q['qno']}"
+    sec = {"I": "", "II": "", "III": "-sst" if q["paper"] == "P2" else "", "IV": "", "V": ""}[q["part"]]
+    return f"ctet-{q['date']}-{PAPERS[q['paper']]['slug']}{sec}-q{q['qno']}"
+
+
+def anchor(q):
+    return qslug(q).split("-", 4)[-1]
 
 
 def write(path, text):
@@ -135,9 +144,10 @@ def main():
         groups.setdefault((q["session"], q["date"], q["paper"], q["set"]), []).append(q)
 
     cards = []
-    for (session, d, paper, setc), qs in sorted(groups.items()):
+    for (session, d, paper, setc), qs in sorted(groups.items(), key=lambda kv: (kv[0][1], kv[0][2]), reverse=True):
         qs.sort(key=lambda q: q["qno"])
         pslug = f"{d}-{PAPERS[paper]['slug']}"
+        qs.sort(key=lambda q: ({"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}[q["part"]], q["qno"]))
         secs = [s for s in SECTION_ORDER if any(q["section"] == s for q in qs)]
         # full paper quiz with section filter
         ctx_seen = set()
@@ -148,16 +158,16 @@ def main():
                 blocks.append(f'<div class="ctxwrap" data-sec="{esc(q["section"])}">{passage(q["context"])}</div>')
             blocks.append(f'<div data-sec="{esc(q["section"])}">{qblock(q, i, link="../q/" + qslug(q) + "/index.html")}</div>')
         tabs = "".join(f'<button class="tab" data-sec="{esc(s)}">{esc(s)} <small>({sum(q["section"] == s for q in qs)})</small></button>' for s in secs)
-        title = f"CTET {session} {PAPERS[paper]['name']} – {len(qs)} questions with answers"
+        title = f"CTET {session} {PAPERS[paper]['name']} ({date.fromisoformat(d).strftime('%d %b %Y')}) – {len(qs)} questions with answers"
         body = f"""<p class="crumbs"><a href="../../index.html">Home</a> › <a href="../index.html">CTET</a> › {esc(session)} {esc(PAPERS[paper]['name'])}</p>
-<h1>CTET {esc(session)} · {esc(PAPERS[paper]['name'])}</h1>
-<p class="lead">Exam held on {date.fromisoformat(d).strftime('%d %B %Y')}, Set {esc(setc)}, English version. Tap an option to check it instantly.</p>
+<h1>CTET {esc(session)} · {esc(PAPERS[paper]['name'])} · {date.fromisoformat(d).strftime('%d %b %Y')}</h1>
+<p class="lead">Exam held on {date.fromisoformat(d).strftime('%d %B %Y')}, {esc(setlabel(setc))}, English version.{' Paper 2 has two streams: Mathematics & Science and Social Studies. Pick yours with the buttons below.' if paper == 'P2' else ''} Tap an option to check it instantly.</p>
 <div class="score" id="score">Score: <b>0</b> / 0 attempted</div>
 <div class="tabs"><button class="tab active" data-sec="all">All ({len(qs)})</button>{tabs}</div>
 <div id="quiz">{''.join(blocks)}</div>"""
         write(f"ctet/{pslug}/index.html", page(title, f"Practice all {len(qs)} questions of CTET {session} {PAPERS[paper]['name']} with the official CBSE answer key. Free, no login.", body, 2, f"ctet/{pslug}/"))
         urls.append(f"ctet/{pslug}/")
-        cards.append((session, paper, pslug, len(qs), secs))
+        cards.append((session, paper, pslug, len(qs), secs, d))
 
         # one page per question
         for i, q in enumerate(qs):
@@ -174,32 +184,34 @@ def main():
 <h1 class="qh">CTET {esc(session)} {esc(paper.replace('P', 'Paper '))} · Question {q['qno']}</h1>
 {passage(q['context']) if q['context'] else ''}
 {qblock(q, 0, show_qno=False)}
-<nav class="pn">{prev_l}<a href="../../{pslug}/index.html#q{q['qno']}">All questions</a>{next_l}</nav>
-<p class="src">Source: CBSE CTET {esc(session)}, {esc(PAPERS[paper]['name'])}, Set {esc(setc)}, Q{q['qno']}. Answer: CBSE final answer key.</p>"""
+<nav class="pn">{prev_l}<a href="../../{pslug}/index.html#{anchor(q)}">All questions</a>{next_l}</nav>
+<p class="src">Source: CBSE CTET {esc(session)}, {esc(PAPERS[paper]['name'])}, {esc(setlabel(setc))}, Q{q['qno']}. Answer: CBSE final answer key.</p>"""
             write(f"ctet/q/{qslug(q)}/index.html",
                   page(f"{plain} | CTET {session} {paper} Q{q['qno']}", f"CTET {session} {PAPERS[paper]['name']} question {q['qno']} ({q['section']}) with the official answer. {plain}",
                        body, 3, f"ctet/q/{qslug(q)}/", f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'))
             urls.append(f"ctet/q/{qslug(q)}/")
 
     paper_list = "".join(
-        f'<a class="card" href="{{up}}ctet/{p}/index.html"><h3>CTET {esc(s)}</h3><p>{esc(PAPERS[pp]["name"])}</p><p class="muted">{n} questions · {", ".join(esc(x) for x in secs)}</p></a>'
-        for s, pp, p, n, secs in cards)
+        f'<a class="card" href="{{up}}ctet/{p}/index.html"><h3>CTET {esc(s)} · {esc(pp.replace("P", "Paper "))}</h3><p>{date.fromisoformat(dd).strftime("%d %b %Y")}</p><p class="muted">{n} questions · {", ".join(esc(x) for x in secs)}</p></a>'
+        for s, pp, p, n, secs, dd in cards)
     total = len(live)
     verified = sum(q["status"] == "verified" for q in live)
+    editions = len({q["session"] for q in live}); npapers = len(cards)
     home = f"""<section class="hero"><h1>Real CTET questions. Official answers. Free.</h1>
-<p class="lead">Practise previous-year CTET papers question by question. Every answer comes from CBSE's final answer key, and we solve each question independently as a second check.</p>
+<p class="lead">Practise every CTET paper from 2018 to 2026, question by question. Every answer comes from CBSE's final answer key.</p>
 <p><a class="btn" href="ctet/{cards[0][2]}/index.html">Start practising</a></p>
-<div class="stats"><div><b>{total}</b><span>questions live</span></div><div><b>{verified}</b><span>double-checked</span></div><div><b>0</b><span>logins needed</span></div></div></section>
+<div class="stats"><div><b>{total:,}</b><span>questions</span></div><div><b>{npapers}</b><span>papers · {editions} exams</span></div><div><b>0</b><span>logins needed</span></div></div></section>
 <h2>Papers</h2><div class="grid">{paper_list.replace('{up}', '')}</div>"""
     write("index.html", page(f"{SITE} – CTET previous year questions with official answers", "Free CTET previous year question papers, question by question, with CBSE's official answer key. No login.", home, 0, ""))
     write("ctet/index.html", page("CTET previous year papers with answers | PYQ Karo", "All CTET previous year papers available on PYQ Karo.",
-                                  f'<p class="crumbs"><a href="../index.html">Home</a> › CTET</p><h1>CTET previous year papers</h1><div class="grid">{paper_list.replace("{up}", "../").replace("../ctet/", "")}</div><p class="muted">More editions (2018–2024) are being added.</p>', 1, "ctet/"))
+                                  f'<p class="crumbs"><a href="../index.html">Home</a> › CTET</p><h1>CTET previous year papers</h1><div class="grid">{paper_list.replace("{up}", "../").replace("../ctet/", "")}</div><p class="muted">Dec 2022 (computer-based) papers are being added.</p>', 1, "ctet/"))
     about = f"""<h1>How we check answers</h1>
-<ol class="steps"><li><b>Official paper.</b> Questions are taken from the question booklets CBSE publishes on ctet.nic.in.</li>
+<ol class="steps"><li><b>Official paper.</b> Questions are taken from the question booklets CBSE publishes on ctet.nic.in. The Dec 2022 exam was computer-based, so its shift papers were read from images with OCR and checked word by word against a CTET word list.</li>
 <li><b>Official key.</b> Each answer comes from CBSE's <i>final</i> answer key (after candidate challenges). If CBSE accepted more than one option, we show all of them.</li>
-<li><b>Independent solve.</b> Every question is solved again without looking at the key. Questions where both agree get a <span class="badge ok">✓ Double-checked</span> badge.</li>
+<li><b>Independent solve.</b> Questions are being solved again without looking at the key. Where both agree they get a <span class="badge ok">✓ Double-checked</span> badge.</li>
+<li><b>Automatic checks.</b> Every question passes checks for missing options, duplicate options, broken symbols, text from the Hindi column and text that spilled over from the next question, and OCR misreads. Anything that fails is held back.</li>
 <li><b>Held back.</b> Questions whose figures, tables or maths symbols didn't come through cleanly are not published until they are fixed by hand.</li></ol>
-<p>Current status: {total} questions live, {verified} double-checked, {total - verified} pending a human review (they still show the official CBSE answer).</p>
+<p>Current status: {total:,} questions live from {npapers} papers. {verified} of them have also been solved independently and match the key.</p>
 <p>Found an error? <a href="{REPO}/issues/new?title=Error%20report">Tell us</a> and we'll fix it.</p>"""
     write("about.html", page("How PYQ Karo checks answers", "Our answer accuracy process.", about, 0, "about.html"))
     write("404.html", page("Page not found | PYQ Karo", "Not found", '<h1>Page not found</h1><p><a href="/pyqkaro/index.html">Go to the home page</a></p>', 0, "404.html"))

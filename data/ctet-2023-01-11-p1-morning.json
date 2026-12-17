@@ -1,0 +1,3050 @@
+[
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "While biologically _____ abilities such as walking can be gained through\nbiologically _____ abilities such as writing require",
+  "options": [
+   "primary; playful interaction with environment; secondary; explicit instruction",
+   "secondary; playful interaction with environment; primary; explicit instruction",
+   "primary; explicit instruction; secondary; self-driven practice",
+   "secondary; eliminating explicit instruction; primary; explicit instruction"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statements is correct in the context of development ?",
+  "options": [
+   "Development is purely a result of heredity only.",
+   "Course of development is from specific to general.",
+   "Development happens from outward to centre.",
+   "Development proceeds from head to toe."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is primary socialisation agent/agency for children in primary grades ?",
+  "options": [
+   "Immediate family",
+   "Cultural beliefs",
+   "Religious organisation",
+   "Print media"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "In accordance with Jean Piaget's theory of Cognitive Development, at what stage can children\n‘mentally do reverse thinking’ ?",
+  "options": [
+   "Sensimotor",
+   "Preoperational",
+   "Concrete operational",
+   "Formal operational"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "According to Jean Piaget, the process of continually fitting the experiences into our existing\nschemas is called",
+  "options": [
+   "Assimilation",
+   "Accommodation",
+   "Categorisation",
+   "Conceptualisation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following theory gives significant consideration to discussions and debates in the\nprocess of learning ?",
+  "options": [
+   "B. F. Skinner's theory of Behaviourism",
+   "Lawrence Kohlberg’s theory of moral development",
+   "Lev Vygotsky's Socio-cultural theory",
+   "Sigmund Freud's theory of Psychoanalysis"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "Seeing a student struggling with a question, her teacher decides to give cues and simplify the\nlanguage of the question. In Lev Vygotsky's theory, this is referred to as",
+  "options": [
+   "Imitation",
+   "Conditioning",
+   "Scaffolding",
+   "Assimilation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Lawrence Kohlberg used _____ to evaluate the moral reasoning among children and adults.",
+  "options": [
+   "hypothetical situations",
+   "paper-pen test",
+   "drawings",
+   "report cards"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "Advocates of constructivism give importance to",
+  "options": [
+   "Child-centred curriculum",
+   "Culturally non-responsive pedagogy",
+   "Overlooking the individual differences",
+   "Convergent ways of thinking"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "Intelligence Quotient (IQ) tests are criticised for",
+  "options": [
+   "being considerate of cultural diversity.",
+   "conceptualising intelligence as a set of different abilities.",
+   "ignoring the influence of environmental factors on test performance.",
+   "considering social factors in measuring memory, reasoning and verbal skills."
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statements is correct in context of language and thought ?",
+  "options": [
+   "Jean Piaget suggested that language facilitates cognition.",
+   "Lev Vygotsky suggested that language has no influence on thinking.",
+   "Jean Piaget suggested that thinking depends on speech.",
+   "Lev Vygotsky suggested that language enables tools for thinking."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "Gender is dominantly a/an _____ construct.",
+  "options": [
+   "biological",
+   "social",
+   "medical",
+   "arbitrary"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nIn order to cater to the needs of students belonging to diverse socio-economic backgrounds, a\nteacher should adopt standardised curriculum.\nReason (R):\nStandardised curriculum takes care of all kinds of individual differences.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "Formative assessment is done",
+  "options": [
+   "at the end of session.",
+   "through standardised tests only.",
+   "thoughout the teaching-learning process.",
+   "by a special educator only."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following approach is likely to promote critical thinking among students ?",
+  "options": [
+   "Asking close-ended factual questions",
+   "Helping students develop hypothesis",
+   "Encouraging convergent thinking",
+   "Teaching using textbooks only"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "For successful inclusion of students belonging to Scheduled Tribe (ST), it is important to",
+  "options": [
+   "teach in the language preferred by the dominant group.",
+   "ignore their cultural knowledge and experiences.",
+   "provide educational materials developed in their local language.",
+   "maintain social distance between school and their community."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "Students with Dyslexia are likely to",
+  "options": [
+   "show eagerness to write long essays.",
+   "have advanced vocabulary.",
+   "comprehend text with much ease.",
+   "be reluctant to read."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following becomes a barrier for inclusion of students with visual impairment ?",
+  "options": [
+   "Audio taped notes",
+   "Braille books",
+   "Verbal descriptions of visual aids",
+   "Written or printed materials"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is directly associated with ‘Attention Deficit Hyperactivity Disorder’ ?",
+  "options": [
+   "High attention span",
+   "Persistent impulsivity",
+   "Low activity levels",
+   "Extended patience to listen"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "Akey characteristic of ‘Giftedness’ is",
+  "options": [
+   "High levels of intellectual ability",
+   "Lack of creativity",
+   "Impaired communication skills",
+   "Tendency to copy other's ideas"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nA teacher should present the contents to be taught in the form of connected and organised\nmanner.\nReason (R):\nLearning is a passive process,\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "According to contemporary theories of cognition, memory is",
+  "options": [
+   "capable of construction but incapable of interpretation",
+   "capable of construction as well as interpretation",
+   "capable of interpretation but not capable of construction",
+   "capable of neither construction nor of interpretation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "In order to promote construction of knowledge by learners, a school should promote\npedagogies.",
+  "options": [
+   "child-centric",
+   "exam-centric",
+   "teacher-centric",
+   "textbook-centric"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is nota part of universal design for learning guidelines ?",
+  "options": [
+   "Multiple means of engagement",
+   "Multiple means of discrimination",
+   "Multiple means of representation",
+   "Multiple means of expression"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following promotes problem solving ?",
+  "options": [
+   "Analogical thinking",
+   "Functional fixedness",
+   "Response set",
+   "Convergent thinking"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nYoung children come to school with already developed ‘naive’ theories about their\nsurroundings.\nReason (R):\nSuch understandings are purely irrational and should be ignored.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statement about emotions is not correct ?",
+  "options": [
+   "Emotions influence information processing skills.",
+   "Emotional development gets influenced by environmental factors.",
+   "Emotions and cognition are completely independent of each other.",
+   "Emotions influence motivation to learn."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is not an example of intrinsic motivation ?",
+  "options": [
+   "Curiosity",
+   "Interest",
+   "Urge for clarity",
+   "Striving for prize"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "Learning is more effective if",
+  "options": [
+   "Content is related to real-life experiences.",
+   "Material is too abstract and complex.",
+   "Content is delivered in disconnected chunks.",
+   "Previous knowledge is not activated."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "To create a conducive learning environment, a teacher should",
+  "options": [
+   "foster collaboration among students",
+   "have very low expectations from students",
+   "avoid giving mastery-oriented feedback",
+   "not give any autonomy to students"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "A168m long rope is cut into equal pieces of length ot m. How many such pieces of the rope\nare obtained ?",
+  "options": [
+   "16",
+   "17",
+   "18",
+   "19"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "Obtain (K + P) from the following addition :\n5843103\n+26K7P92\n8521095",
+  "options": [
+   "14",
+   "15",
+   "16",
+   "17"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "The average temperature of 6 days is 32\nwas 31, 31.5, 32.5, 31 and 32, then the temperature (in °(C) on the sixth day was :",
+  "options": [
+   "32",
+   "33",
+   "33.5",
+   "34"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "LCM and HCF of x and y are 4 times and 2 times respectively of the HCF of 42 and 120. If xis\n36, then what is the value of y ?",
+  "options": [
+   "3",
+   "6",
+   "8",
+   "12"
+  ],
+  "flags": [
+   "no-official-key"
+  ],
+  "section": "Mathematics",
+  "answer": null,
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following has the smallest value ?",
+  "options": [
+   "3670 + 800 + 20",
+   "3955 + 601 - 80",
+   "4500 - 128 + 40",
+   "4600 - 150 - 29"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "Shweta cut a cake on her birthday. She gave half of the cake to her three friends, kept + of it\nfor her sister and the rest for herself. Later, two more friends came and she divided her part in\nthree equal pieces and they ate together.\nHow much part of the original cake could she eat ?",
+  "options": [
+   "4 3",
+   "4 6",
+   "4 8",
+   "4 12"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "tight-angles are equal to",
+  "options": [
+   "240°",
+   "260°",
+   "225°",
+   "245°"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-stem"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "Which of the geometrical shapes - Equilateral triangle, Parallelogram, Rhombus, Rectangle\nand Square have two lines of symmetry ?",
+  "options": [
+   "Equilateral triangle and Parallegoram",
+   "Rhombus and Parallelogram",
+   "Rectangle and Rhombus",
+   "Square and Rectangle"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is/are true ?\n(i) Through two given points many lines can pass.\n(ii) Through a given point only one line can pass.\n(iii) Three collinear points cannot form a triangle.\n(iv) Sum of two obtuse angles is always a reflex angle.",
+  "options": [
+   "Only (i) and (iv)",
+   "Only (ii) and (iii)",
+   "Only (iii) and (iv)",
+   "Only (iii)"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "A train started at 8:50 am. It covered a distance of 420 km with a speed of 70 km/h and a\ndistance of 120 km with a speed of 80 knvh. In between the journey, the train stopped at 3\nstations for 5 minutes, 8 minutes and 12 minutes respectively. At what time did it reach its\ndestination ?",
+  "options": [
+   "4:05 pm",
+   "4:45 pm",
+   "4:50 pm",
+   "5:45 pm"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is correct ?",
+  "options": [
+   "2 litres is less than 205 mL",
+   "1.69 m is equal to 1690 cm",
+   "6.25 litres is more than 6 litres 25 mL.",
+   "9 kg 75 g is equal to 975 g"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "The distance between two cities on a map is 19.2 cm. If 0.5 cm on the map is equal to 3 km on\nthe ground, then what is the distance (in m) between the two cities ?",
+  "options": [
+   "115.2",
+   "1152",
+   "11520",
+   "115200"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "What comes next is the following pattern ?\n1Z1,2Y4,3X9,4W 16,",
+  "options": [
+   "5U 25",
+   "5V 25",
+   "6V 25",
+   "6U36"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "Aditya spends his time during a day as shown below :\nSleep _____ 7 hours\nSchool _____ 6 hours\nPlay _____ 2 hours\nWatching TV _____ 2 hours\nOthers _____ 7 hours\nIf this data is shown in a pie chart, what will be the difference in the central angles related to\nsleep and play ?",
+  "options": [
+   "60°",
+   "75°",
+   "80°",
+   "90°"
+  ],
+  "flags": [
+   "hindi-residue",
+   "needs-visual"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "The temperatures of five cities on a day at 2 am and 2 pm are given below :\nCity _____ Temperature at Temperature at\n2am (in\nChennai _____ 21.4 _____ 36.3\nDelhi _____ 18.9 _____ 28.5\nKolkata _____ 12 _____ 28.1\nMumbai _____ 15.2 _____ 38\nSrinagar _____ 23 _____ 12\nWhich city shows the least rise in temperature ?",
+  "options": [
+   "Chennai",
+   "Delhi",
+   "Mumbai",
+   "Srinagar"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "Mathematical communication in a classroom can be enhanced by",
+  "options": [
+   "reading the chapter given in the mathematics textbook before solving questions.",
+   "making children learn definition of important concepts.",
+   "giving opportunities to children to express their mathematical ideas.",
+   "learning about life history of different mathematicians."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "Identify the proper mathematical symbol for “If P then Q”.",
+  "options": [
+   "P=Q",
+   "P3Q",
+   "Q3P",
+   "P2Q"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework, 2005, which of the following mathematical skills\nare notinvolved in visual learning ?",
+  "options": [
+   "Data handling",
+   "Representation",
+   "Visualization",
+   "Deductive Reasoning"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "It is found that many children living in traditional occupational settings like market places,\ntrading zones, etc are able to do mental calculations very easily.\nThese skills",
+  "options": [
+   "are not suitable for formal school mathematics.",
+   "can be discussed in class by teachers for introducing various strategies adopted by different cultures in solving problems.",
+   "cannot be used for the purpose of assessing a child's level of cognition.",
+   "are too ambiguous and can only be learnt by children living in such settings."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework, 2005\nmathematics at primary level.",
+  "options": [
+   "Logical reasoning",
+   "Precision",
+   "Problem-solving",
+   "Visualization"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is least related to Mathematical Modelling ?",
+  "options": [
+   "An application of mathematics to solve problems in everyday life.",
+   "Making assumptions and approximations to simplify a problem.",
+   "|dentifying important quantities and using tools or representations to find their relationships.",
+   "Using concrete models as teaching-learning material in mathematics classroom."
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is the most appropriate way to explain the meaning of top number and\nthe bottom number in a fraction to fourth grade students ?",
+  "options": [
+   "Telling them that top number is the numerator and bottom number is the denominator.",
+   "Using fraction models like circular pies, rectangular strips and appropriately shading the parts to show numerator and denominator and helping students to arrive at the definition.",
+   "After defining the numerator and denominator, asking the students to identify numerator and denominator in various pictures.",
+   "By defining that the bottom number is the total number of parts in which a shape/an object is cut and the top number represents the parts selected out of the total number of parts."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is most appropriate to introduce the concept of ‘measurement’ to\nprimary grade learners ?",
+  "options": [
+   "Plan activities that are based on accurate and precise measurement.",
+   "Give the definition of different units of measurement.",
+   "Plan activities that involve measuring real-life objects using non-standard techniques.",
+   "Give various cut-outs of shapes to children and ask them to measure their sides using a scale."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following holds true for remedial teaching in mathematics ?",
+  "options": [
+   "It helps to identify gifted children in a mathematics class.",
+   "It helps children to excel in competitive exams.",
+   "It is beneficial only for children with special needs.",
+   "Itis done to overcome difficulties in learning mathematics."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "Which one of the following is the most appropriate and important feature of a mathematics\ntextbook at Primary level ?",
+  "options": [
+   "It should contain more problems for the students to practice.",
+   "It should be colourful and designed in an attractive way.",
+   "It should focus more on the theoretical concepts.",
+   "It should focus more on contextual examples and activities while introducing mathematical concepts."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "Student's performance in a mathematics class is not evaluated in terms of",
+  "options": [
+   "Problem-Solving Ability",
+   "Rote Memorizing Ability",
+   "Logical Thinking Ability",
+   "Visualisation Ability"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following can be considered as a higher aim of mathematics education at\nelementary level according to National Curriculum Framework, 2005 ?",
+  "options": [
+   "To develop numeracy skills in children",
+   "To make children experts in calculations",
+   "To develop clarity of thought and logico mathematical thinking",
+   "To build skills for competitive exams in future"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "More than 50% students of a class did not learn a topic in mathematics. Which of the following\nis not an appropriate strategy to help these children in learning the topic ?",
+  "options": [
+   "Repeating the topic with different examples",
+   "Engaging the children in group tasks related to the topic",
+   "Asking the children to solve a large number of similar problems related to the topic",
+   "Creating cooperative learning situations involving the children who have already learnt the topic"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework, 2005, which among the following is an activity\nbased on ‘constructivist’ classroom ?",
+  "options": [
+   "Teacher solves problem on the blackboard and students copy it.",
+   "Teacher observes the group activity and facilitates the students for problem solving.",
+   "Teacher asks the students to write important formulae on a chart paper and read them daily.",
+   "Teacher provides lots of homework to the students regularly."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not related to developing the concept of a circle among primary grade\nlearners ?",
+  "options": [
+   "Identifying circular objects from the surroundings",
+   "Drawing circles using a rope and a stick in sand",
+   "Showing a model of globe in the class",
+   "Tracing circles using some circular objects"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "Fermentation is conversion of",
+  "options": [
+   "Sugar into alcohol",
+   "Yeast into alcohol",
+   "Sugar into COz",
+   "Yeast into CO,"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "Your house is located at X and the bookshop is located at Y. Although the market is just\nopposite but you cannot go straight because of the busy highway having barriers in between.\nSo you first go 100 m due North, then cross a 50 m long Zebra Crossing which is due West\nand finally reach the bookshop at Y which is 150 m due South. With respect to the bookshop at\nY, the direction of your house at X is",
+  "options": [
+   "North-East",
+   "North-West",
+   "South-East",
+   "South-West"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "Freeplay is where children",
+  "options": [
+   "can do outdoor or indoor activities",
+   "follow the rules of the play",
+   "play gender-specific games as suggested by adults",
+   "organise specific activities"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "Sprouting in seeds can take place in the absence of",
+  "options": [
+   "Sunlight",
+   "Air",
+   "Moisture",
+   "Moderate temperature"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q65",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "A person boarded an express train on 5\" September, 2022 at Bhiwandi Road Railway Station\nfor Nagercoil. The train departed at 21:15 hours from Bhiwandi Road and reached Nagercoil at\n04:45 hours on 7\" September, 2022. If the distance covered by the train is 1877 kilometres, the\naverage speed of the train is",
+  "options": [
+   "60-5 km/h",
+   "59°9 km/h",
+   "59°5 km/h",
+   "59-0 km/h"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "Pasteurized milk is heated to about _____ then suddenly chilled & stored.",
+  "options": [
+   "100°C for 15 minutes",
+   "100°C for 3 minutes",
+   "70°C for 5 minutes",
+   "70°C for 15 to 30 seconds"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "Based on the physical charateristics, Pumpkin plant can be classified as a",
+  "options": [
+   "Climber",
+   "Shrub",
+   "Creeper",
+   "Herb"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "Reading by touching and feeling with fingers is used by people who are unable to",
+  "options": [
+   "hear",
+   "talk",
+   "touch",
+   "see"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "The process of cooling due to evaporation is slow when the area of the water surface in\ncontact with the atmosphere",
+  "options": [
+   "increases and the atmospheric temperature is high.",
+   "increases and the atmospheric temperature is low.",
+   "decreases and the atmospheric temperature is high.",
+   "decreases and the atmospheric temperature is low."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "The lively dance form of Bundelkhand region is",
+  "options": [
+   "Swang",
+   "Matki",
+   "Bhagoria",
+   "Lavani"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "In case of plants, identify the correct option.\nA. Plants prevent soil erosion.\nB. Dead and dried leaves are used to make fertilizers and pesticides.\nC. Animals provide shelter for plants.\nD. Plants provide us seeds some of which can be eaten.",
+  "options": [
+   "AandB",
+   "B andC",
+   "C andD",
+   "A and D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "Parts of plants and their roles are mentioned below. The most appropriate statement is",
+  "options": [
+   "Roots connect the plant to the leaves.",
+   "Fruits help in pollination.",
+   "Flowers are the reproductive parts of the plant.",
+   "Leaves support the upper part of the plant."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Select from the following a pair of Union Territories of India :",
+  "options": [
+   "Mizoram and Lakshdweep",
+   "Jharkhand and Chhattisgarh",
+   "Ladakh and Puducherry",
+   "Jammu and Kashmir and Nagaland"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "In acultural festival, Shruti wore a traditional saree/dress of Maharashtra known as",
+  "options": [
+   "Banarasi",
+   "Nauvari",
+   "Kalamkari",
+   "Jamdani"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "As per ‘The Prohibition of Child Marriage Act, 2006’ minimum age for marriage in India is",
+  "options": [
+   "18 years for boys and 18 years for girls",
+   "18 years for girls and 21 years for boys",
+   "21 years for boys and 21 years for girls",
+   "21 years for girls and 25 years for boys"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "Madhu studying in class III identifies Rose and Tulsi plants planted at his home. Which of the\nfollowing processes are involved in the identification of plants ?\nA. Observation\nB. Comparison\nC. Prediction\nD. Decision-making",
+  "options": [
+   "AandB",
+   "B and C",
+   "C andD",
+   "D and A"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "In the teaching-learning of EVS, objective of conducting Nature Walk is",
+  "options": [
+   "to highlight flora and fauna and develop emotional bonding with nature",
+   "to conduct a virtual tour of nature",
+   "to walk in a park and ensure fitness of learners",
+   "to engage learners in gardening and develop a kitchen garden"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "Rezi says that she can not become a truck driver like her father. She has to look after\nhousehold and children like her mother. Which of the following method will be most useful to\naddress this gender related concept in class ?",
+  "options": [
+   "Group Discussion",
+   "Movie demonstration",
+   "Role play",
+   "Play"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "While teaching EVS to primary school children you happen to come across certain children\nwho live in single-parent families. What would be your response to such a situation ?",
+  "options": [
+   "Ignore these children and focus on the theme ‘family and relationships’.",
+   "Sympathise with these children and ask them to explain the term ‘family’.",
+   "Highlight difficulties faced by children in such families and focus on the topic.",
+   "Incorporate the context of such children and build a culture of empathy."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "Rupal, aclass V student, tells her teacher that when her younger sister cries, her grandmother\nsays to her to stop crying otherwise an old man sitting on the moon will take her away. What\nwill you do if you are Rupal's teacher ?",
+  "options": [
+   "Talk to Rupal’s grandmother and forbid her from saying so.",
+   "Talk to Rupal and explain that her grandmother is lying.",
+   "Explain to Rupal about the moon and show that no such old man is there.",
+   "Ask Rupal to collect information and verify this fact."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "Inclass-l, as a teacher, you are expected to familiarise learners with the ‘senses’. You will",
+  "options": [
+   "ask learners to read about the topic and come prepared for the class.",
+   "ask learners to write about senses in their own words.",
+   "use concrete material to depict the function of each sense.",
+   "use role-play to transact the function of each sense."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q82",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements is the most suitable explanation of the nature of EVS ?",
+  "options": [
+   "Adjustment between human behaviour & ecosystem",
+   "Education from primary to secondary education",
+   "A life-long continuous learning process about environment",
+   "Understanding and information about environment"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "In class Il, as an EVS teacher you have to transact ‘Transport’ topic in theme travel to the\nstudents, thus you will",
+  "options": [
+   "ask students to read about it and make notes.",
+   "show them a computer presentation on importance of transport.",
+   "use information and communication tools and draw conclusions from their experiences.",
+   "Read newspaper articles to decipher uses of transport."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements best exhibits the nature of EVS ?",
+  "options": [
+   "EVS is not a separate subject in itself.",
+   "EVS is preparation of (Science and Social Science) subjects of upper primary classes.",
+   "EVS is awareness and sensitivity about environment and environmental problems.",
+   "EVS is the efficiency of removing environmental problems."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q85",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following activities are appropriate for transacting ‘here comes a letter’ to the\nstudents of class III ?\nA. Read chapter on ‘communication’ and do related\nexercises.\nB. Ask students to collate information and then write in their\nown words.\nC. Prepare students for letter-writing to their grandparents.\nD. Plan a visit to the local post office to experience the\nwork of a postman.",
+  "options": [
+   "A and B",
+   "B andC",
+   "A and D",
+   "C andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements are true in the context of EVS learning of children ?\nA. Children are actively connected to the world around them.\nB. Children coming from different backgrounds have similar contextual experiences.\nC. Diversity makes the teaching-learning process challenging.\nD. Diversity is an important resource in teaching-learning process.",
+  "options": [
+   "A, Band C",
+   "A,C andD",
+   "B, C andD",
+   "A, BandD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "In order to introduce the topic ‘Birds’ to the students of class IV, which one of the following\nwould you prefer ?",
+  "options": [
+   "Provide models of birds along with their names to your students for them to memorise.",
+   "Ask students to write about ‘Birds’ in their own words.",
+   "Use nature walk to identify local birds, their habits and habiats.",
+   "Show a video on birds followed by digital presentation."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "Vani said, “Mango tree is like an open umbrella.” Which processes have been used by Vani in\nthis statement ?\nA. Observation\nB. Comparison\nC. Decision-making\nD. Imagination",
+  "options": [
+   "A, B and C",
+   "B, C andD",
+   "A, Cand D",
+   "A, B and D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "During the transaction of class Ill topic on ‘Water’ students shared instances of people being\ntefused to drink water from common resources like wells, ponds, etc. How would you deal with\nsuch a situation ?\nA. Ask students to not get distracted and focus on the topic.\nB. Ask students to not share such situations in class.\nC. Ask them to share experiences and emphasise the values of\nequality.\nD. Ask them to share experiences and write an essay on ‘water\nconservation’",
+  "options": [
+   "BandC",
+   "A, Band D",
+   "A,C andD",
+   "Only D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following objectives is the most important for EVS subject ?",
+  "options": [
+   "Development of understanding of subject concepts",
+   "Development of understanding of practical activity",
+   "Development of abilities of observation, enquiry, logic and conclusion",
+   "Development of ability to decide right and wrong on the basis of conscience"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 91,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“L mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it’s stereotypes one quip at a time.",
+  "question": "“Nidhi’s family developed its own brand of humour.” What was this humour based on?",
+  "options": [
+   "Disability need not be pitied.",
+   "Ignorance and prejudice are to be pitied.",
+   "Disability is laughable for others.",
+   "India is notoriously disability-unfriendly."
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 92,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“L mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it’s stereotypes one quip at a time.\nOn the basis of the passage, pick the option that correctly classifies the facts (F) and opinions\n(C) of the following statements.\nStatement 1 : Nidhi has a good sense of humour.\nStatement 2 : Nidhi’s family developed her sense of humour.\nStatement 3 : Nidhi is an activist.",
+  "question": "Statement 4 : India is notorious for disability unfriendly spaces.",
+  "options": [
+   "F:4, 2, 3; 0:4",
+   "F:1,4; _____ 0:2,3",
+   "F1, 2; _____ 0:3,4",
+   "F:1, 3; _____ 0:2,4"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 93,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India's notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It’s a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...\"\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.\nPick the correct sequence of events that happened in Nidhi’s life.",
+  "question": "A. Stand-up comedy\nB. Losing eyesight\nC. Wanted to be a portrait artist\nD. Dabbled in the performing arts in college",
+  "options": [
+   "A, B,D, C",
+   "C,B,D,A",
+   "B,C,D,A",
+   "D,C,A,B"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 94,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India's notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It’s a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...\"\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.\nWhy does Nidhi say “It’s a shame that | get so much material’?\nA. India is a notorious country.\nB. Prejudice against women and differently-abled still exists.\nC. Lack of disability-friendly spaces.",
+  "question": "D. Society is still not sensitive to disability.",
+  "options": [
+   "Only A",
+   "A, B,C",
+   "B,C",
+   "B,C,D"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 95,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“L mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it’s stereotypes one quip at a time.",
+  "question": "According to the passage, which of the following statements is not true?",
+  "options": [
+   "In Nidhi’s family, there was only one child who was not differently-abled.",
+   "Nidhi has left activism for stand-up comedy.",
+   "Pramada Menon helped in shaping Nidhi's career as a stand-up comedian.",
+   "Nidhi also had a career in mass media."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 96,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It’s a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.",
+  "question": "Which of the following is the correct usage of the idiom “elephant in the room” as used in the\npassage?",
+  "options": [
+   "There is an elephant in the room, run for your lives.",
+   "The elephant is in the room, now nobody can enter the room.",
+   "His constant need for self-validation was the elephant in the room.",
+   "Children enjoy elephant rides."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 97,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi's family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.",
+  "question": "Find a word from para 1 which means the same as ‘eloquent’.",
+  "options": [
+   "articulate",
+   "chatty",
+   "creative",
+   "degenerative"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 98,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi's family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.",
+  "question": "The word in para 4 which is the antonym of ‘unbias' is",
+  "options": [
+   "ignorance",
+   "misconception",
+   "prejudice",
+   "encounter"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 99,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi's family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.\nWhich part of speech is the underlined word in the following sentence?",
+  "question": "Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened.",
+  "options": [
+   "Adverb",
+   "Preposition",
+   "Noun",
+   "Verb"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 100,
+  "part": "IV",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.",
+  "question": "Identify the tone of the poem.",
+  "options": [
+   "Lamenting",
+   "Euphoria",
+   "Authoritative",
+   "Nagging"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 101,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.",
+  "question": "Which one of the following statements is not correct?",
+  "options": [
+   "Development comes at a cost.",
+   "Nature is disturbed by men.",
+   "The poet knew beforehand that the destruction was destined.",
+   "Man celebrates Nature's destruction."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 102,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.",
+  "question": "The rhyme scheme in lines 1-4 is",
+  "options": [
+   "aabb",
+   "abab",
+   "abba",
+   "abbb"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 103,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies. 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.\nFind the poetic device in the following line.",
+  "question": "“| wonder where the green grass went”",
+  "options": [
+   "Personification",
+   "Oxymoron",
+   "Repetition",
+   "Alliteration"
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 104,
+  "part": "IV",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.",
+  "question": "Find the word which has a similar meaning to ‘waste’.",
+  "options": [
+   "garbage",
+   "flies",
+   "fate",
+   "cement"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 105,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.",
+  "question": "What would have been the probable reason for narrowing down of footpaths?",
+  "options": [
+   "Deforestation",
+   "Cities turning into garbage heaps",
+   "Roadside parking",
+   "Beautification of cities"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "To help students build their foundational reading skills, teachers need to help students",
+  "options": [
+   "with personalised and differentiated instructions.",
+   "by giving them a standardised test to meet grade-specific outcomes.",
+   "to use a variety of technology.",
+   "with new and challenging vocabulary prior to reading."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher of Class 2 is focusing on enhancing the ability to accurately and efficiently recognize\nknown words in printed text. These words are",
+  "options": [
+   "sight words",
+   "content words",
+   "difficult words",
+   "passive words"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "Knowledge of more than one language",
+  "options": [
+   "becomes a burden to the teacher in the language classroom",
+   "configures the learners while learning in a new classroom",
+   "is helpful in teaching and learning a new language",
+   "comes as interference in learning a new language"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher asks learners of Class 4 to read through a short passage with concentration and\ndeeply examine it. She also scaffolds them as and when required by the learners. She is\npractising",
+  "options": [
+   "Extensive reading",
+   "Intensive reading",
+   "Jigsaw reading",
+   "Partner reading"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "The method that helps the learners to be acquainted with language easily by using a realistic\nand practical situation for language teaching is called",
+  "options": [
+   "Structural Approach",
+   "Situational Language Teaching",
+   "Audiolingual method",
+   "Bilingual method"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "Pre-reading tasks are meant for",
+  "options": [
+   "evaluating the reading skill of the learners.",
+   "giving the meanings of difficult words and phrases.",
+   "enabling learners to ‘enter’ into the text and motivating them.",
+   "explaining the grammatical items used in the reading text."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "The first language acquisition consists of following stages",
+  "options": [
+   "Cooing - Babbling - Holophrastic stage - Telegraphic speech — Two word stage",
+   "Cooing — Babbling - Two word stage - Telegraphic speech — Holophrastic stage",
+   "Cooing — Holophrastic stage - Babbling - Two word stage — Telegraphic speech",
+   "Cooing — Babbling - Holophrastic stage - Two word stage - Telegraphic speech"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "This approach involves looking at language as a whole and concentrating on the meaning\ntather than the grammatical structures and individual words.",
+  "options": [
+   "Top-down approach",
+   "Bottom-up approach",
+   "Eclectic approach",
+   "Deductive approach"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "Ateacher designs a test to find out the cause of the poor grades of his learners through a/an",
+  "options": [
+   "diagnostic test",
+   "proficiency test",
+   "achievement test",
+   "aptitude test"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "A child participates actively in pairs and group work but does not get good scores in written\nexams. As a teacher you can support the student by",
+  "options": [
+   "praising his social interaction.",
+   "explaining to the child's parents that he has no interest in writing.",
+   "requesting parents to help him in his studies.",
+   "giving him regular tests so that he can improve."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "The main character of The Jungle Book, Mogli, who was raised in isolation from human contact\nhad language deficits. This evidence supports which aspect of language development?",
+  "options": [
+   "The child lacked a language environment at the right age.",
+   "The child was having some biological problems.",
+   "He was not born with the innate ability to speak.",
+   "He loved the language of animals rather than humans."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "Pragmatics refers to the",
+  "options": [
+   "social rules of language.",
+   "policy of school language.",
+   "instruction language of school.",
+   "academic language."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q118",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is mot advocated as an element for assessment in a poem?",
+  "options": [
+   "Grammar",
+   "Vocabulary",
+   "Poetic devices",
+   "Theme of the poem"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q119",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "Which method advocates the use of already acquired language skills in the mother tongue to\ndevelop and achieve fluency and accuracy in the learning of target language?",
+  "options": [
+   "Direct method",
+   "Grammar Translation method",
+   "Bilingual method",
+   "Audiolingual method"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-11-p1-morning-iv-q120",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-11",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is nottrue about dysgraphia, a learning disability?",
+  "options": [
+   "It affects the learners’ ability to write coherently.",
+   "It hinders in organising letters, numbers, or words on papers.",
+   "It affects gross motor skills and logical thinking.",
+   "It leads to problems with poor spelling, impaired handwriting, etc."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ }
+]

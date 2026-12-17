@@ -1,0 +1,3068 @@
+[
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "Principle of ‘cephalocaudal’ suggests that development",
+  "options": [
+   "proceeds from centre to outward",
+   "proceeds from head to toe",
+   "occurs at same rate among all individuals",
+   "is a coaction of nature and environment"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is a hereditary factor which influences development ?",
+  "options": [
+   "Social policies",
+   "Educational institutions",
+   "Biological maturation",
+   "Cultural practices"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is the primary agent of socialization for very young children ?",
+  "options": [
+   "Books",
+   "Cinema",
+   "Parents’ workplace",
+   "Family"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "According to Jean Piaget's theory of cognitive development, most children become capable to\nthink logically about concrete problems at___—_stage.",
+  "options": [
+   "Sensorimotor",
+   "Preoperational",
+   "Concrete operational",
+   "Formal operational"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "According to Jean Piaget, the combining, arranging, recombining and rearranging of\nbehaviours and thoughts into coherent systems is called",
+  "options": [
+   "disequilibration",
+   "conceptualisation",
+   "organisation",
+   "misconception"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "Lev Vygotsky gave significant importance to _____ in development of thinking and\nlearning.",
+  "options": [
+   "Rewards and punishments",
+   "Cultural tools",
+   "Same ability-based groupings",
+   "Advance organisers"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "In Lev Vygotsky's theory, the strategy of ‘simplifying questions, giving cues and telling initial\nsteps to solve a question helps them in overcoming the obstacles of solving a given question’\nis referred to as :",
+  "options": [
+   "Scaffolding",
+   "Analogy",
+   "Maturation",
+   "Socialisation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Lawrence Kohlberg evaluated the _____ among children and adults.",
+  "options": [
+   "impact of praise on emotions",
+   "factors influencing physical development",
+   "development of moral reasoning",
+   "course of emotional development"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following aspect should be promoted by a teacher among her students ?",
+  "options": [
+   "Passive imitation",
+   "Rote memorisation",
+   "Knowledge construction",
+   "High competition"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "As per recent conceptualisation of intelligence, Intelligence Quotient (1Q) tests are not\nappropriate to assess an individual's intelligence because they are often",
+  "options": [
+   "valid",
+   "reliable",
+   "culturally biased",
+   "comprehensive"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Language andthought",
+  "options": [
+   "interact in many significant ways",
+   "develop independent of each other",
+   "have no influence on an individual's development",
+   "interact only in a fixed and uniform way"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "Around what age do children generally get an initial sense of gender roles ?",
+  "options": [
+   "4 years",
+   "10 years",
+   "14 years",
+   "18 years"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "To promote inclusion in education, a teacher should create a class environment which",
+  "options": [
+   "nurtures acceptance of diversity",
+   "promotes stereotypes and labelling",
+   "nurtures entity belief about ability",
+   "promotes competitive feeling among students"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "To utilise assessment as ‘Assessment for learning,’ it should be done mainly :",
+  "options": [
+   "as an on-going activity",
+   "after completion of half syllabus",
+   "at end of the session only",
+   "at beginning of the session only"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following questions will be helpful in promoting critical thinking among students ?",
+  "options": [
+   "What is the formula of (a+b) ?",
+   "Who was India’s first President ?",
+   "How can we avoid water crisis in future ?",
+   "On which date is Children’s Day celebrated ?"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "For successful inclusion of students belonging to disadvantaged groups, it is important to",
+  "options": [
+   "teach them in a separate section only.",
+   "promote sense of belonging among them.",
+   "ignore the social-cultural context of these students.",
+   "make tuition-taking after school compulsory for them."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "Students with Dyscalculia are likely to face challenge in",
+  "options": [
+   "Mathematics",
+   "Singing",
+   "Running",
+   "Drawing"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following provisions becomes a barrier for inclusion of students with visual\nimpairment ?",
+  "options": [
+   "Braille books",
+   "Tactile maps",
+   "Assistance of scribe",
+   "Written exams"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is a typical characteristic of students with Autism ?",
+  "options": [
+   "Repetitive behaviour",
+   "Cognitive flexibility",
+   "High communicable skills",
+   "Urge for frequent changes in routine"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "Reshma started to read independently at the age of 3 and has read every book she could get\nher hands on. Reshma is showing characteristics of",
+  "options": [
+   "Autism",
+   "Giftedness",
+   "Dyslexia",
+   "Intellectual disability"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "Children learn best by",
+  "options": [
+   "Guided discovery",
+   "Drill and practice",
+   "Passive imitation",
+   "Rote memorisation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) : School should emphasize on mere reproduction of materials learned.\nReason (R) : Memory is neither constructive nor interpretative.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "A teacher should design and transact learning activities which are",
+  "options": [
+   "very abstract in nature",
+   "in syne with students’ interest",
+   "alien and foreign to students’ context",
+   "aimed at mere reproduction of previous knowledge"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "In order to maximise students’ engagement in learning process, a teacher should",
+  "options": [
+   "minimise autonomy of students",
+   "maximise distractions",
+   "minimise individual choices",
+   "maximise authenticity of task"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "A general strategy that might lead to solution of a given problem is called",
+  "options": [
+   "Mnemonics",
+   "Functional fixedness",
+   "Response set",
+   "Heuristics"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "Alternative conceptions carried by students",
+  "options": [
+   "serve no purpose in process of learning.",
+   "are purely illogical and irrational.",
+   "represent students’ ‘naive’ theories.",
+   "should be absolutely ignored by the teacher."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Learning is",
+  "options": [
+   "significantly influenced by emotions.",
+   "not influenced by emotions.",
+   "rarely influenced by social context.",
+   "not influenced by social context."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) : A teacher should motivate students to learn for understanding the concept.\nReason (R) : Learning is more effective and meaningful when it is mastery oriented.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "both (A) and (R) are false."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following factor hinders learning among students ?",
+  "options": [
+   "Playful interaction with environment",
+   "Self-motivated practice",
+   "Urge to know and discover",
+   "Rigid and inflexible curriculum"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "Being cognizant of one’s own cognitive processes isreferredtoas i.",
+  "options": [
+   "Memorisation",
+   "Accommodation",
+   "Metacognition",
+   "Delayed imitation"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "Without repeating the digits 0, 3 and 5, how many different three digit numbers can be formed\nusing these three digits ?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "In the number 10467, which digit has the highest place value ?",
+  "options": [
+   "7",
+   "6",
+   "1",
+   "4"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "20 litres of milk was divided equally among all students of a school. If each student got + litre\nof milk, then number of students in the school was :",
+  "options": [
+   "180",
+   "82",
+   "80",
+   "100"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "How many twin primes are there between 1 and 50 ?",
+  "options": [
+   "5",
+   "6",
+   "3",
+   "4"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "The product of a proper fraction and an improper fraction is :",
+  "options": [
+   "greater than both proper fraction and improper fraction",
+   "less than both proper fraction and improper fraction",
+   "greater than proper fraction and less than improper fraction",
+   "less than proper fraction and greater than improper fraction"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "Thesum of the greatest and smallest numbers of four digits is :",
+  "options": [
+   "8999",
+   "10999",
+   "11110",
+   "11111"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "Number of lines that can be drawn through a pointis :",
+  "options": [
+   "Two",
+   "Four",
+   "Ten",
+   "Infinitely many"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "What is the shape of each face of a cube ?",
+  "options": [
+   "Rectangle",
+   "Triangle",
+   "Square",
+   "Pentagon"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "22 of aright angle is equal to",
+  "options": [
+   "180°",
+   "200°",
+   "210°",
+   "240°"
+  ],
+  "flags": [
+   "hindi-residue",
+   "ocr-stem"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "A scooter travelled 67 km 8 hm 4 dam in one month and 48 km 8 dam 7 min the second\nmonth. How much more distance did it travel in the first month than the second month ?",
+  "options": [
+   "19km 7 hm 5 dam 3m",
+   "20 km 8 hm 6 dam",
+   "20 km 9 hm 8 dam 4 m",
+   "15km9 hm 7 dam 5 m"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "In a school, the students started studying at 10:10 a.m. and recess was at 12:55 p.m. What\nwas the study time up to recess ?",
+  "options": [
+   "2 hours 35 minutes",
+   "2 hours 40 minutes",
+   "2 hours 45 minutes",
+   "3 hours 45 minutes"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "Four identical squares are joined together to form a rectangle whose area is 256 sq units. What\nis the perimeter of each square ?",
+  "options": [
+   "24 units",
+   "32 units",
+   "40 units",
+   "16 units"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "What will be the next statement in the following pattern ?\n1+3=4,\n3+6=9,\n6+ 10= 16,\n+=",
+  "options": [
+   "7417=24",
+   "8+17=25",
+   "10+ 15=25",
+   "10+ 14= 24"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "In the “tally marks” representation, which of the following correctly represents 9 observations ?\nOTH II\nQP ITT!\nPW NN\nMITT NN\n“Fred ren” ream 4, freatriad Fa atta 9 sent art at ea a Praha\nAMS ?",
+  "options": [
+   "PAs",
+   "PN LT",
+   "AWN",
+   "T1111 NN"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "The mean of the first ten even natural numbers is",
+  "options": [
+   "10",
+   "11",
+   "12",
+   "20"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "Harman, a class-V student can describe the properties of a square but is not able to explain\nthe relationship between squares, rectangles and parallelograms. Harman is at which level of\nthinking as per Van-Hiele Theory of Geometric thinking ?",
+  "options": [
+   "Visualisation",
+   "Abstraction",
+   "Deduction",
+   "Analysis"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following are mostly utilised to establish mathematical truths ?\nA. — Experimentation\nB. Verification\nC. Logical reasoning\nD. Postulates\nOptions :",
+  "options": [
+   "A, B and C",
+   "Only B",
+   "A, C and D",
+   "C andD"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following is/are helpful in developing aesthetic values while learning\nmathematics ?\nA. Providing students with opportunities to solve more problems.\nB. Exploring the use of mathematics in various arts, architecture and rangolis.\nC. Providing opportunities to students to formulate their own questions and\nInvestigate mathematical situations in their surroundings.\nChoose the correct options :",
+  "options": [
+   "AandB",
+   "A and C",
+   "B andC",
+   "only B"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "Individuals are assessed by comparing their performance or score against their own previous\nperformance or score in",
+  "options": [
+   "Benchmark Assessment",
+   "lpsative Assessment",
+   "Criterion-Referenced Assessment",
+   "Norm-Referenced Assessment"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following is/are major aim/aims at introducing shapes in primary level\nmathematics ?\nA. To develop visualisation skill.\nB. To develop spatial reasoning skill.\nC. To memorize the names of the shapes.\nChoose the correct option :",
+  "options": [
+   "Only A",
+   "AandB",
+   "Only B",
+   "B andC"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following items are a necessary component(s) of a resource room for primary\nschool mathematics teaching and learning ?\nA. Charts, books and multiplication tables\nB. Stationery items like pen, pencil, ruler, etc.\nC. Concrete teaching-learning material like ganitmala, tangrams, 3D-shapes,\ngeoboards, blocks, tiles, etc.\nD. Catalogues, teacher journals, and other reading materials for teachers",
+  "options": [
+   "Only (C)",
+   "A andB",
+   "A and C",
+   "A,C andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "Aclass-V student can recognize and group different geometrical shapes according to their\nproperties and attributes. Which of the following cognitive skills most appropriately helps the\nchild to complete the above task ?",
+  "options": [
+   "Induction",
+   "Decomposition",
+   "Reversibility",
+   "Classification"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following is the most appropriate activity for teaching the concept of money\nin daily life to primary class students ?\nA. Organising a role play\nB. Visiting a nearby market\nC. Teaching the rules of conversion for different types of money\nD. Using an algorithm\nChoose the correct option :",
+  "options": [
+   "A and B",
+   "Only C",
+   "C andD",
+   "B andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following(s) is/are negation of the statement ‘All triangles are equilateral triangles’\n2\nA. Itis false that all triangles are equilateral triangles.\nB. There exists a triangle which is not an equilateral triangle.\nC. All equilateral triangles are triangles.",
+  "options": [
+   "AandB",
+   "Only (C)",
+   "Only B",
+   "Aandc"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "Achild states that : “If line AB is shorter than line CD and line CD is shorter than line EF, then\nline AB will be shorter than line EF.”\nWhich property of measurement is being referred here ?",
+  "options": [
+   "Associative Property",
+   "Commutative Property",
+   "Transitive Property",
+   "Conservative Property"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is an example of play-way method of teaching counting and concept of\nnumber to children of grade | ?",
+  "options": [
+   "Teacher taking children to playground and making them recite numbers.",
+   "Allowing children to play freely as it may promote knowledge of numbers and counting skills.",
+   "Teacher using concrete materials like pebbles, tokens, beads and allowing children to play with these in a guided manner.",
+   "Teacher using number chart and showing it to all children seated across the class using a pointer."
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "Lesson planning belongs to which phase of teaching ?",
+  "options": [
+   "Pre-active",
+   "Interactive",
+   "Post-active",
+   "Interactive and Post-active"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "A primary grade mathematics teacher distributes various circular cut-outs, rectangular strips to\ndifferent groups of students in her class. She then asks them to use the material and solve the\nfollowing question :\n“Sum of which fractions would make $ ev\nSuch questions :",
+  "options": [
+   "should be discouraged as it leads development of misconceptions related to fractions",
+   "are too difficult for children to solve at this level",
+   "should be encouraged as it leads to multiple answers",
+   "should be discouraged as multiple answers have no place in mathematics"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "The children in a mathematics class are given few wooden blocks for an activity. The children\ncame up with the following statements :\n“My Math book weighs more than 2 blocks but less then 3 blocks.”\n“The weight of my pencil box is a bit less than 2 blocks.”\nThe purpose of the above activity is :",
+  "options": [
+   "to engage students in creative work while teacher is busy",
+   "to strengthen the concept of addition of weights",
+   "to introduce the concept of conversion of units to measure weight",
+   "to form the base to introduce the concept of measurement of weights"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following assessment techniques are not part of Formative Assessment in\nmathematics ?",
+  "options": [
+   "Portfolios",
+   "Rubrics",
+   "Observation",
+   "Term-End Examination"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "DA person boarded a train on 6\" September, 2022 at Anmedabad for Thiruvananthapuram. The\ntrain departed at 11:30 hours from Ahmedabad and reached Thiruvananthapuram at 3:00\nhours on 8\" September, 2022. If the distance covered by the train is 2277 kilometres, the\naverage speed of the train is",
+  "options": [
+   ".60-5 km/h",
+   "57°9 km/h",
+   "59-5 km/h",
+   "59-0 km/h"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "The teaching material for visually challenged students is in braille script. The braille script is\nbased on _____ points/dots.",
+  "options": [
+   "Four",
+   "Six",
+   "Eight",
+   "Two"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "Baoli refers to",
+  "options": [
+   "Well",
+   "Stepwell",
+   "Pond",
+   "Stream"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "The process of cooling due to evaporation is slow when the area of water surface in contact\nwith the atmosphere",
+  "options": [
+   "increases and the humidity (water vapour) in air is high.",
+   "increases and the humidity (water vapour) in air is low.",
+   "decreases and the humidity (water vapour) in air is low.",
+   "decreases and the humidity (water vapour) in air is high."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q65",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "A teacher is displaying different vegetables with their edible parts. For garlic, she displays its",
+  "options": [
+   "Bulb",
+   "Root",
+   "Seed",
+   "Rhizome"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "Millennium Development Goals with the aim of international development were replaced by\nwhich of the following in the United Nations General Assembly in the year 2015 ?",
+  "options": [
+   "Environment development Goals",
+   "Gender equality Goals",
+   "Sustainable development Goals",
+   "Social development Goals"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "The term ‘oil’ is used for which of the following ?",
+  "options": [
+   "Petrol and crude oil",
+   "Diesel and petrol",
+   "Crude oil and diesel",
+   "Petrol, diesel and crude oil"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "Select from the following a pair of Union Territories of India :",
+  "options": [
+   "Nagaland and Arunachal Pradesh",
+   "Lakshdweep and Chandigarh",
+   "Delhi and Uttarakhand",
+   "Ladakh and Mizoram"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements is/are true regarding ‘Watershed Management’ ?\nA. Conservation of groundwater and surface water\nB. Can be handled at an individual level\nC. Allocation of funds is needed to plan\nD. Framing of watershed policy for conserving water",
+  "options": [
+   "AandB",
+   "A, C andD",
+   "A, B and",
+   "Only A"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is the National Tree of india ?",
+  "options": [
+   "Peepul Tree",
+   "Neem Tree",
+   "Banyan Tree",
+   "Kadamba Tree"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "Changpa is :",
+  "options": [
+   "A tribe living in cold deserts",
+   "A tribe living on the mountains",
+   "A tribe living in plateau region",
+   "A tribe living near rivers"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "With respect to the location of the Capital of India, the direction of Chandigarh (Capital of\nPunjab) and Dehradun (Capital of Uttarakhand) respectively are",
+  "options": [
+   "North-east and North-west",
+   "South-east and North-east",
+   "North-west and North-east",
+   "South-west and North-west"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "The important factor contributing to ‘substance abuse’ is :",
+  "options": [
+   "The gender of the abuser",
+   "Locality where they belong from growing tobacco",
+   "Substances regularly used by other family members",
+   "Climatic condition of the area"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "Migration is an important concept in the social sciences. Emigration basically denotes which of\nthe following ?",
+  "options": [
+   "Movement from one country to another",
+   "Movement from one urban region to another",
+   "Movement out of a country",
+   "Movement into a country"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "The place where the Changpas use to keep their sheep and goats is called :",
+  "options": [
+   "Rebo",
+   "Lekha",
+   "Shed",
+   "Pen"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following terms describes the characteristics of an EVS teacher ?\nA. Content transmitter\nB. Learning facilitator\nC. Co-learner\nD. Behaviour transformer\nE. Content transactor",
+  "options": [
+   "A andB",
+   "AandE",
+   "B and C",
+   "BandD"
+  ],
+  "flags": [
+   "ocr-stem",
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "‘Buzz groups’ in EVS teaching-learning process are to",
+  "options": [
+   "Check effects of noise pollution",
+   "Assess the goals of EVS transaction",
+   "Assign a small group an issue along with task to complete",
+   "Reduce lack of interest in themes"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "During a forest visit, Shima observed a brightly coloured flower plant. Shima requested her\nteacher to pluck the plant for her garden. Teacher replied “Every beautiful flower and plant\nshould not be plucked. This is a rare plant and the species may be lost if all the students start\nplucking the plant from the forest.” Teacher is trying to fulfil which of the following objectives of\nEVS teaching ?\nA. Developing an awareness about relationship between human beings and\nenvironment.\nB. Developing an awareness about environmental problems resulting due to\nhuman activities.\nC. Developing an awareness about conserving environment for human survival.\nD. Developing a sense of responsibility to ensure appropriate actions to solve\nenvironmental problems.",
+  "options": [
+   "A, B and C",
+   "B, C andD",
+   "A, C and D",
+   "A, B andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "In order to study an identified environmental issue which method would be most appropriate ?",
+  "options": [
+   "Interview method",
+   "Observation method",
+   "Problem-solving method",
+   "Questionnaire method"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "Revati wants to educate children about planting the seeds which they collected. Which of the\nfollowing resources should Revati use for this ?",
+  "options": [
+   "Community resources",
+   "Institutional resources",
+   "Natural resources",
+   "Technology resources"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "Asking lots of questions to the students in EVS classroom",
+  "options": [
+   "makes students understand the concepts better",
+   "engages them and improves discipline",
+   "helps students realise the importance of the topic",
+   "helps in differentiating between learners"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q82",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "Swami lives near a river. Due to heavy rains, water pipelines were damaged and drinking water\nsupply was interrupted. Swami’s father bought a water can. Swami asked his father, ‘Why do\nwe have to purchase canned water when so much water is flowing in the river around us ?”\nWhat should Swami’s father do ?",
+  "options": [
+   "Tell Swami that during rainy season water gets contaminated and it is unsafe to drink such water.",
+   "Tell Swami that river water may contain bacteria, viruses and other parasites and may cause diseases.",
+   "Tell Swami that canned water is treated to make it clean and safe for drinking.",
+   "Tell Swami to compare river water and canned water in a glass and observe the difference."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "Effective discussion",
+  "options": [
+   "deviates from the main topic",
+   "encourages participation",
+   "involves criticism",
+   "helps in identifying the best view"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "Class-V planned to plant some plants in the school garden. Tessi suggested that the boys\nshould dig pits by taking mud out and the girls will water the plants. Kush objected, “Why can\ngirls not dig pits ?” How should the classroom teacher address this issue ?",
+  "options": [
+   "Tell the children that Tessi is right because boys are more stronger physically than girls.",
+   "Tell the children that girls are more caring than boys hence they should water the plants.",
+   "Tell the children to choose their role in planting plants according to their choice.",
+   "Tell the children to discuss what girls and boys should do and why they think so."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q85",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "‘Comprehensive’ in Continuous and Comprehensive Evaluation refers to",
+  "options": [
+   "both scholastic and non-scholastic areas of a student's growth",
+   "regularity in assessment",
+   "identifying learning difficulties",
+   "evaluation of co-curricular activities"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following are the process skills of Environmental Studies ?\nA. Enlisting facts\nB. Questioning\nC. Hypothesizing\nD. Experimenting\n—E. Reaching final conclusion\nF. Dialogue\nG. Changing conclusion based on observation\nH. Analysis of data",
+  "options": [
+   "B, D, F, Gand H",
+   "A, B, C, Dand E",
+   "A, C, D, FandG",
+   "A, D, E, F and H"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "For EVS teaching, effective teaching-learning material",
+  "options": [
+   "needs to be costly",
+   "should be made by teachers themselves",
+   "needs to be learner-centred",
+   "should be impersonal"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "A teacher asked students to bring seeds to teach, “How seeds grow into plants.” Soha and\nTara brought different sized mustard seeds. Soha’s seeds were bigger than Tara's seeds.\nTeacher asked students, “Which seeds will grow bigger plants ?” Which of the following\nresponse of students will be suitable ?",
+  "options": [
+   "Bigger sized seeds will grow bigger plants.",
+   "Smaller sized seeds will grow smaller plants.",
+   "Big and small sized seeds will grow same sized plants.",
+   "Seeds must be sown to observe which seeds will grow bigger plants."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "Importance of practical work at primary level",
+  "options": [
+   "clearly focuses on outcome of the practical work",
+   "helps to retain information for a longer time",
+   "enhances teacher's role in learning",
+   "enhances affective domain of students"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "Shabana was conducting an activity to teach classification. She asked her students to place\nthings in different groups.\nRiddhi placed knife and apple together in one group. What should Shabana do ?",
+  "options": [
+   "Tell Riddhi that knife is a metal and must be placed along with other metals.",
+   "Tell Riddhi that apple is a fruit and must be placed along with other fruits.",
+   "Tell Riddhi that she has placed knife and apple together in one group, which is wrong.",
+   "Ask Riddhi to explain why she has placed knife and apple together in one group."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 91,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n“Pandemic” is a household word today. According to Merriam-Webster’s dictionary, it was the\nmost searched word in 2020 and was declared the word of the year − thanks to COVID-19,\nthe latest, but not the last, pandemic that humanity encounters.\nA disease outbreak across continents and spreading globally is a pandemic. Hundreds of them\nhave “plagued” humankind down the millennia, and we have records of major outbreaks such\nas “The Plague’’. The three plague pandemics over different regions and periods, killed as\nmany as 350 million people approximately. This was followed by seven major outbreaks of\ncholera, five of influenza, and three of Coronavirus, including the latest.\nHow and when do pandemics originate ? There is enough evidence to suggest that infections\nof pandemic proportions emerged when the hunter-gatherer, nomadic tribes transitioned into\nmore sedentary agrarian settlers. By a rough estimate, infectious diseases could have\nemerged only within the past 11,000 years following the rise of agriculture. For infections to\nspread and sustain, it needed large groups of population. Such settlements were unheard of in\nhistory before the advent of agriculture. Such diseases were earlier called “crowd diseases”.\nThe twin disease burden that humanity faces — communicable diseases such as influenza,\nchicken pox and non-communicable diseases such as hypertension, diabetes and cancer owe\ntheir origin to a great extent to this transition of man from hunter-gatherer to agriculturist. To\nput it simply, the growth of civilisation is the root cause of diseases.\nMost microbes which cause diseases were originally colonising animals. For a disease to\nestablish as a pandemic, complex movements of animal-human transmission are involved.\nThis again was facilitated when the agrarians domesticated animals such as goats, cows,\nhorses and pigs. In the process of milching, riding, ploughing they established longer and\ncloser nearness which made such animal-to-human transmission possible.",
+  "question": "“Pandemic” became a household word because",
+  "options": [
+   "it was the most searched/used word in 2020.",
+   "it was declared word of the year.",
+   "of COVID-19.",
+   "of humanity encounters."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 92,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n“Pandemic” is a household word today. According to Merriam-Webster’s dictionary, it was the\nmost searched word in 2020 and was declared the word of the year − thanks to COVID-19,\nthe latest, but not the last, pandemic that humanity encounters.\nA disease outbreak across continents and spreading globally is a pandemic. Hundreds of them\nhave “plagued” humankind down the millennia, and we have records of major outbreaks such\nas “The Plague’’. The three plague pandemics over different regions and periods, killed as\nmany as 350 million people approximately. This was followed by seven major outbreaks of\ncholera, five of influenza, and three of Coronavirus, including the latest.\nHow and when do pandemics originate ? There is enough evidence to suggest that infections\nof pandemic proportions emerged when the hunter-gatherer, nomadic tribes transitioned into\nmore sedentary agrarian settlers. By a rough estimate, infectious diseases could have\nemerged only within the past 11,000 years following the rise of agriculture. For infections to\nspread and sustain, it needed large groups of population. Such settlements were unheard of in\nhistory before the advent of agriculture. Such diseases were earlier called “crowd diseases”.\nThe twin disease burden that humanity faces — communicable diseases such as influenza,\nchicken pox and non-communicable diseases such as hypertension, diabetes and cancer owe\ntheir origin to a great extent to this transition of man from hunter-gatherer to agriculturist. To\nput it simply, the growth of civilisation is the root cause of diseases.\nMost microbes which cause diseases were originally colonising animals. For a disease to\nestablish as a pandemic, complex movements of animal-human transmission are involved.\nThis again was facilitated when the agrarians domesticated animals such as goats, cows,\nhorses and pigs. In the process of milching, riding, ploughing they established longer and\ncloser nearness which made such animal-to-human transmission possible.",
+  "question": "Which epidemic has been described to have killed the maximum number of people ?",
+  "options": [
+   "the three plagues",
+   "seven attacks of cholera",
+   "five attacks of influenza",
+   "COVID-19"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 93,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n“Pandemic” is a household word today. According to Merriam-Webster’s dictionary, it was the\nmost searched word in 2020 and was declared the word of the year − thanks to COVID-19,\nthe latest, but not the last, pandemic that humanity encounters.\nA disease outbreak across continents and spreading globally is a pandemic. Hundreds of them\nhave “plagued” humankind down the millennia, and we have records of major outbreaks such\nas “The Plague’’. The three plague pandemics over different regions and periods, killed as\nmany as 350 million people approximately. This was followed by seven major outbreaks of\ncholera, five of influenza, and three of Coronavirus, including the latest.\nHow and when do pandemics originate ? There is enough evidence to suggest that infections\nof pandemic proportions emerged when the hunter-gatherer, nomadic tribes transitioned into\nmore sedentary agrarian settlers. By a rough estimate, infectious diseases could have\nemerged only within the past 11,000 years following the rise of agriculture. For infections to\nspread and sustain, it needed large groups of population. Such settlements were unheard of in\nhistory before the advent of agriculture. Such diseases were earlier called “crowd diseases”.\nThe twin disease burden that humanity faces — communicable diseases such as influenza,\nchicken pox and non-communicable diseases such as hypertension, diabetes and cancer owe\ntheir origin to a great extent to this transition of man from hunter-gatherer to agriculturist. To\nput it simply, the growth of civilisation is the root cause of diseases.\nMost microbes which cause diseases were originally colonising animals. For a disease to\nestablish as a pandemic, complex movements of animal-human transmission are involved.\nThis again was facilitated when the agrarians domesticated animals such as goats, cows,\nhorses and pigs. In the process of milching, riding, ploughing they established longer and\ncloser nearness which made such animal-to-human transmission possible.",
+  "question": "When did humankind begin to become civilised ?",
+  "options": [
+   "with the industrial revolution",
+   "with the invention of automobiles",
+   "with the beginning of agricultural settlements",
+   "with inter continental travelling"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 94,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n“Pandemic” is a household word today. According to Merriam-Webster’s dictionary, it was the\nmost searched word in 2020 and was declared the word of the year − thanks to COVID-19,\nthe latest, but not the last, pandemic that humanity encounters.\nA disease outbreak across continents and spreading globally is a pandemic. Hundreds of them\nhave ‘‘plagued” humankind down the millennia, and we have records of major outbreaks such\nas “The Plague’. The three plague pandemics over different regions and periods, killed as\nmany as 350 million people approximately. This was followed by seven major outbreaks of\ncholera, five of influenza, and three of Coronavirus, including the latest.\nHow and when do pandemics originate ? There is enough evidence to suggest that infections\nof pandemic proportions emerged when the hunter-gatherer, nomadic tribes transitioned into\nmore sedentary agrarian settlers. By a rough estimate, infectious diseases could have\nemerged only within the past 11,000 years following the rise of agriculture. For infections to\nspread and sustain, it needed large groups of population. Such settlements were unheard of in\nhistory before the advent of agriculture. Such diseases were earlier called “crowd diseases”.\nThe twin disease burden that humanity faces — communicable diseases such as influenza,\nchicken pox and non-communicable diseases such as hypertension, diabetes and cancer owe\ntheir origin to a great extent to this transition of man from hunter-gatherer to agriculturist. To\nput it simply, the growth of civilisation is the root cause of diseases.\nMost microbes which cause diseases were originally colonising animals. For a disease to\nestablish as a pandemic, complex movements of animal-human transmission are involved.\nThis again was facilitated when the agrarians domesticated animals such as goats, cows,\nhorses and pigs. In the process of milching, riding, ploughing they established longer and\ncloser nearness which made such animal-to-human transmission possible.\nStudy the following statements :\n(a) Hunters and gatherers were responsible for the spread of infectious diseases.\n(b) Nomadic tribes were sedentary in their living.",
+  "question": "(c) Diabetes and cancer are not contagious.",
+  "options": [
+   "(a) and (b) are correct but (c) is incorrect",
+   "(b) and (c) are correct but (a) is incorrect",
+   "(a) and (c) are correct but (b) is incorrect",
+   "(a) and (b) are incorrect but (c) is correct"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 95,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n“Pandemic” is a household word today. According to Merriam-Webster’s dictionary, it was the\nmost searched word in 2020 and was declared the word of the year − thanks to COVID-19,\nthe latest, but not the last, pandemic that humanity encounters.\nA disease outbreak across continents and spreading globally is a pandemic. Hundreds of them\nhave “plagued” humankind down the millennia, and we have records of major outbreaks such\nas “The Plague’’. The three plague pandemics over different regions and periods, killed as\nmany as 350 million people approximately. This was followed by seven major outbreaks of\ncholera, five of influenza, and three of Coronavirus, including the latest.\nHow and when do pandemics originate ? There is enough evidence to suggest that infections\nof pandemic proportions emerged when the hunter-gatherer, nomadic tribes transitioned into\nmore sedentary agrarian settlers. By a rough estimate, infectious diseases could have\nemerged only within the past 11,000 years following the rise of agriculture. For infections to\nspread and sustain, it needed large groups of population. Such settlements were unheard of in\nhistory before the advent of agriculture. Such diseases were earlier called “crowd diseases”.\nThe twin disease burden that humanity faces — communicable diseases such as influenza,\nchicken pox and non-communicable diseases such as hypertension, diabetes and cancer owe\ntheir origin to a great extent to this transition of man from hunter-gatherer to agriculturist. To\nput it simply, the growth of civilisation is the root cause of diseases.\nMost microbes which cause diseases were originally colonising animals. For a disease to\nestablish as a pandemic, complex movements of animal-human transmission are involved.\nThis again was facilitated when the agrarians domesticated animals such as goats, cows,\nhorses and pigs. In the process of milching, riding, ploughing they established longer and\ncloser nearness which made such animal-to-human transmission possible.\nStudy the following statements :\n(a) Most viruses originally prospered on animals.",
+  "question": "(b) From domesticated animals they transmitted to humans.",
+  "options": [
+   "(a) is correct and (b) is incorrect",
+   "(b) is correct and (a) is incorrect",
+   "Both (a) and (b) are correct",
+   "Both (a) and (b) are incorrect"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 96,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n“Pandemic” is a household word today. According to Merriam-Webster’s dictionary, it was the\nmost searched word in 2020 and was declared the word of the year − thanks to COVID-19,\nthe latest, but not the last, pandemic that humanity encounters.\nA disease outbreak across continents and spreading globally is a pandemic. Hundreds of them\nhave “plagued” humankind down the millennia, and we have records of major outbreaks such\nas “The Plague’’. The three plague pandemics over different regions and periods, killed as\nmany as 350 million people approximately. This was followed by seven major outbreaks of\ncholera, five of influenza, and three of Coronavirus, including the latest.\nHow and when do pandemics originate ? There is enough evidence to suggest that infections\nof pandemic proportions emerged when the hunter-gatherer, nomadic tribes transitioned into\nmore sedentary agrarian settlers. By a rough estimate, infectious diseases could have\nemerged only within the past 11,000 years following the rise of agriculture. For infections to\nspread and sustain, it needed large groups of population. Such settlements were unheard of in\nhistory before the advent of agriculture. Such diseases were earlier called “crowd diseases”.\nThe twin disease burden that humanity faces — communicable diseases such as influenza,\nchicken pox and non-communicable diseases such as hypertension, diabetes and cancer owe\ntheir origin to a great extent to this transition of man from hunter-gatherer to agriculturist. To\nput it simply, the growth of civilisation is the root cause of diseases.\nMost microbes which cause diseases were originally colonising animals. For a disease to\nestablish as a pandemic, complex movements of animal-human transmission are involved.\nThis again was facilitated when the agrarians domesticated animals such as goats, cows,\nhorses and pigs. In the process of milching, riding, ploughing they established longer and\ncloser nearness which made such animal-to-human transmission possible.",
+  "question": "‘Hundreds of them have plagued humankind.’ The underlined word is a/an _____ .",
+  "options": [
+   "Noun",
+   "Pronoun",
+   "Verb",
+   "Adjective"
+  ],
+  "flags": [
+   "needs-visual",
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 97,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n“Pandemic” is a household word today. According to Merriam-Webster’s dictionary, it was the\nmost searched word in 2020 and was declared the word of the year − thanks to COVID-19,\nthe latest, but not the last, pandemic that humanity encounters.\nA disease outbreak across continents and spreading globally is a pandemic. Hundreds of them\nhave “plagued” humankind down the millennia, and we have records of major outbreaks such\nas “The Plague’’. The three plague pandemics over different regions and periods, killed as\nmany as 350 million people approximately. This was followed by seven major outbreaks of\ncholera, five of influenza, and three of Coronavirus, including the latest.\nHow and when do pandemics originate ? There is enough evidence to suggest that infections\nof pandemic proportions emerged when the hunter-gatherer, nomadic tribes transitioned into\nmore sedentary agrarian settlers. By a rough estimate, infectious diseases could have\nemerged only within the past 11,000 years following the rise of agriculture. For infections to\nspread and sustain, it needed large groups of population. Such settlements were unheard of in\nhistory before the advent of agriculture. Such diseases were earlier called “crowd diseases”.\nThe twin disease burden that humanity faces — communicable diseases such as influenza,\nchicken pox and non-communicable diseases such as hypertension, diabetes and cancer owe\ntheir origin to a great extent to this transition of man from hunter-gatherer to agriculturist. To\nput it simply, the growth of civilisation is the root cause of diseases.\nMost microbes which cause diseases were originally colonising animals. For a disease to\nestablish as a pandemic, complex movements of animal-human transmission are involved.\nThis again was facilitated when the agrarians domesticated animals such as goats, cows,\nhorses and pigs. In the process of milching, riding, ploughing they established longer and\ncloser nearness which made such animal-to-human transmission possible.\n‘How and when do pandemics originate?’",
+  "question": "The above is a/an _____ clause.",
+  "options": [
+   "Principal",
+   "Noun",
+   "Adjective",
+   "Adverb"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 98,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n“Pandemic” is a household word today. According to Merriam-Webster’s dictionary, it was the\nmost searched word in 2020 and was declared the word of the year − thanks to COVID-19,\nthe latest, but not the last, pandemic that humanity encounters.\nA disease outbreak across continents and spreading globally is a pandemic. Hundreds of them\nhave “plagued” humankind down the millennia, and we have records of major outbreaks such\nas “The Plague’’. The three plague pandemics over different regions and periods, killed as\nmany as 350 million people approximately. This was followed by seven major outbreaks of\ncholera, five of influenza, and three of Coronavirus, including the latest.\nHow and when do pandemics originate ? There is enough evidence to suggest that infections\nof pandemic proportions emerged when the hunter-gatherer, nomadic tribes transitioned into\nmore sedentary agrarian settlers. By a rough estimate, infectious diseases could have\nemerged only within the past 11,000 years following the rise of agriculture. For infections to\nspread and sustain, it needed large groups of population. Such settlements were unheard of in\nhistory before the advent of agriculture. Such diseases were earlier called “crowd diseases”.\nThe twin disease burden that humanity faces — communicable diseases such as influenza,\nchicken pox and non-communicable diseases such as hypertension, diabetes and cancer owe\ntheir origin to a great extent to this transition of man from hunter-gatherer to agriculturist. To\nput it simply, the growth of civilisation is the root cause of diseases.\nMost microbes which cause diseases were originally colonising animals. For a disease to\nestablish as a pandemic, complex movements of animal-human transmission are involved.\nThis again was facilitated when the agrarians domesticated animals such as goats, cows,\nhorses and pigs. In the process of milching, riding, ploughing they established longer and\ncloser nearness which made such animal-to-human transmission possible.\n‘There is enough evidence to suggest ....’",
+  "question": "The underlined word means the same as :",
+  "options": [
+   "expression",
+   "proof",
+   "charge",
+   "guess"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 99,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n“Pandemic” is a household word today. According to Merriam-Webster’s dictionary, it was the\nmost searched word in 2020 and was declared the word of the year − thanks to COVID-19,\nthe latest, but not the last, pandemic that humanity encounters.\nA disease outbreak across continents and spreading globally is a pandemic. Hundreds of them\nhave “plagued” humankind down the millennia, and we have records of major outbreaks such\nas “The Plague’’. The three plague pandemics over different regions and periods, killed as\nmany as 350 million people approximately. This was followed by seven major outbreaks of\ncholera, five of influenza, and three of Coronavirus, including the latest.\nHow and when do pandemics originate ? There is enough evidence to suggest that infections\nof pandemic proportions emerged when the hunter-gatherer, nomadic tribes transitioned into\nmore sedentary agrarian settlers. By a rough estimate, infectious diseases could have\nemerged only within the past 11,000 years following the rise of agriculture. For infections to\nspread and sustain, it needed large groups of population. Such settlements were unheard of in\nhistory before the advent of agriculture. Such diseases were earlier called “crowd diseases”.\nThe twin disease burden that humanity faces — communicable diseases such as influenza,\nchicken pox and non-communicable diseases such as hypertension, diabetes and cancer owe\ntheir origin to a great extent to this transition of man from hunter-gatherer to agriculturist. To\nput it simply, the growth of civilisation is the root cause of diseases.\nMost microbes which cause diseases were originally colonising animals. For a disease to\nestablish as a pandemic, complex movements of animal-human transmission are involved.\nThis again was facilitated when the agrarians domesticated animals such as goats, cows,\nhorses and pigs. In the process of milching, riding, ploughing they established longer and\ncloser nearness which made such animal-to-human transmission possible.\n‘To put it simply, the growth ....’",
+  "question": "The underlined word is opposite in meaning to :",
+  "options": [
+   "variance",
+   "decay",
+   "taboo",
+   "deliverance"
+  ],
+  "flags": [
+   "needs-visual",
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 100,
+  "part": "IV",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\nran swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.",
+  "question": "Who gifted the plate of gold ?",
+  "options": [
+   "It was donated by a rich man.",
+   "It was a piece of offering to the deity.",
+   "It was a boon from God.",
+   "It fell from the sky."
+  ],
+  "flags": [
+   "ocr-passage"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 101,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\nran swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.",
+  "question": "The priests decided :",
+  "options": [
+   "to go from place to place in search of the deserving person.",
+   "to invite people to recite their acts of mercy.",
+   "to draw a lottery among the devotees.",
+   "to use the gold to renovate the temple."
+  ],
+  "flags": [
+   "ocr-stem",
+   "ocr-passage"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 102,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\nran swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.",
+  "question": "Why did some ‘hermits’ ask for the gold plate ?",
+  "options": [
+   "Such hermits might have been fake hermits.",
+   "They might have felt greedy.",
+   "Such hermits might have been fake hermits and they might have felt greedy.",
+   "They were living in and serving the society."
+  ],
+  "flags": [
+   "ocr-passage"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 103,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\ntan swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.\n‘as swift as light’",
+  "question": "The figure of speech used here is :",
+  "options": [
+   "Simile",
+   "Metaphor",
+   "Personification",
+   "Hyperbole"
+  ],
+  "flags": [
+   "needs-visual",
+   "ocr-passage"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 104,
+  "part": "IV",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\ntan swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.\n*.. let those assemble...’",
+  "question": "The word opposite in meaning to the underlined word is :",
+  "options": [
+   "couple",
+   "disperse",
+   "raise",
+   "organise"
+  ],
+  "flags": [
+   "needs-visual",
+   "ocr-passage"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 105,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\ntan swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.\n*... Who for virtue deem’",
+  "question": "The underlined word means the same as :",
+  "options": [
+   "believe",
+   "prove",
+   "describe",
+   "function"
+  ],
+  "flags": [
+   "needs-visual",
+   "ocr-passage"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "Language is",
+  "options": [
+   "an artificial system.",
+   "a rule-governed system.",
+   "a grammatical system.",
+   "a system which does have rules."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "What is India’s language-in-school education strategy known as ?",
+  "options": [
+   "Multilingualism",
+   "Three-language formula",
+   "Official language policy",
+   "National Education Policy 2020"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "Achild moves from Patna to Mumbai. She has English as one of the languages in school and\nshe is able to learn Marathi with her interaction with peers and people from her neighborhood.\nWhat do you understand by this ?",
+  "options": [
+   "Learning both the languages is language acquisition.",
+   "English language learning is language acquisition and Marathi learning is language learning.",
+   "English language learning is language learning and Marathi learning is language acquisition.",
+   "Learning both the languages is language learning."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "Peter is a good reader in his mother tongue and he is able to read very well in English\nlanguage too. What is this known as ?",
+  "options": [
+   "Competency transfer",
+   "Moving from familiar to unfamiliar",
+   "Linguistic ability",
+   "Skill transfer"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "Ashish, a teacher of class-7 supplied a riddle to learners and divided them into groups of four.\nLearners in groups of four have to solve the riddle by speaking out what they think. What is this\nlanguage learning strategy known as ?",
+  "options": [
+   "Think aloud protocol",
+   "Thinking to speak",
+   "Speak aloud protocol",
+   "Problem-based speaking"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "One major consideration while selecting a text for a textbook is that",
+  "options": [
+   "The text should be from the life of the learner.",
+   "The text should be in natural language and an authentic text.",
+   "The text should be from the country where the learner lives.",
+   "The text should be from an appropriate genre."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the languages is nota classical language ?",
+  "options": [
+   "Sanskrit",
+   "Tamil",
+   "Malayalam",
+   "Hindi"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "Knowledge about language is",
+  "options": [
+   "Procedural knowledge",
+   "Declarative knowledge",
+   "Process-based knowledge",
+   "Grammar of a language"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "Centrality of language is",
+  "options": [
+   "recognizing that language plays a role in learning of content subject.",
+   "recognizing that languages are learnt in isolation.",
+   "recognizing that language and learning are interrelated.",
+   "recognizing that language is for communication and ideas do not need a language."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "Portfolio assessment is",
+  "options": [
+   "recording of the learning by learners in the classroom.",
+   "to find out where the learner lacks.",
+   "to support the annual board examination.",
+   "recording of all the learning acts of learners for assessment."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "Skimming is",
+  "options": [
+   "reading for the overall meaning of the text.",
+   "reading for specific information.",
+   "reading the author’s intention.",
+   "reading beyond the text."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "Competency-based teaching enables",
+  "options": [
+   "learners to focus on mastery of the content.",
+   "learners to become experts in the subject.",
+   "learners to function in society and at work.",
+   "learners to secure high percentage."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q118",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "Raghavan, teacher of class-8 divides the class into groups of five and assigns each one a\ncharacter and language input to speak in a conversation on a particular topic. What is this task\nknown as ?",
+  "options": [
+   "Think aloud protocol",
+   "Role play",
+   "Dramatics",
+   "Language development"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q119",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher organizes her class in such a way that learners jot down points, make an outline,\nwrite the first draft, improve it and write the final draft in the writing class. What strategy does\nthe teacher adopt here ?",
+  "options": [
+   "Process-based learning",
+   "Process approach to writing",
+   "Product-based approach to writing",
+   "Writing for purposes"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-17-p1-morning-iv-q120",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-17",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the ways is effective for teaching of pronunciation ?",
+  "options": [
+   "Teaching phonology to all learners",
+   "Teaching through transcription of words and sounds",
+   "Illustrating through contrastive pairs",
+   "Illustrating with the correspondence between letters and sounds"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ }
+]
