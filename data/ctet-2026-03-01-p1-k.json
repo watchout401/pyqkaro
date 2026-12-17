@@ -1,0 +1,3781 @@
+[
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q1",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : At any age, the teacher should focus on what the child cannot do rather than what they can\ndo with help or support.\nReason (R) : Lev Vygotsky proposed that learning should include only those behaviours that the child can\ndo independently.",
+  "options": [
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "(A) is true, but (R) false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q2",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following statements about gifted children is correct ?",
+  "options": [
+   "Gifted children have superior academic, social as well as emotional skills.",
+   "Gifted children excel in all areas of academics as well as in extra‑curricular activities.",
+   "Gifted children have a high degree of mental ability in specific domain of knowledge.",
+   "Gifted children come up with novel and original solutions to given problems."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q3",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "At which level of Kohlberg’s moral reasoning, children typically do not fully understand rules set down by\nothers and society ?",
+  "options": [
+   "Post‑operational level",
+   "Pre‑conventional level",
+   "Conventional level",
+   "Pre‑operational level"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q4",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "What should be the purposes of assessement ?\n(i) To analyze students’ responses to find out what they know and understand\n(ii) To identify gaps in knowledge\n(iii) To identify effective learning activities\n(iv) To assign comparative marks to students\nChoose the correct option :",
+  "options": [
+   "(ii) (iii) and (iv)",
+   "(i) and (ii)",
+   "(i) (ii) and (iii)",
+   "(i) (iii) and (iv)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q5",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "According to Lev Vygotsky’s theory, what is meant by the term ‘scaffolding’ ?",
+  "options": [
+   "A resource material that aids in better recall of concepts.",
+   "A measurement tool used to assess a student’s cognitive development.",
+   "A metaphorical term for when students are left to learn on their own.",
+   "A strategy in which a more knowledgeable person provides support and guidance to help a less knowledgeable person learn a new skill or concept."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q6",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following factors contribute to growth and development during early childhood ?\n(i) Cultural practices\n(ii) Nutrition\n(iii) Play opportunities\n(iv) Quality of education\nChoose the correct option :",
+  "options": [
+   "(i), (ii), (iii) and (iv)",
+   "(ii), (iii) and (iv) only",
+   "(i) and (ii) only",
+   "(ii) and (iii) only"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q7",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "Children demonstrate ___________ when they add the new schema for recognizing ‘horses’ to their other\nsystems for identifying animals.",
+  "options": [
+   "Scaffolding",
+   "Accommodation",
+   "Metacognition",
+   "Assimilation"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q8",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Lev Vygotsky’s theory has been criticized for :",
+  "options": [
+   "Considering prominence of emotional factors in forming motivation for learning.",
+   "Emphasizing biological influences in the process of development at the expense of socio‑cultural factors.",
+   "Giving importance to students instead of teachers in the process of learning.",
+   "Overlooking the role of genetics and biology in the course of learning."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q9",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "Growth of the body and brain, sensory capabilities and motor skills are a part of :",
+  "options": [
+   "Sensory motor development",
+   "Physical development",
+   "Cognitive development",
+   "Social development"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q10",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "The processes of problem‑solving are hindered by :",
+  "options": [
+   "Use of algorithms",
+   "Heuristics",
+   "Functional fixedness",
+   "Analogical thinking"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q11",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Self‑regulation and impulse control should be a vital component of school curriculum.\nReason (R) : Socio‑emotional skills help students to regulate their own learning.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "(A) is true, but (R) false.",
+   "Both (A) and (R) are false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q12",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following age‑group corresponds to middle childhood ?",
+  "options": [
+   "6 – 11 years",
+   "12 – 16 years",
+   "3 – 5 years",
+   "Birth to 2 years"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q13",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : To ensure assessment for learning, teacher‑made tasks should be included for providing\nfeedback to support student learning rather than the use of standardised outcome performances.\nReason (R) : Standardized tests are more aligned with the assessment of learning rather than assessment for\nlearning.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are false.",
+   "(A) is true, but (R) false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q14",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Children’s development is a direct result of unfolding of genetic codes.\nReason (R) : Childhood is a natural biological stage of development.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "(A) is true, but (R) false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q15",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Teachers should not associate learning with strict discipline because children do not learn\neffectively in an environment of fear and stress.\nReason (R) : Early childhood is a sensitive period for the development of language.",
+  "options": [
+   "(A) is true, but (R) false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q16",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "Learned patterns of culturally approved masculine and feminine behaviours are referred to as ‘Gender\n____________’.",
+  "options": [
+   "stereotypes",
+   "roles",
+   "bias",
+   "constancy"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q17",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "How should a teacher deal with students who are distracted in her class ?",
+  "options": [
+   "Offer material rewards for every class that they are attentive in",
+   "Give them severe punishment",
+   "Call the parents and threaten to give severe punishment to the children",
+   "Divide the class into manageable groups and let them learn cooperatively"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q18",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Teachers in middle classes often have different expectations from boys and girls.\nReason (R) : Beliefs about ‘sex’ differences inform stereotypes, which often leads to just two labels — boys\nand girls.",
+  "options": [
+   "(A) is true, but (R) false.",
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q19",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Inclusion incorporates acceptance of differences and ensuring that all forms of exclusion are\nremoved.\nReason (R) : Diversity should be valued rather than looking at it as an obstacle.",
+  "options": [
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are false.",
+   "(A) is true, but (R) false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q20",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "In order to nurture critical thinking skills among students, a teacher should design and deliver activities\nwhich demand :\n(i) Logical reasoning and analysis.\n(ii) Mere retrieval of previously learnt concepts.\n(iii) Rote rehearsal and memorization.\n(iv) Synthesis and evaluation of information.\nChoose the correct option :",
+  "options": [
+   "(ii) and (iv)",
+   "(ii) and (iii)",
+   "(i) and (iv)",
+   "(i) and (ii)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q21",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "According to Jean Piaget, intelligence is the ability to make changes in __________, the basic building\nblocks for learning.",
+  "options": [
+   "Concepts",
+   "Cognitive maps",
+   "Schemas",
+   "Associations"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q22",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "A constructivist classroom implies :",
+  "options": [
+   "Focus on reproduction of knowledge.",
+   "Viewing learning as a passive process.",
+   "Using multiple pedagogical strategies.",
+   "Emphasis on the role of teacher as an instructor."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q23",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "Dyslexia is a ___________.",
+  "options": [
+   "Developmental writing disorder",
+   "Developmental reading disorder",
+   "Developmental motor disorder",
+   "Developmental autoimmune disorder"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q24",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Effective teaching involves presenting information to students in an organized manner and\nprovide opportunities for discussion.\nReason (R) : Learning is primarily a process of memorization and reproduction of information.",
+  "options": [
+   "Both (A) and (R) are false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "(A) is true, but (R) false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q25",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is an effective teaching strategy for children with Attention Deficit Hyperactivity\nDisorder ?",
+  "options": [
+   "Scheduling long and non‑stop lectures",
+   "Providing constant critical verbal feedback",
+   "Giving tasks that require multi‑tasking",
+   "Using visual aids and hands‑on activities"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q26",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "Early symptoms of cerebral palsy can be identified by long delay in _____________.",
+  "options": [
+   "understanding and comprehension",
+   "fine motor and gross motor skills",
+   "reading and writing",
+   "visual recognition of objects"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q27",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Development of children is :",
+  "options": [
+   "accurately predictable",
+   "a simple unitary process",
+   "disorderly and erratic",
+   "a unified process"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q28",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "In Jean Piaget’s theory, intelligence is about the development of :",
+  "options": [
+   "Ability to use cultural tools",
+   "Control over one’s basic instincts",
+   "Emotional maturity",
+   "Cognitive schemas"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q29",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following order of presenting the concepts favours effective learning ?",
+  "options": [
+   "Known to unknown",
+   "Complex to simple",
+   "Iconic to symbolic",
+   "Abstract to concrete"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-i-q30",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "Constructivist approaches of knowledge construction encourage students to :",
+  "options": [
+   "Rote‑memorize the content.",
+   "Interact and collaborate with peers.",
+   "Follow singular way of solving a problem.",
+   "Cast‑off their cultural understandings."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q31",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "What is the sum of the next two numbers in the following pattern ?\n13, 17, 19, 23, 29, ____, ____",
+  "options": [
+   "68",
+   "71",
+   "69",
+   "67"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q32",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "In ∆ ABC, sides BC and BA are produced to D and E, respectively. If ∠ ACD = 120° and\n∠ CAE = 130°, then what is the measure of ∠ ABC ?",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "hindi-residue",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q33",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "If 1001 × 121 = 11 × 12111 – 275 ×___________, then what is the number at the blank space ?",
+  "options": [
+   "42",
+   "88",
+   "44",
+   "22"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q34",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "If 3024 = p4 × q3 × r, where p, q and r are prime numbers, then what is the value of (3p – 5q + r) ?",
+  "options": [
+   "– 4",
+   "– 2",
+   "0",
+   "2 4 3"
+  ],
+  "flags": [
+   "math-layout"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q35",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "If the number of faces and edges of a polyhedron is 5 and 8 respectively, then the number of its vertices\nis :",
+  "options": [
+   "8",
+   "5",
+   "10",
+   "15"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q36",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "If 112 ones + 12 thousands – 11012 = □ × 25, then the number in the place of □ is :",
+  "options": [
+   "54",
+   "42",
+   "52",
+   "44"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q37",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "The LCM of 21, 36, and 66 is not a multiple of :",
+  "options": [
+   "42",
+   "28",
+   "72",
+   "44"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q38",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "The cost of 8 pens is ₹ 116 and the cost of 15 pencils is ₹ 67·50. Surbhi has one ₹ 200 note. If she buys\n6 pens and 8 pencils, then how many rupees are left with her ?",
+  "options": [
+   "₹ 70",
+   "₹ 77",
+   "₹ 80",
+   "₹ 74"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q39",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "The internal length, breadth and height of a rectangular box are 12 cm, 10 cm and 7 cm, respectively. How\nmany such boxes are needed to pack 6720 centimetre cubes ?",
+  "options": [
+   "7",
+   "6",
+   "9",
+   "8"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q40",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is not true ?",
+  "options": [
+   "Sum of two acute angles can be equal to a straight angle.",
+   "Sum of two acute angles can be equal to a right angle.",
+   "Sum of two acute angles can be equal to an obtuse angle.",
+   "Sum of an acute angle and an obtuse angle can be equal to a straight angle."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q41",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "Ravi gives one‑fourth of a pizza to Sonu and one‑third of the remaining pizza to Priya. He then distributes\nthe remaining pizza equally to Anu, Bobby and Cheema. What fraction of the whole pizza does Cheema\nget ?",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "options-not-parsed"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q42",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "The following table shows the number of students in School ABC, present on different days of a week.\nStudy the table and answer the question :\nDays Number of students present\nMonday 382\nTuesday 390\nWednesday 405\nThursday 411\nFriday 388\nThe total number of students present on Tuesday and Thursday exceeds the total number of students present\non Monday and Friday by :",
+  "options": [
+   "37",
+   "31",
+   "32",
+   "33"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q43",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "The difference between the remainder obtained on dividing 2002 by 101 and dividing 2201 by 102 lies\nbetween :",
+  "options": [
+   "25 and 30",
+   "20 and 25",
+   "15 and 20",
+   "30 and 35"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q44",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "The weight of 20 laddoos is 1 kg. If 8 laddoos can be packed in one box, then how many boxes are required\nto pack 50 kg laddoos ?",
+  "options": [
+   "150",
+   "100",
+   "120",
+   "125"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q45",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is/are true ?\n2\n(i) The number of minutes in 6 days is equal to number of seconds in 2 hours.\n5\n​\n(ii) The number of minutes in 10 days is equal to the number of minutes in 120 hours.\n(iii) The number of seconds in 2 hours is equal to the number of minutes in 5 days.\n(iv) The number of hours in 5 days is equal to the number of seconds in 2 minutes.\nChoose the correct option :",
+  "options": [
+   "(iii) only",
+   "(i), (iii) and (iv)",
+   "(i) and (iii) only",
+   "(ii) and (iii) only"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q46",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "A primary class mathematics teacher gave his students the following problem to solve :\n“If the price of one toy car is ₹ 50, then what would be the cost of 25 such toy cars ?”\nOne of the students responded, “Ten cars will be ₹ 500; twenty cars will be ₹ 1,000; five cars will be\n₹ 250; so the total cost is ₹ 1,250.”\nWhat are the heuristics used by the student in the above algorithm ?",
+  "options": [
+   "The commutative law of addition",
+   "Decomposition and associative law",
+   "Decomposition and repeated groupings",
+   "The associative law of multipliation"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q47",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "‘Each prime number has only two factors.’ Which method is most appropriate to be followed to prove it in\nClass VI ?",
+  "options": [
+   "Deductive method",
+   "Synthesis method",
+   "Inductive method",
+   "Analysis method"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q48",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "If a line is transversal to three lines, then how many angles will be formed ?",
+  "options": [
+   "3",
+   "12",
+   "9",
+   "6"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q49",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "Who is the inventor of Multi‑base Arithmetic Blocks (MAB) — mathematical manipulatives that can be\nused by students to build number sense, understand addition, place value and counting ?",
+  "options": [
+   "Zoltán Dienes",
+   "Van Hiele",
+   "Hans Freudenthal",
+   "Magdalene Lampert"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q50",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "A student has solved the problem on subtraction in the following way :\n604 ​\n– 86 ​\n524\nChoose the most apropriate option in the light of solution given by the student :",
+  "options": [
+   "The student has done a careless mistake.",
+   "The student has extended the algorithm of addition to subtraction.",
+   "The student does not know how to do subtraction of two numbers.",
+   "The student has regrouped both the places of tens and ones as ‘10’."
+  ],
+  "flags": [
+   "math-layout"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q51",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "‘Infinite series of π’ was invented by __________.",
+  "options": [
+   "Mahavira",
+   "Aryabhata",
+   "Ramanujan",
+   "Bhaskara I"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q52",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following are the misconceptions regarding Comprehensive and Continuous Evaluation\n(CCE) ?\n(i) CCE is nothing but converts marks into grades.\n(ii) Teachers have to give home assignment every day to assess children’s learning.\n(iii) It helps in reducing stress and anxiety in mathematics.\n(iv) In CCE, assessment is a part of teaching and learning.\nChoose the correct option :",
+  "options": [
+   "(iii) and (iv)",
+   "(i), (ii) and (iii)",
+   "(i) and (ii)",
+   "(iv) only"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q53",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "Madhu has begun to reason logically and can perform conservation‑based activities mentally. According to\nJean Piaget, in which stage of cognitive development is Madhu ?",
+  "options": [
+   "Formal‑operational",
+   "Pre‑operational",
+   "Concrete‑operational",
+   "Sensori‑motor"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q54",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "“If the price of a shirt is ₹ 800 and the shopkeeper sells it at a discount of 16% , what will be the selling\nprice ?”\nTwo of the students of Class VI, answered it in the following ways :\nStudent I : Selling price = ₹ 800 – 16% of ₹ 800\n= ₹ 800 – ₹ (80 + 48)\n= ₹ 800 – ₹ 128 = ₹ 672\nStudent II : Selling price = ₹ 800 – 16% of ₹ 800\n= ₹ 800 – ₹\n= ₹ 800 – ₹ 8 × 16\n= ₹ 800 – ₹ 128 = ₹ 672\nWhich of the following is most appropriate for the above situation ?",
+  "options": [
+   "Mathematical processes used by both student I and student II are correct, but process used by student I cannot be used in the examination.",
+   "Mathematical process used by student I is incorrect.",
+   "Mathematical processes used by both student I and student II are correct.",
+   "Mathematical process used by only student II is correct."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q55",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not true for anecdotal records as a tool for assessment ?",
+  "options": [
+   "Refers to written descriptions of a child’s progress that a teacher keeps on a daily basis",
+   "Includes many interesting classroom events",
+   "It is a collection of a child’s selected best pieces of work",
+   "Provides observational narrative records of significant incidents in a child’s life"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q56",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "National Education Policy, 2020 (NEP 2020) does not lay emphasis on ____________.",
+  "options": [
+   "Conceptual understanding",
+   "Experiential learning",
+   "Learning through activities",
+   "Rote learning"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q57",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is not true ?",
+  "options": [
+   "The Hindu‑Arabic numeration system is based on the concept of place value that uses ten as a ‘base’.",
+   "There is no distinction between a ‘number’ and a ‘numeral’.",
+   "One‑to‑one correspondence is a pre‑number concept.",
+   "In Hindu‑Arabic numeration system, all numbers can be represented using a finite set of digits."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q58",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "Identify the most appropriate strategy to introduce the concept of multiplication at primary level.",
+  "options": [
+   "They should be introduced to multiplication symbol.",
+   "They should be told to practice at least 10 multiplication problems every day.",
+   "Children should be told to memorize multiplication tables till",
+   "Children need to be given ample day‑to‑day examples of multiplication as repetitive addition."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q59",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "Identify the statement which is not correct among the following :",
+  "options": [
+   "Mathematics is not the study of algorithms only.",
+   "Mathematics is the study of patterns.",
+   "Estimation is not a mathematical skill.",
+   "Mathematics helps in solving problems."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-ii-q60",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following represents a non‑traditional view of mathematics education at primary level ?",
+  "options": [
+   "It is to prepare learners for higher mathematics.",
+   "It is about making sense of mathematical objects, data, spatial forms and patterns.",
+   "It is about rules and methods of solving problems.",
+   "It is a set of problems to be solved in a prescribed manner."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q61",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following are used for “Cheraw”, a special dance form of Mizoram ?",
+  "options": [
+   "Clay pots, Wooden clubs",
+   "Bamboo sticks , Drums",
+   "Whistle, Dhol",
+   "Bamboo sticks, Flute"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q62",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "Which one of the following products is not obtained from Petroleum ?",
+  "options": [
+   "Kerosene oil",
+   "Wax",
+   "Grease",
+   "Jatropa oil"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q63",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements is true about weaver birds ?",
+  "options": [
+   "They are only found in South America.",
+   "They are nocturnal birds.",
+   "The male and female weaver birds together make beautifully woven nests.",
+   "The female bird chooses the nest she likes the most and decides to lay her eggs there."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q64",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "When moist bread is kept in a closed container for 3 – 4 days, greenish black patches grow on bread. The\ngreenish black patches growing on it is ___________.",
+  "options": [
+   "Mushroom",
+   "Bacteria",
+   "Yeast",
+   "Bread Mold"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q65",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "Match the Classical dances with the States associated :\nClassical Dance State\nA. Bharatanatyam i. Andhra Pradesh\nB. Kathak ii. Kerala\nC. Mohiniattam iii. Uttar Pradesh\nD. Kuchipudi iv. Tamil Nadu\nChoose the correct option from the following :",
+  "options": [
+   "A‑i, B‑iii, C‑ii, D‑iv",
+   "A‑iii, B‑iv, C‑i, D‑ii",
+   "A‑ii, B‑i, C‑iv, D‑iii",
+   "A‑iv, B‑iii, C‑ii, D‑i"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q66",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "The bordering states of Madhya Pradesh are :",
+  "options": [
+   "Gujarat, Chhattisgarh, Bihar",
+   "Rajasthan, Gujarat, Haryana",
+   "Uttar Pradesh, Maharashtra, Gujarat",
+   "Gujarat, Maharashtra, Jharkhand"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q67",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following description of the common houses built in a part of our country :\n“Houses made of stones or wood with slanting roofs”.\nThis part is :",
+  "options": [
+   "Assam",
+   "Ladakh",
+   "Rajasthan",
+   "Himachal Pradesh"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q68",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Bhimbetka is famous for caves and shelters.\nReason (R) : These rock shelters are close to the Narmada Valley.",
+  "options": [
+   "(A) is true, but (R) is false.",
+   "(A) is false, but (R) is true.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q69",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "A doctor is located at X and his clinic is located at Y. Since there is no straight road between the two\nlocations, the doctor first goes to A which is about 250 m due South of X, then goes to B which is about\n400 m due East of A, then to C which is about 125 m South of B, and finally reaches the clinic at Y which is\nabout 650 m due West of C. With respect to the clinic at Y, the actual direction of the doctor’s house at X\nis :",
+  "options": [
+   "South‑West",
+   "North‑East",
+   "South‑East",
+   "North‑West"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q70",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following look after and guard the ants’ nest ?",
+  "options": [
+   "Soldier Ants",
+   "Pharaoh Ant",
+   "Queen Ant",
+   "Worker Ants"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q71",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements :\n(i) Dr. Beaumont is the person who on the basis of his experiments found many secrets\nabout digestion of food.\n(ii) He found that a stomach churns the food to digest it with the help of digestive juices\nsecreted by it.\n(iii) He also found that the juice in our stomach is basic.\n(iv) Dr. Beaumont did experiments on the stomach of the same person for nineteen years.\nThe correct statements are :",
+  "options": [
+   "(ii) and (iv)",
+   "(i) and (iii)",
+   "(i) and (iv)",
+   "(i) and (ii)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q72",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "Consider the following statements and select which one of the statements is not correct.",
+  "options": [
+   "A herd usually has 10 to 12 female elephants and young ones.",
+   "Oldest female elephant is the leader of the herd.",
+   "An elephant herd has only females and baby elephants.",
+   "Male elephants leave the herd when they are 24‑25 years old."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q73",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Gandhiji went on a long march called ‘Dandi March’ in 1930 to break the Salt law imposed by the British.\nHis march (yatra) was from ___________ to ___________ in Gujarat.",
+  "options": [
+   "Dandi seashore, Ahmedabad",
+   "Ahmedabad, Dandi seashore",
+   "Ahmedabad, Gandhi Nagar",
+   "Gandhi Nagar, Sabarmati"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q74",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Sometimes, kings got their orders inscribed so that people could see, read and obey them.\nReason (A) : There are other kinds of inscriptions as well where kings and queens recorded what they did.",
+  "options": [
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "(A) is false, but (R) is true.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q75",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Solar energy and Tidal energy are called renewable energy sources.\nReason (R) : Non‑renewable energy sources take thousands of years to be renewed.",
+  "options": [
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "(A) is true, but (R) is false.",
+   "(A) is false, but (R) is true."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q76",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "Dev is teaching environmental issues to class V children. He takes the children of his class for field trips.\nFor assessment of children, he seeks to use an assessment tool that clearly indicates achievement criteria in\nall components of children’s work of any kind, from written to oral. Which of the following is an assessment\ntool ?",
+  "options": [
+   "Rating Scale",
+   "Rubrics",
+   "Narratives of teachers",
+   "Check‑list"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q77",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "For studying environmental issues, a teacher tells the story of the stomach of the mosquito in the words of a\nscientist. Which of the following is the most appropriate reason to have this story in the textbook ?",
+  "options": [
+   "Telling children what the scientific process is and after which tireless efforts the scientists complete their discovery.",
+   "Very small bacteria are seen with a microscope.",
+   "Malaria spreads only through mosquitoes.",
+   "Ronald Ross got a big prize in the field of medicine in 1902."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q78",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following should not be the most appropriate while studying the world around as ?",
+  "options": [
+   "Teacher centered approach",
+   "Development of qualities like problem solving",
+   "Development of positive attitude and values",
+   "Child centered approach"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q79",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Conversations with people with different understanding on the same subject make us feel\nthe need to think more critically so that our knowledge is refined.\nReason (R) : According to constructivism, the process of knowledge creation is basically a social process,\nin which the views and beliefs of others play an important role.",
+  "options": [
+   "(A) is true, but (R) is false.",
+   "(A) is false, but (R) is true.",
+   "Both (A) and (R) are correct, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q80",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following should be an objective of studying the environment by children ? Fill in the blanks\ngiven in this objective by choosing the appropriate options given below in the correct order :\nTo enhance the child’s ____________ understanding and efficiency so that curiosity about ____________\nfacts is awakened in him, which is helpful in moving from ____________ environment to ____________\nenvironment.",
+  "options": [
+   "Psychodynamic, Familial, Social, Natural",
+   "Cognitive, Social, Familial, Extended",
+   "Social, Cognitive, Extended, Familial",
+   "Emotional, Natural, Cultural, Social"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q81",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is not the appropriate indicator for assessment in studying environmental issues ?",
+  "options": [
+   "Discussion",
+   "Observation",
+   "Analysis",
+   "Remembering"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q82",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "A good EVS teacher always talks about environmental issues by taking examples from the children’s\nenvironment. This environment of children helps a lot in their learning. This environment of the child is\n____________.",
+  "options": [
+   "Tertiary context",
+   "Secondary context",
+   "Natural context",
+   "Primary context"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q83",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "Many messages related to the environment can be given through puppets, but for this, the teacher should\ntrain the children and develop special skills. Which of the following strategies by the teacher for making\npuppets in the classroom can motivate the children to make puppets ?\n(i) Make small groups of children so that fear and hesitation can be removed from among them.\n(ii) Promote the development of children’s self‑confidence and positive thinking skills.\n(iii) Create a structured environment for the children in the classroom.\n(iv) Create a competitive environment for puppet making in the class.\nChoose the correct option :",
+  "options": [
+   "(i) and (iv)",
+   "(ii) and (iii)",
+   "(i) and (ii)",
+   "(iii) and (iv)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q84",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "As per the theme “Travel” given in NCERT textbook, children are made to understand the technology,\ndesign, use of metals, etc. of the olden times through historical buildings. Which general objective of\nstudying the environment is being achieved through this theme ?",
+  "options": [
+   "Making a report on how the survey of the buildings is done",
+   "Estimating and measuring work as a preparatory step, keeping in view the development of quantitative skills in later stages",
+   "Filling out the map of historical buildings",
+   "Connecting children with the experiences of identifying directions"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q85",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "The curriculum of EVS can be made much richer and more creative only if it is based on the principle of\nmoving from the concrete to the abstract. Which of the following is indicating the principle of concrete to\nabstract in the context of learning EVS ?\n(i) The knowledge of the class should be linked to the children’s own life experience.\n(ii) The natural and social environment of the child should be explained first.\n(iii) Emphasis should be placed on the need to protect the child’s natural environment.\n(iv) Emphasis should be given on the participation of children in the knowledge construction of\nchildren.\nChoose the correct option :",
+  "options": [
+   "(i) and (iv)",
+   "(i) only",
+   "(ii) only",
+   "(ii) and (iii)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q86",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Which one of the following learning indicators is related to the “expression” area of assessment ?",
+  "options": [
+   "Expressing ideas through pictures",
+   "Participation",
+   "Hypothesising",
+   "Prediction"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q87",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : In environmental studies, the actions of children are not to be judged as right/wrong.\nChildren should get a chance to express their views, report observations and express their own experiences.\nSuch a recommendation has been made by the National Curriculum Framework 2005 and 2023.\nReason (R) : The National Curriculum Framework 2005 and 2023 recommend qualitative assessment of\nchildren.",
+  "options": [
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+   "(A) is false, but (R) is true.",
+   "Both (A) and (R) are correct, but (R) is not the correct explanation of (A).",
+   "(A) is true, but (R) is false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q88",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "Experiments with water develop various process skills in children. Which one of the following is not a\nprocess skill ?",
+  "options": [
+   "Retrieving facts",
+   "Analyzing",
+   "Discussion",
+   "Drawing conclusions"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q89",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "Which one of the following sub‑themes related to “Food” should be most suitable for class III children ?",
+  "options": [
+   "Cooking food and eating with family",
+   "What carnivorous animals eat ?",
+   "When food gets spoiled",
+   "From farm to market"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iii-q90",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "Many social issues have been kept in the NCERT Environmental Studies textbooks like who does the\ncleaning in the school/house, with whom the children share water/food. For such social issues, what should\nbe the pedagogy of studying environment ?\n(i) The teacher should not impose his/her views on the children about what is right and what\nis wrong.\n(ii) Allow free sharing of children’s experiences and ideas.\n(iii) Such social issues should definitely be discussed in the class but should not be discussed\ntoo much.\n(iv) Children feel that such experiences have happened not only to them.\nChoose the correct option :",
+  "options": [
+   "(i), (ii) and (iv)",
+   "(ii), (iii) and (iv)",
+   "(i), (ii) and (iii)",
+   "(i), (iii) and (iv)"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q91",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 91,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher of class III gives her sudents unseen passage worksheets, writing tasks, picture description\nactivities, recitation and storytelling by them across the term. She has recorded the performance of the\nlearners to include in the overall performance assessment of the learners. This record of assessment is\nknown as :",
+  "options": [
+   "Portfolio",
+   "Summative assessment",
+   "Formative assessment",
+   "Performance"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q92",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 92,
+  "part": "IV",
+  "context": null,
+  "question": "A child reads a storybook of her interest. This type of reading is referred to as :",
+  "options": [
+   "Extensive reading",
+   "Intensive reading",
+   "Skimming",
+   "Scanning"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q93",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 93,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following should not be the objective of reading stories at foundational stage ?",
+  "options": [
+   "Explicitly tell moral values",
+   "Enhance reading skills",
+   "Develop culture of reading",
+   "Enhance vocabulary"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q94",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 94,
+  "part": "IV",
+  "context": null,
+  "question": "A child reads an unseen passage. He is expected to answer the questions that follow. This type of reading is\nreferred to as :",
+  "options": [
+   "Skimming",
+   "Scanning",
+   "Exclusive reading",
+   "Extensive reading"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q95",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 95,
+  "part": "IV",
+  "context": null,
+  "question": "Read the following statements about reading skills.\nA. Reading is just the ability to decode.\nB. Children learn to read through involvement in the act of reading.\nWhich of the above statements is/are True/False ?",
+  "options": [
+   "Only B is true.",
+   "Only A is true.",
+   "Both A and B are true.",
+   "Both A and B are false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q96",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 96,
+  "part": "IV",
+  "context": null,
+  "question": "In process writing approach, pre‑writing is :",
+  "options": [
+   "One element of the writing process during which writers consider what they have written and make changes in the content.",
+   "One element of the writing process during which writers generate potential topics and writing ideas.",
+   "One element of the writing process during which writers formally share their work with a wider audience.",
+   "One element of the writing process during which writers capture preliminary ideas."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q97",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 97,
+  "part": "IV",
+  "context": null,
+  "question": "A classroom makes the learners notice language through various means, viz. on the wall, class library, audio\nand videos. This can be described as :",
+  "options": [
+   "Language comprehension",
+   "Input‑rich environment",
+   "Language practice through senses",
+   "Language acquisition"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q98",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 98,
+  "part": "IV",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Language is an effective tool for communication.\nReason (R) : Language helps to convey social messages.",
+  "options": [
+   "(A) is true, but (R) false.",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "(R) is true, but (A) is false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q99",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 99,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher does actions which learners follow as directed and learners are not expected to speak or use\nlanguage. What is this method known as ?",
+  "options": [
+   "Dramatics",
+   "Total Physical Response",
+   "Communicative approach",
+   "Imitation method"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q100",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 100,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher believes that free writing will help her students to strengthen their language skills. Free writing\ncan be understood as writing that :",
+  "options": [
+   "is taken from any free source.",
+   "is based on noting down everything that comes to the mind, without concern for form, style or grammar.",
+   "is based on free drawing.",
+   "is planned and written for a free source, with focus on grammatically correct sentences."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q101",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 101,
+  "part": "IV",
+  "context": null,
+  "question": "Which approach makes use of carefully selected and graded items ?",
+  "options": [
+   "Structural approach",
+   "Constructivism approach",
+   "Skill‑based approach",
+   "Communicative approach"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q102",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 102,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is a characteristic of the language disorder ‘Dyslexia’ ?",
+  "options": [
+   "Inconsistent spacing between letters/words",
+   "Reversals in reading",
+   "Difficulty forming letter shapes",
+   "Students have good verbal but poor writing skills"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q103",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 103,
+  "part": "IV",
+  "context": null,
+  "question": "Which of the following principles of emerging literacy is not supported by Vygotsky ?",
+  "options": [
+   "Child‑directed exploration",
+   "Cooperative learning",
+   "Adult‑guided learning",
+   "Drill and practice"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q104",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 104,
+  "part": "IV",
+  "context": null,
+  "question": "Comprehensible input includes :",
+  "options": [
+   "Using a variety of techniques such as gestures, body language, pictures, and objects.",
+   "Objectives displayed in the classroom.",
+   "Grouping students appropriately.",
+   "The syllabus and language objectives displayed for the parents to ensure what is being taught to their children."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q105",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 105,
+  "part": "IV",
+  "context": null,
+  "question": "The deductive approach to teaching grammar says we should first ___________.",
+  "options": [
+   "present rules",
+   "provide practice in communication",
+   "provide practice through drills",
+   "present examples"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q106",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 106,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 106 to 114) by selecting\nthe correct/most appropriate options.\nLata stood outside the hall for a minute. Sunlight poured onto the stone steps. The edge of her middle finger\nwas smeared with dark blue ink, and she looked at it, frowning. She was close to tears.\nOther English students stood on the steps and chatted. A post‑mortem of the paper was being held, and it was\ndominated by an optimistic and chubby girl who was ticking off on her fingers the various points she had\nanswered correctly.\n‘This is one paper I know I have done really well,’ she said. ‘Especially the ‘King Lear’ question. I think that\nthe answer was ‘Yes’.’ Others were looking excited or depressed. Everyone agreed that several of the questions\nwere far harder than they had needed to be. A knot of history students stood not far away, discussing their paper,\nwhich had been held simultaneously in the same building. One of them was the young man who had brought\nhimself to Lata’s attention in the Imperial Book Depot, and he was looking a little worried. He had spent a great\ndeal of time these last few months in extra‑curricular activities — particularly cricket — and this had taken its\ntoll upon his performance.\nLata walked to a bench beneath the gulmohar tree and sat down to collect herself. When she got home for\nlunch, she would be pestered with a hundred questions about how well she had done. She looked down at the red\nflowers that lay scattered at her feet. In her head, she could still hear the buzzing of the fly.\nThe young man, though he had been talking to his classmates, had noticed her walking down the steps. When\nshe sat down on the far bench under the tree, he decided to have a word with her. He told his friends that he had\nto go home for lunch — that his father would be waiting for him — and hurried along the path past the gulmohar.\nAs he came to the bench, he uttered an exclamation of surprise and stopped.",
+  "question": "Why was Lata frowning ?",
+  "options": [
+   "Because she had not done well in the examination.",
+   "Because she had quarrelled with her friend.",
+   "Because she had been scolded by her parents.",
+   "Because she could not take the examination."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q107",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 107,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 106 to 114) by selecting\nthe correct/most appropriate options.\nLata stood outside the hall for a minute. Sunlight poured onto the stone steps. The edge of her middle finger\nwas smeared with dark blue ink, and she looked at it, frowning. She was close to tears.\nOther English students stood on the steps and chatted. A post‑mortem of the paper was being held, and it was\ndominated by an optimistic and chubby girl who was ticking off on her fingers the various points she had\nanswered correctly.\n‘This is one paper I know I have done really well,’ she said. ‘Especially the ‘King Lear’ question. I think that\nthe answer was ‘Yes’.’ Others were looking excited or depressed. Everyone agreed that several of the questions\nwere far harder than they had needed to be. A knot of history students stood not far away, discussing their paper,\nwhich had been held simultaneously in the same building. One of them was the young man who had brought\nhimself to Lata’s attention in the Imperial Book Depot, and he was looking a little worried. He had spent a great\ndeal of time these last few months in extra‑curricular activities — particularly cricket — and this had taken its\ntoll upon his performance.\nLata walked to a bench beneath the gulmohar tree and sat down to collect herself. When she got home for\nlunch, she would be pestered with a hundred questions about how well she had done. She looked down at the red\nflowers that lay scattered at her feet. In her head, she could still hear the buzzing of the fly.\nThe young man, though he had been talking to his classmates, had noticed her walking down the steps. When\nshe sat down on the far bench under the tree, he decided to have a word with her. He told his friends that he had\nto go home for lunch — that his father would be waiting for him — and hurried along the path past the gulmohar.\nAs he came to the bench, he uttered an exclamation of surprise and stopped.",
+  "question": "Which exam had Lata taken ?",
+  "options": [
+   "History",
+   "French literature",
+   "Physical Science",
+   "English literature"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q108",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 108,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 106 to 114) by selecting\nthe correct/most appropriate options.\nLata stood outside the hall for a minute. Sunlight poured onto the stone steps. The edge of her middle finger\nwas smeared with dark blue ink, and she looked at it, frowning. She was close to tears.\nOther English students stood on the steps and chatted. A post‑mortem of the paper was being held, and it was\ndominated by an optimistic and chubby girl who was ticking off on her fingers the various points she had\nanswered correctly.\n‘This is one paper I know I have done really well,’ she said. ‘Especially the ‘King Lear’ question. I think that\nthe answer was ‘Yes’.’ Others were looking excited or depressed. Everyone agreed that several of the questions\nwere far harder than they had needed to be. A knot of history students stood not far away, discussing their paper,\nwhich had been held simultaneously in the same building. One of them was the young man who had brought\nhimself to Lata’s attention in the Imperial Book Depot, and he was looking a little worried. He had spent a great\ndeal of time these last few months in extra‑curricular activities — particularly cricket — and this had taken its\ntoll upon his performance.\nLata walked to a bench beneath the gulmohar tree and sat down to collect herself. When she got home for\nlunch, she would be pestered with a hundred questions about how well she had done. She looked down at the red\nflowers that lay scattered at her feet. In her head, she could still hear the buzzing of the fly.\nThe young man, though he had been talking to his classmates, had noticed her walking down the steps. When\nshe sat down on the far bench under the tree, he decided to have a word with her. He told his friends that he had\nto go home for lunch — that his father would be waiting for him — and hurried along the path past the gulmohar.\nAs he came to the bench, he uttered an exclamation of surprise and stopped.",
+  "question": "Which of the following statements is True/False ?\nA. Lata had done well in the examination.\nB. She feared she would be asked how she had fared in the examination at home.",
+  "options": [
+   "Both A and B are true.",
+   "Both A and B are false.",
+   "B is true but A is false.",
+   "A is true but B is false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q109",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 109,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 106 to 114) by selecting\nthe correct/most appropriate options.\nLata stood outside the hall for a minute. Sunlight poured onto the stone steps. The edge of her middle finger\nwas smeared with dark blue ink, and she looked at it, frowning. She was close to tears.\nOther English students stood on the steps and chatted. A post‑mortem of the paper was being held, and it was\ndominated by an optimistic and chubby girl who was ticking off on her fingers the various points she had\nanswered correctly.\n‘This is one paper I know I have done really well,’ she said. ‘Especially the ‘King Lear’ question. I think that\nthe answer was ‘Yes’.’ Others were looking excited or depressed. Everyone agreed that several of the questions\nwere far harder than they had needed to be. A knot of history students stood not far away, discussing their paper,\nwhich had been held simultaneously in the same building. One of them was the young man who had brought\nhimself to Lata’s attention in the Imperial Book Depot, and he was looking a little worried. He had spent a great\ndeal of time these last few months in extra‑curricular activities — particularly cricket — and this had taken its\ntoll upon his performance.\nLata walked to a bench beneath the gulmohar tree and sat down to collect herself. When she got home for\nlunch, she would be pestered with a hundred questions about how well she had done. She looked down at the red\nflowers that lay scattered at her feet. In her head, she could still hear the buzzing of the fly.\nThe young man, though he had been talking to his classmates, had noticed her walking down the steps. When\nshe sat down on the far bench under the tree, he decided to have a word with her. He told his friends that he had\nto go home for lunch — that his father would be waiting for him — and hurried along the path past the gulmohar.\nAs he came to the bench, he uttered an exclamation of surprise and stopped.",
+  "question": "Which of the following statements is True/False ?\nA. Some history students too were discussing their paper.\nB. The young man too had not fared well in his exam.",
+  "options": [
+   "Both A and B are true.",
+   "Both A and B are false.",
+   "A is true but B is false.",
+   "B is true but A is false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q110",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 110,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 106 to 114) by selecting\nthe correct/most appropriate options.\nLata stood outside the hall for a minute. Sunlight poured onto the stone steps. The edge of her middle finger\nwas smeared with dark blue ink, and she looked at it, frowning. She was close to tears.\nOther English students stood on the steps and chatted. A post‑mortem of the paper was being held, and it was\ndominated by an optimistic and chubby girl who was ticking off on her fingers the various points she had\nanswered correctly.\n‘This is one paper I know I have done really well,’ she said. ‘Especially the ‘King Lear’ question. I think that\nthe answer was ‘Yes’.’ Others were looking excited or depressed. Everyone agreed that several of the questions\nwere far harder than they had needed to be. A knot of history students stood not far away, discussing their paper,\nwhich had been held simultaneously in the same building. One of them was the young man who had brought\nhimself to Lata’s attention in the Imperial Book Depot, and he was looking a little worried. He had spent a great\ndeal of time these last few months in extra‑curricular activities — particularly cricket — and this had taken its\ntoll upon his performance.\nLata walked to a bench beneath the gulmohar tree and sat down to collect herself. When she got home for\nlunch, she would be pestered with a hundred questions about how well she had done. She looked down at the red\nflowers that lay scattered at her feet. In her head, she could still hear the buzzing of the fly.\nThe young man, though he had been talking to his classmates, had noticed her walking down the steps. When\nshe sat down on the far bench under the tree, he decided to have a word with her. He told his friends that he had\nto go home for lunch — that his father would be waiting for him — and hurried along the path past the gulmohar.\nAs he came to the bench, he uttered an exclamation of surprise and stopped.",
+  "question": "‘... the young man who had brought himself to Lata’s attention ...’\nIdentify the clause in the underlined part of the sentence.",
+  "options": [
+   "Principal Clause",
+   "Adjective Clause",
+   "Adverb Clause",
+   "Noun Clause"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q111",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 111,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 106 to 114) by selecting\nthe correct/most appropriate options.\nLata stood outside the hall for a minute. Sunlight poured onto the stone steps. The edge of her middle finger\nwas smeared with dark blue ink, and she looked at it, frowning. She was close to tears.\nOther English students stood on the steps and chatted. A post‑mortem of the paper was being held, and it was\ndominated by an optimistic and chubby girl who was ticking off on her fingers the various points she had\nanswered correctly.\n‘This is one paper I know I have done really well,’ she said. ‘Especially the ‘King Lear’ question. I think that\nthe answer was ‘Yes’.’ Others were looking excited or depressed. Everyone agreed that several of the questions\nwere far harder than they had needed to be. A knot of history students stood not far away, discussing their paper,\nwhich had been held simultaneously in the same building. One of them was the young man who had brought\nhimself to Lata’s attention in the Imperial Book Depot, and he was looking a little worried. He had spent a great\ndeal of time these last few months in extra‑curricular activities — particularly cricket — and this had taken its\ntoll upon his performance.\nLata walked to a bench beneath the gulmohar tree and sat down to collect herself. When she got home for\nlunch, she would be pestered with a hundred questions about how well she had done. She looked down at the red\nflowers that lay scattered at her feet. In her head, she could still hear the buzzing of the fly.\nThe young man, though he had been talking to his classmates, had noticed her walking down the steps. When\nshe sat down on the far bench under the tree, he decided to have a word with her. He told his friends that he had\nto go home for lunch — that his father would be waiting for him — and hurried along the path past the gulmohar.\nAs he came to the bench, he uttered an exclamation of surprise and stopped.",
+  "question": "‘The edge of her middle finger ...’\nName the Part of Speech of the underlined word in the given sentence part.",
+  "options": [
+   "Noun",
+   "Pronoun",
+   "Preposition",
+   "Adjective"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q112",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 112,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 106 to 114) by selecting\nthe correct/most appropriate options.\nLata stood outside the hall for a minute. Sunlight poured onto the stone steps. The edge of her middle finger\nwas smeared with dark blue ink, and she looked at it, frowning. She was close to tears.\nOther English students stood on the steps and chatted. A post‑mortem of the paper was being held, and it was\ndominated by an optimistic and chubby girl who was ticking off on her fingers the various points she had\nanswered correctly.\n‘This is one paper I know I have done really well,’ she said. ‘Especially the ‘King Lear’ question. I think that\nthe answer was ‘Yes’.’ Others were looking excited or depressed. Everyone agreed that several of the questions\nwere far harder than they had needed to be. A knot of history students stood not far away, discussing their paper,\nwhich had been held simultaneously in the same building. One of them was the young man who had brought\nhimself to Lata’s attention in the Imperial Book Depot, and he was looking a little worried. He had spent a great\ndeal of time these last few months in extra‑curricular activities — particularly cricket — and this had taken its\ntoll upon his performance.\nLata walked to a bench beneath the gulmohar tree and sat down to collect herself. When she got home for\nlunch, she would be pestered with a hundred questions about how well she had done. She looked down at the red\nflowers that lay scattered at her feet. In her head, she could still hear the buzzing of the fly.\nThe young man, though he had been talking to his classmates, had noticed her walking down the steps. When\nshe sat down on the far bench under the tree, he decided to have a word with her. He told his friends that he had\nto go home for lunch — that his father would be waiting for him — and hurried along the path past the gulmohar.\nAs he came to the bench, he uttered an exclamation of surprise and stopped.",
+  "question": "‘... how well she had done.’\nIdentify the tense of the given expression.",
+  "options": [
+   "Present Perfect Tense",
+   "Simple Past Tense",
+   "Past Perfect Tense",
+   "Simple Future Tense"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q113",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 113,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 106 to 114) by selecting\nthe correct/most appropriate options.\nLata stood outside the hall for a minute. Sunlight poured onto the stone steps. The edge of her middle finger\nwas smeared with dark blue ink, and she looked at it, frowning. She was close to tears.\nOther English students stood on the steps and chatted. A post‑mortem of the paper was being held, and it was\ndominated by an optimistic and chubby girl who was ticking off on her fingers the various points she had\nanswered correctly.\n‘This is one paper I know I have done really well,’ she said. ‘Especially the ‘King Lear’ question. I think that\nthe answer was ‘Yes’.’ Others were looking excited or depressed. Everyone agreed that several of the questions\nwere far harder than they had needed to be. A knot of history students stood not far away, discussing their paper,\nwhich had been held simultaneously in the same building. One of them was the young man who had brought\nhimself to Lata’s attention in the Imperial Book Depot, and he was looking a little worried. He had spent a great\ndeal of time these last few months in extra‑curricular activities — particularly cricket — and this had taken its\ntoll upon his performance.\nLata walked to a bench beneath the gulmohar tree and sat down to collect herself. When she got home for\nlunch, she would be pestered with a hundred questions about how well she had done. She looked down at the red\nflowers that lay scattered at her feet. In her head, she could still hear the buzzing of the fly.\nThe young man, though he had been talking to his classmates, had noticed her walking down the steps. When\nshe sat down on the far bench under the tree, he decided to have a word with her. He told his friends that he had\nto go home for lunch — that his father would be waiting for him — and hurried along the path past the gulmohar.\nAs he came to the bench, he uttered an exclamation of surprise and stopped.",
+  "question": "‘A knot of history students ...’\nWhat does ‘knot’ mean in this expression ?",
+  "options": [
+   "group",
+   "string",
+   "loop",
+   "joint"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q114",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 114,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 106 to 114) by selecting\nthe correct/most appropriate options.\nLata stood outside the hall for a minute. Sunlight poured onto the stone steps. The edge of her middle finger\nwas smeared with dark blue ink, and she looked at it, frowning. She was close to tears.\nOther English students stood on the steps and chatted. A post‑mortem of the paper was being held, and it was\ndominated by an optimistic and chubby girl who was ticking off on her fingers the various points she had\nanswered correctly.\n‘This is one paper I know I have done really well,’ she said. ‘Especially the ‘King Lear’ question. I think that\nthe answer was ‘Yes’.’ Others were looking excited or depressed. Everyone agreed that several of the questions\nwere far harder than they had needed to be. A knot of history students stood not far away, discussing their paper,\nwhich had been held simultaneously in the same building. One of them was the young man who had brought\nhimself to Lata’s attention in the Imperial Book Depot, and he was looking a little worried. He had spent a great\ndeal of time these last few months in extra‑curricular activities — particularly cricket — and this had taken its\ntoll upon his performance.\nLata walked to a bench beneath the gulmohar tree and sat down to collect herself. When she got home for\nlunch, she would be pestered with a hundred questions about how well she had done. She looked down at the red\nflowers that lay scattered at her feet. In her head, she could still hear the buzzing of the fly.\nThe young man, though he had been talking to his classmates, had noticed her walking down the steps. When\nshe sat down on the far bench under the tree, he decided to have a word with her. He told his friends that he had\nto go home for lunch — that his father would be waiting for him — and hurried along the path past the gulmohar.\nAs he came to the bench, he uttered an exclamation of surprise and stopped.",
+  "question": "‘A post‑mortem of the paper was being held ...’\nIdentify the literary device used in the expression.",
+  "options": [
+   "Simile",
+   "Hyperbole",
+   "Parallelism",
+   "Metaphor"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q115",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 115,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 115 to 120) by selecting\nthe correct/most appropriate options.\nMy mother twisted through and through\ngroaning on a mat\nMy father, sceptic, rationalist,\ntrying every curse and blessing,\npowder, mixture, herb and hybrid.\nHe even poured a little paraffin\nupon the bitten toe and put a match to it.\nI watched the flame feeding on my mother\nI watched the holy man perform the rites\nto tame the poison with an incantation.\nAfter twenty hours\nit lost its sting.\n....\n....\n....\nMy mother only said\nThank God the scorpion picked on me\nand spared my children.",
+  "question": "Who is the narrator in the poem ?",
+  "options": [
+   "The poet",
+   "A villager",
+   "A common man",
+   "The reader"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q116",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 116,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 115 to 120) by selecting\nthe correct/most appropriate options.\nMy mother twisted through and through\ngroaning on a mat\nMy father, sceptic, rationalist,\ntrying every curse and blessing,\npowder, mixture, herb and hybrid.\nHe even poured a little paraffin\nupon the bitten toe and put a match to it.\nI watched the flame feeding on my mother\nI watched the holy man perform the rites\nto tame the poison with an incantation.\nAfter twenty hours\nit lost its sting.\n....\n....\n....\nMy mother only said\nThank God the scorpion picked on me\nand spared my children.",
+  "question": "What was the condition of the mother ?",
+  "options": [
+   "She was in acute pain.",
+   "She had high fever.",
+   "She had recovered from illness.",
+   "She was hale and hearty."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q117",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 117,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 115 to 120) by selecting\nthe correct/most appropriate options.\nMy mother twisted through and through\ngroaning on a mat\nMy father, sceptic, rationalist,\ntrying every curse and blessing,\npowder, mixture, herb and hybrid.\nHe even poured a little paraffin\nupon the bitten toe and put a match to it.\nI watched the flame feeding on my mother\nI watched the holy man perform the rites\nto tame the poison with an incantation.\nAfter twenty hours\nit lost its sting.\n....\n....\n....\nMy mother only said\nThank God the scorpion picked on me\nand spared my children.",
+  "question": "By conviction, the father was ____________.",
+  "options": [
+   "a confirmed atheist",
+   "a devotee of God",
+   "an upholder of reason and rationality",
+   "a believer in destiny"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q118",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 118,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 115 to 120) by selecting\nthe correct/most appropriate options.\nMy mother twisted through and through\ngroaning on a mat\nMy father, sceptic, rationalist,\ntrying every curse and blessing,\npowder, mixture, herb and hybrid.\nHe even poured a little paraffin\nupon the bitten toe and put a match to it.\nI watched the flame feeding on my mother\nI watched the holy man perform the rites\nto tame the poison with an incantation.\nAfter twenty hours\nit lost its sting.\n....\n....\n....\nMy mother only said\nThank God the scorpion picked on me\nand spared my children.",
+  "question": "The mother thanked God for ____________.",
+  "options": [
+   "her quick recovery",
+   "sparing her children",
+   "being able to get a doctor in time",
+   "escaping the scorpion’s bite"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q119",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 119,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 115 to 120) by selecting\nthe correct/most appropriate options.\nMy mother twisted through and through\ngroaning on a mat\nMy father, sceptic, rationalist,\ntrying every curse and blessing,\npowder, mixture, herb and hybrid.\nHe even poured a little paraffin\nupon the bitten toe and put a match to it.\nI watched the flame feeding on my mother\nI watched the holy man perform the rites\nto tame the poison with an incantation.\nAfter twenty hours\nit lost its sting.\n....\n....\n....\nMy mother only said\nThank God the scorpion picked on me\nand spared my children.",
+  "question": "Which literary device has been used in the expression : ‘to tame the poison’ ?",
+  "options": [
+   "Metaphor",
+   "Anaphora",
+   "Oxymoron",
+   "Simile"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-iv-q120",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 120,
+  "part": "IV",
+  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 115 to 120) by selecting\nthe correct/most appropriate options.\nMy mother twisted through and through\ngroaning on a mat\nMy father, sceptic, rationalist,\ntrying every curse and blessing,\npowder, mixture, herb and hybrid.\nHe even poured a little paraffin\nupon the bitten toe and put a match to it.\nI watched the flame feeding on my mother\nI watched the holy man perform the rites\nto tame the poison with an incantation.\nAfter twenty hours\nit lost its sting.\n....\n....\n....\nMy mother only said\nThank God the scorpion picked on me\nand spared my children.",
+  "question": "Which figure of speech is there in ‘the flame feeding on my mother’ ?",
+  "options": [
+   "Simile",
+   "Personification",
+   "Irony",
+   "Alliteration"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q121",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 121,
+  "part": "V",
+  "context": null,
+  "question": "Where had Venkatashami gone ?",
+  "options": [
+   "He had gone to the city for work.",
+   "He had gone for higher studies.",
+   "He had gone into hiding.",
+   "He had eloped with a girl."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q122",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 122,
+  "part": "V",
+  "context": null,
+  "question": "When Venkatashami was brought back home, _____________.",
+  "options": [
+   "he looked hale and hearty",
+   "he was running high fever",
+   "he looked the same as he had left",
+   "he looked weak and emaciated"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q123",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 123,
+  "part": "V",
+  "context": null,
+  "question": "What was Venkatashami’s attitude towards the girl ?",
+  "options": [
+   "He did not care for her.",
+   "He deserted her and came home.",
+   "He was indifferent towards her.",
+   "He loved her passionately."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q124",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 124,
+  "part": "V",
+  "context": null,
+  "question": "What was Venkatashami’s final fate ?",
+  "options": [
+   "He returned home to live a long life.",
+   "He suffered from a mysterious illness all his life.",
+   "He migrated and lived in another city .",
+   "He died a tragic death."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q125",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 125,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following statements is True/False ?\nA. The family was willing to marry Venkatashami to the Dombara girl.\nB. Venkatashami came home on his own accord.",
+  "options": [
+   "Both A and B are true.",
+   "Both A and B are false.",
+   "B is true but A is false.",
+   "A is true but B is false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q126",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 126,
+  "part": "V",
+  "context": null,
+  "question": "What literary device has been used in the expression ‘... like a flash of lightning among the clouds’ ?",
+  "options": [
+   "Hyperbole",
+   "Paradox",
+   "Simile",
+   "Parallelism"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q127",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 127,
+  "part": "V",
+  "context": null,
+  "question": "Identify the tense of the given expression : ‘... led him astray.’",
+  "options": [
+   "Past Continuous",
+   "Simple Present",
+   "Past Perfect",
+   "Simple Past"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q128",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 128,
+  "part": "V",
+  "context": null,
+  "question": "Choose the word nearest in meaning to ‘ramble’.",
+  "options": [
+   "jump",
+   "walk",
+   "quieten",
+   "wander Directions : Answer the following questions by selecting the correct/most appropriate option."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q129",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 129,
+  "part": "V",
+  "context": null,
+  "question": "Read the following statements.\nA. Writing experiences promote reading comprehension.\nB. Writing helps in developing vocabulary knowledge.\nWhich of the above statements is/are true for importance of writing in early years ?",
+  "options": [
+   "Both A and B are true.",
+   "Only B is true.",
+   "Both A and B are false.",
+   "Only A is true."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q130",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 130,
+  "part": "V",
+  "context": null,
+  "question": "A teacher of class III wants to conduct a pre‑writing activity as a part of the writing task assigned to\nstudents. Which of the following activity cannot be conducted as a pre‑writing activity ?",
+  "options": [
+   "Revising the drafts of their partners",
+   "Talking to their partner on ideas related to the topic",
+   "Brainstorming ideas, and jotting them on the board",
+   "Giving reading material related to the topic"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q131",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 131,
+  "part": "V",
+  "context": null,
+  "question": "A reading activity in which learners hear or read different parts of a text, then exchange information with\nothers in order to complete a task, is referred to as :",
+  "options": [
+   "Running dictation",
+   "Jigsaw dictation",
+   "Running text",
+   "Dumb charades"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q132",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 132,
+  "part": "V",
+  "context": null,
+  "question": "Navomita, a teacher of class II, has maintained a classroom library and she encourages the students to read\nstories.\nThis practice should be followed to _____________.",
+  "options": [
+   "explicitly discuss and memorize moral values of the stories",
+   "develop a culture of reading",
+   "make students memorize more stories",
+   "keep students busy for a long time while the teacher completes her pending work"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q133",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 133,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following is true for emergent literacy ?",
+  "options": [
+   "Literacy begins with memorizing of rhymes.",
+   "Literacy begins with writing of alphabets.",
+   "Literacy comes as naturally as crawling and jumping.",
+   "Literacy emerges before children are formally taught to read."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q134",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 134,
+  "part": "V",
+  "context": null,
+  "question": "‘Peer review’ is understood as an important strategy for improving students’ writing process. The purpose of\n‘peer review’ is to :",
+  "options": [
+   "connect ideas and build paragraphs for writing.",
+   "help the teacher in evaluation of writing of students.",
+   "offer formative feedback to their peers, which further helps them to improve their drafts.",
+   "encourage in finding faults of their peers."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q135",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 135,
+  "part": "V",
+  "context": null,
+  "question": "Read the following statements :\nA. Dialect is a variety of a language, spoken in one part of a country.\nB. Languages have written literature but dialects have oral tradition.\nWhich of these statements is/are linguistically correct about language and dialect ?",
+  "options": [
+   "Only A is true.",
+   "Both A and B are true.",
+   "Both A and B are false.",
+   "Only B is true."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q136",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 136,
+  "part": "V",
+  "context": null,
+  "question": "“Understands and uses new words” can be a rubric for assessing :",
+  "options": [
+   "Pronunciation",
+   "Grammar",
+   "Fluency",
+   "Vocabulary"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q137",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 137,
+  "part": "V",
+  "context": null,
+  "question": "A teacher of class III asks the children to draw a story as she narrates it. Through this activity, which\nlanguage skill can be assessed ?",
+  "options": [
+   "Reading Skill",
+   "Speaking Skill",
+   "Listening Skill",
+   "Writing Skill"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q138",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 138,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following about language development is supported by Piaget ?",
+  "options": [
+   "The development of language is a cause, not a consequence of cognitive development.",
+   "Certain language concepts must be taught when the child has reached the appropriate stage of cognitive maturity.",
+   "Children need to memorize grammatical rules in order to learn a language.",
+   "Language development is just like habit formation."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q139",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 139,
+  "part": "V",
+  "context": null,
+  "question": "The basic premise of Vygotskian principles does not include :",
+  "options": [
+   "Zone of proximal development",
+   "Enculturation",
+   "Scaffolding",
+   "Assimilation"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q140",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 140,
+  "part": "V",
+  "context": null,
+  "question": "The idea that ‘The language provides the framework for our thoughts’ is supported by :",
+  "options": [
+   "Jean Piaget",
+   "Jerome Bruner",
+   "Sapir‑Whorf Hypothesis",
+   "Noam Chomsky"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q141",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 141,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following is the characteristic of the learning disorder ‘Dysgraphia’ ?",
+  "options": [
+   "Difficulty forming letter shapes",
+   "Reversals in writing",
+   "Delays in speaking and acquiring language",
+   "Difficulty in learning the names of the letters and sounds of the alphabet"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q142",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 142,
+  "part": "V",
+  "context": null,
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Learners of second language take more time to develop basic interpersonal communicative\nskills than cognitive academic language proficiency.\nReason (R) : Conversational proficiency is more context‑embedded than academic proficiency.",
+  "options": [
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "(R) is true, but (A) is false.",
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q143",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 143,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following is true for nature of reading ?",
+  "options": [
+   "Children learn to read through involvement in the act of reading.",
+   "We need to understand all the words in order to understand the meaning of the text.",
+   "Maturation in sensorimotor skills is assumed to transfer to reading skills.",
+   "Reading is just the ability to decode."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q144",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 144,
+  "part": "V",
+  "context": null,
+  "question": "Who was the immediate successor of Chandragupta Maurya ?",
+  "options": [
+   "Antiochus",
+   "Bindusara",
+   "Seleucus",
+   "Ashoka"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q145",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 145,
+  "part": "V",
+  "context": null,
+  "question": "In the Mauryan period, what principal factor led to India opening up to the outside world ?",
+  "options": [
+   "Spread of Buddhism",
+   "Exports of other countries",
+   "Ambassadors of many countries coming to India",
+   "Intellectual attainments"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q146",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 146,
+  "part": "V",
+  "context": null,
+  "question": "Before Ashoka, the Mauryan empire excluded __________.",
+  "options": [
+   "the North‑West",
+   "the North",
+   "the East",
+   "the South‑East and a part of the South"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q147",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 147,
+  "part": "V",
+  "context": null,
+  "question": "Which of the following statements is True/False ?\nA. After the Kalinga war, Ashoka became a pacifist.\nB. Ashoka established his sway over the whole of India.",
+  "options": [
+   "Both A and B are true.",
+   "Both A and B are false.",
+   "A is true, but B is false.",
+   "B is true, but A is false."
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   3
+  ],
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q148",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 148,
+  "part": "V",
+  "context": null,
+  "question": "What does the underlined idiom in the expression ‘... that tip was his for the taking’ mean ?",
+  "options": [
+   "difficult to get",
+   "to take at face value",
+   "to take for granted",
+   "available for taking"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   4
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q149",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 149,
+  "part": "V",
+  "context": null,
+  "question": "Identify the Part of Speech of the underlined word in the expression ‘terrible slaughter’.",
+  "options": [
+   "Noun",
+   "Adverb",
+   "Adjective",
+   "Verb"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   1
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2026-03-01-p1-k-v-q150",
+  "exam": "CTET",
+  "session": "Feb 2026",
+  "date": "2026-03-01",
+  "paper": "P1",
+  "set": "K",
+  "qno": 150,
+  "part": "V",
+  "context": null,
+  "question": "Choose the word nearest in meaning to ‘refrained’.",
+  "options": [
+   "confined",
+   "stopped",
+   "agreed",
+   "found"
+  ],
+  "flags": [],
+  "source": "layout",
+  "section": "English (Language II)",
+  "answer": [
+   2
+  ],
+  "status": "official-key"
+ }
+]

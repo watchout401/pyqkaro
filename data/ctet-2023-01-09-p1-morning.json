@@ -1,0 +1,3053 @@
+[
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q1",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 1,
+  "part": "I",
+  "context": null,
+  "question": "Recent theories in the field of child development suggest that development gets influenced by\n(i) genetics\n(ii) education\n(iii) culture\n(iv) social policies",
+  "options": [
+   "(i) only",
+   "(i), (ii) only",
+   "(i), (ii), (iii) only",
+   "(i), (ii), (ii), (iv)"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q2",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 2,
+  "part": "I",
+  "context": null,
+  "question": "Development of children occurs",
+  "options": [
+   "in an orderly manner but is individualistic in nature.",
+   "in a disorderly manner suddenly at a particular moment.",
+   "at the same rate for all children across the world.",
+   "as a result of schooling only."
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q3",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 3,
+  "part": "I",
+  "context": null,
+  "question": "_____ is a primary agent/agency of socialisation and\nagent/agency of socialisation among young children.",
+  "options": [
+   "Family; library",
+   "Parents’ workplace; neighbourhood",
+   "Mass media; family",
+   "Law; religious organisation"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q4",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 4,
+  "part": "I",
+  "context": null,
+  "question": "As per Jean Piaget’s theory of cognitive development, at which stage do most children clearly\nunderstand Past, Present and Future ?",
+  "options": [
+   "Sensorimotor",
+   "Preoperational",
+   "Concerete operational",
+   "Formal operational"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q5",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 5,
+  "part": "I",
+  "context": null,
+  "question": "In Jean Piaget's theory, the basic building blocks of thinking are referred to as",
+  "options": [
+   "Reflexes",
+   "Schemas",
+   "Codes",
+   "Concepts"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q6",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 6,
+  "part": "I",
+  "context": null,
+  "question": "According to Lev Vygotsky’s theory, _____ shape(s) _____ development.",
+  "options": [
+   "Genes; Social",
+   "Culture; Cognitive",
+   "Nature; Emotional",
+   "Emotions; Physical"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q7",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 7,
+  "part": "I",
+  "context": null,
+  "question": "Lev Vygotsky emphasised upon the role of _____ in the process of cognitive development.",
+  "options": [
+   "Language",
+   "Cognitive conflict",
+   "Reflexes",
+   "Schemas"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q8",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 8,
+  "part": "I",
+  "context": null,
+  "question": "Both Lawrence Kohlberg and _____ have given theories of moral development.",
+  "options": [
+   "Lev Vygotsky",
+   "Jerome Bruner",
+   "Jean Piaget",
+   "B. F. Skinner"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q9",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 9,
+  "part": "I",
+  "context": null,
+  "question": "Ateachershouldbe___—_about his pedagogies.",
+  "options": [
+   "rigid",
+   "inflexible",
+   "flexible",
+   "ignorant"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q10",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 10,
+  "part": "I",
+  "context": null,
+  "question": "Intelligence Quotient (IQ) tests are often critiqued for",
+  "options": [
+   "their ability to measure a broad range of skills",
+   "having an implicit western culture bias",
+   "considering social influence on intelligence",
+   "overestimating the influence of emotions of cognition"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q11",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 11,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nWhen a student is struggling to find solution for a given problem, the teacher should encourage\nthe student to verbalise her thoughts.\nReason (R):\nLearning is more effective when teachers keep minimal expectation of success from students.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q12",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 12,
+  "part": "I",
+  "context": null,
+  "question": "Genderis a _____ construct while sex is a _____ construct.",
+  "options": [
+   "social, biological",
+   "social, moral",
+   "moral, social",
+   "biological, social"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q13",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 13,
+  "part": "I",
+  "context": null,
+  "question": "A teacher should _____ individual differences in learning preferences to facilitate learning\nfor all.",
+  "options": [
+   "consider",
+   "ignore",
+   "remove",
+   "downplay"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q14",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 14,
+  "part": "I",
+  "context": null,
+  "question": "The main purpose of assessments should be to",
+  "options": [
+   "find ranges in students’ scores",
+   "understand students’ learning progress",
+   "identify potential failures and achievers",
+   "assign grades to the students"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q15",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 15,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following technique is likely to encourage critical thinking among students ?",
+  "options": [
+   "Asking for immediate response on questions",
+   "Allowing reflection time to students",
+   "Asking close-ended questions to students",
+   "Discouraging interaction among students"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q16",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 16,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following hinders inclusion of students belonging to disadvantaged groups ?",
+  "options": [
+   "Stereotypes and set beliefs",
+   "Child-centric approaches",
+   "Formative assessment",
+   "Consideration of individual differences"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q17",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 17,
+  "part": "I",
+  "context": null,
+  "question": "Dysgraphia poses direct challenges in",
+  "options": [
+   "Sketching",
+   "Speaking",
+   "Seeing",
+   "Hearing"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q18",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 18,
+  "part": "I",
+  "context": null,
+  "question": "In order to successfully include students with visual impairment, a teacher should",
+  "options": [
+   "write as much information as possible on the board",
+   "restrict the use of assistive devices in class",
+   "verbalise the written information",
+   "give very easy tasks only to these students"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q19",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 19,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is a typical identifying characterstic of students with Autism ?",
+  "options": [
+   "Highly developed social skills",
+   "Impulsivity",
+   "Impaired communication skills",
+   "Above-average IQ levels"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q20",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 20,
+  "part": "I",
+  "context": null,
+  "question": "Giftedness in children is characterised by",
+  "options": [
+   "low levels of intelligence",
+   "high levels of comprehension",
+   "easily giving up on tasks",
+   "inability to perform simple tasks with focussed attention"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q21",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 21,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nSchools should emphasize on curriculum aimed at constructing new knowledge.\nReason (R) :\nChildren are capable of constructing and interpreting new knowledge with support of teacher.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q22",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 22,
+  "part": "I",
+  "context": null,
+  "question": "Schools should emphasise on",
+  "options": [
+   "reproduction of materials learnt",
+   "textbook learning",
+   "decontextualised learning",
+   "constructive learning"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q23",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 23,
+  "part": "I",
+  "context": null,
+  "question": "In order to create a conducive learning environment, it is important to",
+  "options": [
+   "minimise opportunities for self-learning",
+   "give chances for self-assessment",
+   "promote competition among students",
+   "follow standarised curriculum"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q24",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 24,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nA teacher should encourage students to develop entity view of ability.\nReason (R):\nEntity view of ability motivates students to learn more effectively.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q25",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 25,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following is likely to hinder problem solving ?",
+  "options": [
+   "Functional fixedness",
+   "Cognitive flexibility",
+   "Divergent thinking",
+   "Reflective writing"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q26",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 26,
+  "part": "I",
+  "context": null,
+  "question": "Assertion (A) :\nTeachers should identify the misconceptions carried by students and discuss those instead of\nignoring them.\nReason (R):\nThese misconceptions are a form of alternative conceptions which students often form based\non their interaction with environment and these are meaningful in process of learning.\nChoose the correct option :",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "Both (A) and (R) are false"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q27",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 27,
+  "part": "I",
+  "context": null,
+  "question": "Emotions",
+  "options": [
+   "significantly influence learning but don’t have any influence on memory",
+   "have no influence on learning but significantly influence memory",
+   "significantly influence learning as well as memory",
+   "have no influence either on learning or on memory"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q28",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 28,
+  "part": "I",
+  "context": null,
+  "question": "Students feel motivated to learn if the task is",
+  "options": [
+   "Irrelevant",
+   "Unchallenging",
+   "Related to their life",
+   "Very abstract"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q29",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 29,
+  "part": "I",
+  "context": null,
+  "question": "To facilitate students’ learning, a teacher should",
+  "options": [
+   "ignore previous knowledge of students",
+   "not clarify syntax and structure",
+   "minimise generalisation and transfer of learning",
+   "avoid use of subject-jargons"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-i-q30",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 30,
+  "part": "I",
+  "context": null,
+  "question": "Which of the following hinders learning ?",
+  "options": [
+   "Relating previous knowledge with topic to be taught",
+   "Sense of alienation with school culture",
+   "Implementation of multisensory approach",
+   "Pedagogy based on constructivism"
+  ],
+  "flags": [],
+  "section": "Child Development & Pedagogy",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q31",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 31,
+  "part": "II",
+  "context": null,
+  "question": "Ten crore twenty thousand two hundred three is written in figures as",
+  "options": [
+   "100002203",
+   "1020203",
+   "1002203",
+   "100020203"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q32",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 32,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following fractions is less than Band greater than 2 ?\ni.\n9\n(2) 7\n9\n(3) 4\n3\n(4) 2\n5\nfret a 4 aaa fred = a aie ake DT aT ST?\n. _____ 4 _____ ~ _____ 1 >\n8\nOr",
+  "options": [
+   "= az (2 sia @)4 (4)2 (A) 2",
+   "",
+   "",
+   ""
+  ],
+  "flags": [
+   "duplicate-options",
+   "empty-option",
+   "merged-columns",
+   "ocr-stem",
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q33",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 33,
+  "part": "II",
+  "context": null,
+  "question": "What will be the value of K in the six digit number 56234K, if the number is divisible by 6 ?",
+  "options": [
+   "0",
+   "1",
+   "4",
+   "6"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q34",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 34,
+  "part": "II",
+  "context": null,
+  "question": "In aclass of 28 students, 15 are girls. If 21 students clean their teeth daily and Sot the girls\nclean their teeth daily, then state which fraction of boys are doing the same work daily.",
+  "options": [
+   "2 5",
+   "4 7",
+   "4 9",
+   "12 8"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q35",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 35,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements are true ?\n(i) Every number is always more than its additive inverse.\n(ii) Sum of any two integers is always more than each of the integers.\n(iii) Successor of -2 is -1.\n(iv) Product of a number and its additive inverse is always negative.\nOptions :",
+  "options": [
+   "(i) and (iii)",
+   "(ii) and (iv)",
+   "(i) and (ii)",
+   "(iii) and (iv)"
+  ],
+  "flags": [
+   "no-official-key"
+  ],
+  "section": "Mathematics",
+  "answer": null,
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q36",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 36,
+  "part": "II",
+  "context": null,
+  "question": "oA shopkeeper bought 138 boxes of apples each containing 24 apples. He could sell only 1175\nboxes of apples on the first day. How many apples are left with him ?",
+  "options": [
+   "486",
+   "498",
+   "510",
+   "522"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q37",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 37,
+  "part": "II",
+  "context": null,
+  "question": "Two angles having their sum 180° are always known as",
+  "options": [
+   "Adjacent angles",
+   "Complementary angles",
+   "Supplementary angles",
+   "Linear pair"
+  ],
+  "flags": [
+   "hindi-residue"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q38",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 38,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is not true ?",
+  "options": [
+   "Sum of an acute angle and a right angle is always an obtuse angle.",
+   "Sum of two acute angles is always less than a right angle.",
+   "Sum of two right angles is equal to a straight angle.",
+   "Sum of two obtuse angles is always a reflex angle."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q39",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 39,
+  "part": "II",
+  "context": null,
+  "question": "Which one of the following groups of letters have only one line of symmetry ?",
+  "options": [
+   "B,1,H",
+   "C,G,U",
+   "D, E,M",
+   "N, A,B"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q40",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 40,
+  "part": "II",
+  "context": null,
+  "question": "Yogesh runs with a speed of 30 km/h and completes a race in 5 minutes. What is the length of\nthe race (in m) ?",
+  "options": [
+   "2050",
+   "2500",
+   "2550",
+   "2600"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q41",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 41,
+  "part": "II",
+  "context": null,
+  "question": "Shalu reached her sister's house on 18” January, 2020 in the morning and left her house on\nae April, 2020 at night. For how many days did she stay there ?",
+  "options": [
+   "74",
+   "75",
+   "76",
+   "77"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q42",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 42,
+  "part": "II",
+  "context": null,
+  "question": "The side of a square is 48 cm. The length and breadth of a rectangle are ry and 3\nrespectively of the side of the square. The difference in their perimeters (in cm) is",
+  "options": [
+   "10",
+   "12",
+   "14",
+   "16"
+  ],
+  "flags": [
+   "degree-symbol"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q43",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 43,
+  "part": "II",
+  "context": null,
+  "question": "What will be the next number in the pattern 4 16'64'256\"",
+  "options": [
+   "_8_ 125",
+   "_9_ 284",
+   "_9_ 1024",
+   "_11_ 4096 13 5 7 _____ - _____ :"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q44",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 44,
+  "part": "II",
+  "context": null,
+  "question": "540 persons were asked to vote for their favourite season from the three seasons − Winter,\nSummer, Rainy. Data so obtained was represented in a pie chart. If the central angle for winter\nseason is 150°, then how many persons had voted for winter season ? (Assume that each\nperson has voted for one season only)",
+  "options": [
+   "100",
+   "150",
+   "225",
+   "300"
+  ],
+  "flags": [
+   "hindi-residue",
+   "needs-visual"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q45",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 45,
+  "part": "II",
+  "context": null,
+  "question": "Rahul saved some money every month from his pocket money as given below :\nEnd of the month _____ Total Savings (in 2)\nup to that month\nJanuary _____ 80\nFebruary _____ 140\nMarch _____ 210\nApril _____ 285\nMay _____ 375\nJune _____ 480\nWhich of the following statements is correct ?",
+  "options": [
+   "Savings in May is maximum.",
+   "Sum of savings in January and February is equal to the sum of savings in March and May.",
+   "Least savings is in the month of February.",
+   "Total savings up to end of June is 2"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q46",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 46,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework, 2005 discussions in a primary grade\nmathematics classroom should be",
+  "options": [
+   "didactic in nature.",
+   "based on mathematical concepts learnt inside the classroom only.",
+   "contextual and based on life-experiences of children.",
+   "focused on solving problems given in mathematics textbook."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q47",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 47,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is the most appropriate characteristic of mathematical language at\nprimary level ?",
+  "options": [
+   "It must be highly focused, specific and technical.",
+   "It must be ambiguous and open-ended so as to make learning joyful.",
+   "It should be reinforced through the language used by the child in everyday life.",
+   "It should not include mathematical vocabulary at all."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q48",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 48,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is/are the most appropriate purpose of classroom assessment in\nmathematics at primary level ?\n(A) To inform and guide teaching-learning process.\n(B) To provide opportunities to the learner to reflect on their learning.\n(C) To create competition among learners to improve their performance.\nChoose the correct option :",
+  "options": [
+   "(A) and (B)",
+   "(A) and (C)",
+   "(B) and (C)",
+   "Only (A)"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q49",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 49,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is nota pre-number concept ?",
+  "options": [
+   "Matching",
+   "Hierarchichal inclusion",
+   "Seriating",
+   "Approximation"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q50",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 50,
+  "part": "II",
+  "context": null,
+  "question": "The children in a mathematics class are arranging the given numbers in the following order :\n28, 48, 57, 92\nWhich of the following concepts is being used by the children in arranging the numbers ?",
+  "options": [
+   "Proportion",
+   "Place value",
+   "Regrouping",
+   "Approximation"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q51",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 51,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following is the most appropriate strategy for introducing the concept of place\nvalue to grade | learners ?",
+  "options": [
+   "Write the place value of numbers on the blackboard and explain.",
+   "Write expanded form of numbers.",
+   "Use manipulatives to explain 10 as a bundle of ones.",
+   "Draw place value columns on a chart paper."
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q52",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 52,
+  "part": "II",
+  "context": null,
+  "question": "“Communication is an important process skill required in mathematics.” What do you mean by\nmathematical communication ?",
+  "options": [
+   "Ability of the child to read the word problems quickly and correctly",
+   "Ability of the child to participate in mathematics quiz",
+   "Ability of the child to consolidate, organise and express mathematical thinking",
+   "Ability of the child to write mathematical essays"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q53",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 53,
+  "part": "II",
+  "context": null,
+  "question": "When asked to find out 354 + 99, a primary grade student, solves it in the following way :\n354 +99 = 354 +99+1-1=354+ 100-1 = 454-1 = 453\nThe strategy used by the student to find the sum is known as",
+  "options": [
+   "Substitution",
+   "Addition-Subtraction",
+   "Compensation",
+   "Partition"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q54",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 54,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following is not true about mathematics ?",
+  "options": [
+   "Itis based on empirical evidences to prove different mathematical truths.",
+   "Itis based on deductive reasoning.",
+   "It is a creative discipline and has aesthetic value.",
+   "It is validated by reasoning."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q55",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 55,
+  "part": "II",
+  "context": null,
+  "question": "‘NIPUN’ Bharat scheme that ensures every child in India gains foundational numeracy and\nliteracy was launched by the Education Ministry of India under National Education Policy (NEP)\n2020. ‘NIPUN’ stands for",
+  "options": [
+   "National Initiative for Proficiency in Reading with Understanding and Numeracy",
+   "National Initiative for Proficiency in Writing with Understanding and Numeracy",
+   "National Initiative for Perfection in Understanding and Numeracy",
+   "National Initiative for Improved Pedagogy in Understanding and Numeracy"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q56",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 56,
+  "part": "II",
+  "context": null,
+  "question": "Class | and Class Il NCERT books have chapters based on listing out daily activities in a\nchild’s routine; the days of a week, days of months, change of weather etc. Such chapters :",
+  "options": [
+   "Convey no meaning in a mathematics classroom.",
+   "Make mathematics textbook colourful and fun to read.",
+   "Help students learn the standard units of measurement.",
+   "Help students to learn the concept of time contextually."
+  ],
+  "flags": [
+   "ocr-noise"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q57",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 57,
+  "part": "II",
+  "context": null,
+  "question": "Which among the following is/are part of the key processes required for developing creative\nthinking in mathematics ?\nA. Recognising patterns and relationships\nB. Formulating hypotheses\nC. Using a given formula to solve problems",
+  "options": [
+   "AandB",
+   "A and C",
+   "B andC",
+   "Only B"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q58",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 58,
+  "part": "II",
+  "context": null,
+  "question": "According to National Curriculum Framework 2005, the most appropriate way to develop a\npositive attitude towards mathematics and a liking for it in primary grade children is to",
+  "options": [
+   "provide opportunities to enhance cognitive skills for learning mathematics",
+   "use mathematical games, puzzles and stories to make connections between mathematics and childen’s life experiences",
+   "use an aptitude scale to find out children’s score on it and provide remedial measures",
+   "frequently organise sessions by experts on importance of mathematics in everyday life"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q59",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 59,
+  "part": "II",
+  "context": null,
+  "question": "When asked to solve 12 x 25, a child uses the following method :\n12 x 25=3x 4x 25=3 x 100=300\nAs a constructivist mathematics teacher what will be your reaction to the strategy used by the\nchild ?",
+  "options": [
+   "Accept the answer but tell the child that it is not the right way to do multiplication.",
+   "Instruct the child to seek help from other students to solve the problem using correct algorithm.",
+   "Appreciate the child and encourage other students to come up with different ways to solve the problem.",
+   "Appreciate the child's answer but advice him/her not to use this method in examination to solve the problem."
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-ii-q60",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 60,
+  "part": "II",
+  "context": null,
+  "question": "Which of the following statements is least likely to be one of the characteristics of levels in Van\nHiele’s theory of geometric thinking ?",
+  "options": [
+   "They are age dependent",
+   "They are sequential",
+   "They are experience dependent",
+   "They are developmental"
+  ],
+  "flags": [],
+  "section": "Mathematics",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q61",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 61,
+  "part": "III",
+  "context": null,
+  "question": "With respect to the location of the capital of India the directions of Lucknow (Capital of Uttar\nPradesh) and Jaipur (Capital of Rajasthan) respectively are",
+  "options": [
+   "North-East, North-West",
+   "South-East, South-West",
+   "South-West, South-East",
+   "North-West, North-East"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q62",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 62,
+  "part": "III",
+  "context": null,
+  "question": "A teacher is recruited in a school in Maharashtra. She is teaching about food and she gives an\nexample of ‘bharli vangi’, which is a dish made of",
+  "options": [
+   "stuffed baby eggplant preparation",
+   "plain lentil stew",
+   "creamy dish of fresh pomfret fishes",
+   "curry made of potatoes, cauliflower and tomatoes"
+  ],
+  "flags": [
+   "ocr-stem",
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q63",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 63,
+  "part": "III",
+  "context": null,
+  "question": "The feathers of the birds are of different colours, shapes and sizes. Their feathers help them to\nfly and\nA. eat different types of food\nB. keep them warm\nC. walk in different ways\nD. keep them waterproof",
+  "options": [
+   "B andC",
+   "B and D",
+   "B, C and D",
+   "A,B, C and D"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q64",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 64,
+  "part": "III",
+  "context": null,
+  "question": "Animals that lay eggs have following characteristics :",
+  "options": [
+   "external ears and hair on their bodies",
+   "internal ears and no hair on their bodies",
+   "external ears and no hair on their bodies",
+   "internal ears and have hair on their bodies"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q65",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 65,
+  "part": "III",
+  "context": null,
+  "question": "The name of the first Indian women who reached the peak of the Mount Everest and pitched\nthe national flag and took photographs of the event is",
+  "options": [
+   "Karnam Malleswari",
+   "Sunita Williams",
+   "Suryamani",
+   "Bacchhendri Pal"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q66",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 66,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statement(s) is/are true regarding Manipur ?\nA. Manipur means ‘Land of Jewels’.\nB. Lavani is the folk dance of Manipur.\nC. Loktak lake is known for circular floating swamps called\nphumdis.\nD. Manipur is the largest producer of bamboo products.",
+  "options": [
+   "A only",
+   "A, C and D",
+   "A, B and C",
+   "A and"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q67",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 67,
+  "part": "III",
+  "context": null,
+  "question": "Work is something we do to\nA. earn fame\nB. have fun\nC. support oneself and others\nD. save energy",
+  "options": [
+   "AandB",
+   "B andC",
+   "C only",
+   "C andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q68",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 68,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following is true about an elephant herd ?\nA. Their herd always has two or more old male elephants\nin it.\nB. Their herd has all male elephants and baby elephants\nliving with female elephants.\nC. Male elephants live in the herd till they are 14-15 years\nold.\nD. Their herd has only female and baby elephants.\nChoose the correct option :",
+  "options": [
+   "A andB",
+   "B and C",
+   "C andD",
+   "A andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q69",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 69,
+  "part": "III",
+  "context": null,
+  "question": "In the textbook for class V a map of Golconda Fort is given. On the right bottom of the map\nfollowing scale is printed.\nScale 1 cm = 110 metre\nIf on the map the distance between the Fateh Darwaza and Patancheru Darwaza is 15-2 cm,\nthe actual distance between these two places is",
+  "options": [
+   "1-520 km",
+   "1-652 km",
+   "1672 km",
+   "16-72 km"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q70",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 70,
+  "part": "III",
+  "context": null,
+  "question": "Sona’s friend Tara is from Mizoram. Tara has difficulty in speaking Hindi because in Mizoram\nthe main languages spoken are",
+  "options": [
+   "Khasi, Assamese",
+   "Mizo, Lusei, Kuki",
+   "Meiteilon, English",
+   "Mao, Bengali"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q71",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 71,
+  "part": "III",
+  "context": null,
+  "question": "Petroleum and Coal are known as non-renewable fuels because they",
+  "options": [
+   "cause pollution",
+   "are expensive",
+   "are obtained through fractional distillation",
+   "take many years to form"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q72",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 72,
+  "part": "III",
+  "context": null,
+  "question": "Mountaineers carry oxygen cylinders with them because they need it for",
+  "options": [
+   "Cooking food as availability of fuel is less in mountains.",
+   "Keeping them warm by burning oxygen in it.",
+   "breathing as less oxygen is available at high altitudes.",
+   "Putting up support for tents."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q73",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 73,
+  "part": "III",
+  "context": null,
+  "question": "Three Indian states having coast on the Arabian Sea are",
+  "options": [
+   "Karnataka, Tamil Nadu, Andhra Pradesh",
+   "Maharashtra, Karnataka, Puducherry",
+   "Goa, Maharashtra, Kerala",
+   "Telangana, Kerala, Karnataka"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q74",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 74,
+  "part": "III",
+  "context": null,
+  "question": "The traditional dance of Rajasthan where veiled women dancers balance seven to nine brass\npots on their head is known as",
+  "options": [
+   "Kalbelia",
+   "Kathak",
+   "Terah Taali",
+   "Bhavai"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q75",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 75,
+  "part": "III",
+  "context": null,
+  "question": "Madhubani is a famous\nA. Lake in Rajasthan\nB. Shawl from Bihar\nC. Woven saree from Andhra Pradesh\nD. Form of folk art Paintings from Bihar\nE. Place in Bihar",
+  "options": [
+   "AandB",
+   "Bandc",
+   "B, DandE",
+   "D andE"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q76",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 76,
+  "part": "III",
+  "context": null,
+  "question": "Shobhit observes a pitcure in a book where girls are shown playing with pebbles and boys are\nshown playing cricket. He asks his teacher that why are boys and girls playing separately ?\nWhy are boys not playing pebbles ? Why are girls not playing cricket ?\nWhich of the following EVS teaching objectives are included in this event ?\nA. Development of higher level critical thinking.\nB. Development of broad cultural attitude and aesthetic sensitivity.\nC. Development of an understanding based on observation and picturization.\nD. Development of cognitive ability for generating curosity about a social event.",
+  "options": [
+   "A, B and C",
+   "B, CandD",
+   "A, B and D",
+   "A, Cand D"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q77",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 77,
+  "part": "III",
+  "context": null,
+  "question": "As an EVS teacher, you want to introduce the theme of ‘Seasons’ to your learners of class II.\nWhich one of the following would be the best pedagogic strategy ?",
+  "options": [
+   "Use charts and books to explain the concept of seasons",
+   "Use videos of seasons to later explain seasons on blackboard",
+   "Use newspapers to read about articles on seasons",
+   "Use food habits, clothes worn and relevant local literature to develop interest in seasons"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q78",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 78,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following statements are the correct description of the nature of assessment ?\nA. It is a part of teaching-learning process, that is continuous.\nB. It acquaints about the achievement level of students and what they don’t\nknow.\nC. It diagnoses the hindrances in learning and helps in their removal.\nD. It acquaints about the tendency to learn, interests and prior experiences of\nstudents.",
+  "options": [
+   "A, Band C",
+   "B, C andD",
+   "A,C andD",
+   "A, B andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q79",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 79,
+  "part": "III",
+  "context": null,
+  "question": "As EVS teacher of class V, in the chapter ‘Walls Tell Stories’ you need to introduce learners to\nhistorical monuments, which method you think will suit best ?",
+  "options": [
+   "Virtual tours, online games and quiz related to historical monuments",
+   "Passage reading on historical monuments",
+   "Visits to local historical monuments followed by discussion",
+   "Lecture discussion method to explain the past of historical monuments"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q80",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 80,
+  "part": "III",
+  "context": null,
+  "question": "A teacher asked students to draw an ant. Some students made 4 legs of ant while some made\n6 and some 8 legs. What should the teacher do ?",
+  "options": [
+   "Tell them that ants have 6 legs and not 4 or 8 legs",
+   "Tell them that students who made 6 legs are correct and all other students are wrong",
+   "Show them a picture of an ant and ask them to observe the number of legs",
+   "Give them a magnifying lens and ask to them observe the number of legs in an ant"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q81",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 81,
+  "part": "III",
+  "context": null,
+  "question": "Asan EVS teacher of class IV, you have to indroduce the concept of astronauts to learners.\nWhich method will you follow ?",
+  "options": [
+   "Explain the definition of astronaut and ask students to memorise",
+   "Deliver a lecture on astronauts",
+   "Share biographies of astronauts of India and then highlight main features",
+   "Share stories on astronauts to help students understand the concept"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q82",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 82,
+  "part": "III",
+  "context": null,
+  "question": "Yash asked his teacher, “Why some food-product packets are labelled with red while some\nfood-product packets are labelled with green dot ?”. Teacher explained that green dot indicates\nvegetarian food while red dot indicates non-vegetarian food. She asked students to observe\nvarious food-product packets and enlist them as vegetarian and non-vegetarian. Which of the\nfollowing processes are involved in this activity ?\nA. Identification\nB. Imagination\nCc. Bias\nD. Classification",
+  "options": [
+   "AandB",
+   "B andC",
+   "C andD",
+   "A and D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q83",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 83,
+  "part": "III",
+  "context": null,
+  "question": "As an EVS teacher, you decide to familiarise students with contemporary issues related to\nenvironment. Which one of the following would you prefer ?",
+  "options": [
+   "Ask students to watch news channels",
+   "Ask students to subscribe to newspapers at home",
+   "Relate relevant articles in class and also share them",
+   "Talk to parents to ensure newspaper reading at home"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q84",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 84,
+  "part": "III",
+  "context": null,
+  "question": "John is forming animal shadows with the help of his hands and asks students to guess which\nanimal is being formed in the shadow. Which of the following processes are involved in this\nactivity ?\nA. Prediction\nB. Observation\nC. Inference\nD. Description",
+  "options": [
+   "A, B and D",
+   "A, B and C",
+   "C andD",
+   "A andD"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q85",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 85,
+  "part": "III",
+  "context": null,
+  "question": "Integrated perspective in EVS denotes which of the following ?",
+  "options": [
+   "Draw insights from science and social studies",
+   "Draw insights from social studies and environment education",
+   "Draw insights from science and environment education",
+   "Draw insights from science, social studies and environment education"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q86",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 86,
+  "part": "III",
+  "context": null,
+  "question": "Rini asked his teacher, “Why are the stems of plants round and not square shaped ?” What\nshould the teacher do ?\nA. Teacher should tell students that they will learn about this in\nhigher classes.\nB. Teacher should explain students that the reason of round stems\nis the gravity.\nC. Teacher should ask students to think about the reason for the\nround shape of stem.\nD. Teacher should take students for a garden visit and ask to\nobserve the shape of various stems.",
+  "options": [
+   "AandB",
+   "B and C",
+   "C andD",
+   "A and D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q87",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 87,
+  "part": "III",
+  "context": null,
+  "question": "Which of the following methods can be effective in transaction of EVS ?\nA. Chalk and Talk method\nB. Lecture method\nC. Role play\nD. Story telling",
+  "options": [
+   "AandB",
+   "B and C",
+   "C andD",
+   "A, B, C and D"
+  ],
+  "flags": [
+   "ocr-options"
+  ],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q88",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 88,
+  "part": "III",
+  "context": null,
+  "question": "An EVS teacher asked students to write a poem describing their mother. Pammi read her\npoem, “My mother is sweet like sugar and honey”. Some students don't know the meaning of\nsugar and honey.\nWhat will you do if you are Pammi’s teacher ?",
+  "options": [
+   "Bring sugar and honey and make the students eat",
+   "Tell students meaning of sugar and honey in local language",
+   "Bring sugar and honey and show them to students",
+   "Explain students how sugar and honey are made"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q89",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 89,
+  "part": "III",
+  "context": null,
+  "question": "Characteristic of a good EVS curriculum at primary level is to",
+  "options": [
+   "engage learners in inventing new products",
+   "focus on acquiring knowledge",
+   "develop socio-emotional skills learners",
+   "help learners to earn their livelihood"
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iii-q90",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 90,
+  "part": "III",
+  "context": null,
+  "question": "In EVS group discussion should be conducted, this creates meaningful knowledge. Which of\nthe following statement best describes this fact ?",
+  "options": [
+   "Learning is faciliated due to social contact.",
+   "Thoughts and experiences are shared with others.",
+   "Every child is free to express his/her view.",
+   "Every response is accepted without criticism."
+  ],
+  "flags": [],
+  "section": "Environmental Studies",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q91",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 91,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Mankind’s relationship with nature has always been interdependent because both nurture\neach other. Despite our urge to dominate our environment through barbaric acts of destroying\necological balance, nature has always honoured this bond with man. Exhaling oxygen,\nproviding food, fodder, shelter and hope to mankind, albeit in a diminished way. We have\ntuined the environment at a rapid pace in the past few decades. It took a pandemic and the\nresultant health crisis to remind us about our unpardonable acts. Many of us have for the first\ntime started thinking about the quality of air, water, the dying rivers and ponds, vanishing\ncoastal ecosystems, and in the process discovered new birds that apparently had disappeared\nlong ago.\n2. The mystery is not about these birds suddenly reappearing into our lives, but whether they\nhad gone in hiding fearing our invasion into their territory? Is the reappearance of these\nspecies an announcement of nature reclaiming itself when most of mankind is locked inside\ntheir homes? The answer is an absolute ‘Yes’.\n3. We have killed nature, uprooted forests, and squeezed the animal habitat in order to grow as\nan advanced economy. Our inner being stops getting nourishment when trees in our\nsurroundings are chopped. It happens because man and nature are deeply connected. Life is\none whole, which includes people, hills, rivers, trees, birds, and all animal life. Life, therefore, is\nnot one-dimensional. The deterioration of nature was, in fact, a reflection of our own descent\ninto misery.\n4. In ancient scriptures, trees were always considered a part of the family, but rampant\necological destruction has threatened the very fabric of our lives.\n5. The energy in our surroundings exists today not because of high-rise buildings but because\nof trees, plants and animals. It is said that when someone touches a flower or hugs a tree,\nsuddenly there is a flow of warmth, life and energy of consciousness. This communion with\nnature directly communicates with the very soul. When nature is destroyed, it is bound to affect\nour inner ecology, and without proper balance between inner and outer ecology, our spiritual\nodyssey is not possible.\n6. Nurturing the environment simply means nurturing our own soul.",
+  "question": "Find the incorrect statement.",
+  "options": [
+   "Man has an urge to dominate nature.",
+   "Man is destroying the ecological balance.",
+   "Nature has reclaimed itself during lockdown.",
+   "Our inner being gets nourished when trees are chopped."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q92",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 92,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Mankind’s relationship with nature has always been interdependent because both nurture\neach other. Despite our urge to dominate our environment through barbaric acts of destroying\necological balance, nature has always honoured this bond with man. Exhaling oxygen,\nproviding food, fodder, shelter and hope to mankind, albeit in a diminished way. We have\ntuined the environment at a rapid pace in the past few decades. It took a pandemic and the\nresultant health crisis to remind us about our unpardonable acts. Many of us have for the first\ntime started thinking about the quality of air, water, the dying rivers and ponds, vanishing\ncoastal ecosystems, and in the process discovered new birds that apparently had disappeared\nlong ago.\n2. The mystery is not about these birds suddenly reappearing into our lives, but whether they\nhad gone in hiding fearing our invasion into their territory? Is the reappearance of these\nspecies an announcement of nature reclaiming itself when most of mankind is locked inside\ntheir homes? The answer is an absolute ‘Yes’.\n3. We have killed nature, uprooted forests, and squeezed the animal habitat in order to grow as\nan advanced economy. Our inner being stops getting nourishment when trees in our\nsurroundings are chopped. It happens because man and nature are deeply connected. Life is\none whole, which includes people, hills, rivers, trees, birds, and all animal life. Life, therefore, is\nnot one-dimensional. The deterioration of nature was, in fact, a reflection of our own descent\ninto misery.\n4. In ancient scriptures, trees were always considered a part of the family, but rampant\necological destruction has threatened the very fabric of our lives.\n5. The energy in our surroundings exists today not because of high-rise buildings but because\nof trees, plants and animals. It is said that when someone touches a flower or hugs a tree,\nsuddenly there is a flow of warmth, life and energy of consciousness. This communion with\nnature directly communicates with the very soul. When nature is destroyed, it is bound to affect\nour inner ecology, and without proper balance between inner and outer ecology, our spiritual\nodyssey is not possible.\n6. Nurturing the environment simply means nurturing our own soul.",
+  "question": "Which one of the following phrases does not match the theme of the passage?",
+  "options": [
+   "Balance of inner and outer ecology is essential.",
+   "Nature and human beings are interdependent.",
+   "Exploitation of nature is a must for growth.",
+   "Rampant ecological destruction has threatened our lives."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q93",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 93,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Mankind’s relationship with nature has always been interdependent because both nurture\neach other. Despite our urge to dominate our environment through barbaric acts of destroying\necological balance, nature has always honoured this bond with man. Exhaling oxygen,\nproviding food, fodder, shelter and hope to mankind, albeit in a diminished way. We have\ntuined the environment at a rapid pace in the past few decades. It took a pandemic and the\nresultant health crisis to remind us about our unpardonable acts. Many of us have for the first\ntime started thinking about the quality of air, water, the dying rivers and ponds, vanishing\ncoastal ecosystems, and in the process discovered new birds that apparently had disappeared\nlong ago.\n2. The mystery is not about these birds suddenly reappearing into our lives, but whether they\nhad gone in hiding fearing our invasion into their territory? Is the reappearance of these\nspecies an announcement of nature reclaiming itself when most of mankind is locked inside\ntheir homes? The answer is an absolute ‘Yes’.\n3. We have killed nature, uprooted forests, and squeezed the animal habitat in order to grow as\nan advanced economy. Our inner being stops getting nourishment when trees in our\nsurroundings are chopped. It happens because man and nature are deeply connected. Life is\none whole, which includes people, hills, rivers, trees, birds, and all animal life. Life, therefore, is\nnot one-dimensional. The deterioration of nature was, in fact, a reflection of our own descent\ninto misery.\n4. In ancient scriptures, trees were always considered a part of the family, but rampant\necological destruction has threatened the very fabric of our lives.\n5. The energy in our surroundings exists today not because of high-rise buildings but because\nof trees, plants and animals. It is said that when someone touches a flower or hugs a tree,\nsuddenly there is a flow of warmth, life and energy of consciousness. This communion with\nnature directly communicates with the very soul. When nature is destroyed, it is bound to affect\nour inner ecology, and without proper balance between inner and outer ecology, our spiritual\nodyssey is not possible.\n6. Nurturing the environment simply means nurturing our own soul.\nRead the following statements:\nAssertion (A) :\nWe have killed nature.",
+  "question": "Reason (R):\nThe deterioration of nature is a reflection of our own descent into misery.",
+  "options": [
+   "Ais correct and R is the correct reason of A.",
+   "Both A and R are not correct.",
+   "A is correct but R is not the correct reason for A.",
+   "Ais wrong and R is correct."
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q94",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 94,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Mankind’s relationship with nature has always been interdependent because both nurture\neach other. Despite our urge to dominate our environment through barbaric acts of destroying\necological balance, nature has always honoured this bond with man. Exhaling oxygen,\nproviding food, fodder, shelter and hope to mankind, albeit in a diminished way. We have\ntuined the environment at a rapid pace in the past few decades. It took a pandemic and the\nresultant health crisis to remind us about our unpardonable acts. Many of us have for the first\ntime started thinking about the quality of air, water, the dying rivers and ponds, vanishing\ncoastal ecosystems, and in the process discovered new birds that apparently had disappeared\nlong ago.\n2. The mystery is not about these birds suddenly reappearing into our lives, but whether they\nhad gone in hiding fearing our invasion into their territory? Is the reappearance of these\nspecies an announcement of nature reclaiming itself when most of mankind is locked inside\ntheir homes? The answer is an absolute ‘Yes’.\n3. We have killed nature, uprooted forests, and squeezed the animal habitat in order to grow as\nan advanced economy. Our inner being stops getting nourishment when trees in our\nsurroundings are chopped. It happens because man and nature are deeply connected. Life is\none whole, which includes people, hills, rivers, trees, birds, and all animal life. Life, therefore, is\nnot one-dimensional. The deterioration of nature was, in fact, a reflection of our own descent\ninto misery.\n4. In ancient scriptures, trees were always considered a part of the family, but rampant\necological destruction has threatened the very fabric of our lives.\n5. The energy in our surroundings exists today not because of high-rise buildings but because\nof trees, plants and animals. It is said that when someone touches a flower or hugs a tree,\nsuddenly there is a flow of warmth, life and energy of consciousness. This communion with\nnature directly communicates with the very soul. When nature is destroyed, it is bound to affect\nour inner ecology, and without proper balance between inner and outer ecology, our spiritual\nodyssey is not possible.\n6. Nurturing the environment simply means nurturing our own soul.\nIdentify the correct combination.",
+  "question": "CAUSE _____ EFFECT\nt Domination of nature by man _____ 5 Heal the spiritual crisis\n2. Rampant ecological destruction _____ 6. Growth of every living being\n3. Pandemic and man locked inside _____ T.. Fabric of life strengthened\n4. Over-exploitation of natural resources 8. Birds reappeared, nature reclaimed",
+  "options": [
+   "4and5",
+   "1 and6",
+   "3and8",
+   "2and5"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q95",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 95,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Mankind’s relationship with nature has always been interdependent because both nurture\neach other. Despite our urge to dominate our environment through barbaric acts of destroying\necological balance, nature has always honoured this bond with man. Exhaling oxygen,\nproviding food, fodder, shelter and hope to mankind, albeit in a diminished way. We have\ntuined the environment at a rapid pace in the past few decades. It took a pandemic and the\nresultant health crisis to remind us about our unpardonable acts. Many of us have for the first\ntime started thinking about the quality of air, water, the dying rivers and ponds, vanishing\ncoastal ecosystems, and in the process discovered new birds that apparently had disappeared\nlong ago.\n2. The mystery is not about these birds suddenly reappearing into our lives, but whether they\nhad gone in hiding fearing our invasion into their territory? Is the reappearance of these\nspecies an announcement of nature reclaiming itself when most of mankind is locked inside\ntheir homes? The answer is an absolute ‘Yes’.\n3. We have killed nature, uprooted forests, and squeezed the animal habitat in order to grow as\nan advanced economy. Our inner being stops getting nourishment when trees in our\nsurroundings are chopped. It happens because man and nature are deeply connected. Life is\none whole, which includes people, hills, rivers, trees, birds, and all animal life. Life, therefore, is\nnot one-dimensional. The deterioration of nature was, in fact, a reflection of our own descent\ninto misery.\n4. In ancient scriptures, trees were always considered a part of the family, but rampant\necological destruction has threatened the very fabric of our lives.\n5. The energy in our surroundings exists today not because of high-rise buildings but because\nof trees, plants and animals. It is said that when someone touches a flower or hugs a tree,\nsuddenly there is a flow of warmth, life and energy of consciousness. This communion with\nnature directly communicates with the very soul. When nature is destroyed, it is bound to affect\nour inner ecology, and without proper balance between inner and outer ecology, our spiritual\nodyssey is not possible.\n6. Nurturing the environment simply means nurturing our own soul.",
+  "question": "The interaction with plants results in",
+  "options": [
+   "immediate understanding of self",
+   "ecological destruction",
+   "warmth, life, and energy",
+   "descent into misery"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q96",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 96,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Mankind’s relationship with nature has always been interdependent because both nurture\neach other. Despite our urge to dominate our environment through barbaric acts of destroying\necological balance, nature has always honoured this bond with man. Exhaling oxygen,\nproviding food, fodder, shelter and hope to mankind, albeit in a diminished way. We have\ntuined the environment at a rapid pace in the past few decades. It took a pandemic and the\nresultant health crisis to remind us about our unpardonable acts. Many of us have for the first\ntime started thinking about the quality of air, water, the dying rivers and ponds, vanishing\ncoastal ecosystems, and in the process discovered new birds that apparently had disappeared\nlong ago.\n2. The mystery is not about these birds suddenly reappearing into our lives, but whether they\nhad gone in hiding fearing our invasion into their territory? Is the reappearance of these\nspecies an announcement of nature reclaiming itself when most of mankind is locked inside\ntheir homes? The answer is an absolute ‘Yes’.\n3. We have killed nature, uprooted forests, and squeezed the animal habitat in order to grow as\nan advanced economy. Our inner being stops getting nourishment when trees in our\nsurroundings are chopped. It happens because man and nature are deeply connected. Life is\none whole, which includes people, hills, rivers, trees, birds, and all animal life. Life, therefore, is\nnot one-dimensional. The deterioration of nature was, in fact, a reflection of our own descent\ninto misery.\n4. In ancient scriptures, trees were always considered a part of the family, but rampant\necological destruction has threatened the very fabric of our lives.\n5. The energy in our surroundings exists today not because of high-rise buildings but because\nof trees, plants and animals. It is said that when someone touches a flower or hugs a tree,\nsuddenly there is a flow of warmth, life and energy of consciousness. This communion with\nnature directly communicates with the very soul. When nature is destroyed, it is bound to affect\nour inner ecology, and without proper balance between inner and outer ecology, our spiritual\nodyssey is not possible.\n6. Nurturing the environment simply means nurturing our own soul.\nWhich part of speech does the underlined word belong to in the following sentence?",
+  "question": "We have ruined the environment at a rapid pace in the past few decades.",
+  "options": [
+   "Adjective",
+   "Adverb",
+   "Noun",
+   "Verb"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q97",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 97,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Mankind’s relationship with nature has always been interdependent because both nurture\neach other. Despite our urge to dominate our environment through barbaric acts of destroying\necological balance, nature has always honoured this bond with man. Exhaling oxygen,\nproviding food, fodder, shelter and hope to mankind, albeit in a diminished way. We have\ntuined the environment at a rapid pace in the past few decades. It took a pandemic and the\nresultant health crisis to remind us about our unpardonable acts. Many of us have for the first\ntime started thinking about the quality of air, water, the dying rivers and ponds, vanishing\ncoastal ecosystems, and in the process discovered new birds that apparently had disappeared\nlong ago.\n2. The mystery is not about these birds suddenly reappearing into our lives, but whether they\nhad gone in hiding fearing our invasion into their territory? Is the reappearance of these\nspecies an announcement of nature reclaiming itself when most of mankind is locked inside\ntheir homes? The answer is an absolute ‘Yes’.\n3. We have killed nature, uprooted forests, and squeezed the animal habitat in order to grow as\nan advanced economy. Our inner being stops getting nourishment when trees in our\nsurroundings are chopped. It happens because man and nature are deeply connected. Life is\none whole, which includes people, hills, rivers, trees, birds, and all animal life. Life, therefore, is\nnot one-dimensional. The deterioration of nature was, in fact, a reflection of our own descent\ninto misery.\n4. In ancient scriptures, trees were always considered a part of the family, but rampant\necological destruction has threatened the very fabric of our lives.\n5. The energy in our surroundings exists today not because of high-rise buildings but because\nof trees, plants and animals. It is said that when someone touches a flower or hugs a tree,\nsuddenly there is a flow of warmth, life and energy of consciousness. This communion with\nnature directly communicates with the very soul. When nature is destroyed, it is bound to affect\nour inner ecology, and without proper balance between inner and outer ecology, our spiritual\nodyssey is not possible.\n6. Nurturing the environment simply means nurturing our own soul.",
+  "question": "In para 1 which unpardonable act is being referred to?",
+  "options": [
+   "Spread of pandemic",
+   "Ruining the environment",
+   "Nature helping man in only a diminished way",
+   "Thinking about quality of air and water"
+  ],
+  "flags": [
+   "ocr-stem"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q98",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 98,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Mankind’s relationship with nature has always been interdependent because both nurture\neach other. Despite our urge to dominate our environment through barbaric acts of destroying\necological balance, nature has always honoured this bond with man. Exhaling oxygen,\nproviding food, fodder, shelter and hope to mankind, albeit in a diminished way. We have\ntuined the environment at a rapid pace in the past few decades. It took a pandemic and the\nresultant health crisis to remind us about our unpardonable acts. Many of us have for the first\ntime started thinking about the quality of air, water, the dying rivers and ponds, vanishing\ncoastal ecosystems, and in the process discovered new birds that apparently had disappeared\nlong ago.\n2. The mystery is not about these birds suddenly reappearing into our lives, but whether they\nhad gone in hiding fearing our invasion into their territory? Is the reappearance of these\nspecies an announcement of nature reclaiming itself when most of mankind is locked inside\ntheir homes? The answer is an absolute ‘Yes’.\n3. We have killed nature, uprooted forests, and squeezed the animal habitat in order to grow as\nan advanced economy. Our inner being stops getting nourishment when trees in our\nsurroundings are chopped. It happens because man and nature are deeply connected. Life is\none whole, which includes people, hills, rivers, trees, birds, and all animal life. Life, therefore, is\nnot one-dimensional. The deterioration of nature was, in fact, a reflection of our own descent\ninto misery.\n4. In ancient scriptures, trees were always considered a part of the family, but rampant\necological destruction has threatened the very fabric of our lives.\n5. The energy in our surroundings exists today not because of high-rise buildings but because\nof trees, plants and animals. It is said that when someone touches a flower or hugs a tree,\nsuddenly there is a flow of warmth, life and energy of consciousness. This communion with\nnature directly communicates with the very soul. When nature is destroyed, it is bound to affect\nour inner ecology, and without proper balance between inner and outer ecology, our spiritual\nodyssey is not possible.\n6. Nurturing the environment simply means nurturing our own soul.",
+  "question": "‘our spiritual odyssey is not possible’. Find the meaning of the underlined word. (Para 5)",
+  "options": [
+   "immaturity",
+   "a Greek poem",
+   "domination",
+   "journey"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q99",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 99,
+  "part": "IV",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Mankind’s relationship with nature has always been interdependent because both nurture\neach other. Despite our urge to dominate our environment through barbaric acts of destroying\necological balance, nature has always honoured this bond with man. Exhaling oxygen,\nproviding food, fodder, shelter and hope to mankind, albeit in a diminished way. We have\ntuined the environment at a rapid pace in the past few decades. It took a pandemic and the\nresultant health crisis to remind us about our unpardonable acts. Many of us have for the first\ntime started thinking about the quality of air, water, the dying rivers and ponds, vanishing\ncoastal ecosystems, and in the process discovered new birds that apparently had disappeared\nlong ago.\n2. The mystery is not about these birds suddenly reappearing into our lives, but whether they\nhad gone in hiding fearing our invasion into their territory? Is the reappearance of these\nspecies an announcement of nature reclaiming itself when most of mankind is locked inside\ntheir homes? The answer is an absolute ‘Yes’.\n3. We have killed nature, uprooted forests, and squeezed the animal habitat in order to grow as\nan advanced economy. Our inner being stops getting nourishment when trees in our\nsurroundings are chopped. It happens because man and nature are deeply connected. Life is\none whole, which includes people, hills, rivers, trees, birds, and all animal life. Life, therefore, is\nnot one-dimensional. The deterioration of nature was, in fact, a reflection of our own descent\ninto misery.\n4. In ancient scriptures, trees were always considered a part of the family, but rampant\necological destruction has threatened the very fabric of our lives.\n5. The energy in our surroundings exists today not because of high-rise buildings but because\nof trees, plants and animals. It is said that when someone touches a flower or hugs a tree,\nsuddenly there is a flow of warmth, life and energy of consciousness. This communion with\nnature directly communicates with the very soul. When nature is destroyed, it is bound to affect\nour inner ecology, and without proper balance between inner and outer ecology, our spiritual\nodyssey is not possible.\n6. Nurturing the environment simply means nurturing our own soul.",
+  "question": "‘Invasion’ in para 2 is used as a/an",
+  "options": [
+   "noun",
+   "verb",
+   "adverb",
+   "adjective"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q100",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 100,
+  "part": "IV",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nSeason of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;\nConspiring with him how to load and bless\nWith fruit the vines that round the thatch-eves run; ......4\nTo bend with apples the moss’d cottage-trees,\nAnd fill all fruit with ripeness to the core;\nTo swell the gourd, and plump the hazel shells\nWith a sweet kernel; to set budding more, .......\nAnd still more, later flowers for the bees,\nUntil they think warm days will never cease,\nFor summer has o’er-brimm’d their clammy cells.\nWho hath not seen thee oft amid thy store? ......12\nSometimes whoever seeks abroad may find\nThee sitting careless on a granary floor,\nThy hair soft-lifted by the winnowing wind; ......",
+  "question": "‘The conspiracy’ has resulted into",
+  "options": [
+   "Making everything dry and barren",
+   "Overloading fruits with ripeness",
+   "Making gourd swell with beautiful fragrance",
+   "Beautification of earth hampered with dryness and dullness"
+  ],
+  "flags": [
+   "ocr-stem",
+   "ocr-options"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q101",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 101,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nSeason of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;\nConspiring with him how to load and bless\nWith fruit the vines that round the thatch-eves run; ......4\nTo bend with apples the moss’d cottage-trees,\nAnd fill all fruit with ripeness to the core;\nTo swell the gourd, and plump the hazel shells\nWith a sweet kernel; to set budding more, .......\nAnd still more, later flowers for the bees,\nUntil they think warm days will never cease,\nFor summer has o’er-brimm’d their clammy cells.\nWho hath not seen thee oft amid thy store? ......12\nSometimes whoever seeks abroad may find\nThee sitting careless on a granary floor,\nThy hair soft-lifted by the winnowing wind; ......",
+  "question": "Who are ‘they’ in line 10 of the poem?",
+  "options": [
+   "Villagers",
+   "Bees",
+   "Flowers",
+   "Hazel shells"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q102",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 102,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nSeason of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;\nConspiring with him how to load and bless\nWith fruit the vines that round the thatch-eves run; ......4\nTo bend with apples the moss’d cottage-trees,\nAnd fill all fruit with ripeness to the core;\nTo swell the gourd, and plump the hazel shells\nWith a sweet kernel; to set budding more, .......\nAnd still more, later flowers for the bees,\nUntil they think warm days will never cease,\nFor summer has o’er-brimm’d their clammy cells.\nWho hath not seen thee oft amid thy store? ......12\nSometimes whoever seeks abroad may find\nThee sitting careless on a granary floor,\nThy hair soft-lifted by the winnowing wind; ......",
+  "question": "Identify the figure of speech in line 3.",
+  "options": [
+   "Alliteration",
+   "Personification",
+   "Metaphor",
+   "Hyperbole"
+  ],
+  "flags": [
+   "needs-visual"
+  ],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "flagged"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q103",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 103,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nSeason of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;\nConspiring with him how to load and bless\nWith fruit the vines that round the thatch-eves run; ......4\nTo bend with apples the moss’d cottage-trees,\nAnd fill all fruit with ripeness to the core;\nTo swell the gourd, and plump the hazel shells\nWith a sweet kernel; to set budding more, .......\nAnd still more, later flowers for the bees,\nUntil they think warm days will never cease,\nFor summer has o’er-brimm’d their clammy cells.\nWho hath not seen thee oft amid thy store? ......12\nSometimes whoever seeks abroad may find\nThee sitting careless on a granary floor,\nThy hair soft-lifted by the winnowing wind; ......",
+  "question": "Identify the poetic device in ‘with fruit ......run’",
+  "options": [
+   "Alliteration",
+   "Simile",
+   "Imagery",
+   "Oxymoron"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q104",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 104,
+  "part": "IV",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nSeason of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;\nConspiring with him how to load and bless\nWith fruit the vines that round the thatch-eves run; ......4\nTo bend with apples the moss’d cottage-trees,\nAnd fill all fruit with ripeness to the core;\nTo swell the gourd, and plump the hazel shells\nWith a sweet kernel; to set budding more, .......\nAnd still more, later flowers for the bees,\nUntil they think warm days will never cease,\nFor summer has o’er-brimm’d their clammy cells.\nWho hath not seen thee oft amid thy store? ......12\nSometimes whoever seeks abroad may find\nThee sitting careless on a granary floor,\nThy hair soft-lifted by the winnowing wind; ......",
+  "question": "What are the bees anticipating?",
+  "options": [
+   "Warm days will end soon.",
+   "Warm days will end much later.",
+   "Warm days will be unending.",
+   "Warm days will be followed by cold days."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q105",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 105,
+  "part": "IV",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nSeason of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;\nConspiring with him how to load and bless\nWith fruit the vines that round the thatch-eves run; ......4\nTo bend with apples the moss’d cottage-trees,\nAnd fill all fruit with ripeness to the core;\nTo swell the gourd, and plump the hazel shells\nWith a sweet kernel; to set budding more, .......\nAnd still more, later flowers for the bees,\nUntil they think warm days will never cease,\nFor summer has o’er-brimm’d their clammy cells.\nWho hath not seen thee oft amid thy store? ......12\nSometimes whoever seeks abroad may find\nThee sitting careless on a granary floor,\nThy hair soft-lifted by the winnowing wind; ......",
+  "question": "What is the rhyme scheme in the first four lines of the poem?",
+  "options": [
+   "abab",
+   "abba",
+   "abbb",
+   "aabb"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q106",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 106,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is nota foundational reading skill?",
+  "options": [
+   "Decoding",
+   "Word recognition",
+   "Morphology",
+   "Reading vocabulary"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q107",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 107,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher is making young children acquire their language in their initial years in the form of\ncommands or encouragement and asks them to act accordingly. She is following",
+  "options": [
+   "Do it Yourself strategy",
+   "Total Physical Response approach",
+   "Learning by Doing approach",
+   "Storytelling Method"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q108",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 108,
+  "part": "IV",
+  "context": null,
+  "question": "Language is a social tool of",
+  "options": [
+   "interpretation",
+   "interaction",
+   "intimation",
+   "interference"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q109",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 109,
+  "part": "IV",
+  "context": null,
+  "question": "While reading a text the ability to locate details, places, names, dates/times etc. is",
+  "options": [
+   "global comprehension",
+   "local comprehension",
+   "drawing inference",
+   "interpretation of the text"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q110",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 110,
+  "part": "IV",
+  "context": null,
+  "question": "A teacher asks learners of Class 5 to read a long text to enjoy reading and gain a better\nunderstanding of concept. She is practising",
+  "options": [
+   "Extensive reading",
+   "Intensive reading",
+   "Jigsaw reading",
+   "Partner reading"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q111",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 111,
+  "part": "IV",
+  "context": null,
+  "question": "Ateacher uses real objects to teach young learners new words because",
+  "options": [
+   "it helps in teaching the correct spelling of words.",
+   "we can teach vocabulary only through objects.",
+   "young learners are not capable of abstract thinking.",
+   "it helps learners associate words with objects they see in real life."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q112",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 112,
+  "part": "IV",
+  "context": null,
+  "question": "When the student learns in the new language but does not speak it for some time, this period is\ncalled the _____ period.",
+  "options": [
+   "speech emergent",
+   "silent",
+   "early production",
+   "emergent"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q113",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 113,
+  "part": "IV",
+  "context": null,
+  "question": "An effective language teacher will",
+  "options": [
+   "make children learn all the answers to the questions given in the textbooks.",
+   "use the text as well as other resources for teaching.",
+   "prepare question papers using only the questions given in the textbook.",
+   "rely entirely on the prescribed book."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   2
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q114",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 114,
+  "part": "IV",
+  "context": null,
+  "question": "Ateacher keeps the students’ work of language in a folder and later uses it for assessing the\nlearners’ achievement of language. What is this strategy for assessment known as?",
+  "options": [
+   "Diagnostic test",
+   "Anecdotal record",
+   "Summative assessment",
+   "Portfolio assessment"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   4
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q115",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 115,
+  "part": "IV",
+  "context": null,
+  "question": "The method of teaching that does not allow the interference of the learner’s mother tongue in\nlearning a target language is the",
+  "options": [
+   "Direct method",
+   "Grammar Translation method",
+   "Bilingual method",
+   "Situational method"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q116",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 116,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following is notbased on a Top-down approach?",
+  "options": [
+   "The learner utilises his previous knowledge to figure out the meaning of language.",
+   "The learner predicts what is going to happen next when they read or listen to it.",
+   "The learner understands language by concentrating on individual words and phrases.",
+   "The learners start with poems and stories and then come to the alphabet."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   3
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q117",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 117,
+  "part": "IV",
+  "context": null,
+  "question": "Remedial teaching",
+  "options": [
+   "fills the gap that creeps into a pupil's learning.",
+   "rectifies the concepts which have been misunderstood.",
+   "helps in retaining homogeneity in the class.",
+   "is to introduce new language items."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q118",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 118,
+  "part": "IV",
+  "context": null,
+  "question": "The learning disability that affects the ability to read, interpret and understand letters, words\nand symbols is",
+  "options": [
+   "Dyslexia",
+   "Dyscalculia",
+   "Dysphasia",
+   "Dyspraxia"
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q119",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 119,
+  "part": "IV",
+  "context": null,
+  "question": "Which one of the following falls in print-rich environment in language classroom?",
+  "options": [
+   "Charts, posters, classroom agreements displayed in the class.",
+   "Signboards, placards, labels, wrappers, etc. in the environment.",
+   "Books kept in the almirahs of the class library.",
+   "Electronic media such as TV, computers, smartphones, etc."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ },
+ {
+  "id": "ctet-2023-01-09-p1-morning-iv-q120",
+  "exam": "CTET",
+  "session": "Dec 2022",
+  "date": "2023-01-09",
+  "paper": "P1",
+  "set": "Morning",
+  "qno": 120,
+  "part": "IV",
+  "context": null,
+  "question": "The first generation learners are those who are",
+  "options": [
+   "the first from their family to come to school.",
+   "coming to school for the first time to take admission.",
+   "attending school preparedness programme in school.",
+   "learning the language for the first time in school."
+  ],
+  "flags": [],
+  "section": "English (Language I)",
+  "answer": [
+   1
+  ],
+  "source": "ocr",
+  "status": "official-key"
+ }
+]
