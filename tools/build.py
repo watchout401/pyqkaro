@@ -24,6 +24,8 @@ BASE_PATH = urlparse(BASE_URL).path
 REPO = "https://github.com/watchout401/pyqkaro"
 NOINDEX = "--index" not in sys.argv
 PER_PAGE = 25
+EXPL = {}
+OGIMG = {}
 
 
 def _ver(name):
@@ -32,7 +34,7 @@ def _ver(name):
 
 
 VER = {n: _ver(n) for n in ("style.css", "quiz.js")}
-VER["data"] = hashlib.md5(b"".join(open(os.path.join(ROOT, "data", f), "rb").read() for f in sorted(os.listdir(os.path.join(ROOT, "data"))))).hexdigest()[:8]
+VER["data"] = hashlib.md5(b"".join(open(os.path.join(ROOT, "data", f), "rb").read() for f in sorted(os.listdir(os.path.join(ROOT, "data"))) if f.endswith(".json"))).hexdigest()[:8]
 
 PAPERS = {
     "P1": {"slug": "paper-1", "name": "Paper 1 (Classes I–V)", "short": "Paper 1", "who": "primary teachers (Classes I–V)"},
@@ -190,11 +192,16 @@ def nav_html(up):
             f'<a href="{up}search/">⌕ Search</a><a href="{up}bookmarks/">★ Bookmarks</a><a href="{up}about/">How we check</a></nav>')
 
 
-def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website"):
+def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", image="og-home.png", robots_override=None):
     """path: output path relative to the site root, ending in '/' for a directory page."""
     depth = path.count("/")
     up = "../" * depth
-    robots = '<meta name="robots" content="noindex, nofollow">' if NOINDEX else '<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">'
+    if NOINDEX:
+        robots = '<meta name="robots" content="noindex, nofollow">'
+    elif robots_override:
+        robots = f'<meta name="robots" content="{robots_override}">'
+    else:
+        robots = '<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">'
     url = BASE_URL + ("" if path == "index.html" else path)
     desc = clip(desc, 160)
     lds = [breadcrumb_ld(crumbs)] if crumbs else []
@@ -214,7 +221,12 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website"):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:locale" content="en_IN">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{BASE_URL}assets/og/{image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(title)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{BASE_URL}assets/og/{image}">
 <meta name="theme-color" content="#3b3aa8">
 <link rel="stylesheet" href="{up}assets/style.css?v={VER['style.css']}">
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
@@ -247,8 +259,10 @@ def qblock(q, n, up, show_link=True):
         f'<li><button class="opt" data-n="{k + 1}"><b>{k + 1}</b><span>{esc(o)}</span></button></li>'
         for k, o in enumerate(q["options"]))
     ans = ",".join(str(a) for a in q["answer"])
-    badge = ('<span class="chip ok" title="Official key and our independent solve agree">✓ Double-checked</span>'
+    badge = ('<span class="chip ok" title="CBSE\'s final key and our independent solve agree">✓ Verified</span>'
              if q["status"] == "verified" else "")
+    ex = EXPL.get(qslug(q))
+    expl = f'<div class="expl"><b>Explanation</b><p>{esc(ex)}</p></div>' if ex else ""
     multi = ('<p class="note">CBSE accepted more than one option for this question.</p>' if len(q["answer"]) > 1 else "")
     qurl = f"{up}ctet/q/{qslug(q)}/"
     label = f'<a href="{qurl}">Q{n}</a>' if show_link else f"Q{n}"
@@ -260,7 +274,8 @@ def qblock(q, n, up, show_link=True):
 <ol class="opts">{opts}</ol>
 <div class="result" hidden></div>
 <div class="qfoot"><button class="reveal">Show answer</button></div>
-<div class="answer" hidden>Correct answer: <b>Option {' or '.join(str(a) for a in q['answer'])}</b>{multi}</div>
+<div class="answer" hidden>Correct answer: <b>Option {' or '.join(str(a) for a in q['answer'])}</b>{multi}
+<p class="keysrc">Source: CBSE final answer key{', also verified by an independent solve' if q['status'] == 'verified' else ''}.</p>{expl}</div>
 </article>"""
 
 
@@ -311,8 +326,9 @@ def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra
 </div>
 {tail if p == 1 else ''}"""
         written.append(path)
-        write(path + "index.html", page(ptitle, desc if p == 1 else f"{desc} Page {p} of {pages}.", body, path, crumbs if p == 1 else crumbs + [(f"Page {p}", path)],
-                                         extra_ld if p == 1 else ()))
+        img = OGIMG.get(base, f"og-{base.split('-', 3)[-1].strip('/') if re.match(r'ctet/\d', base) else 'home'}.png")
+        write(path + "index.html", page(ptitle, desc if p == 1 else f"Page {p} of {pages}: questions {first}–{first + len(chunk) - 1} of {len(qs)}. {desc}", body, path, crumbs if p == 1 else crumbs + [(f"Page {p}", path)],
+                                         extra_ld if p == 1 else (), image=img))
     # page_path -> jump table for the "Jump to Q" box
     return where, written
 
@@ -343,6 +359,60 @@ RESUME = '<div class="resume" hidden><div><b>Continue practice</b><span></span><
 
 
 # ---------------------------------------------------------------- main
+COMPOUND = {"non", "self", "socio", "multi", "uni", "well", "problem", "teaching", "meaning", "number", "resource", "one", "hypothetico",
+            "pre", "re", "co", "inter", "intra", "anti", "sub", "over", "under", "high", "low", "long", "short", "child", "learner", "student",
+            "teacher", "activity", "age", "two", "three", "first", "second", "third", "cross", "bi", "semi", "auto", "eco", "life", "real", "open"}
+
+
+def fix_text(t, vocab):
+    """Join words split by PDF line-break hyphens ("environ- ment" -> "environment"); keep real compounds ("teaching-learning")."""
+    if not t or not re.search(r"[A-Za-z]-\s", t):
+        return t
+    def rep(m):
+        a, b = m.group(1), m.group(2)
+        if b.lower() in ("and", "or", "to", "as"):
+            return m.group(0)
+        joined = (a + b).lower()
+        if joined in vocab and (a.lower() not in vocab or b.lower() not in vocab or a.lower() not in COMPOUND):
+            return a + b
+        if a.lower() in COMPOUND or (a.lower() in vocab and b.lower() in vocab):
+            return a + "-" + b
+        return a + b
+    return re.sub(r"\b([A-Za-z]{2,})-\s+([a-z]{2,})\b", rep, t)
+
+
+KEYWORD_STRIP = re.compile(r"^(?:in (?:the )?(?:context|light) of [^,]*, )?(?:which (?:one )?of the following(?: (?:statements?|options?|pairs?|is|are|was|were|best|correctly|can|could|would|should|will|may|does|do|describes?|represents?|indicates?|explains?|refers? to|is an?|is the|are the|is not|are not|is/are)){0,4}\s*|consider the following(?: statements?)?\s*|read the following(?: statements?)?(?: and)?\s*|according to\s+|identify\s+(?:the\s+)?|choose the (?:correct|appropriate|most appropriate)(?: option| answer)?\s*|what is\s+(?:the\s+)?|what are\s+(?:the\s+)?|who\s+|how\s+|why\s+|which\s+|select\s+(?:the\s+)?|find\s+(?:the\s+)?)", re.I)
+STOP = {"the", "a", "an", "of", "and", "or", "to", "in", "is", "are", "be", "by", "for", "on", "with", "that", "this", "these", "those", "as", "at", "from",
+        "it", "its", "their", "his", "her", "should", "would", "can", "could", "will", "may", "not", "true", "correct", "statement", "statements", "following", "option", "options"}
+
+
+def keyword_phrase(q, maxlen):
+    """A short topic phrase from the question text for titles, e.g. 'Heredity and environment'."""
+    t = re.sub(r"\s+", " ", q["question"]).strip()
+    t = re.sub(r"\(?[A-D]\)\s.*$", "", t)            # drop listed statements
+    t = re.sub(r"_{2,}", " ", t)
+    for _ in range(3):
+        t2 = KEYWORD_STRIP.sub("", t).strip(" ,:;?.-–")
+        if t2 == t:
+            break
+        t = t2
+    words = [w for w in re.findall(r"[A-Za-z0-9’'₹%.-]+", t)]
+    # drop leading stop words
+    while words and words[0].lower() in STOP:
+        words.pop(0)
+    out = []
+    for w in words:
+        if len(" ".join(out + [w])) > maxlen:
+            break
+        out.append(w)
+    while out and out[-1].lower() in STOP:
+        out.pop()
+    if len(out) < 2:
+        return None
+    ph = " ".join(out).strip(" .-")
+    return ph[0].upper() + ph[1:]
+
+
 def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
@@ -352,6 +422,22 @@ def main():
         if f.endswith(".json"):
             data += json.load(open(os.path.join(ROOT, "data", f), encoding="utf-8"))
     live = [q for q in data if q["status"] != "flagged" and q["answer"]]
+    vocab = {}
+    for q in live:
+        for w in re.findall(r"[a-z]{3,}", " ".join([q["question"], q["context"] or ""] + q["options"]).lower().replace("-\n", "§").replace("- ", "§")):
+            vocab[w] = vocab.get(w, 0) + 1
+    vocab = {w for w, c in vocab.items() if c >= 2}
+    for q in live:
+        q["question"] = fix_text(q["question"], vocab)
+        q["context"] = fix_text(q["context"], vocab)
+        q["options"] = [fix_text(o, vocab) for o in q["options"]]
+    # explanations: data/explanations/*.json  {question-slug: text}
+    EXPL.clear()
+    edir = os.path.join(ROOT, "data", "explanations")
+    if os.path.isdir(edir):
+        for f in sorted(os.listdir(edir)):
+            if f.endswith(".json"):
+                EXPL.update(json.load(open(os.path.join(edir, f), encoding="utf-8")))
     partorder = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}
     urls = []
 
@@ -421,12 +507,14 @@ def main():
 <h3>Frequently asked questions</h3>{faq_html(faqs)}
 <h3>More {esc(pname)} practice</h3><p class="links">{' · '.join(f'<a href="../{SUBJECTS[o][0]}/">{esc(SUBJECTS[o][1])}</a>' for o in PAPER_SUBJECTS[paper] if o != k)} · <a href="../year-wise/">Year-wise papers</a></p></section>"""
             crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{pname} subject wise", f"ctet/{PAPERS[paper]['slug']}/subject-wise/"), (name, f"ctet/{PAPERS[paper]['slug']}/{slug}/")]
+            OGIMG[f"ctet/{PAPERS[paper]['slug']}/{slug}/"] = f"og-{PAPERS[paper]['slug']}-{slug}.png"
             where, written = quiz_set(f"{paper}-{k}", f"ctet/{PAPERS[paper]['slug']}/{slug}/", h1, title, desc, crumbs, qs,
                                       intro=intro, tail=tail, extra_ld=[faq_ld(faqs)])
             subj_where.update(where)
             urls += written
 
     # ---- single-question pages
+    thin = set()
     byid = {qslug(q): q for q in live}
     for sid, q in byid.items():
         path = f"ctet/q/{sid}/"
@@ -447,10 +535,20 @@ def main():
 <nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">Full paper</a><a class="pbtn pri" href="{up}{spath}">More {esc(SUBJECTS[subject_of(q)][1])} PYQs</a></nav>
 <p class="src">Source: CBSE CTET {esc(session)}, {esc(PAPERS[paper]['name'])}, {esc(setlabel(q['set']))}, Q{q['qno']}. Answer: CBSE final answer key.</p>"""
         crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{session} {pname}", ypath), (f"Q{q['qno']}", path)]
-        suffix = f" | CTET {fdate(q['date'])} {pname}{' SST' if subject_of(q) == 'sst' else ''} Q{q['qno']}"
-        write(path + "index.html", page(clip(plain, 68 - len(suffix)) + suffix,
-                                        f"CTET {session} {PAPERS[paper]['name']} question {q['qno']} ({SUBJECTS[subject_of(q)][1]}) with the official answer. {plain[:120]}",
-                                        body, path, crumbs, [ld], og_type="article"))
+        mon = fdate(q["date"])
+        shift_ = {"Morning": " M", "Evening": " E"}.get(q["set"], "")
+        suffix = f" – CTET {mon}{shift_} P{paper[1]}{' SST' if subject_of(q) == 'sst' else ''} Q{q['qno']}"
+        kw = keyword_phrase(q, 60 - len(suffix) - 7) or SUBJECTS[subject_of(q)][1]
+        qtitle = kw + suffix + (" Answer" if len(kw + suffix) <= 53 else "")
+        qdesc = f"{clip(plain, 105)} CTET {fdate(q['date'])} Paper {paper[1]} Q{q['qno']}, {SUBJECTS[subject_of(q)][1]}, with CBSE's official answer."
+        if EXPL.get(sid):
+            ld["hasPart"]["acceptedAnswer"][0]["answerExplanation"] = {"@type": "Comment", "text": EXPL[sid]}
+        has_ex = bool(EXPL.get(sid))
+        if not has_ex:
+            thin.add(path)
+        write(path + "index.html", page(qtitle,
+                                        qdesc, body, path, crumbs, [ld], og_type="article", image=f"og-{PAPERS[paper]['slug']}-{SUBJECTS[subject_of(q)][0]}.png",
+                                        robots_override=None if has_ex else "noindex, follow"))
         urls.append(path)
 
     # ---- hubs
@@ -490,7 +588,7 @@ def main():
 {search_box('Search a subject or any question…', True)}{RESUME}<div class="sgrid">{subject_cards(paper, '../../../')}</div>"""
         write(path + "index.html", page(f"CTET {pname} Subject Wise PYQs with Answers | {SITE}",
                                         f"CTET {PAPERS[paper]['name']} previous year questions subject wise: " + ", ".join(SUBJECTS[k][1] for k in PAPER_SUBJECTS[paper]) + ". Official answers, free.",
-                                        body, path, [("Home", ""), ("CTET", "ctet/"), (f"{pname} subject wise", path)]))
+                                        body, path, [("Home", ""), ("CTET", "ctet/"), (f"{pname} subject wise", path)], image=f"og-{s}.png"))
         urls.append(path)
         path = f"ctet/{s}/year-wise/"
         body = f"""<h1>CTET {pname} Year Wise Question Papers</h1>
@@ -498,7 +596,7 @@ def main():
 {search_box('Search by year or date, e.g. 2024 or Jan 2023…', True)}{RESUME}{year_cards(paper, '../../../')}"""
         write(path + "index.html", page(f"CTET {pname} Previous Year Question Papers (2018–2026) with Answer Key",
                                         f"All {npap} CTET {PAPERS[paper]['name']} previous year question papers from 2018 to 2026, with CBSE's official answer key. Free online practice.",
-                                        body, path, [("Home", ""), ("CTET", "ctet/"), (f"{pname} year wise", path)]))
+                                        body, path, [("Home", ""), ("CTET", "ctet/"), (f"{pname} year wise", path)], image=f"og-{s}.png"))
         urls.append(path)
 
     def paper_card(paper, up):
@@ -550,15 +648,30 @@ def main():
                              home, "index.html", None, [site_ld, org_ld, faq_ld(HOME_FAQ)]))
     urls.insert(0, "")
 
-    about = f"""<h1>How we check answers</h1>
-<ol class="steps"><li><b>Official paper.</b> Questions are taken from the question booklets CBSE publishes on ctet.nic.in. The Dec 2022 exam was computer-based, so its shift papers were read from images with OCR and checked word by word against a CTET word list.</li>
-<li><b>Official key.</b> Each answer comes from CBSE's <i>final</i> answer key (after candidate challenges). If CBSE accepted more than one option, we show all of them.</li>
-<li><b>Independent solve.</b> Questions are being solved again without looking at the key. Where both agree they get a <span class="chip ok">✓ Double-checked</span> badge.</li>
-<li><b>Automatic checks.</b> Every question passes checks for missing options, duplicate options, broken symbols, text from the Hindi column, text that spilled over from the next question, and OCR misreads. Anything that fails is held back.</li>
-<li><b>Held back.</b> Questions whose figures, tables or maths symbols didn't come through cleanly are not published until they are fixed by hand.</li></ol>
-<p>Current status: {total:,} questions live from {len(papers)} papers. {verified} of them have also been solved independently and match the key.</p>
-<p>Found an error? <a href="{REPO}/issues/new?title=Error%20report">Tell us</a> and we'll fix it.</p>"""
-    write("about/index.html", page(f"How {SITE} checks CTET answers", "How PYQ Karo sources CTET questions and checks every answer against CBSE's final key.",
+    nex = sum(1 for q in live if EXPL.get(qslug(q)))
+    about = f"""<h1>About PYQ Karo and how we check answers</h1>
+<p class="lead">PYQ Karo is a free practice site for CTET candidates. Every question on it is a real question from an official CBSE CTET paper, and every answer comes from CBSE's own final answer key. There is no login, no paywall and no PDF to download.</p>
+<h2>Why we built it</h2>
+<p>Previous year questions are the best guide to CTET because CBSE tests the same ideas again and again. But the official papers are scattered across dozens of PDFs and Google Drive links, many in two columns of English and Hindi, and the answer keys are separate documents. Most PYQ sites either hide the questions behind a sign-up or retype them with mistakes. We wanted one clean place where a teacher-aspirant can open any CTET paper since 2018, tap an answer and see at once whether it is right.</p>
+<h2>Where the questions come from</h2>
+<ol class="steps"><li><b>Official papers only.</b> We downloaded every question booklet that CBSE has published on ctet.nic.in from December 2018 to March 2026: {len(papers)} papers in all. The December 2022 exam was computer-based, so its 41 shift papers exist only as images. We read those with OCR and then checked every word against a dictionary of words that appear in printed CTET papers.</li>
+<li><b>Matched to the right key.</b> Each booklet has a set code (or, for computer-based tests, a question ID). We match each question to that exact set in CBSE's final answer key, so the answer you see is the one CBSE used to mark that paper.</li>
+<li><b>Final key, not provisional.</b> CBSE first publishes a provisional key, takes objections from candidates, and then publishes a final key. We use only the final key. Where CBSE accepted more than one option, we show every accepted option. Where CBSE dropped a question, we leave it out.</li></ol>
+<h2>How we check the text</h2>
+<p>Turning a PDF into clean text is where most errors creep in. Every question goes through automatic checks before it is published:</p>
+<ul><li>four options, none empty and no two the same;</li><li>no text from the Hindi column mixed into the English;</li><li>no text that spilled over from the next question;</li><li>no broken maths symbols (×, ÷, °, ², ₹) and no OCR misreads;</li><li>no question that depends on a figure or table we could not reproduce.</li></ul>
+<p>A question that fails any check is held back. About 2,000 questions are held back today, mostly ones with figures, tables or maths layouts. They will be added once they have been fixed by hand.</p>
+<h2>Independent solve</h2>
+<p>Official keys are occasionally wrong, so we are also solving every question afresh without looking at the key. When our solve agrees with CBSE's key, the question shows a <span class="chip ok">✓ Verified</span> badge. When they disagree, the question is reviewed by hand; until then we show CBSE's answer, because that is the answer the exam used. Today {verified:,} questions are verified this way, and the number grows with every update.</p>
+<h2>Explanations</h2>
+<p>We are adding a short explanation to every question: why the correct option is right and, where it helps, why the others are not. Explanations are written to agree with CBSE's final key and with the NCERT and NCF ideas that CTET tests. We are starting with Child Development &amp; Pedagogy, the section every candidate takes. {nex:,} questions have an explanation so far.</p>
+<h2>What we don't do</h2>
+<p>We don't change questions to make them easier, we don't invent questions and call them PYQs, and we don't guess answers. If something is uncertain, we say so or leave it out. PYQ Karo is an independent site and is not affiliated with CBSE or the Government of India.</p>
+<h2>Corrections</h2>
+<p>If you find a typing mistake, a wrong answer or an explanation you disagree with, please <a href="{REPO}/issues/new?title=Error%20report">report it</a> with the question link. Every report is checked against the original paper and CBSE's key, and corrections go live in the next update, usually within a few days.</p>
+<h2>Current status</h2>
+<p>{total:,} questions live from {len(papers)} papers · {verified:,} verified by an independent solve · {nex:,} with explanations · last updated {date.today().strftime('%d %B %Y')}.</p>"""
+    write("about/index.html", page(f"About {SITE}: how we check CTET answers", "How PYQ Karo sources every CTET question from official CBSE papers, matches it to CBSE's final answer key, checks the text and adds explanations.",
                                    about, "about/", [("Home", ""), ("How we check", "about/")]))
     urls.append("about/")
     # search index: pages first, then every live question
@@ -585,14 +698,14 @@ def main():
     write("search/index.html", page(f"Search CTET questions | {SITE}", "Search all CTET previous year questions, subjects and papers on PYQ Karo.",
                                     '<h1>Search CTET questions</h1>' + search_box("Type a word from any question, a subject or a year…") +
                                     '<div id="sfull"><p class="muted">Search across all ' + f"{total:,}" + ' questions, every subject and every paper.</p></div>',
-                                    "search/", [("Home", ""), ("Search", "search/")]))
+                                    "search/", [("Home", ""), ("Search", "search/")], robots_override="noindex, follow"))
     write("bookmarks/index.html", page(f"My bookmarks | {SITE}", "Questions you starred on PYQ Karo.",
                                        '<h1>★ My bookmarks</h1><p class="lead">Questions you starred are saved in this browser.</p><div id="bmlist"><p class="muted">No bookmarks yet. Tap ☆ on any question to save it here.</p></div>',
-                                       "bookmarks/", [("Home", ""), ("Bookmarks", "bookmarks/")]))
+                                       "bookmarks/", [("Home", ""), ("Bookmarks", "bookmarks/")], robots_override="noindex, follow"))
     write("404.html", page(f"Page not found | {SITE}", "This page does not exist. Go to the PYQ Karo home page to practise CTET previous year questions.", f'<h1>Page not found</h1><p><a href="{BASE_PATH}">Go to the home page</a></p>', "404.html"))
     today = date.today().isoformat()
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-          "".join(f"<url><loc>{BASE_URL}{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+          "".join(f"<url><loc>{BASE_URL}{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls if u not in thin) + "</urlset>\n")
     write("robots.txt", "User-agent: *\n" + ("Disallow: /\n" if NOINDEX else f"Allow: /\nSitemap: {BASE_URL}sitemap.xml\n"))
     write(".nojekyll", "")
     print(f"built {len(urls)} pages, {total} questions ({verified} double-checked), noindex={NOINDEX}")
