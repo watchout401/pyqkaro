@@ -3,19 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How PYQ Karo checks CTET answers</title>
-<meta name="description" content="How PYQ Karo sources CTET questions and checks every answer against CBSE&#x27;s final key.">
+<title>About PYQ Karo: how we check CTET answers</title>
+<meta name="description" content="How PYQ Karo sources every CTET question from official CBSE papers, matches it to CBSE&#x27;s final answer key, checks the text and adds explanations.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://watchout401.github.io/pyqkaro/about/">
 <meta property="og:site_name" content="PYQ Karo">
 <meta property="og:type" content="website">
-<meta property="og:title" content="How PYQ Karo checks CTET answers">
-<meta property="og:description" content="How PYQ Karo sources CTET questions and checks every answer against CBSE&#x27;s final key.">
+<meta property="og:title" content="About PYQ Karo: how we check CTET answers">
+<meta property="og:description" content="How PYQ Karo sources every CTET question from official CBSE papers, matches it to CBSE&#x27;s final answer key, checks the text and adds explanations.">
 <meta property="og:url" content="https://watchout401.github.io/pyqkaro/about/">
 <meta property="og:locale" content="en_IN">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://watchout401.github.io/pyqkaro/assets/og/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="About PYQ Karo: how we check CTET answers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://watchout401.github.io/pyqkaro/assets/og/og-home.png">
 <meta name="theme-color" content="#3b3aa8">
-<link rel="stylesheet" href="../assets/style.css?v=a3c30b0f">
+<link rel="stylesheet" href="../assets/style.css?v=7a0d8c86">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://watchout401.github.io/pyqkaro/"}, {"@type": "ListItem", "position": 2, "name": "How we check", "item": "https://watchout401.github.io/pyqkaro/about/"}]}</script>
 </head>
@@ -25,14 +30,28 @@
 <nav class="mainnav" id="mainnav"><div class="dd"><button class="ddb">CTET Paper 1 <i>▾</i></button><div class="ddm"><a class="b" href="../ctet/paper-1/subject-wise/">Subject wise</a><a class="b" href="../ctet/paper-1/year-wise/">Year wise</a><hr><a href="../ctet/paper-1/child-development-and-pedagogy/">Child Development &amp; Pedagogy</a><a href="../ctet/paper-1/mathematics/">Mathematics</a><a href="../ctet/paper-1/environmental-studies/">Environmental Studies</a><a href="../ctet/paper-1/english-language-1/">English (Language I)</a><a href="../ctet/paper-1/english-language-2/">English (Language II)</a></div></div><div class="dd"><button class="ddb">CTET Paper 2 <i>▾</i></button><div class="ddm"><a class="b" href="../ctet/paper-2/subject-wise/">Subject wise</a><a class="b" href="../ctet/paper-2/year-wise/">Year wise</a><hr><a href="../ctet/paper-2/child-development-and-pedagogy/">Child Development &amp; Pedagogy</a><a href="../ctet/paper-2/mathematics/">Mathematics</a><a href="../ctet/paper-2/science/">Science</a><a href="../ctet/paper-2/social-studies/">Social Studies</a><a href="../ctet/paper-2/english-language-1/">English (Language I)</a><a href="../ctet/paper-2/english-language-2/">English (Language II)</a></div></div><a href="../search/">⌕ Search</a><a href="../bookmarks/">★ Bookmarks</a><a href="../about/">How we check</a></nav></div></header>
 <main class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a> <i>›</i> <span>How we check</span></nav>
-<h1>How we check answers</h1>
-<ol class="steps"><li><b>Official paper.</b> Questions are taken from the question booklets CBSE publishes on ctet.nic.in. The Dec 2022 exam was computer-based, so its shift papers were read from images with OCR and checked word by word against a CTET word list.</li>
-<li><b>Official key.</b> Each answer comes from CBSE's <i>final</i> answer key (after candidate challenges). If CBSE accepted more than one option, we show all of them.</li>
-<li><b>Independent solve.</b> Questions are being solved again without looking at the key. Where both agree they get a <span class="chip ok">✓ Double-checked</span> badge.</li>
-<li><b>Automatic checks.</b> Every question passes checks for missing options, duplicate options, broken symbols, text from the Hindi column, text that spilled over from the next question, and OCR misreads. Anything that fails is held back.</li>
-<li><b>Held back.</b> Questions whose figures, tables or maths symbols didn't come through cleanly are not published until they are fixed by hand.</li></ol>
-<p>Current status: 7,902 questions live from 63 papers. 263 of them have also been solved independently and match the key.</p>
-<p>Found an error? <a href="https://github.com/watchout401/pyqkaro/issues/new?title=Error%20report">Tell us</a> and we'll fix it.</p>
+<h1>About PYQ Karo and how we check answers</h1>
+<p class="lead">PYQ Karo is a free practice site for CTET candidates. Every question on it is a real question from an official CBSE CTET paper, and every answer comes from CBSE's own final answer key. There is no login, no paywall and no PDF to download.</p>
+<h2>Why we built it</h2>
+<p>Previous year questions are the best guide to CTET because CBSE tests the same ideas again and again. But the official papers are scattered across dozens of PDFs and Google Drive links, many in two columns of English and Hindi, and the answer keys are separate documents. Most PYQ sites either hide the questions behind a sign-up or retype them with mistakes. We wanted one clean place where a teacher-aspirant can open any CTET paper since 2018, tap an answer and see at once whether it is right.</p>
+<h2>Where the questions come from</h2>
+<ol class="steps"><li><b>Official papers only.</b> We downloaded every question booklet that CBSE has published on ctet.nic.in from December 2018 to March 2026: 63 papers in all. The December 2022 exam was computer-based, so its 41 shift papers exist only as images. We read those with OCR and then checked every word against a dictionary of words that appear in printed CTET papers.</li>
+<li><b>Matched to the right key.</b> Each booklet has a set code (or, for computer-based tests, a question ID). We match each question to that exact set in CBSE's final answer key, so the answer you see is the one CBSE used to mark that paper.</li>
+<li><b>Final key, not provisional.</b> CBSE first publishes a provisional key, takes objections from candidates, and then publishes a final key. We use only the final key. Where CBSE accepted more than one option, we show every accepted option. Where CBSE dropped a question, we leave it out.</li></ol>
+<h2>How we check the text</h2>
+<p>Turning a PDF into clean text is where most errors creep in. Every question goes through automatic checks before it is published:</p>
+<ul><li>four options, none empty and no two the same;</li><li>no text from the Hindi column mixed into the English;</li><li>no text that spilled over from the next question;</li><li>no broken maths symbols (×, ÷, °, ², ₹) and no OCR misreads;</li><li>no question that depends on a figure or table we could not reproduce.</li></ul>
+<p>A question that fails any check is held back. About 2,000 questions are held back today, mostly ones with figures, tables or maths layouts. They will be added once they have been fixed by hand.</p>
+<h2>Independent solve</h2>
+<p>Official keys are occasionally wrong, so we are also solving every question afresh without looking at the key. When our solve agrees with CBSE's key, the question shows a <span class="chip ok">✓ Verified</span> badge. When they disagree, the question is reviewed by hand; until then we show CBSE's answer, because that is the answer the exam used. Today 263 questions are verified this way, and the number grows with every update.</p>
+<h2>Explanations</h2>
+<p>We are adding a short explanation to every question: why the correct option is right and, where it helps, why the others are not. Explanations are written to agree with CBSE's final key and with the NCERT and NCF ideas that CTET tests. We are starting with Child Development &amp; Pedagogy, the section every candidate takes. 0 questions have an explanation so far.</p>
+<h2>What we don't do</h2>
+<p>We don't change questions to make them easier, we don't invent questions and call them PYQs, and we don't guess answers. If something is uncertain, we say so or leave it out. PYQ Karo is an independent site and is not affiliated with CBSE or the Government of India.</p>
+<h2>Corrections</h2>
+<p>If you find a typing mistake, a wrong answer or an explanation you disagree with, please <a href="https://github.com/watchout401/pyqkaro/issues/new?title=Error%20report">report it</a> with the question link. Every report is checked against the original paper and CBSE's key, and corrections go live in the next update, usually within a few days.</p>
+<h2>Current status</h2>
+<p>7,902 questions live from 63 papers · 263 verified by an independent solve · 0 with explanations · last updated 18 December 2026.</p>
 </main>
 <footer class="foot"><div class="wrap">
 <div class="fcols"><div><b>PYQ<span>Karo</span></b><p>Free CTET previous year questions with CBSE's official answers. No login.</p></div>
