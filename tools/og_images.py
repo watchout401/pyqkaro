@@ -6,8 +6,12 @@ sys.path.insert(0, os.path.dirname(__file__))
 from build import PAPERS, PAPER_SUBJECTS, SUBJECTS, ROOT
 
 OUT = os.path.join(ROOT, "site_src", "assets", "og")
-BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
-REG = "/usr/share/fonts/opentype/inter/Inter-Regular.otf"
+def _pick(*c):
+    for x in c:
+        if os.path.exists(x): return x
+    return c[-1]
+BOLD = _pick("/usr/share/fonts/opentype/inter/Inter-Bold.otf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf", "/Library/Fonts/Arial Bold.ttf")
+REG = _pick("/usr/share/fonts/opentype/inter/Inter-Regular.otf", "/System/Library/Fonts/Supplemental/Arial.ttf", "/Library/Fonts/Arial.ttf")
 BRAND, ACC = (59, 58, 168), (242, 159, 61)
 
 
