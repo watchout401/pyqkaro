@@ -32,6 +32,7 @@ def _ver(name):
 
 
 VER = {n: _ver(n) for n in ("style.css", "quiz.js")}
+VER["data"] = hashlib.md5(b"".join(open(os.path.join(ROOT, "data", f), "rb").read() for f in sorted(os.listdir(os.path.join(ROOT, "data"))))).hexdigest()[:8]
 
 PAPERS = {
     "P1": {"slug": "paper-1", "name": "Paper 1 (Classes I–V)", "short": "Paper 1", "who": "primary teachers (Classes I–V)"},
@@ -92,6 +93,14 @@ HOME_FAQ = [
 
 def setlabel(s):
     return f"{s} shift (computer-based test)" if s in ("Morning", "Evening") else f"Set {s}"
+
+
+def clip(t, n):
+    """Cut text at a word boundary to at most n characters."""
+    t = re.sub(r"\s+", " ", t or "").strip()
+    if len(t) <= n:
+        return t
+    return t[:n - 1].rsplit(" ", 1)[0].rstrip(" ,;:–-") + "…"
 
 
 def esc(t):
@@ -178,7 +187,7 @@ def nav_html(up):
                 f'<a class="b" href="{up}ctet/{s}/subject-wise/">Subject wise</a><a class="b" href="{up}ctet/{s}/year-wise/">Year wise</a>'
                 f'<hr>{subs}</div></div>')
     return (f'<nav class="mainnav" id="mainnav">{menu("P1")}{menu("P2")}'
-            f'<a href="{up}bookmarks/">★ Bookmarks</a><a href="{up}about/">How we check</a></nav>')
+            f'<a href="{up}search/">⌕ Search</a><a href="{up}bookmarks/">★ Bookmarks</a><a href="{up}about/">How we check</a></nav>')
 
 
 def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website"):
@@ -187,6 +196,7 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website"):
     up = "../" * depth
     robots = '<meta name="robots" content="noindex, nofollow">' if NOINDEX else '<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">'
     url = BASE_URL + ("" if path == "index.html" else path)
+    desc = clip(desc, 160)
     lds = [breadcrumb_ld(crumbs)] if crumbs else []
     lds += list(extra_ld)
     return f"""<!DOCTYPE html>
@@ -210,7 +220,7 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website"):
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
 {''.join(ld_script(x) for x in lds)}
 </head>
-<body data-base="{BASE_PATH}">
+<body data-base="{BASE_PATH}" data-v="{VER['data']}">
 <header class="top"><div class="wrap"><a class="brand" href="{up or './'}">PYQ<span>Karo</span></a>
 <button class="burger" aria-label="Menu" onclick="document.getElementById('mainnav').classList.toggle('open')">☰</button>
 {nav_html(up)}</div></header>
@@ -322,8 +332,11 @@ def write(path, text):
     open(full, "w", encoding="utf-8").write(text)
 
 
-def search_box(ph):
-    return f'<div class="search"><input type="search" class="filter" placeholder="{esc(ph)}" aria-label="Search"></div>'
+def search_box(ph, filter_cards=False):
+    cls = "sbox filter" if filter_cards else "sbox"
+    return (f'<form class="search" action="{BASE_PATH}search/" method="get" role="search">'
+            f'<input type="search" name="q" class="{cls}" placeholder="{esc(ph)}" aria-label="Search questions, subjects and papers" autocomplete="off">'
+            f'<button type="submit" aria-label="Search">Search</button><div class="sres" hidden></div></form>')
 
 
 RESUME = '<div class="resume" hidden><div><b>Continue practice</b><span></span></div><a class="btn light" href="#">Resume →</a></div>'
@@ -354,7 +367,8 @@ def main():
         pname = PAPERS[paper]["short"]
         shift = f", {setc} shift" if setc in ("Morning", "Evening") else ""
         h1 = f"CTET {session} {pname} Question Paper ({fdate(d)}{shift})"
-        title = f"CTET {session} {pname} Question Paper with Answer Key ({fdate(d)}{shift})"
+        title = (f"CTET {session} {pname} ({fdate(d)}{shift.replace(' shift', '')}) with Answer Key" if shift
+                 else f"CTET {session} {pname} Question Paper with Answer Key ({fdate(d)})")
         desc = (f"Solve all {len(qs)} questions of the CTET {session} {PAPERS[paper]['name']} paper held on {fdate(d, '%d %B %Y')}{shift}, "
                 f"with the official CBSE answer key. Free, no login.")
         subj = [k for k in PAPER_SUBJECTS[paper] if any(subject_of(q) == k for q in qs)]
@@ -389,7 +403,7 @@ def main():
             pname = PAPERS[paper]["short"]
             years = sorted({q["date"][:4] for q in qs})
             h1 = f"CTET {pname} {name} Previous Year Questions"
-            title = f"CTET {pname} {name} PYQs ({years[0]}–{years[-1]}) with Answers | Free Practice"
+            title = f"CTET {pname} {name} PYQs with Answers ({years[0]}–{years[-1]})"
             desc = (f"Practise {len(qs):,} CTET {pname} {name} previous year questions from {years[0]} to {years[-1]}, "
                     f"with CBSE's official answer key. Topic coverage, preparation tips and FAQs. Free, no login.")
             what, topics, tip = SUBJECT_TEXT[k]
@@ -433,7 +447,8 @@ def main():
 <nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">Full paper</a><a class="pbtn pri" href="{up}{spath}">More {esc(SUBJECTS[subject_of(q)][1])} PYQs</a></nav>
 <p class="src">Source: CBSE CTET {esc(session)}, {esc(PAPERS[paper]['name'])}, {esc(setlabel(q['set']))}, Q{q['qno']}. Answer: CBSE final answer key.</p>"""
         crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{session} {pname}", ypath), (f"Q{q['qno']}", path)]
-        write(path + "index.html", page(f"{plain[:90]} | CTET {session} {pname} Q{q['qno']}",
+        suffix = f" | CTET {fdate(q['date'])} {pname}{' SST' if subject_of(q) == 'sst' else ''} Q{q['qno']}"
+        write(path + "index.html", page(clip(plain, 68 - len(suffix)) + suffix,
                                         f"CTET {session} {PAPERS[paper]['name']} question {q['qno']} ({SUBJECTS[subject_of(q)][1]}) with the official answer. {plain[:120]}",
                                         body, path, crumbs, [ld], og_type="article"))
         urls.append(path)
@@ -472,7 +487,7 @@ def main():
         path = f"ctet/{s}/subject-wise/"
         body = f"""<h1>CTET {pname} Subject Wise Questions</h1>
 <p class="lead">All {n:,} {pname} previous year questions, grouped by subject. Pick a subject and practise questions from every exam since 2018.</p>
-{search_box('Search a subject…')}{RESUME}<div class="sgrid">{subject_cards(paper, '../../../')}</div>"""
+{search_box('Search a subject or any question…', True)}{RESUME}<div class="sgrid">{subject_cards(paper, '../../../')}</div>"""
         write(path + "index.html", page(f"CTET {pname} Subject Wise PYQs with Answers | {SITE}",
                                         f"CTET {PAPERS[paper]['name']} previous year questions subject wise: " + ", ".join(SUBJECTS[k][1] for k in PAPER_SUBJECTS[paper]) + ". Official answers, free.",
                                         body, path, [("Home", ""), ("CTET", "ctet/"), (f"{pname} subject wise", path)]))
@@ -480,7 +495,7 @@ def main():
         path = f"ctet/{s}/year-wise/"
         body = f"""<h1>CTET {pname} Year Wise Question Papers</h1>
 <p class="lead">{npap} original CTET {pname} papers, newest first. Attempt any one as it was set in the exam.</p>
-{search_box('Search by year or date, e.g. 2024 or Jan 2023…')}{RESUME}{year_cards(paper, '../../../')}"""
+{search_box('Search by year or date, e.g. 2024 or Jan 2023…', True)}{RESUME}{year_cards(paper, '../../../')}"""
         write(path + "index.html", page(f"CTET {pname} Previous Year Question Papers (2018–2026) with Answer Key",
                                         f"All {npap} CTET {PAPERS[paper]['name']} previous year question papers from 2018 to 2026, with CBSE's official answer key. Free online practice.",
                                         body, path, [("Home", ""), ("CTET", "ctet/"), (f"{pname} year wise", path)]))
@@ -508,7 +523,7 @@ def main():
     home = f"""<section class="hero"><p class="kicker">CTET previous year questions · 2018–2026</p>
 <h1>Crack CTET with <span>real exam questions</span></h1>
 <p class="lead">{total:,} solved PYQs from {len(papers)} official papers, subject wise and year wise, with CBSE's own answer key. Free, no login.</p>
-{search_box('Search a subject or year, e.g. Pedagogy, EVS, 2024…')}</section>
+{search_box('Search any question, subject or year, e.g. Piaget, fractions, 2024…')}</section>
 {RESUME}
 <h2>Start with your paper</h2><div class="pgrid2">{paper_card('P1', '')}{paper_card('P2', '')}</div>
 <div class="stats"><div><b>{total:,}</b><span>questions</span></div><div><b>{len(papers)}</b><span>papers</span></div><div><b>2018–26</b><span>exams covered</span></div><div><b>0</b><span>logins needed</span></div></div>
@@ -546,10 +561,35 @@ def main():
     write("about/index.html", page(f"How {SITE} checks CTET answers", "How PYQ Karo sources CTET questions and checks every answer against CBSE's final key.",
                                    about, "about/", [("Home", ""), ("How we check", "about/")]))
     urls.append("about/")
+    # search index: pages first, then every live question
+    idx = [["p", "Home", "PYQ Karo home CTET previous year questions", ""]]
+    for paper in PAPERS:
+        s_ = PAPERS[paper]["slug"]; pn = PAPERS[paper]["short"]
+        idx.append(["p", f"CTET {pn} subject wise", f"ctet {pn} subject wise {PAPERS[paper]['name']}", f"ctet/{s_}/subject-wise/"])
+        idx.append(["p", f"CTET {pn} year wise papers", f"ctet {pn} year wise previous year papers question paper", f"ctet/{s_}/year-wise/"])
+        for k in PAPER_SUBJECTS[paper]:
+            if (paper, k) in subj_counts:
+                nm = SUBJECTS[k][1]
+                alias = {"cdp": "cdp pedagogy child development psychology", "evs": "evs environment", "sst": "sst social science history geography civics",
+                         "eng1": "english language 1 l1", "eng2": "english language 2 l2", "maths": "maths math", "science": "science"}[k]
+                idx.append(["p", f"CTET {pn} {nm} PYQs", f"ctet {pn} {nm} {alias}", f"ctet/{s_}/{SUBJECTS[k][0]}/"])
+    for p, session, d, setc, pslug, n, subj in papers:
+        shift = f" {setc}" if setc in ("Morning", "Evening") else ""
+        idx.append(["p", f"CTET {session} {PAPERS[p]['short']} ({fdate(d)}{shift})",
+                    f"ctet {session} {PAPERS[p]['short']} {fdate(d)} {fdate(d, '%d %B %Y')} {d}{shift} question paper", f"ctet/{pslug}/"])
+    for sid, q in byid.items():
+        qt = re.sub(r"\s+", " ", q["question"])[:240]
+        ot = " | ".join(o[:60] for o in q["options"])
+        idx.append(["q", f"{exam_label(q)} · {PAPERS[q['paper']]['short']} Q{q['qno']} · {SUBJECTS[subject_of(q)][1]}", qt + " || " + ot, f"ctet/q/{sid}/"])
+    write("assets/search.json", json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
+    write("search/index.html", page(f"Search CTET questions | {SITE}", "Search all CTET previous year questions, subjects and papers on PYQ Karo.",
+                                    '<h1>Search CTET questions</h1>' + search_box("Type a word from any question, a subject or a year…") +
+                                    '<div id="sfull"><p class="muted">Search across all ' + f"{total:,}" + ' questions, every subject and every paper.</p></div>',
+                                    "search/", [("Home", ""), ("Search", "search/")]))
     write("bookmarks/index.html", page(f"My bookmarks | {SITE}", "Questions you starred on PYQ Karo.",
                                        '<h1>★ My bookmarks</h1><p class="lead">Questions you starred are saved in this browser.</p><div id="bmlist"><p class="muted">No bookmarks yet. Tap ☆ on any question to save it here.</p></div>',
                                        "bookmarks/", [("Home", ""), ("Bookmarks", "bookmarks/")]))
-    write("404.html", page(f"Page not found | {SITE}", "Not found", f'<h1>Page not found</h1><p><a href="{BASE_PATH}">Go to the home page</a></p>', "404.html"))
+    write("404.html", page(f"Page not found | {SITE}", "This page does not exist. Go to the PYQ Karo home page to practise CTET previous year questions.", f'<h1>Page not found</h1><p><a href="{BASE_PATH}">Go to the home page</a></p>', "404.html"))
     today = date.today().isoformat()
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"<url><loc>{BASE_URL}{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")
