@@ -26,6 +26,17 @@ NOINDEX = "--index" not in sys.argv
 PER_PAGE = 25
 EXPL = {}
 OGIMG = {}
+HIQ = {}   # question slug -> {"question", "options"} in Hindi (data/hindi/*.json)
+SUBJ_HI = {"cdp": "बाल विकास एवं शिक्षाशास्त्र", "maths": "गणित", "evs": "पर्यावरण अध्ययन", "science": "विज्ञान", "sst": "सामाजिक अध्ययन",
+           "eng1": "अंग्रेज़ी (भाषा I)", "eng2": "अंग्रेज़ी (भाषा II)"}
+PAPER_HI = {"P1": "पेपर 1", "P2": "पेपर 2"}
+SHIFT_HI = {"Morning": "सुबह की पाली", "Evening": "शाम की पाली"}
+MONTH_HI = ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"]
+
+
+def fdate_hi(d):
+    y, m, dd = d.split("-")
+    return f"{int(dd)} {MONTH_HI[int(m) - 1]} {y}"
 
 
 def _ver(name):
@@ -89,7 +100,7 @@ HOME_FAQ = [
     ("Is PYQ Karo free? Do I need to log in?", "It is completely free and needs no login. Your score, bookmarks and the place where you stopped are saved in your own browser."),
     ("How many questions are there in CTET?", "Each CTET paper has 150 multiple-choice questions worth one mark each, to be done in 2 hours 30 minutes. There is no negative marking."),
     ("What is the CTET pass mark?", "60% (90 out of 150) for general candidates. Many states and schools give a relaxation to reserved categories, usually to 55%."),
-    ("Is the Hindi version available?", "Not yet. Questions are in English for now. Hindi is planned."),
+    ("Is the Hindi version available?", "Yes, for the December 2022 computer-based papers, where CBSE printed every question in Hindi too. Open the हिंदी section from the menu. Hindi for the other years is being added."),
 ]
 
 
@@ -189,10 +200,18 @@ def nav_html(up):
                 f'<a class="b" href="{up}ctet/{s}/subject-wise/">Subject wise</a><a class="b" href="{up}ctet/{s}/year-wise/">Year wise</a>'
                 f'<hr>{subs}</div></div>')
     return (f'<nav class="mainnav" id="mainnav">{menu("P1")}{menu("P2")}'
-            f'<a href="{up}search/">⌕ Search</a><a href="{up}bookmarks/">★ Bookmarks</a><a href="{up}about/">How we check</a></nav>')
+            f'<a href="{up}search/">⌕ Search</a><a href="{up}bookmarks/">★ Bookmarks</a><a href="{up}about/">How we check</a><a href="{up}hi/" lang="hi">हिंदी</a></nav>')
 
 
-def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", image="og-home.png", robots_override=None):
+def nav_html_hi(up):
+    subs = lambda p: "".join(f'<a href="{up}hi/ctet/{PAPERS[p]["slug"]}/{SUBJECTS[k][0]}/">{SUBJ_HI[k]}</a>' for k in PAPER_SUBJECTS[p] if k not in ("eng1", "eng2"))
+    menu = lambda p: (f'<div class="dd"><button class="ddb">CTET {PAPER_HI[p]} <i>▾</i></button><div class="ddm">'
+                      f'<a class="b" href="{up}hi/#papers">वर्षवार पेपर</a><hr>{subs(p)}</div></div>')
+    return (f'<nav class="mainnav" id="mainnav">{menu("P1")}{menu("P2")}'
+            f'<a href="{up}bookmarks/">★ बुकमार्क</a><a href="{up}">English</a></nav>')
+
+
+def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", image="og-home.png", robots_override=None, lang="en", alts=None):
     """path: output path relative to the site root, ending in '/' for a directory page."""
     depth = path.count("/")
     up = "../" * depth
@@ -205,9 +224,10 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", i
     url = BASE_URL + ("" if path == "index.html" else path)
     desc = clip(desc, 160)
     lds = [breadcrumb_ld(crumbs)] if crumbs else []
+    alt_links = "".join(f'<link rel="alternate" hreflang="{h}" href="{esc(BASE_URL + a)}">' for h, a in (alts or []))
     lds += list(extra_ld)
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -215,12 +235,13 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", i
 <meta name="description" content="{esc(desc)}">
 {robots}
 <link rel="canonical" href="{esc(url)}">
+{alt_links}
 <meta property="og:site_name" content="{SITE}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{esc(url)}">
-<meta property="og:locale" content="en_IN">
+<meta property="og:locale" content="{'hi_IN' if lang == 'hi' else 'en_IN'}">
 <meta property="og:image" content="{BASE_URL}assets/og/{image}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -235,13 +256,13 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", i
 <body data-base="{BASE_PATH}" data-v="{VER['data']}">
 <header class="top"><div class="wrap"><a class="brand" href="{up or './'}">PYQ<span>Karo</span></a>
 <button class="burger" aria-label="Menu" onclick="document.getElementById('mainnav').classList.toggle('open')">☰</button>
-{nav_html(up)}</div></header>
+{nav_html_hi(up) if lang == 'hi' else nav_html(up)}</div></header>
 <main class="wrap">
 {crumbs_html(crumbs, up) if crumbs else ''}
 {body}
 </main>
 <footer class="foot"><div class="wrap">
-<div class="fcols"><div><b>PYQ<span>Karo</span></b><p>Free CTET previous year questions with CBSE's official answers. No login.</p></div>
+{FOOT_HI.format(up=up) if lang == 'hi' else ''}<div class="fcols"{' hidden' if lang == 'hi' else ''}><div><b>PYQ<span>Karo</span></b><p>Free CTET previous year questions with CBSE's official answers. No login.</p></div>
 <div><b>CTET Paper 1</b><a href="{up}ctet/paper-1/subject-wise/">Subject wise</a><a href="{up}ctet/paper-1/year-wise/">Year wise</a></div>
 <div><b>CTET Paper 2</b><a href="{up}ctet/paper-2/subject-wise/">Subject wise</a><a href="{up}ctet/paper-2/year-wise/">Year wise</a></div>
 <div><b>More</b><a href="{up}about/">How we check answers</a><a href="{up}bookmarks/">My bookmarks</a><a href="{REPO}/issues/new?title=Error%20report">Report an error</a></div></div>
@@ -253,8 +274,15 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", i
 """
 
 
+FOOT_HI = ('<div class="fcols"><div><b>PYQ<span>Karo</span></b><p>CTET के पिछले वर्ष के प्रश्न, CBSE की आधिकारिक उत्तर कुंजी के साथ। मुफ़्त, बिना लॉगिन।</p></div>'
+           '<div><b>हिंदी</b><a href="{up}hi/">हिंदी होम</a><a href="{up}hi/#papers">वर्षवार पेपर</a></div>'
+           '<div><b>English</b><a href="{up}">English home</a><a href="{up}about/">How we check answers</a></div></div>')
+
+
 # ---------------------------------------------------------------- quiz pages
-def qblock(q, n, up, show_link=True):
+def qblock(q, n, up, show_link=True, lang="en"):
+    if lang == "hi":
+        return qblock_hi(q, n, up, show_link)
     opts = "".join(
         f'<li><button class="opt" data-n="{k + 1}"><b>{k + 1}</b><span>{esc(o)}</span></button></li>'
         for k, o in enumerate(q["options"]))
@@ -279,11 +307,37 @@ def qblock(q, n, up, show_link=True):
 </article>"""
 
 
+def exam_label_hi(q):
+    return f"CTET {fdate_hi(q['date'])}" + (f" {SHIFT_HI[q['set']]}" if q["set"] in SHIFT_HI else "")
+
+
+def qblock_hi(q, n, up, show_link=True):
+    h = HIQ[qslug(q)]
+    opts = "".join(f'<li><button class="opt" data-n="{k + 1}"><b>{k + 1}</b><span>{esc(o)}</span></button></li>' for k, o in enumerate(h["options"]))
+    ans = ",".join(str(a) for a in q["answer"])
+    ex = EXPL.get(qslug(q))
+    expl = f'<div class="expl"><b>व्याख्या (अंग्रेज़ी में)</b><p lang="en">{esc(ex)}</p></div>' if ex else ""
+    multi = '<p class="note">CBSE ने इस प्रश्न के लिए एक से अधिक विकल्प सही माने हैं।</p>' if len(q["answer"]) > 1 else ""
+    qurl = f"{up}hi/q/{qslug(q)}/"
+    label = f'<a href="{qurl}">प्र.{n}</a>' if show_link else f"प्र.{n}"
+    src = f"{exam_label_hi(q)} · {PAPER_HI[q['paper']]} प्र.{q['qno']}"
+    snippet = re.sub(r"\s+", " ", h["question"])[:110]
+    return f"""<article class="q" id="q{n}" data-n="{n}" data-id="{qslug(q)}" data-ans="{ans}" data-url="{BASE_PATH}hi/q/{qslug(q)}/" data-src="{esc(src)}" data-t="{esc(snippet)}">
+<div class="qhead"><span class="qno">{label}</span><span class="chip">{esc(src)}</span><span class="chip sub">{esc(SUBJ_HI[subject_of(q)])}</span><button class="star" title="बुकमार्क" aria-label="बुकमार्क">☆</button></div>
+<div class="qtext">{para(h['question'])}</div>
+<ol class="opts">{opts}</ol>
+<div class="result" hidden></div>
+<div class="qfoot"><button class="reveal">उत्तर देखें</button> <a class="enlink" href="{up}ctet/q/{qslug(q)}/" lang="en">English</a></div>
+<div class="answer" hidden>सही उत्तर: <b>विकल्प {' या '.join(str(a) for a in q['answer'])}</b>{multi}
+<p class="keysrc">स्रोत: CBSE की अंतिम उत्तर कुंजी।</p>{expl}</div>
+</article>"""
+
+
 def page_path(base, p):
     return base + ("" if p == 1 else f"page-{p}/")
 
 
-def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra_ld=()):
+def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra_ld=(), lang="en"):
     """Write a paginated quiz for questions qs under directory base (e.g. 'ctet/paper-1/mathematics/').
     Returns {qid: (page_path, n)} so single-question pages can link back."""
     pages = max(1, -(-len(qs) // PER_PAGE))
@@ -301,36 +355,45 @@ def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra
             if q["context"] and q["context"] != last_ctx:
                 blocks.append(passage(q["context"]))
             last_ctx = q["context"]
-            blocks.append(qblock(q, n, up))
+            blocks.append(qblock(q, n, up, lang=lang))
         palette = "".join(f'<a href="#q{first + i}" data-p="{first + i}">{first + i}</a>' for i in range(len(chunk)))
         ranges = "".join(
             f'<a class="{"cur" if k == p else ""}" href="{up}{page_path(base, k)}">{(k - 1) * PER_PAGE + 1}–{min(k * PER_PAGE, len(qs))}</a>'
             for k in range(1, pages + 1))
-        prev_l = f'<a class="pbtn" rel="prev" href="{up}{page_path(base, p - 1)}">← Previous</a>' if p > 1 else '<span class="pbtn off">← Previous</span>'
-        next_l = f'<a class="pbtn pri" rel="next" href="{up}{page_path(base, p + 1)}">Next page →</a>' if p < pages else '<span class="pbtn off">Next page →</span>'
-        ptitle = title if p == 1 else f"{title} – Page {p}"
+        T = UI_HI if lang == "hi" else UI_EN
+        prev_l = f'<a class="pbtn" rel="prev" href="{up}{page_path(base, p - 1)}">{T["prev"]}</a>' if p > 1 else f'<span class="pbtn off">{T["prev"]}</span>'
+        next_l = f'<a class="pbtn pri" rel="next" href="{up}{page_path(base, p + 1)}">{T["next"]}</a>' if p < pages else f'<span class="pbtn off">{T["next"]}</span>'
+        ptitle = title if p == 1 else f"{title} – {T['page']} {p}"
         body = f"""<div class="quizlayout" data-set="{esc(set_id)}" data-total="{len(qs)}" data-title="{esc(h1)}" data-page="{p}">
 <div class="qmain">
 <div class="qtop"><h1>{esc(h1)}</h1>
-<p class="meta">Questions {first}–{first + len(chunk) - 1} of {len(qs)} · <span class="setscore">Score: 0 / 0</span></p>
+<p class="meta">{T["qs"]} {first}–{first + len(chunk) - 1} / {len(qs)} · <span class="setscore">{T["score"]}: 0 / 0</span></p>
 <div class="bar"><i style="width:{round(100 * (first + len(chunk) - 1) / len(qs))}%"></i></div></div>
 {intro if p == 1 else ''}
 {''.join(blocks)}
-<nav class="pager">{prev_l}<span>Page {p} of {pages}</span>{next_l}</nav>
+<nav class="pager">{prev_l}<span>{T["page"]} {p} / {pages}</span>{next_l}</nav>
 </div>
-<aside class="palette"><div class="pbox"><h3>Question palette</h3>
-<form class="jump"><input type="number" min="1" max="{len(qs)}" placeholder="Jump to Q (1–{len(qs)})" aria-label="Jump to question"><button>Go</button></form>
-<p class="muted">On this page</p><div class="pgrid">{palette}</div>
-<p class="legend"><i class="lr"></i>Correct <i class="lw"></i>Wrong <i class="lb"></i>Bookmarked</p>
-<p class="muted">All pages</p><div class="rgrid">{ranges}</div></div></aside>
+<aside class="palette"><div class="pbox"><h3>{T["palette"]}</h3>
+<form class="jump"><input type="number" min="1" max="{len(qs)}" placeholder="{T["jump"]} (1–{len(qs)})" aria-label="{T["jump"]}"><button>{T["go"]}</button></form>
+<p class="muted">{T["onpage"]}</p><div class="pgrid">{palette}</div>
+<p class="legend"><i class="lr"></i>{T["right"]} <i class="lw"></i>{T["wrong"]} <i class="lb"></i>{T["bm"]}</p>
+<p class="muted">{T["allpages"]}</p><div class="rgrid">{ranges}</div></div></aside>
 </div>
 {tail if p == 1 else ''}"""
         written.append(path)
         img = OGIMG.get(base, f"og-{base.split('-', 3)[-1].strip('/') if re.match(r'ctet/\d', base) else 'home'}.png")
-        write(path + "index.html", page(ptitle, desc if p == 1 else f"Page {p} of {pages}: questions {first}–{first + len(chunk) - 1} of {len(qs)}. {desc}", body, path, crumbs if p == 1 else crumbs + [(f"Page {p}", path)],
-                                         extra_ld if p == 1 else (), image=img))
+        pdesc = desc if p == 1 else (f"पेज {p} / {pages}: प्रश्न {first}–{first + len(chunk) - 1} / {len(qs)}। {desc}" if lang == "hi"
+                                     else f"Page {p} of {pages}: questions {first}–{first + len(chunk) - 1} of {len(qs)}. {desc}")
+        write(path + "index.html", page(ptitle, pdesc, body, path, crumbs if p == 1 else crumbs + [(f"{T['page']} {p}", path)],
+                                         extra_ld if p == 1 else (), image=img, lang=lang))
     # page_path -> jump table for the "Jump to Q" box
     return where, written
+
+
+UI_EN = {"prev": "← Previous", "next": "Next page →", "page": "Page", "qs": "Questions", "score": "Score", "palette": "Question palette",
+         "jump": "Jump to Q", "go": "Go", "onpage": "On this page", "right": "Correct", "wrong": "Wrong", "bm": "Bookmarked", "allpages": "All pages"}
+UI_HI = {"prev": "← पिछला", "next": "अगला पेज →", "page": "पेज", "qs": "प्रश्न", "score": "स्कोर", "palette": "प्रश्न सूची",
+         "jump": "प्रश्न पर जाएँ", "go": "जाएँ", "onpage": "इस पेज पर", "right": "सही", "wrong": "गलत", "bm": "बुकमार्क", "allpages": "सभी पेज"}
 
 
 def faq_html(faqs):
@@ -413,6 +476,112 @@ def keyword_phrase(q, maxlen):
     return ph[0].upper() + ph[1:]
 
 
+# ---------------------------------------------------------------- Hindi section (/hi/)
+def build_hindi(live, partorder):
+    """Hindi pages for every question that has Hindi text. Returns the list of page paths written."""
+    urls = []
+    hq = [q for q in live if qslug(q) in HIQ]
+    if not hq:
+        return urls
+    crumbs0 = [("होम", "hi/")]
+    # year-wise papers
+    groups = {}
+    for q in hq:
+        groups.setdefault((q["session"], q["date"], q["paper"], q["set"]), []).append(q)
+    where_y, cards = {}, {"P1": [], "P2": []}
+    for (session, d, paper, setc), qs in sorted(groups.items(), key=lambda kv: (kv[0][1], kv[0][2]), reverse=True):
+        qs.sort(key=lambda q: (partorder[q["part"]], q["qno"]))
+        pslug = f"{d}-{PAPERS[paper]['slug']}"
+        base = f"hi/ctet/{pslug}/"
+        sh = f", {SHIFT_HI[setc]}" if setc in SHIFT_HI else ""
+        h1 = f"CTET {PAPER_HI[paper]} प्रश्न पत्र हिंदी में ({fdate_hi(d)}{sh})"
+        title = f"CTET {fdate_hi(d)} {PAPER_HI[paper]} प्रश्न पत्र हिंदी में, उत्तर कुंजी सहित"
+        desc = f"CTET {fdate_hi(d)}{sh} {PAPER_HI[paper]} के {len(qs)} प्रश्न हिंदी में हल करें, CBSE की आधिकारिक उत्तर कुंजी के साथ। मुफ़्त, बिना लॉगिन।"
+        subj = sorted({subject_of(q) for q in qs}, key=lambda k: list(SUBJECTS).index(k))
+        intro = (f'<p class="lead">इस पेपर के {len(qs)} प्रश्न हिंदी में ({", ".join(SUBJ_HI[k] for k in subj)})। '
+                 f'किसी विकल्प पर टैप करें, उत्तर तुरंत दिखेगा। <a href="../../../ctet/{pslug}/" lang="en">English version</a></p>')
+        crumbs = crumbs0 + [(f"{fdate_hi(d)} {PAPER_HI[paper]}", base)]
+        OGIMG[base] = f"og-{PAPERS[paper]['slug']}.png"
+        w, written = quiz_set("hi-" + pslug, base, h1, title, desc, crumbs, qs, intro=intro, lang="hi")
+        where_y.update(w); urls += written
+        cards[paper].append((d, setc, base, len(qs)))
+    # subject-wise
+    subj_cards = {"P1": [], "P2": []}
+    where_s = {}
+    for paper in PAPERS:
+        for k in PAPER_SUBJECTS[paper]:
+            qs = [q for q in hq if q["paper"] == paper and subject_of(q) == k]
+            if not qs:
+                continue
+            qs.sort(key=lambda q: (q["date"], q["set"], q["qno"]))
+            qs.sort(key=lambda q: q["date"], reverse=True)
+            base = f"hi/ctet/{PAPERS[paper]['slug']}/{SUBJECTS[k][0]}/"
+            nm = SUBJ_HI[k]
+            h1 = f"CTET {PAPER_HI[paper]} {nm} के पिछले वर्ष के प्रश्न (हिंदी में)"
+            title = f"CTET {PAPER_HI[paper]} {nm} PYQ हिंदी में, उत्तर सहित"
+            desc = f"CTET {PAPER_HI[paper]} {nm} के {len(qs):,} पिछले वर्ष के प्रश्न हिंदी में, CBSE की आधिकारिक उत्तर कुंजी के साथ। मुफ़्त, बिना लॉगिन।"
+            intro = f'<p class="lead">{len(qs):,} प्रश्न, नए पेपर पहले। <a href="../../../../ctet/{PAPERS[paper]["slug"]}/{SUBJECTS[k][0]}/" lang="en">English version</a></p>'
+            crumbs = crumbs0 + [(f"{PAPER_HI[paper]} {nm}", base)]
+            OGIMG[base] = f"og-{PAPERS[paper]['slug']}-{SUBJECTS[k][0]}.png"
+            w, written = quiz_set(f"hi-{paper}-{k}", base, h1, title, desc, crumbs, qs, intro=intro, lang="hi")
+            where_s.update(w); urls += written
+            subj_cards[paper].append((k, base, len(qs)))
+    # single questions
+    for q in hq:
+        sid = qslug(q)
+        h = HIQ[sid]
+        path = f"hi/q/{sid}/"
+        up = "../../../"
+        ypath, yn = where_y[sid]
+        spath, _ = where_s[sid]
+        plain = re.sub(r"\s+", " ", h["question"])
+        ld = {"@context": "https://schema.org", "@type": "Quiz", "inLanguage": "hi", "name": f"CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्र.{q['qno']}",
+              "about": SUBJ_HI[subject_of(q)], "educationalLevel": "CTET",
+              "hasPart": {"@type": "Question", "text": plain, "eduQuestionType": "Multiple choice",
+                          "suggestedAnswer": [{"@type": "Answer", "text": o} for k, o in enumerate(h["options"]) if k + 1 not in q["answer"]],
+                          "acceptedAnswer": [{"@type": "Answer", "text": h["options"][a - 1]} for a in q["answer"]]}}
+        body = f"""<h1 class="qh">CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्रश्न {q['qno']} ({esc(SUBJ_HI[subject_of(q)])})</h1>
+<div class="single">{qblock(q, q['qno'], up, show_link=False, lang="hi")}</div>
+<nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">पूरा पेपर</a><a class="pbtn pri" href="{up}{spath}">{esc(SUBJ_HI[subject_of(q)])} के और प्रश्न</a></nav>
+<p class="src">स्रोत: CBSE CTET {fdate_hi(q['date'])}, {PAPER_HI[q['paper']]}{', ' + SHIFT_HI[q['set']] if q['set'] in SHIFT_HI else ''}, प्रश्न {q['qno']}। उत्तर: CBSE की अंतिम उत्तर कुंजी। हिंदी पाठ आधिकारिक पेपर से OCR द्वारा लिया गया है।</p>"""
+        crumbs = crumbs0 + [(f"{fdate_hi(q['date'])} {PAPER_HI[q['paper']]}", ypath), (f"प्र.{q['qno']}", path)]
+        suffix = f" – CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्र.{q['qno']}"
+        title = clip(plain, max(25, 68 - len(suffix))) + suffix
+        desc = f"{clip(plain, 100)} CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्रश्न {q['qno']}, {SUBJ_HI[subject_of(q)]}, CBSE की आधिकारिक उत्तर कुंजी सहित।"
+        has_ex = bool(EXPL.get(sid))
+        write(path + "index.html", page(title, desc, body, path, crumbs, [ld], og_type="article",
+                                        image=f"og-{PAPERS[q['paper']]['slug']}-{SUBJECTS[subject_of(q)][0]}.png",
+                                        robots_override=None if has_ex else "noindex, follow", lang="hi",
+                                        alts=[("hi", path), ("en", f"ctet/q/{sid}/"), ("x-default", f"ctet/q/{sid}/")]))
+        if has_ex:
+            urls.append(path)
+    # Hindi home
+    def pcards(paper):
+        return "".join(f'<a class="ycard" href="{base[3:]}"><b>{fdate_hi(d)}</b><small>{SHIFT_HI.get(setc, "")} · {n} प्रश्न</small></a>'
+                       for d, setc, base, n in cards[paper])
+    def scards(paper):
+        return "".join(f'<a class="scard" href="{base[3:]}"><i>{SUBJECTS[k][2]}</i><span><b>{SUBJ_HI[k]}</b><small>{n:,} प्रश्न</small></span><em>→</em></a>' for k, base, n in subj_cards[paper])
+    faqs = [("क्या ये प्रश्न असली CTET पेपर से हैं?", "हाँ। सभी प्रश्न CBSE के आधिकारिक CTET पेपर से हैं, जो ctet.nic.in पर प्रकाशित हैं। उत्तर CBSE की अंतिम उत्तर कुंजी से हैं।"),
+            ("हिंदी में कौन-से पेपर उपलब्ध हैं?", f"अभी दिसंबर 2022 के कंप्यूटर आधारित (CBT) पेपर, जिनमें CBSE ने हर प्रश्न हिंदी में भी दिया था। कुल {len(hq):,} प्रश्न। बाकी वर्षों के हिंदी प्रश्न जोड़े जा रहे हैं।"),
+            ("क्या PYQ Karo मुफ़्त है?", "हाँ, पूरी तरह मुफ़्त है और लॉगिन की ज़रूरत नहीं। आपका स्कोर और बुकमार्क आपके ब्राउज़र में ही सेव रहते हैं।"),
+            ("CTET में कितने प्रश्न आते हैं?", "हर पेपर में 150 बहुविकल्पीय प्रश्न होते हैं, हर प्रश्न 1 अंक का, समय 2 घंटे 30 मिनट। कोई नेगेटिव मार्किंग नहीं है।")]
+    body = f"""<section class="hero"><h1>CTET पिछले वर्ष के प्रश्न पत्र हिंदी में</h1>
+<p class="lead">{len(hq):,} CTET प्रश्न हिंदी में, CBSE की आधिकारिक उत्तर कुंजी के साथ। विकल्प पर टैप करें और तुरंत उत्तर जाँचें। मुफ़्त, बिना लॉगिन।</p>
+<p><a href="../" lang="en">English में देखें →</a></p></section>
+<h2>विषयवार अभ्यास</h2>
+<h3>CTET पेपर 1 (कक्षा 1–5)</h3><div class="sgrid">{scards("P1")}</div>
+<h3>CTET पेपर 2 (कक्षा 6–8)</h3><div class="sgrid">{scards("P2")}</div>
+<h2 id="papers">वर्षवार प्रश्न पत्र</h2>
+<h3>पेपर 1</h3><div class="ygrid">{pcards("P1")}</div>
+<h3>पेपर 2</h3><div class="ygrid">{pcards("P2")}</div>
+<section class="seo"><h2>अक्सर पूछे जाने वाले प्रश्न</h2>{faq_html(faqs)}</section>"""
+    write("hi/index.html", page("CTET पिछले वर्ष के प्रश्न पत्र हिंदी में, उत्तर सहित | PYQ Karo",
+                                f"{len(hq):,} CTET पिछले वर्ष के प्रश्न हिंदी में, CBSE की आधिकारिक उत्तर कुंजी के साथ। पेपर 1 और पेपर 2, विषयवार और वर्षवार। मुफ़्त, बिना लॉगिन।",
+                                body, "hi/", None, [faq_ld(faqs)], lang="hi", alts=[("hi", "hi/"), ("en", ""), ("x-default", "")]))
+    urls.append("hi/")
+    return urls
+
+
 def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
@@ -438,6 +607,16 @@ def main():
         for f in sorted(os.listdir(edir)):
             if f.endswith(".json"):
                 EXPL.update(json.load(open(os.path.join(edir, f), encoding="utf-8")))
+    # Hindi text: data/hindi/*.json  {question record id: {question, options}}
+    HIQ.clear()
+    hdir = os.path.join(ROOT, "data", "hindi")
+    rid2slug = {q["id"]: qslug(q) for q in live}
+    if os.path.isdir(hdir):
+        for f in sorted(os.listdir(hdir)):
+            if f.endswith(".json"):
+                for rid, h in json.load(open(os.path.join(hdir, f), encoding="utf-8")).items():
+                    if rid in rid2slug and len(h["options"]) == 4:
+                        HIQ[rid2slug[rid]] = h
     partorder = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}
     urls = []
 
@@ -534,6 +713,8 @@ def main():
 <div class="single">{qblock(q, q['qno'], up, show_link=False)}</div>
 <nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">Full paper</a><a class="pbtn pri" href="{up}{spath}">More {esc(SUBJECTS[subject_of(q)][1])} PYQs</a></nav>
 <p class="src">Source: CBSE CTET {esc(session)}, {esc(PAPERS[paper]['name'])}, {esc(setlabel(q['set']))}, Q{q['qno']}. Answer: CBSE final answer key.</p>"""
+        if sid in HIQ:
+            body += f'<p class="src"><a href="{up}hi/q/{sid}/" lang="hi" hreflang="hi">यह प्रश्न हिंदी में देखें →</a></p>'
         crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{session} {pname}", ypath), (f"Q{q['qno']}", path)]
         mon = fdate(q["date"])
         shift_ = {"Morning": " M", "Evening": " E"}.get(q["set"], "")
@@ -548,7 +729,8 @@ def main():
             thin.add(path)
         write(path + "index.html", page(qtitle,
                                         qdesc, body, path, crumbs, [ld], og_type="article", image=f"og-{PAPERS[paper]['slug']}-{SUBJECTS[subject_of(q)][0]}.png",
-                                        robots_override=None if has_ex else "noindex, follow"))
+                                        robots_override=None if has_ex else "noindex, follow",
+                                        alts=[("en", path), ("hi", f"hi/q/{sid}/"), ("x-default", path)] if sid in HIQ else None))
         urls.append(path)
 
     # ---- hubs
@@ -674,6 +856,7 @@ def main():
     write("about/index.html", page(f"About {SITE}: how we check CTET answers", "How PYQ Karo sources every CTET question from official CBSE papers, matches it to CBSE's final answer key, checks the text and adds explanations.",
                                    about, "about/", [("Home", ""), ("How we check", "about/")]))
     urls.append("about/")
+    urls += build_hindi(live, partorder)
     # search index: pages first, then every live question
     idx = [["p", "Home", "PYQ Karo home CTET previous year questions", ""]]
     for paper in PAPERS:
