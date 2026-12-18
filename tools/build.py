@@ -34,7 +34,7 @@ def _ver(name):
 
 
 VER = {n: _ver(n) for n in ("style.css", "quiz.js")}
-VER["data"] = hashlib.md5(b"".join(open(os.path.join(ROOT, "data", f), "rb").read() for f in sorted(os.listdir(os.path.join(ROOT, "data"))))).hexdigest()[:8]
+VER["data"] = hashlib.md5(b"".join(open(os.path.join(ROOT, "data", f), "rb").read() for f in sorted(os.listdir(os.path.join(ROOT, "data"))) if f.endswith(".json"))).hexdigest()[:8]
 
 PAPERS = {
     "P1": {"slug": "paper-1", "name": "Paper 1 (Classes I–V)", "short": "Paper 1", "who": "primary teachers (Classes I–V)"},
