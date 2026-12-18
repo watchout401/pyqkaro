@@ -132,6 +132,87 @@
     }
   }
 
+
+  // ---------- site search (index loaded on first use) ----------
+  var BASE = document.body.getAttribute('data-base') || '/';
+  var IDX = null, IDXP = null;
+  function norm(t) { return (t || '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9\u0900-\u097f₹%]+/g, ' ').trim(); }
+  function getIdx() {
+    if (!IDXP) IDXP = fetch(BASE + 'assets/search.json?v=' + (document.body.getAttribute('data-v') || '1')).then(function (r) { return r.json(); }).then(function (d) {
+      IDX = d.map(function (e) { return { k: e[0], l: e[1], t: e[2], u: e[3], h: ' ' + norm(e[1] + ' ' + e[2]) + ' ' }; });
+      return IDX;
+    });
+    return IDXP;
+  }
+  function find(q, max) {
+    var nq = norm(q); if (nq.length < 2) return [];
+    var toks = nq.split(' '), out = [];
+    for (var i = 0; i < IDX.length; i++) {
+      var e = IDX[i], ok = true, sc = 0;
+      for (var j = 0; j < toks.length; j++) {
+        var p = e.h.indexOf(toks[j]);
+        if (p < 0) { ok = false; break; }
+        if (e.h.indexOf(' ' + toks[j] + ' ') > -1) sc += 2; else if (e.h.indexOf(' ' + toks[j]) > -1) sc += 1;
+      }
+      if (!ok) continue;
+      if (e.k === 'p') sc += 20;
+      if (toks.length > 1 && e.h.indexOf(' ' + nq) > -1) sc += 10;
+      out.push([sc, i]);
+    }
+    out.sort(function (a, b) { return b[0] - a[0] || a[1] - b[1]; });
+    return { n: out.length, r: out.slice(0, max).map(function (x) { return IDX[x[1]]; }) };
+  }
+  function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+  function hl(t, q) {
+    var h = esc(t);
+    norm(q).split(' ').filter(function (w) { return w.length > 1; }).forEach(function (w) {
+      h = h.replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig'), '<mark>$1</mark>');
+    });
+    return h;
+  }
+  function item(e, q) {
+    var txt = e.k === 'q' ? e.t.split(' || ')[0] : '';
+    return '<a class="sr ' + e.k + '" href="' + BASE + e.u + '"><small>' + (e.k === 'p' ? 'Page · ' : '') + esc(e.l) + '</small>' +
+      (txt ? '<span>' + hl(txt.length > 180 ? txt.slice(0, 180) + '…' : txt, q) + '</span>' : '') + '</a>';
+  }
+  document.querySelectorAll('form.search').forEach(function (f) {
+    var inp = f.querySelector('input'), box = f.querySelector('.sres'), timer;
+    if (document.getElementById('sfull')) return; // full results page handles itself
+    function run() {
+      var v = inp.value;
+      if (norm(v).length < 2) { box.hidden = true; return; }
+      getIdx().then(function () {
+        var res = find(v, 8);
+        box.innerHTML = res.r.length ? res.r.map(function (e) { return item(e, v); }).join('') +
+          '<a class="sall" href="' + BASE + 'search/?q=' + encodeURIComponent(v) + '">See all ' + res.n.toLocaleString('en-IN') + ' results →</a>'
+          : '<p class="snone">No match. Try another word, e.g. <b>Piaget</b>, <b>fractions</b>, <b>2024</b>.</p>';
+        box.hidden = false;
+      });
+    }
+    inp.addEventListener('focus', function () { getIdx(); if (inp.value) run(); });
+    inp.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 120); });
+    inp.addEventListener('keydown', function (e) { if (e.key === 'Escape') box.hidden = true; });
+    document.addEventListener('click', function (e) { if (!f.contains(e.target)) box.hidden = true; });
+  });
+  var full = document.getElementById('sfull');
+  if (full) {
+    var sf = document.querySelector('form.search'), si = sf.querySelector('input');
+    var q0 = new URLSearchParams(location.search).get('q') || '';
+    si.value = q0;
+    function show(v) {
+      if (norm(v).length < 2) return;
+      full.innerHTML = '<p class="muted">Searching…</p>';
+      getIdx().then(function () {
+        var res = find(v, 100);
+        full.innerHTML = '<p class="muted">' + res.n.toLocaleString('en-IN') + ' results for “' + esc(v) + '”' + (res.n > 100 ? ' (showing the top 100)' : '') + '</p>' +
+          (res.r.length ? res.r.map(function (e) { return item(e, v); }).join('') : '<p>No match. Try a different word.</p>');
+      });
+    }
+    sf.addEventListener('submit', function (e) { e.preventDefault(); history.replaceState(null, '', '?q=' + encodeURIComponent(si.value)); show(si.value); });
+    var t2; si.addEventListener('input', function () { clearTimeout(t2); t2 = setTimeout(function () { show(si.value); }, 250); });
+    if (q0) show(q0); else si.focus();
+  }
+
   // dropdown menus (tap to open on phones)
   document.querySelectorAll('.ddb').forEach(function (b) {
     b.addEventListener('click', function (e) {
