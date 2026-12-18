@@ -26,7 +26,7 @@ def clean(t, en):
     if "(R)" in en:
         t = t.replace("(२)", "(R)")
     if "(A)" in en:
-        t = re.sub(r"\(\s*[Aa4]\s*\)", "(A)", t)
+        t = re.sub(r"\(\s*[Aa48&\u096a\u096d]\s*\)", "(A)", t)
     return t.strip()
 
 
@@ -58,7 +58,14 @@ def parse_block(lines, en_opts, en_q):
         end = idx[pos + 1] if pos < 3 else len(block)
         parts = [OPTH.match(block[i]).group(2)] + block[i + 1:end]
         o = clean(" ".join(p.strip() for p in parts if p.strip()), " ".join(en_opts))
-        opts.append(re.sub(r"^[\s'\")|(\\/!.,]+", "", o))
+        o = re.sub(r"^[\s'\")|(\\/!.,]+", "", o)
+        eo = en_opts[pos] if pos < len(en_opts) else ""
+        m = re.match(r"\(([A-Z])\)", eo)
+        if m:
+            o = re.sub(r"^(?:[A-Z8&\u096a\u096d]\)\s*)", "", o)
+            o = f"({m.group(1)}) " + o.lstrip() if not o.startswith(f"({m.group(1)})") else o
+        o = re.sub(r"^([A-Z])\)", r"(\1)", o)
+        opts.append(o)
     stem = clean("\n".join(stem), en_q)
     return stem, opts
 
@@ -75,6 +82,16 @@ def check(stem, opts, q):
         return "latin-stem"
     if re.search(r"[®©¢£§~]", stem + " ".join(opts)):
         return "noise"
+    if re.search(r"_{2,}|\.{4,}|…", q["question"]) and not re.search(r"_{2,}|\.{3,}|…|-{3,}", stem):
+        return "blank"
+    if re.search(r"[\u0966-\u096F]", stem + " ".join(opts)):
+        return "dev-digit"
+    caps = lambda x: sorted(re.findall(r"\b[A-Z]\b", x))
+    if caps(q["question"] + " " + (q["context"] or "")) and not set(caps(q["question"] + " " + (q["context"] or ""))) <= set(caps(stem)):
+        return "stem-letters"
+    for ho, eo in zip(opts, q["options"]):
+        if caps(eo) != caps(ho):
+            return "opt-letters"
     for ho, eo in zip(opts, q["options"]):
         de, dh = digits(eo), digits(ho)
         if de and de != dh:
