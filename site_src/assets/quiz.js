@@ -6,6 +6,7 @@
   var att = load('pk_att', {});   // question id -> chosen option
   var bm = load('pk_bm', {});     // question id -> {t, u, s}
   var layout = document.querySelector('.quizlayout');
+  var HI = document.documentElement.lang === 'hi';
 
   function mark(q, chosen, silent) {
     var ans = q.getAttribute('data-ans').split(',');
@@ -18,7 +19,8 @@
     });
     var res = q.querySelector('.result');
     res.hidden = false; res.className = 'result ' + (ok ? 'r' : 'w');
-    res.textContent = ok ? 'Correct!' : 'Not quite. The correct answer is option ' + ans.join(' or ') + '.';
+    res.textContent = HI ? (ok ? 'सही उत्तर!' : 'गलत। सही उत्तर विकल्प ' + ans.join(' या ') + ' है।')
+      : (ok ? 'Correct!' : 'Not quite. The correct answer is option ' + ans.join(' or ') + '.');
     q.querySelector('.reveal').hidden = true;
     var p = document.querySelector('.pgrid a[data-p="' + q.getAttribute('data-n') + '"]');
     if (p) p.className = ok ? 'r' : 'w';
@@ -30,7 +32,7 @@
     var set = layout.getAttribute('data-set');
     var s = load('pk_set_' + set, {}), r = 0, t = 0;
     for (var k in s) { t++; if (s[k]) r++; }
-    document.querySelectorAll('.setscore').forEach(function (e) { e.textContent = 'Score: ' + r + ' / ' + t + ' attempted'; });
+    document.querySelectorAll('.setscore').forEach(function (e) { e.textContent = HI ? 'स्कोर: ' + r + ' / ' + t + ' हल किए' : 'Score: ' + r + ' / ' + t + ' attempted'; });
   }
 
   function remember(q) {
@@ -96,7 +98,7 @@
     var l = load('pk_last', null);
     if (!l || (layout && l.u.split('#')[0] === location.pathname)) return;
     r.hidden = false;
-    r.querySelector('span').textContent = l.t + ' · you stopped at question ' + l.n + ' of ' + l.total;
+    r.querySelector('span').textContent = l.t + (HI ? ' · आप प्रश्न ' + l.n + ' / ' + l.total + ' पर रुके थे' : ' · you stopped at question ' + l.n + ' of ' + l.total);
     r.querySelector('a').href = l.u;
   });
 
