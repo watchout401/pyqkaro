@@ -12,7 +12,7 @@ Site map:
   /ctet/q/<slug>/                     one question
   /bookmarks/                         questions starred in this browser
 """
-import html, json, os, re, shutil, sys
+import hashlib, html, json, os, re, shutil, sys
 from datetime import date
 from urllib.parse import urlparse
 
@@ -24,6 +24,14 @@ BASE_PATH = urlparse(BASE_URL).path
 REPO = "https://github.com/watchout401/pyqkaro"
 NOINDEX = "--index" not in sys.argv
 PER_PAGE = 25
+
+
+def _ver(name):
+    """Short content hash so browsers fetch new CSS/JS after each deploy."""
+    return hashlib.md5(open(os.path.join(ROOT, "site_src", "assets", name), "rb").read()).hexdigest()[:8]
+
+
+VER = {n: _ver(n) for n in ("style.css", "quiz.js")}
 
 PAPERS = {
     "P1": {"slug": "paper-1", "name": "Paper 1 (Classes I–V)", "short": "Paper 1", "who": "primary teachers (Classes I–V)"},
@@ -198,7 +206,7 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website"):
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#3b3aa8">
-<link rel="stylesheet" href="{up}assets/style.css">
+<link rel="stylesheet" href="{up}assets/style.css?v={VER['style.css']}">
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
 {''.join(ld_script(x) for x in lds)}
 </head>
@@ -217,7 +225,7 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website"):
 <div><b>More</b><a href="{up}about/">How we check answers</a><a href="{up}bookmarks/">My bookmarks</a><a href="{REPO}/issues/new?title=Error%20report">Report an error</a></div></div>
 <p class="fine">Questions are from official CBSE CTET papers. Answers follow CBSE's final answer key. PYQ Karo is not affiliated with CBSE.</p>
 </div></footer>
-<script src="{up}assets/quiz.js"></script>
+<script src="{up}assets/quiz.js?v={VER['quiz.js']}"></script>
 </body>
 </html>
 """
