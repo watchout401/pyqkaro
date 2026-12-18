@@ -14,6 +14,7 @@ Site map:
 """
 import hashlib, html, json, os, re, shutil, sys
 from datetime import date
+BUILD_DAY = date.today().isoformat()
 from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -211,6 +212,20 @@ def nav_html_hi(up):
             f'<a href="{up}bookmarks/">★ बुकमार्क</a><a href="{up}">English</a></nav>')
 
 
+SHRINK = [f" | {SITE}", " (2018–2026)", " with Answer Key", " Question Paper", ", उत्तर कुंजी सहित", ", उत्तर सहित", " प्रश्न पत्र", " Previous Year Questions", " with Answers"]
+
+
+def short_title(title):
+    """Keep titles within 60 characters by dropping filler phrases, then the fallback subject label."""
+    for ph in SHRINK:
+        if len(title) <= 60:
+            break
+        title = title.replace(ph, "", 1)
+    if len(title) > 60:
+        title = title.replace("Child Development & Pedagogy –", "CDP –", 1)
+    return title
+
+
 def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", image="og-home.png", robots_override=None, lang="en", alts=None):
     """path: output path relative to the site root, ending in '/' for a directory page."""
     depth = path.count("/")
@@ -222,6 +237,7 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", i
     else:
         robots = '<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">'
     url = BASE_URL + ("" if path == "index.html" else path)
+    title = short_title(title)
     desc = clip(desc, 160)
     lds = [breadcrumb_ld(crumbs)] if crumbs else []
     alt_links = "".join(f'<link rel="alternate" hreflang="{h}" href="{esc(BASE_URL + a)}">' for h, a in (alts or []))
@@ -337,7 +353,7 @@ def page_path(base, p):
     return base + ("" if p == 1 else f"page-{p}/")
 
 
-def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra_ld=(), lang="en"):
+def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra_ld=(), lang="en", alts=None):
     """Write a paginated quiz for questions qs under directory base (e.g. 'ctet/paper-1/mathematics/').
     Returns {qid: (page_path, n)} so single-question pages can link back."""
     pages = max(1, -(-len(qs) // PER_PAGE))
@@ -366,7 +382,7 @@ def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra
         ptitle = title if p == 1 else f"{title} – {T['page']} {p}"
         body = f"""<div class="quizlayout" data-set="{esc(set_id)}" data-total="{len(qs)}" data-title="{esc(h1)}" data-page="{p}">
 <div class="qmain">
-<div class="qtop"><h1>{esc(h1)}</h1>
+<div class="qtop"><h1>{esc(h1 if p == 1 else f"{h1} – {T['page']} {p}")}</h1>
 <p class="meta">{T["qs"]} {first}–{first + len(chunk) - 1} / {len(qs)} · <span class="setscore">{T["score"]}: 0 / 0</span></p>
 <div class="bar"><i style="width:{round(100 * (first + len(chunk) - 1) / len(qs))}%"></i></div></div>
 {intro if p == 1 else ''}
@@ -385,7 +401,7 @@ def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra
         pdesc = desc if p == 1 else (f"पेज {p} / {pages}: प्रश्न {first}–{first + len(chunk) - 1} / {len(qs)}। {desc}" if lang == "hi"
                                      else f"Page {p} of {pages}: questions {first}–{first + len(chunk) - 1} of {len(qs)}. {desc}")
         write(path + "index.html", page(ptitle, pdesc, body, path, crumbs if p == 1 else crumbs + [(f"{T['page']} {p}", path)],
-                                         extra_ld if p == 1 else (), image=img, lang=lang))
+                                         extra_ld if p == 1 else (), image=img, lang=lang, alts=alts if p == 1 else None))
     # page_path -> jump table for the "Jump to Q" box
     return where, written
 
@@ -502,7 +518,8 @@ def build_hindi(live, partorder):
                  f'किसी विकल्प पर टैप करें, उत्तर तुरंत दिखेगा। <a href="../../../ctet/{pslug}/" lang="en">English version</a></p>')
         crumbs = crumbs0 + [(f"{fdate_hi(d)} {PAPER_HI[paper]}", base)]
         OGIMG[base] = f"og-{PAPERS[paper]['slug']}.png"
-        w, written = quiz_set("hi-" + pslug, base, h1, title, desc, crumbs, qs, intro=intro, lang="hi")
+        w, written = quiz_set("hi-" + pslug, base, h1, title, desc, crumbs, qs, intro=intro, lang="hi",
+                              alts=[("hi", base), ("en", f"ctet/{pslug}/"), ("x-default", f"ctet/{pslug}/")])
         where_y.update(w); urls += written
         cards[paper].append((d, setc, base, len(qs)))
     # subject-wise
@@ -523,7 +540,8 @@ def build_hindi(live, partorder):
             intro = f'<p class="lead">{len(qs):,} प्रश्न, नए पेपर पहले। <a href="../../../../ctet/{PAPERS[paper]["slug"]}/{SUBJECTS[k][0]}/" lang="en">English version</a></p>'
             crumbs = crumbs0 + [(f"{PAPER_HI[paper]} {nm}", base)]
             OGIMG[base] = f"og-{PAPERS[paper]['slug']}-{SUBJECTS[k][0]}.png"
-            w, written = quiz_set(f"hi-{paper}-{k}", base, h1, title, desc, crumbs, qs, intro=intro, lang="hi")
+            w, written = quiz_set(f"hi-{paper}-{k}", base, h1, title, desc, crumbs, qs, intro=intro, lang="hi",
+                                  alts=[("hi", base), ("en", base[3:]), ("x-default", base[3:])])
             where_s.update(w); urls += written
             subj_cards[paper].append((k, base, len(qs)))
     # single questions
@@ -546,7 +564,7 @@ def build_hindi(live, partorder):
 <p class="src">स्रोत: CBSE CTET {fdate_hi(q['date'])}, {PAPER_HI[q['paper']]}{', ' + SHIFT_HI[q['set']] if q['set'] in SHIFT_HI else ''}, प्रश्न {q['qno']}। उत्तर: CBSE की अंतिम उत्तर कुंजी। हिंदी पाठ आधिकारिक पेपर से OCR द्वारा लिया गया है।</p>"""
         crumbs = crumbs0 + [(f"{fdate_hi(q['date'])} {PAPER_HI[q['paper']]}", ypath), (f"प्र.{q['qno']}", path)]
         suffix = f" – CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्र.{q['qno']}"
-        title = clip(plain, max(25, 68 - len(suffix))) + suffix
+        title = clip(plain, max(20, 60 - len(suffix))) + suffix
         desc = f"{clip(plain, 100)} CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्रश्न {q['qno']}, {SUBJ_HI[subject_of(q)]}, CBSE की आधिकारिक उत्तर कुंजी सहित।"
         has_ex = bool(EXPL.get(sid))
         write(path + "index.html", page(title, desc, body, path, crumbs, [ld], og_type="article",
@@ -620,6 +638,8 @@ def main():
     partorder = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}
     urls = []
 
+    hi_pslugs = {f"{q['date']}-{PAPERS[q['paper']]['slug']}" for q in live if qslug(q) in HIQ}
+    hi_subj = {(q["paper"], subject_of(q)) for q in live if qslug(q) in HIQ}
     # ---- year-wise: one quiz per exam paper
     groups = {}
     for q in live:
@@ -647,7 +667,8 @@ def main():
         note = (" Paper 2 has two streams: Mathematics & Science, and Social Studies. Jump to yours below." if paper == "P2" else "")
         intro = f'<p class="lead">{esc(setlabel(setc))}, English version.{note} Tap an option to check your answer.</p><p class="jumps">Sections: {jumps}</p>'
         crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{pname} year wise", f"ctet/{PAPERS[paper]['slug']}/year-wise/"), (f"{session} ({fdate(d)})", f"ctet/{pslug}/")]
-        where, written = quiz_set(pslug, f"ctet/{pslug}/", h1, title, desc, crumbs, qs, intro=intro)
+        alts = [("en", f"ctet/{pslug}/"), ("hi", f"hi/ctet/{pslug}/"), ("x-default", f"ctet/{pslug}/")] if pslug in hi_pslugs else None
+        where, written = quiz_set(pslug, f"ctet/{pslug}/", h1, title, desc, crumbs, qs, intro=intro, alts=alts)
         # the section links on page 1 are relative to page 1; make them work from page 1 only
         year_where.update(where)
         urls += written
@@ -656,6 +677,7 @@ def main():
     # ---- subject-wise quizzes
     subj_counts = {}
     subj_where = {}
+    subj_order = {}
     for paper in PAPERS:
         for k in PAPER_SUBJECTS[paper]:
             qs = [q for q in live if q["paper"] == paper and subject_of(q) == k]
@@ -687,8 +709,11 @@ def main():
 <h3>More {esc(pname)} practice</h3><p class="links">{' · '.join(f'<a href="../{SUBJECTS[o][0]}/">{esc(SUBJECTS[o][1])}</a>' for o in PAPER_SUBJECTS[paper] if o != k)} · <a href="../year-wise/">Year-wise papers</a></p></section>"""
             crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{pname} subject wise", f"ctet/{PAPERS[paper]['slug']}/subject-wise/"), (name, f"ctet/{PAPERS[paper]['slug']}/{slug}/")]
             OGIMG[f"ctet/{PAPERS[paper]['slug']}/{slug}/"] = f"og-{PAPERS[paper]['slug']}-{slug}.png"
-            where, written = quiz_set(f"{paper}-{k}", f"ctet/{PAPERS[paper]['slug']}/{slug}/", h1, title, desc, crumbs, qs,
-                                      intro=intro, tail=tail, extra_ld=[faq_ld(faqs)])
+            sb = f"ctet/{PAPERS[paper]['slug']}/{slug}/"
+            alts = [("en", sb), ("hi", "hi/" + sb), ("x-default", sb)] if (paper, k) in hi_subj else None
+            subj_order[(paper, k)] = [qslug(q) for q in qs]
+            where, written = quiz_set(f"{paper}-{k}", sb, h1, title, desc, crumbs, qs,
+                                      intro=intro, tail=tail, extra_ld=[faq_ld(faqs)], alts=alts)
             subj_where.update(where)
             urls += written
 
@@ -702,23 +727,30 @@ def main():
         session, paper = q["session"], q["paper"]
         pname = PAPERS[paper]["short"]
         plain = re.sub(r"\s+", " ", q["question"])
-        ld = {"@context": "https://schema.org", "@type": "Quiz", "name": f"CTET {session} {pname} Q{q['qno']}",
+        ld = {"@context": "https://schema.org", "@type": "Quiz", "name": f"CTET {fdate(q['date'])} {pname} Q{q['qno']}", "dateModified": BUILD_DAY,
               "about": SUBJECTS[subject_of(q)][1], "educationalLevel": "CTET",
               "hasPart": {"@type": "Question", "text": plain, "eduQuestionType": "Multiple choice",
                           "suggestedAnswer": [{"@type": "Answer", "text": o} for k, o in enumerate(q["options"]) if k + 1 not in q["answer"]],
                           "acceptedAnswer": [{"@type": "Answer", "text": q["options"][a - 1]} for a in q["answer"]]}}
         spath, _ = subj_where[sid]
-        body = f"""<h1 class="qh">CTET {esc(session)} {esc(pname)} Question {q['qno']} ({esc(SUBJECTS[subject_of(q)][1])})</h1>
+        shiftw = f" {q['set']}" if q["set"] in ("Morning", "Evening") else ""
+        body = f"""<h1 class="qh">CTET {fdate(q['date'], '%d %B %Y')}{shiftw} {esc(pname)} Question {q['qno']} ({esc(SUBJECTS[subject_of(q)][1])})</h1>
 {passage(q['context']) if q['context'] else ''}
 <div class="single">{qblock(q, q['qno'], up, show_link=False)}</div>
 <nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">Full paper</a><a class="pbtn pri" href="{up}{spath}">More {esc(SUBJECTS[subject_of(q)][1])} PYQs</a></nav>
-<p class="src">Source: CBSE CTET {esc(session)}, {esc(PAPERS[paper]['name'])}, {esc(setlabel(q['set']))}, Q{q['qno']}. Answer: CBSE final answer key.</p>"""
+<p class="src">Source: CBSE CTET {esc(session)}, {esc(PAPERS[paper]['name'])}, {esc(setlabel(q['set']))}, Q{q['qno']}. Answer: CBSE final answer key{' · explanation checked against NCERT/NCF' if EXPL.get(sid) else ''} · <a href="{up}about/">how we check answers</a>.</p>"""
         if sid in HIQ:
             body += f'<p class="src"><a href="{up}hi/q/{sid}/" lang="hi" hreflang="hi">यह प्रश्न हिंदी में देखें →</a></p>'
+        order = subj_order[(paper, subject_of(q))]
+        i0 = order.index(sid)
+        rel = [x for x in order[i0 + 1:] + order[:i0] if EXPL.get(x)][:3]
+        if rel:
+            body += '<section class="related"><h2>Related questions</h2><ul>' + "".join(
+                f'<li><a href="{up}ctet/q/{x}/">{esc(clip(re.sub(chr(92) + "s+", " ", byid[x]["question"]), 90))}</a></li>' for x in rel) + "</ul></section>"
         crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{session} {pname}", ypath), (f"Q{q['qno']}", path)]
         mon = fdate(q["date"])
         shift_ = {"Morning": " M", "Evening": " E"}.get(q["set"], "")
-        suffix = f" – CTET {mon}{shift_} P{paper[1]}{' SST' if subject_of(q) == 'sst' else ''} Q{q['qno']}"
+        suffix = f" – CTET {mon}{shift_} Paper {paper[1]}{' SST' if subject_of(q) == 'sst' else ''} Q{q['qno']}"
         kw = keyword_phrase(q, 60 - len(suffix) - 7) or SUBJECTS[subject_of(q)][1]
         qtitle = kw + suffix + (" Answer" if len(kw + suffix) <= 53 else "")
         qdesc = f"{clip(plain, 105)} CTET {fdate(q['date'])} Paper {paper[1]} Q{q['qno']}, {SUBJECTS[subject_of(q)][1]}, with CBSE's official answer."
@@ -827,7 +859,8 @@ def main():
     org_ld = {"@context": "https://schema.org", "@type": "Organization", "name": SITE, "url": BASE_URL, "logo": BASE_URL + "assets/favicon.svg"}
     write("index.html", page(f"CTET PYQs 2026 – {total:,} Previous Year Questions with Answers | {SITE}",
                              f"Free CTET previous year questions for Paper 1 & Paper 2, subject wise and year wise (2018–2026), with CBSE's official answer key. Instant check, no login.",
-                             home, "index.html", None, [site_ld, org_ld, faq_ld(HOME_FAQ)]))
+                             home, "index.html", None, [site_ld, org_ld, faq_ld(HOME_FAQ)],
+                             alts=[("en", ""), ("hi", "hi/"), ("x-default", "")] if HIQ else None))
     urls.insert(0, "")
 
     nex = sum(1 for q in live if EXPL.get(qslug(q)))
