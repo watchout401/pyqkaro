@@ -26,6 +26,7 @@ REPO = "https://github.com/watchout401/pyqkaro"
 NOINDEX = "--index" not in sys.argv
 PER_PAGE = 25
 EXPL = {}
+DOUBTS = set()
 OGIMG = {}
 HIQ = {}   # question slug -> {"question", "options"} in Hindi (data/hindi/*.json)
 SUBJ_HI = {"cdp": "बाल विकास एवं शिक्षाशास्त्र", "maths": "गणित", "evs": "पर्यावरण अध्ययन", "science": "विज्ञान", "sst": "सामाजिक अध्ययन",
@@ -308,6 +309,8 @@ def qblock(q, n, up, show_link=True, lang="en"):
     ex = EXPL.get(qslug(q))
     expl = f'<div class="expl"><b>Explanation</b><p>{esc(ex)}</p></div>' if ex else ""
     multi = ('<p class="note">CBSE accepted more than one option for this question.</p>' if len(q["answer"]) > 1 else "")
+    if qslug(q) in DOUBTS:
+        multi += '<p class="note">Our own check does not fully agree with CBSE\'s key here. We show the official answer; this question is under review.</p>'
     qurl = f"{up}ctet/q/{qslug(q)}/"
     label = f'<a href="{qurl}">Q{n}</a>' if show_link else f"Q{n}"
     src = f"{exam_label(q)} · {PAPERS[q['paper']]['short']} Q{q['qno']}"
@@ -334,6 +337,8 @@ def qblock_hi(q, n, up, show_link=True):
     ex = EXPL.get(qslug(q))
     expl = f'<div class="expl"><b>व्याख्या (अंग्रेज़ी में)</b><p lang="en">{esc(ex)}</p></div>' if ex else ""
     multi = '<p class="note">CBSE ने इस प्रश्न के लिए एक से अधिक विकल्प सही माने हैं।</p>' if len(q["answer"]) > 1 else ""
+    if qslug(q) in DOUBTS:
+        multi += '<p class="note">हमारी जाँच CBSE की उत्तर कुंजी से पूरी तरह सहमत नहीं है। यहाँ आधिकारिक उत्तर दिखाया गया है; यह प्रश्न समीक्षा में है।</p>'
     qurl = f"{up}hi/q/{qslug(q)}/"
     label = f'<a href="{qurl}">प्र.{n}</a>' if show_link else f"प्र.{n}"
     src = f"{exam_label_hi(q)} · {PAPER_HI[q['paper']]} प्र.{q['qno']}"
@@ -625,6 +630,10 @@ def main():
         for f in sorted(os.listdir(edir)):
             if f.endswith(".json"):
                 EXPL.update(json.load(open(os.path.join(edir, f), encoding="utf-8")))
+    DOUBTS.clear()
+    dpath = os.path.join(ROOT, "data", "review", "key-doubts.json")
+    if os.path.exists(dpath):
+        DOUBTS.update(json.load(open(dpath, encoding="utf-8")).keys())
     # Hindi text: data/hindi/*.json  {question record id: {question, options}}
     HIQ.clear()
     hdir = os.path.join(ROOT, "data", "hindi")
