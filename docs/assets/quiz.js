@@ -22,6 +22,7 @@
     res.textContent = HI ? (ok ? 'सही उत्तर!' : 'गलत। सही उत्तर विकल्प ' + ans.join(' या ') + ' है।')
       : (ok ? 'Correct!' : 'Not quite. The correct answer is option ' + ans.join(' or ') + '.');
     q.querySelector('.reveal').hidden = true;
+       var a = q.querySelector('.answer'); if (a) a.hidden = false; // show correct answer + explanation after any attempt
     var p = document.querySelector('.pgrid a[data-p="' + q.getAttribute('data-n') + '"]');
     if (p) p.className = ok ? 'r' : 'w';
     return ok;
