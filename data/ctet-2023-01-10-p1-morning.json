@@ -59,7 +59,7 @@
   "qno": 3,
   "part": "I",
   "context": null,
-  "question": "Acchild acquires the earliest socialisation lessons from",
+  "question": "A child acquires the earliest socialisation lessons from",
   "options": [
    "School",
    "Media",
@@ -311,7 +311,7 @@
   "qno": 13,
   "part": "I",
   "context": null,
-  "question": "Diversity ina classroom is a____ for teaching-learning process.",
+  "question": "Diversity in a classroom is a____ for teaching-learning process.",
   "options": [
    "Problem",
    "Resource",
@@ -741,7 +741,7 @@
    "promoting entity view of ability",
    "not sharing the objectives of task with learners",
    "increasing competition among students",
-   "providing opportunties for reflection"
+   "providing opportunities for reflection"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -861,7 +861,7 @@
   "qno": 35,
   "part": "II",
   "context": null,
-  "question": "Shivani’s mothers gave her = 300 on standing first in an examination. She gave one-fourth of\nthe money to her brother, one-third of the remaining to her younger sister and kept the\nremaining money for herself. How much money (in 2) did she keep for herself ?",
+  "question": "Shivani’s mother gave her ₹300 on standing first in an examination. She gave one-fourth of the money to her brother, one-third of the remaining to her younger sister and kept the remaining money for herself. How much money (in ₹) did she keep for herself ?",
   "options": [
    "125",
    "150",
@@ -886,12 +886,12 @@
   "qno": 36,
   "part": "II",
   "context": null,
-  "question": "Raghav wants to purchase the following items. Prices and quantities required are given below :\nItem _____ Price _____ Quantity\nMilk _____ = 50 per litre _____ 1 litre\nCurd _____ 280 per kg _____ 250g\nMangoes _____ 260 per kg _____ 4\n1 2 kg\nBananas _____ 24 each _____ ; dozen\nIf he has 2 190 with him, then which of the following statements is correct ?",
+  "question": "Raghav wants to purchase the following items. Prices and quantities required are given below : Milk: ₹50 per litre, 1 litre; Curd: ₹80 per kg, 250 g; Mangoes: ₹60 per kg, 1 1/2 kg; Bananas: ₹4 each, 1/2 dozen. If he has ₹190 with him, then which of the following statements is correct ?",
   "options": [
    "He has exact amount for purchasing the required items.",
-   "He is short by",
+   "He is short by ₹6.",
    "He has enough money to purchase 75 g more curd.",
-   "He will have a balance of 2 4 with him."
+   "He will have a balance of ₹4 with him."
   ],
   "flags": [],
   "section": "Mathematics",
@@ -942,10 +942,10 @@
   "context": null,
   "question": "Which of the following cannot be the lengths of the sides of a right angled triangle ?",
   "options": [
-   "15m, 8em, 17cm",
+   "15 cm, 8 cm, 17 cm",
    "6 cm, 8 cm, 10 cm",
-   "4-cm, 5 cm, 6 cm",
-   "5 cm, 12cm, 13cm"
+   "4 cm, 5 cm, 6 cm",
+   "5 cm, 12 cm, 13 cm"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1274,7 +1274,7 @@
   "question": "Study of patterns has been promoted at primary level because :",
   "options": [
    "Patterns are artistic in nature.",
-   "Itis easy for a teacher to teach patterns at primary level.",
+   "It is easy for a teacher to teach patterns at primary level.",
    "Patterns lay the base for many mathematical concepts.",
    "In primary grades, the syllabus is very less so children can be engaged in drawing patterns."
   ],
@@ -1396,7 +1396,7 @@
   "qno": 56,
   "part": "II",
   "context": null,
-  "question": "Achild in a mathematics classroom, writes\n478>4-9\n7:26 >7:3\nWhich of the following is the most appropriate reason for this error ? The child",
+  "question": "A child in a mathematics classroom, writes 4.78 > 4.9 and 7.26 > 7.3. Which of the following is the most appropriate reason for this error ? The child",
   "options": [
    "is careless and inattentive in the class.",
    "needs to be given more similar problems to practise.",
@@ -1448,9 +1448,9 @@
   "context": null,
   "question": "Which of the following is not true about nature of mathematics ?",
   "options": [
-   "Itis based on logical reasoning",
+   "It is based on logical reasoning",
    "It has its own unique language and symbols",
-   "Itis abstract in nature",
+   "It is abstract in nature",
    "It has a very limited application in other disciplines"
   ],
   "flags": [],
@@ -1911,7 +1911,7 @@
   "qno": 76,
   "part": "III",
   "context": null,
-  "question": "Which of the following statements explains the fact that Environmental Studies is an\ninter-disciplinary subject ?\nA. It integrates the knowledge of various subjects for understanding all the aspects\nof environments.\nB. It is an interdisciplinary area which includes concepts in various forms.\nC. Itis an area of interaction between biological, social and cultural environments.\nD. Itis an area of interaction and mutual dependence between living and non-living\ncomponents.\nE. It is the prior preparation of science and social science subjects of upper\nprimary classes.",
+  "question": "Which of the following statements explains the fact that Environmental Studies is an\ninter-disciplinary subject ?\nA. It integrates the knowledge of various subjects for understanding all the aspects\nof environments.\nB. It is an interdisciplinary area which includes concepts in various forms.\nC. It is an area of interaction between biological, social and cultural environments.\nD. It is an area of interaction and mutual dependence between living and non-living\ncomponents.\nE. It is the prior preparation of science and social science subjects of upper\nprimary classes.",
   "options": [
    "A, Bandc",
    "B, C andD",
@@ -2223,7 +2223,7 @@
   "qno": 88,
   "part": "III",
   "context": null,
-  "question": "Ina camp, during evening Nayeema asked students to sweep their room for cleaning it. Mani\nsaid, “My grandmother says that if we sweep the house after sunset, we will become poor.”\nWhat should Nayeema do ?",
+  "question": "In a camp, during evening Nayeema asked students to sweep their room for cleaning it. Mani\nsaid, “My grandmother says that if we sweep the house after sunset, we will become poor.”\nWhat should Nayeema do ?",
   "options": [
    "Tell Mani that no such thing happens if we sweep the house in the evening.",
    "Tell Mani that keeping the place where we live clean is essential and so sweeping must be done.",
@@ -2526,7 +2526,7 @@
   "set": "Morning",
   "qno": 100,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n”\n“And where are they? | pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n”\n“And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
   "question": "The poet wants to highlight the little girl’s",
   "options": [
    "innocence and simplicity",
@@ -2553,7 +2553,7 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n”\n“And where are they? | pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n”\n“And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
   "question": "What expression came on the girl's face? A look of",
   "options": [
    "happiness",
@@ -2578,7 +2578,7 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n”\n“And where are they? | pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n”\n“And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
   "question": "What was the age of the girl?",
   "options": [
    "Seven",
@@ -2603,7 +2603,7 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n“And where are they? | pray you tell.” She answered, “Seven are we;”\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n“And where are they? I pray you tell.” She answered, “Seven are we;”\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
   "question": "Identify the poetic device in line no. 7.",
   "options": [
    "Oxymoron",
@@ -2628,7 +2628,7 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n“And where are they? | pray you tell.” She answered, “Seven are we;”\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n“And where are they? I pray you tell.” She answered, “Seven are we;”\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
   "question": "Find the synonym of the word ‘dwell’ as used in line 12.",
   "options": [
    "wonder",
@@ -2653,7 +2653,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it's life in every limb, what should it know of death?\n| met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n“And where are they? | pray you tell.” She answered, “Seven are we;”\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, | dwell near them with my mother.”",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it's life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildy clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me.\n“And where are they? I pray you tell.” She answered, “Seven are we;”\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
   "question": "How many siblings of the girl are not alive?",
   "options": [
    "two",
@@ -2829,7 +2829,7 @@
   "qno": 112,
   "part": "IV",
   "context": null,
-  "question": "Which one of the following is nota correct statement?",
+  "question": "Which one of the following is not a correct statement?",
   "options": [
    "Speaking is the second stage following listening.",
    "The writing skill should be developed before speaking skills.",
@@ -2929,7 +2929,7 @@
   "qno": 116,
   "part": "IV",
   "context": null,
-  "question": "Which one of the following is mottrue about assessment?",
+  "question": "Which one of the following is not true about assessment?",
   "options": [
    "Assessment helps in identifying the child’s strengths, needs, interests, and preferences.",
    "Assessment potentiates child’s performance and scaffolds it through interventions.",
@@ -2954,7 +2954,7 @@
   "qno": 117,
   "part": "IV",
   "context": null,
-  "question": "Which one of the following is nottrue about Communicative language teaching methods?",
+  "question": "Which one of the following is not true about Communicative language teaching methods?",
   "options": [
    "It promotes learners to encounter real-life situations.",
    "It focuses on minimising spelling and grammatical errors.",

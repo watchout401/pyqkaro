@@ -839,7 +839,7 @@
   "qno": 34,
   "part": "II",
   "context": null,
-  "question": "A person withdrew ` 4,560 from his bank account on 4th of a month and deposited ` 2,567 on 20th\nof the same month. If at the end of the month, balance is ` 3,125, then money (in `) at the start of\nthe month in his account was :",
+  "question": "A person withdrew ₹4,560 from his bank account on 4th of a month and deposited ₹2,567 on 20th\nof the same month. If at the end of the month, balance is ₹3,125, then money (in ₹) at the start of\nthe month in his account was :",
   "options": [
    "",
    "",
@@ -920,7 +920,7 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "The sum of the prime numbers between 31 and 60 is :\n31",
+  "question": "The sum of the prime numbers between 31 and 60 is :",
   "options": [
    "280",
    "311",
@@ -2342,7 +2342,7 @@
    "Past Indefinite",
    "Present Continuous",
    "Present Perfect",
-   "Past Perfect P-I !"
+   "Past Perfect"
   ],
   "flags": [
    "needs-visual"
@@ -2519,7 +2519,7 @@
    "Personification",
    "Simile",
    "Alliteration",
-   "Oxymoron P-I !"
+   "Oxymoron"
   ],
   "flags": [
    "needs-visual"
@@ -2671,7 +2671,7 @@
    "indifference",
    "anger",
    "anxiety",
-   "jubilation P-I !"
+   "jubilation"
   ],
   "flags": [],
   "source": "layout",
@@ -2871,7 +2871,7 @@
    "Natural order hypothesis",
    "Affective filter hypothesis",
    "Input hypothesis",
-   "Monitor hypothesis P-I !"
+   "Monitor hypothesis"
   ],
   "flags": [],
   "source": "layout",
@@ -3046,7 +3046,7 @@
    "A socio-cultural variable",
    "A socio-psychological variable",
    "A socio-linguistic variable",
-   "A pragmatic variable P-I !"
+   "A pragmatic variable"
   ],
   "flags": [],
   "source": "layout",
@@ -3173,7 +3173,7 @@
    "By fighting with Tauji",
    "By adopting an indirect approach",
    "By arguing with Tauji",
-   "By persuading Tauji P-I !"
+   "By persuading Tauji"
   ],
   "flags": [],
   "source": "layout",
@@ -3325,7 +3325,7 @@
    "He chatted with his colleagues.",
    "He sat down for a filling meal.",
    "He took endless strolls around the island.",
-   "He gathered fruits and flowers. P-I !"
+   "He gathered fruits and flowers."
   ],
   "flags": [],
   "source": "layout",
@@ -3345,10 +3345,10 @@
   "qno": 132,
   "part": "V",
   "context": "Read the passage given below and answer the questions that follow : (129-135)\nI designed, after my first voyage, to spend the rest of my days at Baghdad, but it was not long ere\nI grew weary of an indolent life and I put to sea a second time with merchants of known probity. We\nembarked on board of a good ship and set sail. One day we landed on an island covered with several\nsorts of fruit trees, but we could see neither man nor animal. While some diverted themselves with\ngathering flowers, and other fruits, I took my wine and provisions and sat down near a stream betwixt\ntwo high trees, which afforded a delightful shade. I made a good meal and afterwards fell asleep. When\nI woke up, the ship was no longer in view.\nIn this sad condition, I was ready to die with grief. When I gazed towards the sea, I could discern\nnothing but sky and water, but looking\nover the land I beheld something white, and coming down, I\ntook what provision I had left and went towards the object which was so distant that at first could not\ndistinguish what it was.\nAs I approached, I thought it to be a white dome of a prodigious height and extent. I drew near to\nit, and walked round it and found no door to it. I found that I had not strength nor activity to climb it on\naccount of its exceeding smoothness. I went round the dome measuring its circumference. I meditated\nupon some means of gaining an entrance into it but no means of accomplishing this occurred to me.\nBy this time the sun was about to set, and all of a sudden the sky became as dark as if it had been\ncovered with a thick cloud. I was much\nastonished at this sudden darkness but much more when I\nfound it occasioned by a bird of a most extraordinary size that came flying towards me. I remembered\nthat I had often heard mariners speak of a miraculous bird called the roc, and conceived that the great\ndome which I so much admired must be her egg. Shortly afterwards the bird alighted and sat over the\negg.",
-  "question": "Choose the word nearest in meaning to\nextent.’",
+  "question": "Choose the word nearest in meaning to the underlined word : ‘... of a prodigious height and extent.’ (underlined word : prodigious)",
   "options": [
    "narrow",
-   "marvellous the underlined word : ‘...... of a prodigious height and",
+   "marvellous",
    "tall",
    "large"
   ],
@@ -3554,7 +3554,7 @@
    "Bottom-up approach.",
    "Bottom-down approach.",
    "Top-down approach.",
-   "Top-up approach. P-I !"
+   "Top-up approach."
   ],
   "flags": [],
   "source": "layout",
@@ -3804,7 +3804,7 @@
    "Affective",
    "Psychomotor",
    "Cognitive",
-   "Socio-cultural P-I !"
+   "Socio-cultural"
   ],
   "flags": [],
   "source": "layout",

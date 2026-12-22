@@ -240,7 +240,7 @@
   "options": [
    "logical-mathematical",
    "musical",
-   "bodily-kinesthic",
+   "bodily-kinesthetic",
    "interpersonal"
   ],
   "flags": [],
@@ -361,7 +361,7 @@
   "qno": 15,
   "part": "I",
   "context": null,
-  "question": "Which of the following does nothelp in the development of critical thinking among students ?",
+  "question": "Which of the following does not help in the development of critical thinking among students ?",
   "options": [
    "Rigidity of thoughts",
    "Metacognition",
@@ -814,12 +814,12 @@
   "qno": 33,
   "part": "II",
   "context": null,
-  "question": "243 is equal to",
+  "question": "2/5 + 3/4 is equal to",
   "options": [
-   "& 5",
-   "22 20",
-   ", 20",
-   "9"
+   "6/5",
+   "22/20",
+   "1 3/20",
+   "5/9"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1089,7 +1089,7 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "Weekly earnings (in 2) of 18 workers are given below :\n3720, 2740, 3640, 3380, 3735, 2935, 3630, 3790, 3710, 3270, 3650, 3840, 3475, 3840, 3850,\n3580, 3950, 3520\nWeekly earnings of how many workers is between = 3500 and = 3750?",
+  "question": "Weekly earnings (in ₹) of 18 workers are given below : 3720, 2740, 3640, 3380, 3735, 2935, 3630, 3790, 3710, 3270, 3650, 3840, 3475, 3840, 3850, 3580, 3950, 3520. Weekly earnings of how many workers is between ₹3500 and ₹3750 ?",
   "options": [
    "6",
    "7",
@@ -1114,11 +1114,11 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "Ona particular day, the sales (in 2) of different items of a baker’s shop are given below :\nItem _____ ‘Sales (in 2)\nBiscuits _____ 1800\nCakes and Pastries _____ [8000\nBread _____ 2600\nDhokla _____ 900\nWhich of the following is not correct ?",
+  "question": "On a particular day, the sales of different items of a baker’s shop are given below : Biscuits: ₹1800; Cakes and Pastries: ₹8000; Bread: ₹2600; Dhokla: ₹900. Which of the following is not correct ?",
   "options": [
    "The sales of Dhokla is one-half of the sales of Biscuits.",
-   "The sales of Bread is 2100 less than the total sales of Biscuits and Dhokla.",
-   "The sales of Cakes and Pastries is 5400 more than that of Bread.",
+   "The sales of Bread is ₹100 less than the total sales of Biscuits and Dhokla.",
+   "The sales of Cakes and Pastries is ₹5400 more than that of Bread.",
    "Total sales of Biscuits and Bread is half of the sales of Cakes and Pastries."
   ],
   "flags": [],
@@ -1266,7 +1266,7 @@
   "qno": 51,
   "part": "II",
   "context": null,
-  "question": "Which among the following is nota desirable purpose of classroom assessment at primary\nlevel ?",
+  "question": "Which among the following is not a desirable purpose of classroom assessment at primary\nlevel ?",
   "options": [
    "To provide feedback to the learners.",
    "To compare learners performance with each other.",
@@ -1422,7 +1422,7 @@
   "question": "Which of the following is true about intuitive knowledge in mathematics ?",
   "options": [
    "Immediacy and self-evidence kind of cognition don’t play any role in intuitive knowledge",
-   "Itis always based on sound, rigorous and logical arguments",
+   "It is always based on sound, rigorous and logical arguments",
    "It is a kind of knowledge which is generally not based on scientific empirical evidence",
    "As mathematics is “exact” in nature so there is no role of intuitive knowledge in mathematics"
   ],
@@ -1869,7 +1869,7 @@
   "qno": 75,
   "part": "III",
   "context": null,
-  "question": "Which of the following is nota feature of Siberian Cranes ?",
+  "question": "Which of the following is not a feature of Siberian Cranes ?",
   "options": [
    "They migrate from cold climatic conditions.",
    "They breed in warm places.",
@@ -1946,7 +1946,7 @@
   "qno": 78,
   "part": "III",
   "context": null,
-  "question": "Which of the following is nota tool for formative assessment of learning in EVS ?",
+  "question": "Which of the following is not a tool for formative assessment of learning in EVS ?",
   "options": [
    "Rating scale",
    "Annual achievement test",
@@ -2345,12 +2345,12 @@
   "set": "Morning",
   "qno": 94,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. Teamwork, a combined effort by people with a common purpose of achieving the same goal\nis known as teamwork. Teamwork calls for sacrifice from all members of the group so that they\ncan realize their dream in the most efficient manner.\n2. The concept of teamwork arises from the basic premise that no human being is perfect. All\nhuman beings are special and have some unique talent, skill or attribute. Successful\ncompletion of any activity requires a good combination of more than one skill and varied\ntalents.\n3. As well as being great for business contexts, teamwork can help families to pull together and\ntesolve their issues — and it is a handy skill for groups of friends who are working together on\naschool project as well.\n4. Teamwork is important in all areas of daily life. Every family is a team consisting of team\nmembers of different age groups and genders that are focused on common family goals. At\nschool, at work, in business, in every area of life, teamwork is mandatory for happiness and\nsuccess.\n5. Teamwork helps different players to learn how to coexist while making sound decisions that\nultimately lead to the realization of their common goals and aspirations. Teamwork is a great\nway to enhance your empathy, communication skills and ability to value and respect others.\nAnd, in addition, teamwork is a recipe for success, making projects more time effective and\ncost effective, and enabling you to find more creative solutions to problems. Finally, working in\na team is a very enjoyable experience. It is something that we can all look back on with\nfondness — whether because of the friendships that we established with other team members\nor because of the honour we shared along the way.\n6. Hence, it is important that talents and skills from different team members are pooled\ntogether, and through their collaboration, a successful outcome is achieved.",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. Teamwork, a combined effort by people with a common purpose of achieving the same goal\nis known as teamwork. Teamwork calls for sacrifice from all members of the group so that they\ncan realize their dream in the most efficient manner.\n2. The concept of teamwork arises from the basic premise that no human being is perfect. All\nhuman beings are special and have some unique talent, skill or attribute. Successful\ncompletion of any activity requires a good combination of more than one skill and varied\ntalents.\n3. As well as being great for business contexts, teamwork can help families to pull together and\ntesolve their issues — and it is a handy skill for groups of friends who are working together on\na school project as well.\n4. Teamwork is important in all areas of daily life. Every family is a team consisting of team\nmembers of different age groups and genders that are focused on common family goals. At\nschool, at work, in business, in every area of life, teamwork is mandatory for happiness and\nsuccess.\n5. Teamwork helps different players to learn how to coexist while making sound decisions that\nultimately lead to the realization of their common goals and aspirations. Teamwork is a great\nway to enhance your empathy, communication skills and ability to value and respect others.\nAnd, in addition, teamwork is a recipe for success, making projects more time effective and\ncost effective, and enabling you to find more creative solutions to problems. Finally, working in\na team is a very enjoyable experience. It is something that we can all look back on with\nfondness — whether because of the friendships that we established with other team members\nor because of the honour we shared along the way.\n6. Hence, it is important that talents and skills from different team members are pooled\ntogether, and through their collaboration, a successful outcome is achieved.",
   "question": "Study the following statements carefully and choose the correct option which justifies the\nstatement given below :\n“Teamwork is a universal necessity for success.”",
   "options": [
    "It is required at school, at work, in business and even family.",
    "All human beings have unique talents, skills and attributes.",
-   "Itis a great way to enhance communication skills.",
+   "It is a great way to enhance communication skills.",
    "It helps you to develop friendships."
   ],
   "flags": [],
@@ -2450,7 +2450,7 @@
   "qno": 98,
   "part": "IV",
   "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. Teamwork, a combined effort by people with a common purpose of achieving the same goal\nis known as teamwork. Teamwork calls for sacrifice from all members of the group so that they\ncan realize their dream in the most efficient manner.\n2. The concept of teamwork arises from the basic premise that no human being is perfect. All\nhuman beings are special and have some unique talent, skill or attribute. Successful\ncompletion of any activity requires a good combination of more than one skill and varied\ntalents.\n3. As well as being great for business contexts, teamwork can help families to pull together and\nresolve their issues — and it is a handy skill for groups of friends who are working together on\na school project as well.\n4. Teamwork is important in all areas of daily life. Every family is a team consisting of team\nmembers of different age groups and genders that are focused on common family goals. At\nschool, at work, in business, in every area of life, teamwork is mandatory for happiness and\nsuccess.\n5. Teamwork helps different players to learn how to coexist while making sound decisions that\nultimately lead to the realization of their common goals and aspirations. Teamwork is a great\nway to enhance your empathy, communication skills and ability to value and respect others.\nAnd, in addition, teamwork is a recipe for success, making projects more time effective and\ncost effective, and enabling you to find more creative solutions to problems. Finally, working in\na team is a very enjoyable experience. It is something that we can all look back on with\nfondness — whether because of the friendships that we established with other team members\nor because of the honour we shared along the way.\n6. Hence, it is important that talents and skills from different team members are pooled\ntogether, and through their collaboration, a successful outcome is achieved.\nReplace the underlined word in the given sentence with the most suitable option.",
-  "question": "“\\.. and it is a handy skill for groups of friends...”",
+  "question": "Replace the underlined word in the given sentence with the most suitable option. “... and it is a handy skill for groups of friends...” (underlined word : handy)",
   "options": [
    "available",
    "effective",
@@ -2499,7 +2499,7 @@
   "set": "Morning",
   "qno": 100,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\n| listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\n| listen to the wind, and it says :\n“Breathe. Take care of yourself —\nBody, mind, and spirit.’”\n| listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\n| listen to the clouds and they say :\n“Be creative. Be expressive.”\n| listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\nI listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\nI listen to the wind, and it says :\n“Breathe. Take care of yourself —\nBody, mind, and spirit.’”\nI listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\nI listen to the clouds and they say :\n“Be creative. Be expressive.”\nI listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”",
   "question": "The message given by trees is",
   "options": [
    "listen to others very attentively and patiently.",
@@ -2524,7 +2524,7 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\n| listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\n| listen to the wind, and it says :\n“Breathe. Take care of yourself —\nBody, mind, and spirit.’”\n| listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\n| listen to the clouds and they say :\n“Be creative. Be expressive.”\n| listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\nI listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\nI listen to the wind, and it says :\n“Breathe. Take care of yourself —\nBody, mind, and spirit.’”\nI listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\nI listen to the clouds and they say :\n“Be creative. Be expressive.”\nI listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”",
   "question": "Which of the following options means we must depart",
   "options": [
    "nurture others",
@@ -2549,7 +2549,7 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\n| listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\n| listen to the wind, and it says :\n“Breathe. Take care of yourself —\nBody, mind, and spirit.’”\n| listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\n| listen to the clouds and they say :\n“Be creative. Be expressive.”\n| listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\nI listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\nI listen to the wind, and it says :\n“Breathe. Take care of yourself —\nBody, mind, and spirit.’”\nI listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\nI listen to the clouds and they say :\n“Be creative. Be expressive.”\nI listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.",
   "question": "What does the ‘wind’ preach about ?",
   "options": [
    "Kindness and compassion",
@@ -2576,7 +2576,7 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\n| listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\n| listen to the wind, and it says :\n“Breathe. Take care of yourself -\nBody, mind, and spirit.’”\n| listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\n| listen to the clouds and they say :\n“Be creative. Be expressive.”\n| listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”\nRead the following statements and choose the correct option.\n(A) The poet advocates a barrier-free environment, creating a feeling of oneness.",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\nI listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\nI listen to the wind, and it says :\n“Breathe. Take care of yourself -\nBody, mind, and spirit.’”\nI listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\nI listen to the clouds and they say :\n“Be creative. Be expressive.”\nI listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”\nRead the following statements and choose the correct option.\n(A) The poet advocates a barrier-free environment, creating a feeling of oneness.",
   "question": "(B) We should learn from the sun to set the world ablaze.",
   "options": [
    "(A) is right and (B) is wrong",
@@ -2601,7 +2601,7 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\n| listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\n| listen to the wind, and it says :\n“Breathe. Take care of yourself —\nBody, mind, and spirit.’”\n| listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\n| listen to the clouds and they say :\n“Be creative. Be expressive.”\n| listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”\nIdentify the poetic device in the following line of the poem.",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\nI listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\nI listen to the wind, and it says :\n“Breathe. Take care of yourself —\nBody, mind, and spirit.’”\nI listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\nI listen to the clouds and they say :\n“Be creative. Be expressive.”\nI listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”\nIdentify the poetic device in the following line of the poem.",
   "question": "“stand alone and stand together”",
   "options": [
    "Metaphor",
@@ -2626,7 +2626,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\n| listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\n| listen to the wind, and it says :\n“Breathe. Take care of yourself -—\nBody, mind, and spirit.’”\n| listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\n| listen to the clouds and they say :\n“Be creative. Be expressive.”\n| listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\nI listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\nI listen to the wind, and it says :\n“Breathe. Take care of yourself -—\nBody, mind, and spirit.’”\nI listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\nI listen to the clouds and they say :\n“Be creative. Be expressive.”\nI listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”",
   "question": "Which word out of the following is the antonym of the word ‘creative’ ?",
   "options": [
    "Imitative",
@@ -2802,7 +2802,7 @@
   "qno": 112,
   "part": "IV",
   "context": null,
-  "question": "In agood _____ all sentences work together to support the main idea.",
+  "question": "In a good _____ all sentences work together to support the main idea.",
   "options": [
    "paragraph",
    "draft",

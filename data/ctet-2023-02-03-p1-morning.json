@@ -238,7 +238,7 @@
   "context": null,
   "question": "In a progressive classroom, students’s focus should be on",
   "options": [
-   "competiting with their peers",
+   "competing with their peers",
    "rote memorising as much as possible",
    "winning tangible rewards such as trophy",
    "constructing the knowledge with active participation"
@@ -261,7 +261,7 @@
   "qno": 11,
   "part": "I",
   "context": null,
-  "question": "Which of the following is notone of the multiple intelligences proposed by Howard Gardner ?",
+  "question": "Which of the following is not one of the multiple intelligences proposed by Howard Gardner ?",
   "options": [
    "Linguistic intelligence",
    "Emotional intelligence",
@@ -486,7 +486,7 @@
   "qno": 20,
   "part": "I",
   "context": null,
-  "question": "Which of the following is notan identifying characteristic of student with ‘creativity’ ?",
+  "question": "Which of the following is not an identifying characteristic of student with ‘creativity’ ?",
   "options": [
    "Strong sense of curiosity",
    "Convergent thinking",
@@ -563,7 +563,7 @@
   "context": null,
   "question": "A progressive classroom views teachers as _____ and learners as",
   "options": [
-   "Knowledge deliverers, passive reciepient of knowledge",
+   "Knowledge deliverers, passive recipient of knowledge",
    "Dominant source of information, subordinate participants",
    "Facilitators, active participants in knowledge construction",
    "Dictator, docile bodies"
@@ -767,7 +767,7 @@
   "qno": 31,
   "part": "II",
   "context": null,
-  "question": "What should be added to the product 101 = 203 to get 20614 ?",
+  "question": "What should be added to the product 101 × 203 to get 20614 ?",
   "options": [
    "110",
    "101",
@@ -792,7 +792,7 @@
   "qno": 32,
   "part": "II",
   "context": null,
-  "question": "What is the difference between the place value of 7 in 57341 and the place value of 4 in 75431\n2",
+  "question": "What is the difference between the place value of 7 in 57341 and the place value of 4 in 75431 ?",
   "options": [
    "300",
    "6660",
@@ -842,7 +842,7 @@
   "qno": 34,
   "part": "II",
   "context": null,
-  "question": "How many % are there in Z 2",
+  "question": "How many 1/12 are there in 3/4 ?",
   "options": [
    "6",
    "8",
@@ -947,7 +947,7 @@
   "qno": 38,
   "part": "II",
   "context": null,
-  "question": "While weighing the fruits, a vendor kept akg of weights on one side of the balance and two\nweights of 200 g and 100 g on the side containing the fruits. What is the weight of the fruits ?",
+  "question": "While weighing the fruits, a vendor kept 2 1/2 kg of weights on one side of the balance and two weights of 200 g and 100 g on the side containing the fruits. What is the weight of the fruits ?",
   "options": [
    "2200 g",
    "2300 g",
@@ -997,7 +997,7 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "A tank of 200 litre capacity is filled with water upto ae of its capacity. How many times a\nbucket of capacity 5000 mL will take to fill the tank completely ? (Assume bucket is filled upto\nits brim each time)",
+  "question": "A tank of 200 litre capacity is filled with water upto 3/4th of its capacity. How many times a bucket of capacity 5000 mL will take to fill the tank completely ? (Assume bucket is filled upto its brim each time)",
   "options": [
    "10",
    "20",
@@ -1072,12 +1072,12 @@
   "qno": 43,
   "part": "II",
   "context": null,
-  "question": "Observe the following pattern and select the next row.\n(9-1) + 8=1\n(98-2) + 8=12\n(987-3) + 8=123",
+  "question": "Observe the following pattern and select the next row. (9 − 1) ÷ 8 = 1; (98 − 2) ÷ 8 = 12; (987 − 3) ÷ 8 = 123; ____ = ____",
   "options": [
-   "(98765-4) + 8=1234",
-   "(9876-4) + 8=1234",
-   "(9876-5) + 8= 12345",
-   "(9876-4) + 8= 12345"
+   "(98765 − 4) ÷ 8 = 1234",
+   "(9876 − 4) ÷ 8 = 1234",
+   "(9876 − 5) ÷ 8 = 12345",
+   "(9876 − 4) ÷ 8 = 12345"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1147,7 +1147,7 @@
   "qno": 46,
   "part": "II",
   "context": null,
-  "question": "Which of the following is nota part of primary mathematics curriculum ?",
+  "question": "Which of the following is not a part of primary mathematics curriculum ?",
   "options": [
    "Probability",
    "Patterns",
@@ -1222,7 +1222,7 @@
   "qno": 49,
   "part": "II",
   "context": null,
-  "question": "Ina primary grade mathematics textbook, the concepts should",
+  "question": "In a primary grade mathematics textbook, the concepts should",
   "options": [
    "proceed from complex to simple",
    "proceed from abstract to concrete",
@@ -1297,7 +1297,7 @@
   "qno": 52,
   "part": "II",
   "context": null,
-  "question": "Acchild writes number names against each number as\n1: One\n2:To\n3: Three\n4: For\n5: Five\nWhich of the following is correct for the given context ?",
+  "question": "A child writes number names against each number as\n1: One\n2:To\n3: Three\n4: For\n5: Five\nWhich of the following is correct for the given context ?",
   "options": [
    "The child is unable to understand symbolic representation of numbers",
    "The child is using homophones incorrectly",
@@ -1397,7 +1397,7 @@
   "qno": 56,
   "part": "II",
   "context": null,
-  "question": "Which of the following statements is true for Hindu-Arabic system of numeration ?\nA. It is based on the concept of place value.\nB. Allnumbers can be represented using a finite set of digits from 0 to 9.\nC. Itis a hieroglyphic system.\nD. The order of digits in a number is independent of whether the digits are\nwritten from right to left or left to right.\nChoose the correct option :",
+  "question": "Which of the following statements is true for Hindu-Arabic system of numeration ?\nA. It is based on the concept of place value.\nB. Allnumbers can be represented using a finite set of digits from 0 to 9.\nC. It is a hieroglyphic system.\nD. The order of digits in a number is independent of whether the digits are\nwritten from right to left or left to right.\nChoose the correct option :",
   "options": [
    "A and C",
    "C andD",
@@ -1449,7 +1449,7 @@
   "qno": 58,
   "part": "II",
   "context": null,
-  "question": "Acchild arranges decimal numbers from largest to smallest as :\n0:082 > 0:62 > 0:36 > 0-8\nThe error made by the child is due to the misconception based on",
+  "question": "A child arranges decimal numbers from largest to smallest as : 0.082 > 0.62 > 0.36 > 0.8. The error made by the child is due to the misconception based on",
   "options": [
    "equal grouping",
    "most significant digit",
@@ -1884,7 +1884,7 @@
   "qno": 75,
   "part": "III",
   "context": null,
-  "question": "Which of the following is nota feature of penguins ?",
+  "question": "Which of the following is not a feature of penguins ?",
   "options": [
    "They have thick skin and a lot of fat in their bodies",
    "Their bodies are streamlined",
@@ -2090,7 +2090,7 @@
   "context": null,
   "question": "Tina, an EVS teacher, is stating an advantage of using checklists as reporting method of\nassessment of students. Which is Tina’s statement ?",
   "options": [
-   "Itis easy to use checklists",
+   "It is easy to use checklists",
    "Checklists require detailed record keeping",
    "Checklists give details of students’ achievement",
    "Checklists are easy to interpret for promotion to higher class"
@@ -2530,7 +2530,7 @@
   "set": "Morning",
   "qno": 100,
   "part": "IV",
-  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”-6\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
+  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
   "question": "The poet addresses this poem to",
   "options": [
    "his son.",
@@ -2557,7 +2557,7 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”-6\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
+  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
   "question": "The greats are great because",
   "options": [
    "they have a casual attitude to life.",
@@ -2584,7 +2584,7 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”-6\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
+  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
   "question": "The lad can attain greatness if he",
   "options": [
    "works hard.",
@@ -2609,7 +2609,7 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”-6\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
+  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
   "question": "The tone of the poem can be described as one of",
   "options": [
    "wishfulness",
@@ -2636,7 +2636,7 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”-6\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
+  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
   "question": "The rhyme scheme in lines 1 - 6 is",
   "options": [
    "aabcbe",
@@ -2663,7 +2663,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”-6\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
+  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
   "question": "The line, ‘Two arms, two hands, two legs, two eyes’ is an example of",
   "options": [
    "Alliteration",
@@ -2768,7 +2768,7 @@
   "qno": 109,
   "part": "IV",
   "context": null,
-  "question": "In alanguage classroom, students are interacting with each other in English language to find\nout the likes and dislikes of each other under the guidance of their teacher. During interaction,\nwherever and whenever necessary, the teacher is providing cues to help the students. Here\nthe whole teaching-learning process reflects _____ theory of learning.",
+  "question": "In a language classroom, students are interacting with each other in English language to find\nout the likes and dislikes of each other under the guidance of their teacher. During interaction,\nwherever and whenever necessary, the teacher is providing cues to help the students. Here\nthe whole teaching-learning process reflects _____ theory of learning.",
   "options": [
    "Behaviourism",
    "Cognitive-code",
@@ -2997,7 +2997,7 @@
   "qno": 118,
   "part": "IV",
   "context": null,
-  "question": "Being a teacher, the emphasis should notbe on",
+  "question": "Being a teacher, the emphasis should not be on",
   "options": [
    "accepting varied languages.",
    "providing equal time to all.",

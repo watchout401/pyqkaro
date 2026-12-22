@@ -136,9 +136,9 @@
   "context": null,
   "question": "Umed does not eat the chocolates his father has got for guests thinking of what would\nhappen if he would get caught. According to Kohlberg’s theory Umed is at which stage\nof moral development ?",
   "options": [
-   "_ Instrumental purpose orientation",
+   "Instrumental purpose orientation",
    "Punishment and obedience orientation",
-   "| Universal ethical principles",
+   "Universal ethical principles",
    "Good boy-good girl orientation"
   ],
   "flags": [
@@ -188,7 +188,7 @@
   "context": null,
   "question": "When a teacher leads the child to the correct answer through various prompts rather\nthan mere explanation, the help provided is referred to as :",
   "options": [
-   "_ scaffolding",
+   "scaffolding",
    "direct instruction",
    "conditioning",
    "reinforcement"
@@ -211,7 +211,7 @@
   "qno": 9,
   "part": "I",
   "context": null,
-  "question": "A _____ a\n> Ina progressive classroom learning :",
+  "question": "A _____ a\n> In a progressive classroom learning :",
   "options": [
    "Is constructed by the students themselves who play an active role",
    "Is dictated by the teacher and students are passive recipients of the same",
@@ -238,7 +238,7 @@
   "context": null,
   "question": "Howard Gardner challenged the notion that :",
   "options": [
-   "_ intelligence is pre-determined and fixed",
+   "intelligence is pre-determined and fixed",
    "intelligence is a broad concept that is not unitary",
    "there are multiple forms of intelligence",
    "individuals possess different types of intelligence in varying degrees"
@@ -290,7 +290,7 @@
   "context": null,
   "question": "In Lev Vygotsky's theory self talk that t guides thinking and action is referred to as\nand should be",
   "options": [
-   "_ private speech; encouraged",
+   "private speech; encouraged",
    "egocentric speech; encouraged",
    "private speech; discouraged",
    "egocentric speech; discouraged"
@@ -315,7 +315,7 @@
   "context": null,
   "question": "Assertion (A): In middle school, teachers should encourage boys to study mathematics\nand sciences rather than languages.\nReason (R) : Boys do not have the inherent abilities to study languages.\nChoose the correct option.",
   "options": [
-   "_ Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
    "(A) is true but (R) is false.",
    "Both (A) and (R) are false."
@@ -340,7 +340,7 @@
   "context": null,
   "question": "Assessment should NOT be undertaken :",
   "options": [
-   "| To find out the readiness levels of children",
+   "To find out the readiness levels of children",
    "To reflect upon and modify teaching - learning",
    "To induce fear and stress of learning among children",
    "To support and improve children’s learning"
@@ -392,10 +392,10 @@
   "context": null,
   "question": "Which of the following statements is true about inclusive education ?\n(i) It is a system of education, wherein students with and without ‘disability’ learn\ntogether.\n(ii) It is about ensuring participation of all children while removing exclusion,\ndiscrimination, barriers to learning and participation.\n(iti) It views differences between children and adults as hindrances for learning.",
   "options": [
-   "@, Gi)",
-   "@), (iii)",
-   "Gi), Gi)",
-   "@, @), Gi)"
+   "(i), (ii)",
+   "(i), (iii)",
+   "(ii), (iii)",
+   "(i), (ii), (iii)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -417,7 +417,7 @@
   "context": null,
   "question": "In a classroom of diverse children, with children from disadvantaged communities, a\nteacher should :",
   "options": [
-   "_ totally ignore individual differences.",
+   "totally ignore individual differences.",
    "work towards eliminating all cultural differences.",
    "recognize that differences are not ‘deficits’.",
    "identify children who can learn and focus on them only."
@@ -494,10 +494,10 @@
   "context": null,
   "question": "Which of the following are typical indicators of creativity ?\n(i) Need for repeated practice\n(ii) Inability to concentrate\n(iii) Risk taking\n(iv) Flexibility\n(v) Intolerance for boredom",
   "options": [
-   "@), (i), Gai)",
+   "(i), (ii), (iii)",
    "(iii), (iv), (v)",
-   "@, ii), (iii), (iv)",
-   "@, @), Gi), Gv), (v)"
+   "(i), (ii), (iii), (iv)",
+   "(i), (ii), (iii), (iv), (v)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -669,7 +669,7 @@
   "context": null,
   "question": "An effective way to encourage children for learning goals is :",
   "options": [
-   "| to pressurise them to score well in exams",
+   "to pressurise them to score well in exams",
    "to constantly compare their performance with peers",
    "to offer rewards or punishment for every behaviour",
    "inculcate love, joy and curiosity for learning"
@@ -697,7 +697,7 @@
   "question": "Which of the following statements does not support a belief in socio-constructivist\nperspective of learning ?",
   "options": [
    "Children should receive qualitative feedback on their responses.",
-   "| Teachers should make children aware of the inconsistencies in their thinking though questioning.",
+   "Teachers should make children aware of the inconsistencies in their thinking though questioning.",
    "Teachers should ask questions to bring out children’s misconceptions and prompt them to think on their own thinking.",
    "Children should take on a passive role during the teaching process."
   ],
@@ -723,10 +723,10 @@
   "context": null,
   "question": "Which of the following strategies would hinder students from becoming effective problem-\nsolvers and critical thinkers ?",
   "options": [
-   "| Asking students if they are sure they understand the problem accurately",
+   "Asking students if they are sure they understand the problem accurately",
    "Encouraging the students to think of analogies",
    "Asking the students to think rather than doing the thinking for them",
-   "| Encouraging the students to see only one way of seeing the problem and focus on a prescribed given solution"
+   "Encouraging the students to see only one way of seeing the problem and focus on a prescribed given solution"
   ],
   "flags": [
    "ocr-noise"
@@ -907,7 +907,7 @@
   "qno": 36,
   "part": "II",
   "context": null,
-  "question": "If 3x − 2 (2v − 5) =2 (x+3) − 8, then the value of x2+6x − 5 is :",
+  "question": "If 3x − 2(2x − 5) = 2(x + 3) − 8, then the value of x² + 6x − 5 is :",
   "options": [
    "50",
    "35",
@@ -932,12 +932,12 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "A person has a sum of % 1350 in which he can buy exactly 5 tickets for an exhibition.\nHow much more money will he need, if he buys 7 tickets ?",
+  "question": "A person has a sum of ₹1350 in which he can buy exactly 5 tickets for an exhibition. How much more money will he need, if he buys 7 tickets ?",
   "options": [
-   "%540",
-   "%740",
-   "= 1890",
-   "% 3240"
+   "₹540",
+   "₹740",
+   "₹1890",
+   "₹3240"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1013,12 +1013,12 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "oy 2 4 42, 43\na is equal to:",
+  "question": "(2x³ − 2xy² + x²y − y³)/(x − y) is equal to :",
   "options": [
-   "(@+y) Ax-y)",
-   "@-y) 2x+y)",
-   "(@@+y) x+y)",
-   "(@-y) @x-y)"
+   "(x + y)(2x − y)",
+   "(x − y)(2x + y)",
+   "(x + y)(2x + y)",
+   "(x − y)(2x − y)"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1069,7 +1069,7 @@
   "options": [
    "Only (A)",
    "Only (B) and (C)",
-   "| Only (B) and (D)",
+   "Only (B) and (D)",
    "Only (B)"
   ],
   "flags": [
@@ -1199,7 +1199,7 @@
   "qno": 47,
   "part": "II",
   "context": null,
-  "question": "The radius of the base of a metallic right circular cylindrical container of height 2 m is\n35cm. The capacity of the container (in litres) is (use T= 2) i",
+  "question": "The radius of the base of a metallic right circular cylindrical container of height 2 m is 35 cm. The capacity of the container (in litres) is (Use π = 22/7) :",
   "options": [
    "792",
    "770",
@@ -1276,12 +1276,12 @@
   "qno": 50,
   "part": "II",
   "context": null,
-  "question": "Numbers 23, 24, 25, .. ., 46, 47, 48, 49 are written on number - cards (one number on one\ncard). If a card is selected at random from these cards, then probability of getting a prime\nnumber is :\n7",
+  "question": "Numbers 23, 24, 25, ..., 46, 47, 48, 49 are written on number-cards (one number on one card). If a card is selected at random from these cards, then probability of getting a prime number is :",
   "options": [
-   "6 8",
-   "36 id",
-   "a7 8",
-   "39"
+   "7/26",
+   "8/26",
+   "7/27",
+   "8/27"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1554,7 +1554,7 @@
   "question": "Sunita puts the following indicators in solutions A, B, C and makes the following observations :\nIndicator | Colour change in A | Colour change in B} Colour change in C\nTurmeric _____ No change _____ Reddish brown _____ Yellow\nPhenolpthalein Colourless _____ Pink _____ Colourless\nThe chemical nature of A, B, C respectively are :",
   "options": [
    "acidic, basic, basic",
-   "_ basic, acidic, basic",
+   "basic, acidic, basic",
    "basic, basic, acidic",
    "acidic, basic, acidic"
   ],
@@ -1684,12 +1684,12 @@
   "qno": 66,
   "part": "II",
   "context": null,
-  "question": "Acid _____ Substance\nCitric acid _____ A\nB _____ Curd\nCc _____ Ant's sting\nHydrochloric acid _____ D\nWhich of the following options will correctly match the acids with the substance in which they are\nfound ?",
+  "question": "Table of acids and substances : Citric acid – A; B – Curd; C – Ant’s sting; Hydrochloric acid – D. Which of the following options will correctly match the acids with the substance in which they are found ?",
   "options": [
    "A-Orange, B-Lactic acid, C-Oxalic acid, D-Stomach",
    "A-Lemon, B-Lactic acid, C-Formic acid, D-Toilet cleaner",
    "A-Lemon, B-Ascorbic acid, C-Tannic acid, D-Stomach",
-   "A-Tomato, B-Citric acid, C-Formic acid, D-Toilet cleaner eet _____ ware fates ara _____ A B _____ wet Cc _____ det a SH aeSaciita ara D"
+   "A-Tomato, B-Citric acid, C-Formic acid, D-Toilet cleaner"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1838,7 +1838,7 @@
   "qno": 72,
   "part": "II",
   "context": null,
-  "question": "Which amongst the following fuels is best suited for domestic purpose ?\nFuel State Ignition temp | Calorific value\nA _____ liquid _____ low _____ moderate\nB _____ solid _____ moderate _____ moderate\n(ai _____ gas _____ high _____ low\nD _____ gas _____ low _____ very high\nE _____ liquid _____ moderate _____ high\n() A\n(2) E\n(3) ¢\n(4) B\nate aril & fe frafatad a a am a dea aalfer saga é ?\nor START waren aT _____ sue at\nA _____ ma _____ lial _____ Tay\nB _____ om _____ qa _____ aeay\n(je _____ te _____ va _____ fr\nD _____ a _____ fr _____ ofa sa\nE _____ wa _____ ae _____ va\n() A\n(2) E\n(3) C\n(4) B",
+  "question": "Which amongst the following fuels is best suited for domestic purpose ?\nFuel State Ignition temp | Calorific value\nA _____ liquid _____ low _____ moderate\nB _____ solid _____ moderate _____ moderate\n(ai _____ gas _____ high _____ low\nD _____ gas _____ low _____ very high\nE _____ liquid _____ moderate _____ high\n() A\n(2) E\n(3) ¢\n(4) B\nate aril & fe frafatad a a am a dea aalfer saga é ?\nor START waren aT _____ sue at\nA _____ ma _____ lial _____ Tay\nB _____ om _____ qa _____ aeay\n(je _____ te _____ va _____ fr\nD _____ a _____ fr _____ of a sa\nE _____ wa _____ ae _____ va\n() A\n(2) E\n(3) C\n(4) B",
   "options": [
    "",
    "",
@@ -1919,7 +1919,7 @@
   "qno": 75,
   "part": "II",
   "context": null,
-  "question": "Two identical snakes ‘A’ and ‘B’ are moving on the ground. ‘A’ is moving by making broad loops\nwhile ‘B’ is moving by making narrow loops. Which one is moving faster ?\nQ) A\n(2) B\n(3) Both are moving at same speed\n(4) Can't be determined on the basis of above information\na aren aA’ Sie‘ oR WE aS EIA’ St Seci oa ala ax ters Tale ‘“B’ dHd Heri sa\nnfs &1 arr dha ata A set ta S?\n(jy) A\n(2) B\n(3) @Af wean are a af eee EI\n(4) Soe sere wR Prad wet fren St aaa |",
+  "question": "Two identical snakes ‘A’ and ‘B’ are moving on the ground. ‘A’ is moving by making broad loops\nwhile ‘B’ is moving by making narrow loops. Which one is moving faster ?\nQ) A\n(2) B\n(3) Both are moving at same speed\n(4) Can't be determined on the basis of above information\na aren aA’ Sie‘ oR WE aS EIA’ St Seci oa ala ax ters Tale ‘“B’ dHd Heri sa\nnfs &1 arr dha at a A set ta S?\n(jy) A\n(2) B\n(3) @Af wean are a af eee EI\n(4) Soe sere wR Prad wet fren St aaa |",
   "options": [
    "",
    "",
@@ -2258,7 +2258,7 @@
   "qno": 88,
   "part": "II",
   "context": null,
-  "question": "Which of the following strategies are best suited to promote Art integrated learning in Science ?\n(A) Projects\n(B) Field trips\n(C) Anecdotal records\n(D) Portfolios\n(E) Journal writing\n() (A), (8B), (C)\n(2) (A), (B), (D)\n(3) (A), (B), &)\n(4) (B), (C), (C)\nfaa 8 en aareicd safes al wicares SA oh fed Fret FS Sm al orf walfiey sper S?\n(A) Sas\n(B) ata\n(QC) eae afterar\n(D) Wewtfert\n(E) caret crear",
+  "question": "Which of the following strategies are best suited to promote Art integrated learning in Science ?\n(A) Projects\n(B) Field trips\n(C) Anecdotal records\n(D) Portfolios\n(E) Journal writing\n() (A), (8B), (C)\n(2) (A), (B), (D)\n(3) (A), (B), &)\n(4) (B), (C), (C)\nfaa 8 en aareicd safes al wicares SA oh fed Fret FS Sm al orf walfiey sper S?\n(A) Sas\n(B) at a\n(QC) eae afterar\n(D) Wewtfert\n(E) caret crear",
   "options": [
    "(A), (B). (C)",
    "(A), (B), (D)",
@@ -2343,7 +2343,7 @@
    "Samir likes to paint and Mihir likes to sketch.",
    "Samir goes to school and Mihir sells newspaper.",
    "Samir got new clothes for Diwali and Mihir wore his old clothes.",
-   "| Samir lives in a flat and Mihir lives in a hut."
+   "Samir lives in a flat and Mihir lives in a hut."
   ],
   "flags": [
    "ocr-noise"
@@ -2596,7 +2596,7 @@
   "context": null,
   "question": "Which among the following would amount to an unfair trial in a case of theft ?",
   "options": [
-   "| The person accused of theft is given a copy of the charge sheet.",
+   "The person accused of theft is given a copy of the charge sheet.",
    "The person accused of theft is provided with a lawyer by the state because he cannot afford one.",
    "The lawyer of the accused is allowed to question the witnesses.",
    "The accused once found guilty is forgiven as he is a talented person from a respectable family."
@@ -2648,7 +2648,7 @@
   "context": null,
   "question": "Consider the following statements and choose the correct option, on the mid-day meal\nprogramme.\nStatement (A): The programme ensures parents from lower socio-economic strata\ndo not have to worry about giving three daily meals to their\nchildren,\nStatement (B)_ : The programme compensates for nutritional deprivations of\nchildren.\nOptions :",
   "options": [
-   "| Only (A) is correct.",
+   "Only (A) is correct.",
    "Only (B) is correct.",
    "Both (A) and (B) are correct.",
    "Both (A) and (B) are incorrect."
@@ -2750,7 +2750,7 @@
   "qno": 48,
   "part": "III",
   "context": null,
-  "question": "Which of the following statements are true about the making of regional cultures in the\neighteenth century ?\n(A) It is a product of intermixing of local traditions with ideas from outside.\n(B) It isa highly localised practice specific to a region.\n(C) It was always confined by political boundaries.\nOptions :",
+  "question": "Which of the following statements are true about the making of regional cultures in the\neighteenth century ?\n(A) It is a product of intermixing of local traditions with ideas from outside.\n(B) It is a highly localised practice specific to a region.\n(C) It was always confined by political boundaries.\nOptions :",
   "options": [
    "(A) and (B) are correct.",
    "(A) and (C) are correct.",
@@ -2777,7 +2777,7 @@
   "context": null,
   "question": "Kabir challenged the formal religions of his time by",
   "options": [
-   "_ ridiculing the priestly classes.",
+   "ridiculing the priestly classes.",
    "adopting the language of nobility.",
    "denouncing the formless God.",
    "preaching salvation through rituals."
@@ -2935,7 +2935,7 @@
   "context": null,
   "question": "Which one of the following statements is NOT true regarding the radical leaders of Indian\nNational Congress ?",
   "options": [
-   "| They criticised the moderates for their ‘Politics of Prayer’.",
+   "They criticised the moderates for their ‘Politics of Prayer’.",
    "They emphasised the importance of self-reliance and constructive work.",
    "They felt that the British had respect for the ideals of freedom and justice.",
    "They believed that people must fight for their swaraj."
@@ -3635,7 +3635,7 @@
    "Only (A) and (B)",
    "Only (B) and (C)",
    "Only (A) and (C)",
-   "(A), @) and (C)"
+   "(A), (B) and (C)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3733,9 +3733,9 @@
   "question": "In a norm-referenced test on Geography, which of the following design would be most\nsuitable ?",
   "options": [
    "Essay",
-   "| Viva-voce",
+   "Viva-voce",
    "Multiple-choice-question",
-   "| Practical demonstration"
+   "Practical demonstration"
   ],
   "flags": [
    "ocr-noise"
@@ -3887,7 +3887,7 @@
   "context": "Read the passage given below and answer the question that follow by selecting the\ncorrect/most appropriate option :\nHe had left his village without any previous thought or plan. If he had continued there he\nwould have carried on the work of his forefathers-namely, tilling the land, living, marrying and\nripening in his cornfield and ancestral home. But that was not to be. He had to leave home\nwithout telling anyone, and he could not rest till he left behind a couple of hundred miles. To a\nvillager it is a great deal, as if an ocean flowed in between.\nHe had a working analysis of mankind's troubles: Marriage, Money and tangles of human\nties. Long practice had sharpened his perception. Within five minutes he understood what was\nwrong. He charged three pies per question, never opened his mouth till the other had spoken for\nat least ten minutes, which provided him enough stuff for a dozen answers and advice. When he\ntold the person before him gazing at his palm, ‘In many ways you are not getting the fullest results\nfor your efforts’, nine out of ten were disposed to agree with him. Or, he questioned: ‘Is there any\nwoman in your family, may be even a distant relative, who is not well disposed towards you’? Or,\nhe gave an analysis of character: Most of your troubles are due to your nature. How can you be\notherwise, with Saturn where he is ? You have an impetuous nature and a rough exterior. This\nendeared him to their hearts immediately, for even the mildest of us loves to think that he has a\nforbidding exteriors.",
   "question": "How did he satisfy his superstitious clients ?",
   "options": [
-   "_ By telling them to go back to their villages",
+   "By telling them to go back to their villages",
    "By telling them that their problems were due to the influence of Saturn.",
    "By repeating their questions.",
    "By guessing their problems,"
@@ -4095,7 +4095,7 @@
    "Some name and fame",
    "Great height in his art",
    "was indifferent to material possessiveness",
-   "_ to always keep himself busy with his art"
+   "to always keep himself busy with his art"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4344,10 +4344,10 @@
   "context": null,
   "question": "A teacher of grade 6 has to assess the listening skills of her students. From the activities\nbelow help her identify the most appropriate activity for assessment of listening skills.",
   "options": [
-   "| The teacher shows a visual and asks the students to describe it.",
+   "The teacher shows a visual and asks the students to describe it.",
    "The teacher asks students to complete the table based on the audio.",
    "The teacher asks students to describe the mime they watched on screen.",
-   "| The teacher asks the students to read aloud the given text."
+   "The teacher asks the students to read aloud the given text."
   ],
   "flags": [
    "ocr-noise"
@@ -4369,12 +4369,12 @@
   "qno": 113,
   "part": "IV",
   "context": null,
-  "question": "Tris often seen that children scribble on the walls and notebooks. This may be seen as :",
+  "question": "It is often seen that children scribble on the walls and notebooks. This may be seen as :",
   "options": [
    "complete waste of time and should be discouraged.",
    "an initial stage of learning to write and should be encouraged.",
-   "astage for development of gross motor skills.",
-   "abad habit and children should not be allowed to do so."
+   "a stage for development of gross motor skills.",
+   "a bad habit and children should not be allowed to do so."
   ],
   "flags": [],
   "section": "English (Language I)",

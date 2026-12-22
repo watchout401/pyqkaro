@@ -211,9 +211,9 @@
   "context": null,
   "question": "Which of the following strategies are in accordance with Lev Vygotsky's Principles ?\n(i) Scaffolding\n(ii) Conditioning\n(iii) Collaborative learning\n(iv) Modelling",
   "options": [
-   "(i), @@)",
-   "(i), Gi)",
-   "@, Gti), Gv)",
+   "(i), (ii)",
+   "(i), (iii)",
+   "(i), (iii), (iv)",
    "(i), (ii), (iii), (iv)"
   ],
   "flags": [],
@@ -261,10 +261,10 @@
   "context": null,
   "question": "In a progressive classroom:",
   "options": [
-   "_ the idea of discipline is of self-directed activity which comes from within the child herself.",
+   "the idea of discipline is of self-directed activity which comes from within the child herself.",
    "the teacher transmits knowledge through the method of direct instruction.",
    "the textbook is the only source of learning.",
-   "_ the child assumes a passive role who does not have any control over her learning."
+   "the child assumes a passive role who does not have any control over her learning."
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -761,7 +761,7 @@
   "qno": 31,
   "part": "II",
   "context": null,
-  "question": "The difference between the square root and the cube root of the number (729 x 64) is :",
+  "question": "The difference between the square root and the cube root of the number (729 × 64) is :",
   "options": [
    "252",
    "225",
@@ -817,12 +817,12 @@
   "qno": 33,
   "part": "II",
   "context": null,
-  "question": "_75x 109 is not the same as :",
+  "question": "−75 × 109 is not the same as :",
   "options": [
-   "(-75) x9+(-75) x100",
-   "(—75) x9+100",
-   "-75x(100+9)",
-   "(—70-5) x109"
+   "(−75) × 9 + (−75) × 100",
+   "(−75) × 9 + 100",
+   "−75 × (100 + 9)",
+   "(−70 − 5) × 109"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -925,11 +925,11 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "The sum of the coefficients of x4 and x? in the product of (x2 − x +4) and (x3 − 2x?+3x +1)\nis:",
+  "question": "The sum of the coefficients of x⁴ and x² in the product of (x² − x + 4) and (x³ − 2x² + 3x + 1) is :",
   "options": [
-   "-13",
+   "−13",
    "13",
-   "-12",
+   "−12",
    "12"
   ],
   "flags": [],
@@ -950,12 +950,12 @@
   "qno": 38,
   "part": "II",
   "context": null,
-  "question": "The compound interest on a sum of € 20000 for 1 3 years at 10% per annum, compounded\nsemi - annually, is :",
+  "question": "The compound interest on a sum of ₹20000 for 1 1/2 years at 10% per annum, compounded semi-annually, is :",
   "options": [
-   "%3100",
-   "% 3152.50",
-   "&% 1576.25",
-   "% 6305"
+   "₹3100",
+   "₹3152.50",
+   "₹1576.25",
+   "₹6305"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1002,12 +1002,12 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "(3x+8y)2+ (3x − 8y)? is equal to :",
+  "question": "(3x + 8y)² + (3x − 8y)² is equal to :",
   "options": [
-   "18x?+128y?",
-   "18x2+48xy + 128y2",
-   "12x?+ 24xy + 64y?",
-   "12x2+ 64y?"
+   "18x² + 128y²",
+   "18x² + 48xy + 128y²",
+   "12x² + 24xy + 64y²",
+   "12x² + 64y²"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1135,10 +1135,10 @@
   "context": null,
   "question": "Points P and S are two points lying on the same side of line segment QR such that M is the\nmid-point of both the line segments PR and SQ. Then,",
   "options": [
-   "ZQPM=ZRSM",
-   "ZQPM=ZSRM",
-   "ZRSM=ZSRM",
-   "ZQPM=2ZPQM"
+   "∠QPM = ∠RSM",
+   "∠QPM = ∠SRM",
+   "∠RSM = ∠SRM",
+   "∠QPM = ∠PQM"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1185,7 +1185,7 @@
   "qno": 47,
   "part": "II",
   "context": null,
-  "question": "The area of a circle is equal to the area of a rectangle of dimensions 14 cm x 11cm. Then,\nthe circumference of the circle is [use T= 2) F",
+  "question": "The area of a circle is equal to the area of a rectangle of dimensions 14 cm × 11 cm. Then, the circumference of the circle is (Use π = 22/7) :",
   "options": [
    "22cm",
    "28cm",
@@ -1210,12 +1210,12 @@
   "qno": 48,
   "part": "II",
   "context": null,
-  "question": "Total surface area of a solid right circular cylinder is 462 cm2. If its curved surface area is\none - third of its total surface area, then the radius and height of the cylinder are (in cm)\nrespectively [use T= 2) :",
+  "question": "Total surface area of a solid right circular cylinder is 462 cm². If its curved surface area is one-third of its total surface area, then the radius and height of the cylinder are (in cm) respectively (Use π = 22/7) :",
   "options": [
-   "Zand 14",
-   "14and 7",
-   "35 and 7",
-   "Zand 35"
+   "7 and 14",
+   "14 and 7",
+   "3.5 and 7",
+   "7 and 3.5"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1729,7 +1729,7 @@
   "qno": 68,
   "part": "II",
   "context": null,
-  "question": "Column - I _____ Column - II\n(i) Red blood cells _____ (A) Help in fighting against germs that may enter our body\n(ii) White blood cells _____ (B) Help in clot formation during bleeding from a cut\n(iii) Platelets _____ (C) Transport oxygen to all body parts\nColumn - I lists different types of blood cells and Column - II list functions blood cells, Which one\nof the following option correctly matches Column - I to column - II ?\n@-O(C)  @-(A) @i)-@)\n(2) @-(A) @)-() fill) - (C)\n3) @-@®) G-(C)  ili)-(A)\n(4) @-(C)  @)-(B) iii) - (A)\nWu-I _____ Wa - I\nMGIGRCOROINCON _____ (A) MAR ek A wae He are slams 8 asa A vee wet S1\n(i) Raa Tae free _____ (B) fret ate 8 waa Fremont oe eee SA A nee ret SI\n(iii) Tefeary _____ (C) wait anifer siti ar atadioa daet wea 81\nwiv- 14 fafa wer at ta aif @ sik wie - A cae ifr & yard 21 Preafatad A a am a\nfancy WM - 1S Hi - 1 Vet fers I aan S?",
+  "question": "Column - I _____ Column - II\n(i) Red blood cells _____ (A) Help in fighting against germs that may enter our body\n(ii) White blood cells _____ (B) Help in clot formation during bleeding from a cut\n(iii) Platelets _____ (C) Transport oxygen to all body parts\nColumn - I lists different types of blood cells and Column - II list functions blood cells, Which one\nof the following option correctly matches Column - I to column - II ?\n@-O(C)  @-(A) @i)-@)\n(2) @-(A) @)-() fill) - (C)\n3) @-@®) G-(C)  ili)-(A)\n(4) @-(C)  @)-(B) iii) - (A)\nWu-I _____ Wa - I\nMGIGRCOROINCON _____ (A) MAR ek A wae He are slams 8 as a A vee wet S1\n(i) Raa Tae free _____ (B) fret ate 8 waa Fremont oe eee SA A nee ret SI\n(iii) Tefeary _____ (C) wait anifer siti ar atadioa daet wea 81\nwiv- 14 fafa wer at ta aif @ sik wie - A cae ifr & yard 21 Preafatad A a am a\nfancy WM - 1S Hi - 1 Vet fers I aan S?",
   "options": [
    "@-(C)  @)-(A) Gi) -@)",
    "(i)-(A) (i)-(B) iii) -()",
@@ -1761,7 +1761,7 @@
   "options": [
    "Fishes excrete waste as ammonia which dissolves in water.",
    "Birds excrete a semi-solid compound which contains uric acid.",
-   "The major excretary product in lizards is urea.",
+   "The major excretory product in lizards is urea.",
    "Humans excrete waste as water and semi-solid compound, which is majorly urea."
   ],
   "flags": [],
@@ -1942,7 +1942,7 @@
    "Earthquakes generally tend to occur in fault zones.",
    "The energy of earthquakes is measured on richter scale.",
    "Earthquakes is caused by disturbance inside the earth’s crust.",
-   "It is possible to predict earthquakes using sesimograph."
+   "It is possible to predict earthquakes using seismograph."
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2122,7 +2122,7 @@
   "question": "Which of the following is not true about a model ?",
   "options": [
    "It is can be mental or physical",
-   "It is created for conceptual representation of phenomenen concepts",
+   "It is created for conceptual representation of phenomenon concepts",
    "It explains a set of observations, inferences, ideas or events",
    "It cannot represent a process"
   ],
@@ -2455,7 +2455,7 @@
    "Rajaraja Chola built a new capital city called Gangaikonda Cholapuram.",
    "Rajendra Chola built the Brihadeshwar temple.",
    "Chola temples were the centers of craft production.",
-   "| Association of traders was known as Sabha."
+   "Association of traders was known as Sabha."
   ],
   "flags": [
    "ocr-noise"
@@ -2687,7 +2687,7 @@
   "context": null,
   "question": "Read the following statements and choose the appropriate option :\n(A): Universe is made up of millions of galaxies.\n(B) : Galaxy is a huge system of billions of stars, clouds of dust and gases.",
   "options": [
-   "_ Both (A) and (B) are true.",
+   "Both (A) and (B) are true.",
    "Both (A) and (B) are false.",
    "(A) is true but (B) is false.",
    "(A) is false, (B) is true."
@@ -2712,8 +2712,8 @@
   "context": null,
   "question": "TE we move away from the equator, the size of the",
   "options": [
-   "_ parallels of latitude decreases.",
-   "_ parallels of latitude increases.",
+   "parallels of latitude decreases.",
+   "parallels of latitude increases.",
    "longitudes decreases.",
    "longitude increases."
   ],
@@ -2790,7 +2790,7 @@
   "qno": 50,
   "part": "III",
   "context": null,
-  "question": "(3) Set ata ierr\n(4) Spret",
+  "question": "(3) Set at a ierr\n(4) Spret",
   "options": [
    "",
    "",
@@ -3003,7 +3003,7 @@
   "context": "Read the following statements regarding socio-cultural diversity among learners and choose\nthe appropriate option.\n(A): The diversity among learners is not only in their social conditions or cultural\nbackgrounds but also in their learning styles, aspirations and attitude.\n(B) : Diversity in acommunity should be treated with suspicion as it affects learning\nnegatively.",
   "question": "Options :",
   "options": [
-   "| Both (A) and (B) are true.",
+   "Both (A) and (B) are true.",
    "Both (A) and (B) are false.",
    "(A) is true but (B) is false.",
    "(A) is false, (B) is true."
@@ -3393,7 +3393,7 @@
    "(A), (B) and (C)",
    "(A), (B) and (D)",
    "(A), (C) and (D)",
-   "(8), (C) and (D)"
+   "(B), (C) and (D)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3701,7 +3701,7 @@
   "question": "When students are engaged in evaluating other student's answer scripts, this becomes\npart of :",
   "options": [
    "Summative assessment",
-   "| Assessment as learning",
+   "Assessment as learning",
    "Diagnostic assessment",
    "Formative assessment"
   ],
@@ -3956,7 +3956,7 @@
   "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\n1. Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It’s\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let's keep reading. It’s one of the most marvellous adventures that\nanyone can have.",
   "question": "According to the writer, self confidence in life can be achieved by :",
   "options": [
-   "_ sitting with knowledge people",
+   "sitting with knowledge people",
    "planning a trip",
    "vocabulary knowledge",
    "gaining tranquility"
@@ -4008,7 +4008,7 @@
   "options": [
    "protect flora and fauna",
    "wonder at nature’s beauty",
-   "cut trees and costruct towers",
+   "cut trees and construct towers",
    "nurture the future of children"
   ],
   "flags": [],
@@ -4189,9 +4189,9 @@
   "question": "Which one of the following is known as ‘bottom up processing model’ to teaching-learning\nof listening ?",
   "options": [
    "Process of moving beyond the linguistic features to decode meaning.",
-   "| Process which involves both the linear fashion and using prior knowledge.",
+   "Process which involves both the linear fashion and using prior knowledge.",
    "Process of constructing the original meaning using the prior knowledge of the context and clues.",
-   "| Process of decoding the sounds that one hears in a linear fashion from the smallest meaningful unit ( phonemes) to complex texts."
+   "Process of decoding the sounds that one hears in a linear fashion from the smallest meaningful unit ( phonemes) to complex texts."
   ],
   "flags": [
    "ocr-noise"
@@ -4366,7 +4366,7 @@
   "question": "What is Language-in-education policy known as ?",
   "options": [
    "Multilingual education",
-   "| No-detention policy",
+   "No-detention policy",
    "Mother tongue based multilingualism",
    "Three language formula"
   ],
@@ -4445,7 +4445,7 @@
    "emergent literacy development",
    "joy and humour",
    "writing skill development",
-   "_ initiation to writing the letters of alphabets"
+   "initiation to writing the letters of alphabets"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4495,7 +4495,7 @@
    "Listening activity",
    "Dictation of sentences",
    "Paragraph dictation",
-   "| Writing activity"
+   "Writing activity"
   ],
   "flags": [
    "ocr-noise"

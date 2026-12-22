@@ -64,7 +64,7 @@
    "Religious organisations and law",
    "Neighbourhood and social policies",
    "Print media and school",
-   "Family and neighbourhood are are area ete aa ae aa FT"
+   "Family and neighbourhood"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -784,7 +784,7 @@
   "qno": 32,
   "part": "II",
   "context": null,
-  "question": "If astudent adds a two-digit number with a number obtained by reversing its digits, the sum will\nbe",
+  "question": "If a student adds a two-digit number with a number obtained by reversing its digits, the sum will\nbe",
   "options": [
    "Divisible by 2",
    "Divisible by 3",
@@ -836,12 +836,12 @@
   "qno": 34,
   "part": "II",
   "context": null,
-  "question": "Three sisters Anna, Laya and Sana went for a picnic. Their mother gave them three notes of =\n100 and one note of 250. They purchased 4 bottles of juice of price 2 20-00 per bottle. They\nshared the remaining amount equally among themselves. What will be Sana’s share ?",
+  "question": "Three sisters Anna, Laya and Sana went for a picnic. Their mother gave them three notes of ₹100 and one note of ₹50. They purchased 4 bottles of juice of price ₹20.00 per bottle. They shared the remaining amount equally among themselves. What will be Sana’s share ?",
   "options": [
-   "80",
-   "275",
-   "% 100",
-   "90"
+   "₹80",
+   "₹75",
+   "₹100",
+   "₹90"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1094,10 +1094,10 @@
   "context": null,
   "question": "The average of first five composite numbers is",
   "options": [
-   "7-6",
-   "7-4",
-   "58",
-   "5-6"
+   "7.6",
+   "7.4",
+   "5.8",
+   "5.6"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1117,7 +1117,7 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "Write the next two entries in the following pattern :\nW, 2, V,4, U, 8, T, 16,",
+  "question": "Write the next two entries in the following pattern : W, 2, V, 4, U, 8, T, 16, ____ , ____",
   "options": [
    "S, 18",
    "R, 18",
@@ -1646,7 +1646,7 @@
   "qno": 66,
   "part": "III",
   "context": null,
-  "question": "Ina village of Maharashtra with sugar fields, what is the role of a ‘Mukadam’ ?",
+  "question": "In a village of Maharashtra with sugar fields, what is the role of a ‘Mukadam’ ?",
   "options": [
    "He is an agent who provides access to different irrigation facilities.",
    "He is an agent who allots ration to the families.",
@@ -1796,7 +1796,7 @@
   "qno": 72,
   "part": "III",
   "context": null,
-  "question": "Which of the following erosion and deposition is notthe work of sea waves ?",
+  "question": "Which of the following erosion and deposition is not the work of sea waves ?",
   "options": [
    "Arches",
    "Cliff",
@@ -2229,7 +2229,7 @@
   "qno": 89,
   "part": "III",
   "context": null,
-  "question": "EVS asa subject is",
+  "question": "EVS as a subject is",
   "options": [
    "cross-disciplinary",
    "disciplinary",
@@ -2511,8 +2511,8 @@
   "set": "Morning",
   "qno": 100,
   "part": "IV",
-  "context": null,
-  "question": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these | better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride | boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make. _____ 14\nThe speaker finds loss of his _____ to be most distressing.",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these I better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride I boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make.",
+  "question": "The speaker finds loss of his _____ to be most distressing.",
   "options": [
    "wealth",
    "love",
@@ -2538,8 +2538,8 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": null,
-  "question": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these | better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride | boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make. _____ 14\nIn the first four lines, the speaker mainly concentrates on :",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these I better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride I boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make.",
+  "question": "In the first four lines, the speaker mainly concentrates on :",
   "options": [
    "the things of life he takes pride in",
    "the many goals he hopes to achieve",
@@ -2565,8 +2565,8 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": null,
-  "question": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these | better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride | boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make. _____ 14\nWhich of the following lines suggest a change in the poet's attitude ?",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these I better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride I boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make.",
+  "question": "Which of the following lines suggest a change in the poet's attitude ?",
   "options": [
    "Line 5",
    "Line 7",
@@ -2592,8 +2592,8 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": null,
-  "question": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these | better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride | boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make. _____ 14\nLines 5 and 6 suggest that :",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these I better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride I boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make.",
+  "question": "Lines 5 and 6 suggest that :",
   "options": [
    "each person finds his own unique happiness",
    "each person has his own peculiar trait",
@@ -2619,8 +2619,8 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": null,
-  "question": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these | better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride | boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make. _____ 14\nIdentify the type of this poem.",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these I better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride I boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make.",
+  "question": "Identify the type of this poem.",
   "options": [
    "Ballad",
    "Ode",
@@ -2646,8 +2646,8 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": null,
-  "question": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these | better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride | boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make. _____ 14\nHumour in line 5 means the same as :",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nSome glory in their birth, some in their skill,\nSome in their wealth, some in their bodies’ force,\nSome in their garments, though new-fangled ill,\nSome in their hawks and hounds, some in their horses. __ 4\nAnd every humour hath his adjunct pleasure;\nWherein it finds a joy above the rest;\nBut these particulars are not my measure;\nAll these I better in one general best. __ − 8\nThy love is better than high birth to me,\nRicher than wealth, prouder than garments’ cost,\nOf more delight than hawks or horses be;\nAnd having thee, of all men’s pride I boast. 12\nWretched in this alone, that thou mayst take;\nAll this away, and me most wretched make.",
+  "question": "Humour in line 5 means the same as :",
   "options": [
    "leisure time",
    "temperament",
@@ -2899,7 +2899,7 @@
   "qno": 115,
   "part": "IV",
   "context": null,
-  "question": "Which one of the following is nota form of literature for children ?",
+  "question": "Which one of the following is not a form of literature for children ?",
   "options": [
    "Picture books",
    "Thesaurus",

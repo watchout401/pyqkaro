@@ -11,10 +11,10 @@
   "context": null,
   "question": "Physical development of a child is directly concerned with -\n(i) growth rate\n(ii) sensory functioning\n(iii) fine and gross motor skills\n(iv) interpersonal relationships",
   "options": [
-   "@, (ii)",
-   "@), (iv)",
-   "@, (@), (ii)",
-   "@, (ii), (ii), (iv)"
+   "(i), (iii)",
+   "(i), (iv)",
+   "(i), (ii), (iii)",
+   "(i), (ii), (iii), (iv)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -111,10 +111,10 @@
   "context": null,
   "question": "According to Jean Piaget, how is children’s thinking different from adults ?",
   "options": [
-   "| It is not different from adults",
+   "It is not different from adults",
    "Children’s thinking differs qualitatively from adults",
    "Children’s thinking differs quantitively from adults",
-   "| Children’s thinking is inferior to adults"
+   "Children’s thinking is inferior to adults"
   ],
   "flags": [
    "ocr-noise"
@@ -168,7 +168,7 @@
   "context": null,
   "question": "In Kohlberg’s _____ of moral development the individual strives to maintain the\nexpectations of others rather than focus on the consequences of one’s actions ?",
   "options": [
-   "| Pre-operational level",
+   "Pre-operational level",
    "Pre-conventional level",
    "Conventional level",
    "Post-coventional level"
@@ -195,7 +195,7 @@
   "context": null,
   "question": "Lev Vygotsky proposed that learning -",
   "options": [
-   "_ is a social activity.",
+   "is a social activity.",
    "happens through repeated drill and recall.",
    "occurs through the processes of conditioning.",
    "occurs independent of development."
@@ -220,7 +220,7 @@
   "context": null,
   "question": "According to Lev Vygotsky, how should the experts enable the children to perform at a\nhigher level of zone of proximal development ?",
   "options": [
-   "_ By strengthening conditioning",
+   "By strengthening conditioning",
    "By giving punishment",
    "By offering positive reinforcement",
    "By providing scaffolding"
@@ -243,7 +243,7 @@
   "qno": 10,
   "part": "I",
   "context": null,
-  "question": "Ina progressive classroom -",
+  "question": "In a progressive classroom -",
   "options": [
    "children are provided appropriate learning activities and the freedom to enhance their innate capabilities.",
    "only summative assessment is followed.",
@@ -368,12 +368,12 @@
   "qno": 15,
   "part": "I",
   "context": null,
-  "question": "Use of open-ended questions in the class and encouraging children to think of multiple\nprespectives promotes -",
+  "question": "Use of open-ended questions in the class and encouraging children to think of multiple\nperspectives promotes -",
   "options": [
    "Problem solving skills and divergent thinking",
    "Reproduction of knowledge and convergent thinking",
    "Competition among students",
-   "Stress and anixiety among students"
+   "Stress and anxiety among students"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -420,7 +420,7 @@
   "context": null,
   "question": "is an example of accomodation strategy to help students with hearing\nimpairment.",
   "options": [
-   "| Large print books",
+   "Large print books",
    "Crutches",
    "Sign language",
    "Audio tapes"
@@ -624,7 +624,7 @@
   "context": null,
   "question": "Teachers should encourage students to become _____ motivated learners and set\ngoals.",
   "options": [
-   "_ Intrinsically; mastery-oriented",
+   "Intrinsically; mastery-oriented",
    "Intrinsically; performance-oriented",
    "Extrinsically; mastery-oriented",
    "Extrinsically; performance-oriented"
@@ -677,7 +677,7 @@
    "Drill and repeated practise",
    "Competition and friendly rivalry",
    "Passive listening and imitation",
-   "Enquiry and questioning ak _____ ur Hea 4 ferenflai at aia aritent ar aera ea 21"
+   "Enquiry and questioning"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -702,7 +702,7 @@
    "Encouraging multiple ideas and intuitive guesses",
    "Promoting mere reproduction of information",
    "Repeated drill and practice",
-   "| Ensuring that the teacher has absolute control over the children’s learning"
+   "Ensuring that the teacher has absolute control over the children’s learning"
   ],
   "flags": [
    "ocr-noise"
@@ -729,7 +729,7 @@
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
    "(A) is true but (R) is false",
-   "| Both (A) and (R) are false"
+   "Both (A) and (R) are false"
   ],
   "flags": [
    "ocr-noise"
@@ -807,7 +807,7 @@
   "qno": 33,
   "part": "II",
   "context": null,
-  "question": "3\nWhich of the following numbers lies between 7 and ao ?",
+  "question": "Which of the following numbers lies between π and 3 3/7 ?",
   "options": [
    "3.2857",
    "3.1213",
@@ -950,10 +950,10 @@
   "qno": 38,
   "part": "II",
   "context": null,
-  "question": "If x _____ , then x is equal to :\n_ (1.75)? = (1.627\n0.13",
+  "question": "If x = [(1.75)² − (1.62)²] / 0.13, then x is equal to :",
   "options": [
    "3.37",
-   "3.3",
+   "3.38",
    "7.33",
    "7.03"
   ],
@@ -1000,12 +1000,12 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "Which of the following statements can be expressed using the equation x+10=100 ?",
+  "question": "Which of the following statements can be expressed using the equation x + 10 = 100 ?",
   "options": [
-   "xis a natural number less than",
-   "xis a natural number less than 100 by",
-   "xis a natural number greater than 100 by",
-   "10 is a natural number less than"
+   "x is a natural number less than 100.",
+   "x is a natural number less than 100 by 10.",
+   "x is a natural number greater than 100 by 10.",
+   "10 is a natural number less than 100."
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1135,12 +1135,12 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "LIFE is a quadrilateral in which ZL = ZF and Al = ZE. Then, LIFE is a:",
+  "question": "LIFE is a quadrilateral in which ∠L = ∠F and ∠I = ∠E. Then, LIFE is a :",
   "options": [
    "only parallelogram",
    "only square",
    "only rectangle",
-   "— only trapezium"
+   "only trapezium"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1574,7 +1574,7 @@
   "qno": 62,
   "part": "II",
   "context": null,
-  "question": "Which of the following statements is/are incorrect about our stomach ?\n(A) Itis a thick wall bag\n(B) It's shape is like a flattend ‘S’\n(C) It lies between food pipe and small intestine\n(D)  Itis the narrowest part of the alimentary canal",
+  "question": "Which of the following statements is/are incorrect about our stomach ?\n(A) It is a thick wall bag\n(B) It's shape is like a flattened ‘S’\n(C) It lies between food pipe and small intestine\n(D)  It is the narrowest part of the alimentary canal",
   "options": [
    "(A) and (B)",
    "(B) and (D)",
@@ -1757,9 +1757,9 @@
   "context": null,
   "question": "Which of the following are correct about human circulatory system ?\n(A) Arteries carry oxygen-rich blood from heart to all parts of the body\n(B) Veins carry carbon dioxide rich blood from all parts of the body back to the heart\n(C) Blood flow is rapid and at high pressure thus, veins have thick elastic walls\n(D) The valves present in arteries allow blood to flow in one direction only",
   "options": [
-   "(A) and (B) only",
-   "(A), @) and (C)",
-   "(C) and (D) only",
+   "Only (A) and (B)",
+   "(A), (B) and (C)",
+   "Only (C) and (D)",
    "(B), (C) and (D)"
   ],
   "flags": [],
@@ -1990,8 +1990,8 @@
   "question": "Which of the following is/are correct about sound ?\n(A) Sound is produced by vibrating objects\n(B) Sounds does not require medium to travel\n(C) In humans, the vibration of the vocal cords produces sound\n(D) Plantation on the road side can reduce noise pollution",
   "options": [
    "(A), (B), (C)",
-   "(A), (C), @)",
-   "(B), (C), (C)",
+   "(A), (C), (D)",
+   "(B), (C), (D)",
    "(B), (D), (A)"
   ],
   "flags": [],
@@ -2139,7 +2139,7 @@
   "context": null,
   "question": "Which one of the following is an important feature of science curriculum ?",
   "options": [
-   "De-contextulized content in science textbooks",
+   "De-contextualized content in science textbooks",
    "Activity based teaching",
    "Content loaded text books of science",
    "Term end summative examination only for assessment"
@@ -2239,7 +2239,7 @@
   "qno": 88,
   "part": "II",
   "context": null,
-  "question": "Which of the following is least-desirable to assess learner's experiencies of a field trip in science ?",
+  "question": "Which of the following is least-desirable to assess learner's experiences of a field trip in science ?",
   "options": [
    "Presentations",
    "Portfolio",
@@ -2348,7 +2348,7 @@
   "context": null,
   "question": "In order to do large scale cultivation in the present day Tamilnadu of 5 and 6 century\nit was necessary to -",
   "options": [
-   "_ build embarkments for irrigation.",
+   "build embarkments for irrigation.",
    "afforestation of the land.",
    "clear up the grassland.",
    "pay taxes to the authorities."
@@ -2452,7 +2452,7 @@
   "options": [
    "Permanent Settlement",
    "Mahalwari Settlement",
-   "| Ryotwari Settlement",
+   "Ryotwari Settlement",
    "Temporary Settlement"
   ],
   "flags": [
@@ -2577,7 +2577,7 @@
   "context": null,
   "question": "Consider the statements (A) and (B) about ‘Provincial Autonomy’ and choose the correct\noption.\n(A) The government announced elections to the Provincial legislatures in 1937.\n(B) The congress formed governments in 7 out of 11 Provinces.",
   "options": [
-   "| Both (A) and (B) are true",
+   "Both (A) and (B) are true",
    "Both (A) and (B) are false",
    "(A) is true but (B) is false",
    "{(A) is false but (B) is true"
@@ -2738,7 +2738,7 @@
    "Rock formation",
    "Rock cycle",
    "Rock transformation",
-   "| Rock decomposition"
+   "Rock decomposition"
   ],
   "flags": [
    "ocr-noise"
@@ -2837,9 +2837,9 @@
   "context": null,
   "question": "Where do we find natural vegetation and wildlife ?",
   "options": [
-   "| Lithosphere",
+   "Lithosphere",
    "Hydrosphere",
-   "| Atmosphere",
+   "Atmosphere",
    "Biosphere"
   ],
   "flags": [
@@ -2915,7 +2915,7 @@
   "question": "Consider the following names :\nMilpa, Ladang, Roca and Chiru\nThe above names are related to",
   "options": [
    "Shifting cultivation and endangered species",
-   "| Shifting cultivation and variety of rice/ paddy",
+   "Shifting cultivation and variety of rice/ paddy",
    "Endangered species",
    "Variety of rice/ paddy"
   ],
@@ -3067,7 +3067,7 @@
   "question": "Which of the following could be the reason/s for people in many rural areas to migrate\nduring particular seasons ?\n(A) Some families thrive on large acres of lands, business and other activities\n(B) The agricultural labourers depend on the work they do on other people's field\n(C) Not being able to earn money throughout the year\n(D) Agricultural labourers get paid very little for the work they do",
   "options": [
    "(A), (B) and (C)",
-   "(8), (C) and (D)",
+   "(B), (C) and (D)",
    "Only (B) and (C)",
    "Only (A) and (C)"
   ],
@@ -3200,7 +3200,7 @@
   "qno": 68,
   "part": "III",
   "context": null,
-  "question": "The power of the judiciarty to strike down laws passed by the Parliament if it considers\nthat these are violation of the basic structure of the constitution is called :",
+  "question": "The power of the judiciary to strike down laws passed by the Parliament if it considers\nthat these are violation of the basic structure of the constitution is called :",
   "options": [
    "Judicial Activism",
    "Original Jurisdiction",
@@ -3432,10 +3432,10 @@
   "context": null,
   "question": "Which of the following may be appropriate while teaching the topic of Partition in India\nto the social science students ?\n(A) Reading the archived newspaper reports published from Jaipur in 1940s\n(B) Use of record of interviews of people from Tamil Nadu who went from Kerala after\nreorganization of states\n(C) Use of record of interviews of people in Punjab who came from Lahore in 1940s\n(D) Watching the movie - Gandhi\nOptions :",
   "options": [
-   "(A), (8), (C) and",
+   "(A), (B), (C) and (D)",
    "Only (A), (C) and (D)",
    "Only (B), (C) and (D)",
-   "Only @(B)"
+   "Only (B)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3459,7 +3459,7 @@
   "options": [
    "Only (A)",
    "Only (C)",
-   "| Hither (A) or (C)",
+   "Hither (A) or (C)",
    "Both (B) and (D)"
   ],
   "flags": [
@@ -3663,7 +3663,7 @@
   "context": "Read the following statements (A) and (R) and choose the appropriate option in the context\nof role of rubrics in evaluation.\nStatements (A) : Different kinds of rubrics can be converted into a single checklist.",
   "question": "Statements (R) : Checklists are simpler and faster way to grade students when they are\nlarge in number",
   "options": [
-   "_ Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
    "(A) is true but (R) is false.",
    "Both (A) and (R) are false."
@@ -4016,8 +4016,8 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": null,
-  "question": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow. _____ 4\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year. _____ 8\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake. _____ 12\nThe poet stands for a long time because :",
+  "context": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow.\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year.\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake.",
+  "question": "The poet stands for a long time because :",
   "options": [
    "he was waiting for his friend.",
    "he was admiring the surroundings.",
@@ -4041,8 +4041,8 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": null,
-  "question": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow. _____ 4\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year. _____ 8\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake. _____ 12\nThe theme of the poem is :",
+  "context": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow.\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year.\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake.",
+  "question": "The theme of the poem is :",
   "options": [
    "return to nature",
    "beauty and isolation",
@@ -4068,8 +4068,8 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": null,
-  "question": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow. _____ 4\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year. _____ 8\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake. _____ 12\n‘Woods’ here stand for :",
+  "context": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow.\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year.\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake.",
+  "question": "‘Woods’ here stand for :",
   "options": [
    "farmland",
    "forest",
@@ -4095,8 +4095,8 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": null,
-  "question": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow. _____ 4\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year. _____ 8\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake. _____ 12\nThe figure of speech used in ‘dark and deep’ is :",
+  "context": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow.\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year.\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake.",
+  "question": "The figure of speech used in ‘dark and deep’ is :",
   "options": [
    "metaphor",
    "alliteration",
@@ -4122,8 +4122,8 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": null,
-  "question": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow. _____ 4\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year. _____ 8\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake. _____ 12\nThe poem is a _____ poem.",
+  "context": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow.\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year.\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake.",
+  "question": "The poem is a _____ poem.",
   "options": [
    "symbolic",
    "conversational",
@@ -4147,8 +4147,8 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": null,
-  "question": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow. _____ 4\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year. _____ 8\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake. _____ 12\nThe rhyme scheme in lines 9 - 12 is :",
+  "context": "Read the following poem and answer the question that follow :\nWhose woods are these I think I know\nHis house is in the village though\nHe will not see me stopping here\nTo watch his woods fill up with snow.\nMy little horse must think queer\nTo stop without a farmhouse near\nBetween the woods and the frozen lake\nThe darkest evening of the year.\nHe gives his harness bells a shake\nTo ask if there is some mistake\nThe only other sound is the sweep\nOf easy wood and downy flake.",
+  "question": "The rhyme scheme in lines 9 - 12 is :",
   "options": [
    "aaba",
    "abba",
@@ -4180,7 +4180,7 @@
    "Abstract to Concrete",
    "Known to Unknown",
    "Analysis to Synthesis",
-   "| Gradation to Selection"
+   "Gradation to Selection"
   ],
   "flags": [
    "ocr-noise"
@@ -4207,7 +4207,7 @@
    "functional syllabus",
    "skill based syllabus",
    "structural syllabus",
-   "_ task based syllabus"
+   "task based syllabus"
   ],
   "flags": [
    "ocr-stem"
@@ -4335,7 +4335,7 @@
   "context": null,
   "question": "What does sight word NOT help students in ?",
   "options": [
-   "_ sight words help build confidence in young readers.",
+   "sight words help build confidence in young readers.",
    "Children don’t have to put in too much effort into understanding more difficult words.",
    "Sight words provide clues to read well.",
    "Sight words provide clues in word meaning"
@@ -4514,7 +4514,7 @@
   "context": null,
   "question": "Which statement do you agree with ?",
   "options": [
-   "| While the teaching the mechanics of writing, teachers should ignore spelling mistakes.",
+   "While the teaching the mechanics of writing, teachers should ignore spelling mistakes.",
    "While the teaching the mechanics of writing, teachers should not ignore spelling mistakes.",
    "While the teaching the mechanics of writing, teachers should ignore if students have not left enough margin in their notebook.",
    "While the teaching the mechanics of writing, teachers should ignore handwriting."

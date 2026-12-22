@@ -139,7 +139,7 @@
    "Sensori-motor",
    "Pre-operational",
    "Conerete operational",
-   "| Formal operational"
+   "Formal operational"
   ],
   "flags": [
    "ocr-noise"
@@ -188,10 +188,10 @@
   "context": null,
   "question": "In Jean Piaget's theory, egocentricism refers to :",
   "options": [
-   "_ the ability to consider more than one aspect of the situation at a time.",
+   "the ability to consider more than one aspect of the situation at a time.",
    "the tendency to organize thinking processes into psychological structures.",
-   "_ the use of existing schemas to make sense of the world.",
-   "_ the tendency to see the world and the experiences of others from one’s own viewpoint."
+   "the use of existing schemas to make sense of the world.",
+   "the tendency to see the world and the experiences of others from one’s own viewpoint."
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -238,7 +238,7 @@
   "context": null,
   "question": "A classroom built on Vygotskian principles would promote :",
   "options": [
-   "_ recitation and recall.",
+   "recitation and recall.",
    "collaborative learning.",
    "use of rewards and punishment.",
    "conditioning of responses."
@@ -389,7 +389,7 @@
   "question": "Which of the following do NOT follow the spirit of inclusive education ?",
   "options": [
    "Differentiated instruction",
-   "| Universal design for Learning",
+   "Universal design for Learning",
    "Labelling and Segregation",
    "Collaborative learning"
   ],
@@ -671,7 +671,7 @@
    "Cognition and emotions are processes independent of each other",
    "Cognition and emotions are intertwined and affect each other",
    "Cognition affects emotions but emotions do not affect cognition",
-   "| Emotions affects cognition but cognition does not affect emotions"
+   "Emotions affects cognition but cognition does not affect emotions"
   ],
   "flags": [
    "ocr-noise"
@@ -695,7 +695,7 @@
   "context": null,
   "question": "Meaningful learning of students is NOT promoted by encouraging children for :\n8 _____ 8 _____ P _____ y' _____ ging",
   "options": [
-   "| Exploration and experimentation",
+   "Exploration and experimentation",
    "Developing Metacognitive capabilities",
    "Discussion and debate",
    "Passive listening"
@@ -723,7 +723,7 @@
   "question": "A constructivist approach for dealing with ‘misconceptions ‘ among middle school students\nis:",
   "options": [
    "to completely ignore them.",
-   "_ to assign lot of content for passive memorization.",
+   "to assign lot of content for passive memorization.",
    "to punish the students.",
    "give opportunities for discussing counter perspectives."
   ],
@@ -928,12 +928,12 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "The value of the algebraic expression (4mn +3n)?— (4mn − 3n)? is :",
+  "question": "The value of the algebraic expression (4mn + 3n)² − (4mn − 3n)² is :",
   "options": [
-   "54 mn",
-   "92 m2n2",
-   "16 m’n",
-   "48 mn?"
+   "54 m³n",
+   "92 m²n²",
+   "16 m²n",
+   "48 mn²"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1114,10 +1114,10 @@
   "context": null,
   "question": "Which of the following statements is incorrect ?",
   "options": [
-   "| We can have a polyhedron with 8 faces, 6 vertices and 12 edges",
+   "We can have a polyhedron with 8 faces, 6 vertices and 12 edges",
    "We can have a polyhedron with 5 faces, 6 vertices and 9 edges",
    "We can have a polyhedron with 20 faces, 12 vertices and 30 edges",
-   "| We can have a polyhedron with 10 faces, 15 vertices and 20 edges"
+   "We can have a polyhedron with 10 faces, 15 vertices and 20 edges"
   ],
   "flags": [
    "ocr-noise"
@@ -1142,7 +1142,7 @@
   "question": "Which of the following has more than one lines of symmetry ?",
   "options": [
    "A rhombus",
-   "Aline segment",
+   "A line segment",
    "A parallelogram",
    "An angle"
   ],
@@ -1248,7 +1248,7 @@
   "context": null,
   "question": "Which of the following is a false statement for an ungrouped data ?",
   "options": [
-   "| The mode is always one of the observations in a data",
+   "The mode is always one of the observations in a data",
    "The mean is a always one of the observations in a data",
    "The median may be one of the observations in a data",
    "Fora given data, there may be more than one mode"
@@ -1273,7 +1273,7 @@
   "qno": 50,
   "part": "II",
   "context": null,
-  "question": "Numbers 7, 8, 9, .. ., 51 are written on slips (one number on one slips) and are put ina\nbox. A slip is then taken out from this box, without looking into it. The probability of\ngetting a slip bearing a multiple of 7 is :\n7\nOQ @\n3\n2) 5\n2\nG) F5\n7\n@ =\nufdai a dent 7,8,9,...,51 feral ort & (aa oe UH GeT) aT fee SS US feed FE\nfen sr 21 sa feet Fa ump vel, fan sah ae 2a, are at @1 sa cei\n7 OH TS Wes Sy Hl Mf zs :\nVg\nat —\nW G\n2) 35\npy\n2\nGB) 45\n3 _____ —\n® =\n4 _____ T",
+  "question": "Numbers 7, 8, 9, .. ., 51 are written on slips (one number on one slips) and are put in a\nbox. A slip is then taken out from this box, without looking into it. The probability of\ngetting a slip bearing a multiple of 7 is :\n7\nOQ @\n3\n2) 5\n2\nG) F5\n7\n@ =\nufdai a dent 7,8,9,...,51 feral ort & (aa oe UH GeT) aT fee SS US feed FE\nfen sr 21 sa feet Fa ump vel, fan sah ae 2a, are at @1 sa cei\n7 OH TS Wes Sy Hl Mf zs :\nVg\nat —\nW G\n2) 35\npy\n2\nGB) 45\n3 _____ —\n® =\n4 _____ T",
   "options": [
    "",
    "",
@@ -1558,7 +1558,7 @@
   "qno": 61,
   "part": "II",
   "context": null,
-  "question": "A toy car is moving ina straight line at a speed of 6 cm/s and comes to rest after a minute. How far\nhas it travelled ?",
+  "question": "A toy car is moving in a straight line at a speed of 6 cm/s and comes to rest after a minute. How far\nhas it travelled ?",
   "options": [
    "600 cm",
    "60m",
@@ -1769,7 +1769,7 @@
   "options": [
    "(A) and (B)",
    "(A) and (C)",
-   "Only (",
+   "Only (C)",
    "Only (D)"
   ],
   "flags": [],
@@ -1893,7 +1893,7 @@
   "question": "Sejal has two colourless solutions X and Y. She adds turmeric solution to X and Y. X turns yellow\nand Y becomes brick red. Then she pours Y into X and the red colour starts fading. What can you\nconclude about the nature of X and Y ?",
   "options": [
    "Xand Y are salt",
-   "Y isa base and X can not be known with limited information",
+   "Y is a base and X can not be known with limited information",
    "Y is base and X is acid",
    "Xs base and Y is acid"
   ],
@@ -2018,10 +2018,10 @@
   "qno": 79,
   "part": "II",
   "context": null,
-  "question": "Identify the reason for considering loamy soil as the best top soil to grow plants.\n(A) It has nearly the same amount of large and small particles.\n(B) It has good water holding capacity.\n(C) It has humus in it.\n(D) Itis heavy and has little air.",
+  "question": "Identify the reason for considering loamy soil as the best top soil to grow plants.\n(A) It has nearly the same amount of large and small particles.\n(B) It has good water holding capacity.\n(C) It has humus in it.\n(D) It is heavy and has little air.",
   "options": [
-   "(A), (B). (C)",
-   "(A), (C), @)",
+   "(A), (B), (C)",
+   "(A), (C), (D)",
    "(B) and (D)",
    "(A) and (C)"
   ],
@@ -2068,7 +2068,7 @@
   "qno": 81,
   "part": "II",
   "context": null,
-  "question": "Identify the statements that are true about the scientific enterprise.\n(A) Scientist make public their understanding through, carefully written papers, posters and\nreports.\n(B) Most scientists are men because males are better at scientific thinking.\n(C) Science is not a creative field and scientist rely heavily on empiral data to settle claim about\nnature.\n(D) Most cherished ideas in science can be disapproved, falsified or modified.",
+  "question": "Identify the statements that are true about the scientific enterprise.\n(A) Scientist make public their understanding through, carefully written papers, posters and\nreports.\n(B) Most scientists are men because males are better at scientific thinking.\n(C) Science is not a creative field and scientist rely heavily on empirical data to settle claim about\nnature.\n(D) Most cherished ideas in science can be disapproved, falsified or modified.",
   "options": [
    "(A), (B) and (C)",
    "(A), (B) and (D)",
@@ -2172,9 +2172,9 @@
   "context": null,
   "question": "Select the view/views that are aligned with the spirit of open book questions:\n(A) It reduces fear of assessment in students as students.\n(B) It gives full opportunity to students to explore the book.\n(C) It doesn’t help to gauge the conceptual understanding of the student.\n(D) It encourages all students to read all books thoroughly and memorize them.",
   "options": [
-   "(A), (@)",
-   "(By. (C)",
-   "(A) (C)",
+   "(A), (B)",
+   "(B), (C)",
+   "(A), (C)",
    "(C), (D)"
   ],
   "flags": [],
@@ -2277,7 +2277,7 @@
    "(A) and (B)",
    "(A) and (C)",
    "(B) and (D)",
-   "(C)and (D)"
+   "(C) and (D)"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2379,7 +2379,7 @@
    "Khajuraho _____ - Chandellas",
    "Aihole _____ - Chalukyas",
    "Kanchipuram _____ - Pallavas",
-   "| Mahabalipuram - Cholas"
+   "Mahabalipuram - Cholas"
   ],
   "flags": [
    "ocr-noise"
@@ -2453,7 +2453,7 @@
   "qno": 37,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements (A) and (R) and choose the correct answer.\nAssertion (A): Through the 18\" century, the Mughal empire gradually fragmented into\na number of independent regional states.\nReason (R): — With the decline of the Mughal emperers, the governers of large provinces,\nsubadars and the great zamindars consolidated their authority in\ndifferent parts of the Indian sub continent.\nChoose the correct option :",
+  "question": "Consider the following statements (A) and (R) and choose the correct answer.\nAssertion (A): Through the 18\" century, the Mughal empire gradually fragmented into\na number of independent regional states.\nReason (R): — With the decline of the Mughal emperors, the governors of large provinces,\nsubadars and the great zamindars consolidated their authority in\ndifferent parts of the Indian sub continent.\nChoose the correct option :",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -2503,7 +2503,7 @@
   "qno": 39,
   "part": "III",
   "context": "Read the statements (A) and (B) and choose the correct answer :\n(A) People such as Raja Ram Mohun Roy are described as reformers because they felt\nthat changes were necessary in society.",
-  "question": "(B) The reformers thought that the best way to ensure such changes was by persuadin\n8 _____ y _____ 8 _____ y Pp _____ cf\npeople to give up old practices and adopt a new way of life.",
+  "question": "(B) The reformers thought that the best way to ensure such changes was by persuading\n8 _____ y _____ 8 _____ y Pp _____ cf\npeople to give up old practices and adopt a new way of life.",
   "options": [
    "(A) is true but (B) is false",
    "(A) is false but (B) is true",
@@ -2707,7 +2707,7 @@
   "context": null,
   "question": "Sun rises in the east because :",
   "options": [
-   "| Earth rotates from east to west",
+   "Earth rotates from east to west",
    "Earth rotates from west to east",
    "Earth is tilted on its axis",
    "Earth rotation takes 24 hours"
@@ -2813,7 +2813,7 @@
   "context": null,
   "question": "The climate of Ladakh is extremely cold and dry. Which of the following factors is\nresponsible for it ?",
   "options": [
-   "_ Latitude",
+   "Latitude",
    "Altitude",
    "Pressure and winds",
    "Distance from the sea"
@@ -3247,10 +3247,10 @@
   "context": null,
   "question": "Marginalisation is often associated to experiencing which of the following conditions ?\n(A) Disadvantage\n(B) Discrimination\n(C) Equality\n(D) Pride\nChoose the correct option :",
   "options": [
-   "(A) & @)",
+   "(A) & (B)",
    "(A), (B) & (C)",
-   "A&O",
-   "(A)&@)"
+   "(A) & (C)",
+   "(A) & (D)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3320,7 +3320,7 @@
   "qno": 73,
   "part": "III",
   "context": null,
-  "question": "Ina geography class, the teacher could help students detect specialized regions by engaging\nthem in the following.\n(i) identifying and recording certain characteristic features\n(ii) studying map\n(iii) locating information on a map\n(iv) using encyclopedia\nOptions :",
+  "question": "In a geography class, the teacher could help students detect specialized regions by engaging\nthem in the following.\n(i) identifying and recording certain characteristic features\n(ii) studying map\n(iii) locating information on a map\n(iv) using encyclopedia\nOptions :",
   "options": [
    "@, Gi) and (iv)",
    "(i), Gi) and (iii)",
@@ -3347,7 +3347,7 @@
   "qno": 75,
   "part": "III",
   "context": null,
-  "question": "Suppose you wish to use “simple to complex” approach to organise curricular topics.\nChoose the appropriate option arranging them in the appropriate sequence.\n(i) living ina family\n(ii) forest regions of India\n(iii) family in neighbourhood\n(iv) communities existed long ago\nOptions :",
+  "question": "Suppose you wish to use “simple to complex” approach to organise curricular topics.\nChoose the appropriate option arranging them in the appropriate sequence.\n(i) living in a family\n(ii) forest regions of India\n(iii) family in neighbourhood\n(iv) communities existed long ago\nOptions :",
   "options": [
    "Gi), @, Gv), iti)",
    "(iit), (i), Gi), (iv)",
@@ -3404,7 +3404,7 @@
    "Both (A) and (B)",
    "Both (B) and (C)",
    "Both (A) and (C)",
-   "(A), (8) and (C)"
+   "(A), (B) and (C)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3533,7 +3533,7 @@
   "context": null,
   "question": "Consider the following statements (A) and (R) and choose the appropriate option.\nAssertion (A): There isaneed to decentralise the development of social science curricular\nmaterials in which teachers, students and community members introduce\ntheir own realities.\nReason (R) : Decentralisation enables students of different regions and social groups\nto relate to the social science curricular materials they work with.\nOptions :",
   "options": [
-   "| Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
    "(A) is true but (R) is false",
    "Both (A) and (R) are false"
@@ -3738,7 +3738,7 @@
    "storing and managing the fodder.",
    "watching their animals.",
    "seeing and enjoying yellow flowers in nature.",
-   "_ singing rustic songs and enjoying their work."
+   "singing rustic songs and enjoying their work."
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -3811,7 +3811,7 @@
   "set": "Evening",
   "qno": 94,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\na Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4, The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.\n“Tt was a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.”",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\na Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4, The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.\n“It was a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.”",
   "question": "According to the passage, the author talks about the following kinds of pollution in the\ncity.",
   "options": [
    "Soil Pollution, Noise Pollution",
@@ -3866,7 +3866,7 @@
   "options": [
    "The air gave pleasure to the author.",
    "The author felt energetic, fresh and healthier.",
-   "| The author felt younger.",
+   "The author felt younger.",
    "The sweet fragrant air refreshed the author."
   ],
   "flags": [
@@ -3895,7 +3895,7 @@
    "frail",
    "strong",
    "muscular",
-   "_ strapping"
+   "strapping"
   ],
   "flags": [
    "ocr-options"
@@ -3971,12 +3971,12 @@
   "qno": 100,
   "part": "IV",
   "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nT opened a book and in I strode.\nNow nobody can find me.\nT’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I’ve slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.\nSelect the most appropriate combination that shows the sequence of events in the poem.",
-  "question": "(A) _ the poet lives the character's life\n(B) the poet leaves her home to read a book\n(C) even after finishing reading, the world of the book stays with the poet\n(D) the poet enters another world by wearing a cloak and a ring.",
+  "question": "Select the most appropriate combination that shows the sequence of events in the poem. (A) the poet lives the character’s life (B) the poet leaves her home to read a book (C) even after finishing reading, the world of the book stays with the poet (D) the poet enters another world by wearing a cloak and a ring.",
   "options": [
-   "(B) (C), (P), (A)",
+   "(B), (C), (D), (A)",
    "(A), (C), (B), (D)",
    "(B), (D), (A), (C)",
-   "(A), (8), (C), (P)"
+   "(A), (B), (C), (D)"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4050,8 +4050,8 @@
   "options": [
    "She felt strong and serene.",
    "Her house and chairs were the same.",
-   "| She felt the book inside her.",
-   "| The cloak not hide her."
+   "She felt the book inside her.",
+   "The cloak not hide her."
   ],
   "flags": [
    "ocr-noise"
@@ -4280,7 +4280,7 @@
   "context": null,
   "question": "As a language teacher which of these will be more applicable for acquiring second language ?",
   "options": [
-   "| Providing easy input.",
+   "Providing easy input.",
    "Exposing syntactic structures.",
    "Exposing standard vocabulary",
    "Creating anxiety free environment"
@@ -4310,7 +4310,7 @@
    "Written test",
    "Assignment",
    "Essay writing",
-   "| Rubrics"
+   "Rubrics"
   ],
   "flags": [
    "ocr-noise"
@@ -4357,7 +4357,7 @@
   "qno": 115,
   "part": "IV",
   "context": null,
-  "question": "Consider the statements about ‘Total Physical Response’.\n(A) Verbal rehearsal accompanied by motor acitivity increase the probability of successful\nrecall.\n(B) Second language learning as a parallel process to child's first language acquisition.",
+  "question": "Consider the statements about ‘Total Physical Response’.\n(A) Verbal rehearsal accompanied by motor activity increase the probability of successful\nrecall.\n(B) Second language learning as a parallel process to child's first language acquisition.",
   "options": [
    "(A) is true",
    "(B) is true",

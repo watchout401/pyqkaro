@@ -893,7 +893,7 @@ def main():
 <h2>Independent solve</h2>
 <p>Official keys are occasionally wrong, so we are also solving every question afresh without looking at the key. When our solve agrees with CBSE's key, the question shows a <span class="chip ok">✓ Verified</span> badge. When they disagree, the question is reviewed by hand; until then we show CBSE's answer, because that is the answer the exam used. Today {verified:,} questions are verified this way, and the number grows with every update.</p>
 <h2>Explanations</h2>
-<p>We are adding a short explanation to every question: why the correct option is right and, where it helps, why the others are not. Explanations are written to agree with CBSE's final key and with the NCERT and NCF ideas that CTET tests. We are starting with Child Development &amp; Pedagogy, the section every candidate takes. {nex:,} questions have an explanation so far.</p>
+<p>Every question has a short explanation: why the correct option is right and, where it helps, why the others are not. Explanations are written to agree with CBSE's final key and with the NCERT and NCF ideas that CTET tests. Where the official key itself looks doubtful, the question carries an “under review” note and says why. {nex:,} questions have an explanation today.</p>
 <h2>What we don't do</h2>
 <p>We don't change questions to make them easier, we don't invent questions and call them PYQs, and we don't guess answers. If something is uncertain, we say so or leave it out. PYQ Karo is an independent site and is not affiliated with CBSE or the Government of India.</p>
 <h2>Corrections</h2>

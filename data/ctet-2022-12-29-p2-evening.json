@@ -238,7 +238,7 @@
   "context": null,
   "question": "Which of the following theorists has proposed the theory of moral development of\nchildren ?",
   "options": [
-   "_ B.F. Skinner",
+   "B.F. Skinner",
    "Lawrence Kohlberg",
    "Lev Vygotsky",
    "Albert Bandura"
@@ -291,7 +291,7 @@
    "Naturalistic intelligence",
    "Creative intelligence",
    "Linguistic intelligence",
-   "| Musical intelligence"
+   "Musical intelligence"
   ],
   "flags": [
    "ocr-noise"
@@ -490,7 +490,7 @@
   "context": null,
   "question": "In the context of inclusive education which of the following statements is correct ?",
   "options": [
-   "_ Inclusion proposes special schools for special children.",
+   "Inclusion proposes special schools for special children.",
    "Processes of inclusion and exclusion are connected.",
    "Inclusion proposes adaption of curriculum for children with disability only.",
    "Inclusion emphasizes on standardization of curriculum treating all children equally."
@@ -516,8 +516,8 @@
   "question": "Which of these is illustrative of a socio-constructivist classroom ?",
   "options": [
    "Acclass where the teacher dictates the answers to the questions in the textbook.",
-   "Aclass where what is taught is determined by what is to be assessed.",
-   "| Aclass where teacher controls the behaviour of the students by offering them appropriate rewards.",
+   "A class where what is taught is determined by what is to be assessed.",
+   "A class where teacher controls the behaviour of the students by offering them appropriate rewards.",
    "Acclass where the children learn collaboratively."
   ],
   "flags": [
@@ -565,12 +565,12 @@
   "qno": 23,
   "part": "I",
   "context": null,
-  "question": "is a hinderance in the process of problem-solving.",
+  "question": "_____ is a hinderance in the process of problem-solving.",
   "options": [
    "Analogical thinking",
    "Algorithms",
    "Heuristics",
-   "Response set FS al var A are eI"
+   "Response set"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -740,7 +740,7 @@
   "qno": 30,
   "part": "I",
   "context": null,
-  "question": "Which of the following emotions would be a facilitator in meaninful learning ?",
+  "question": "Which of the following emotions would be a facilitator in meaningful learning ?",
   "options": [
    "Tension",
    "High Anxiety",
@@ -765,7 +765,7 @@
   "qno": 31,
   "part": "II",
   "context": null,
-  "question": "If 0.124 + 0.214 +1.24 − 2.41=k+ 0.128, then what should be added in k so that it becomes\n1.2?",
+  "question": "If 0.124 + 0.214 + 1.24 − 2.41 = k + 0.128, then what should be added in k so that it becomes 1.2 ?",
   "options": [
    "1.16",
    "2.16",
@@ -907,12 +907,12 @@
   "qno": 36,
   "part": "II",
   "context": null,
-  "question": "One common factor of x2+2x − 15, x2 − 8x +15 and x2+7x—-30 is :\n(i) #+3\nQj) #-8\n(3) x+5\n(4) x-5\nx242v − 15, x2 − 8y +15 SK 1247130 HI UH Ue WIS s :",
+  "question": "One common factor of x² + 2x − 15, x² − 8x + 15 and x² + 7x − 30 is :",
   "options": [
-   "x43",
-   "x-3",
-   "x+5",
-   "x-5"
+   "x + 3",
+   "x − 3",
+   "x + 5",
+   "x − 5"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -932,12 +932,12 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "(x+1)-(2x+4) 1\nThe solution of the equation _____ is also the solution of the equation :\n3 − 5x _____ 23",
+  "question": "The solution of the equation [(x + 1) − (2x + 4)] / (3 − 5x) = 1/23 is also the solution of the equation :",
   "options": [
-   "3(6x-7) -2(11 -9x) =13",
-   "3(7x-5) − 2(9x-11) =13",
-   "3(6r-7) − 2(9x-11) =13",
-   "3(7 − 5x) − 2(9x − 11) =13"
+   "3(5x − 7) − 2(11 − 9x) = 13",
+   "3(7x − 5) − 2(9x − 11) = 13",
+   "3(5x − 7) − 2(9x − 11) = 13",
+   "3(7 − 5x) − 2(9x − 11) = 13"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1016,12 +1016,12 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "What is the difference between the compound interest received when a sum of % 12,000 is\n1\ninvested at 20% p.a. for t years, if the interest is compounded half yearly and if the\ninterest is compounded yearly ?",
+  "question": "What is the difference between the compound interest received when a sum of ₹12,000 is invested at 20% p.a. for 1 1/2 years, if the interest is compounded half yearly and if the interest is compounded yearly ?",
   "options": [
-   "%128",
-   "%132",
-   "%135",
-   "= 140"
+   "₹128",
+   "₹132",
+   "₹135",
+   "₹140"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1043,10 +1043,10 @@
   "context": null,
   "question": "In which of the following cases, is the construction of a quadrilateral ABCD not\npossible ?",
   "options": [
-   "AB=5.5 em, BC=4 cm, ZA=60",
-   "AB=3.5 cm, BC=6.5 cm, ZA=100",
-   "AB=5 cm, BC=7.5 cm, ZA=80",
-   "AB=6 cm, BC=5 cm, ZA=55"
+   "AB = 5.5 cm, BC = 4 cm, ∠A = 60°, ∠B = 105° and ∠C = 105°",
+   "AB = 3.5 cm, BC = 6.5 cm, ∠A = 100°, ∠C = 110° and ∠D = 75°",
+   "AB = 5 cm, BC = 7.5 cm, ∠A = 80°, ∠B = 140° and ∠C = 145°",
+   "AB = 6 cm, BC = 5 cm, ∠A = 55°, ∠B = 110° and ∠D = 90°"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1066,12 +1066,12 @@
   "qno": 42,
   "part": "II",
   "context": null,
-  "question": "In AABC, BC=4 cm, AC=5 cm and ZB=90\nED=4 cm. Which of the following is correct ?",
+  "question": "In ΔABC, BC = 4 cm, AC = 5 cm and ∠B = 90°. In ΔDEF, ∠D = 90°, FE = 5 cm and ED = 4 cm. Which of the following is correct ?",
   "options": [
-   "AABC=ADEF",
-   "ABAC=ADFE",
-   "AACB=ADFE",
-   "ACBA=AFED"
+   "ΔABC ≅ ΔDEF",
+   "ΔBAC ≅ ΔDFE",
+   "ΔACB ≅ ΔDFE",
+   "ΔCBA ≅ ΔFED"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1498,7 +1498,7 @@
    "Conservation of area",
    "Conservation of volume",
    "Estimation",
-   "| Proportional Thinking"
+   "Proportional Thinking"
   ],
   "flags": [
    "hindi-residue",
@@ -1552,7 +1552,7 @@
    "Wastes too much time of classroom teaching",
    "Gives opportunity to teacher to perform other activities of the class",
    "Should be a regular practice of the class",
-   "| Gives students a chance to relax in the class"
+   "Gives students a chance to relax in the class"
   ],
   "flags": [
    "ocr-noise"
@@ -1704,7 +1704,7 @@
   "context": null,
   "question": "Why do aquatic plants not have a well developed root system ?\n(A) So that they can be pulled out easily.\n(B) They don’t need long roots to absorb water.\n(C) They do not need to absorb minerals.\n(D) It keeps them afloat in water.",
   "options": [
-   "(A) &@)",
+   "(A) & (B)",
    "Only (B)",
    "(B) & (D)",
    "Only (C)"
@@ -1883,7 +1883,7 @@
   "context": null,
   "question": "What is common in Amoeba, Starfish, Ant and Spider ?",
   "options": [
-   "They alll lack back bone",
+   "They all lack back bone",
    "They have scales on their body",
    "They lay eggs to reproduce",
    "They live in water"
@@ -1911,7 +1911,7 @@
    "Boil the leaf first in water and then in alcohol",
    "Wash the bleached leaf",
    "Heat the leaf on a flame",
-   "Adda few drops of iodine solution to the bleached leaf"
+   "Add a few drops of iodine solution to the bleached leaf"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2034,10 +2034,10 @@
   "context": null,
   "question": "Consider the following excerpt from class VII NCERT Science Textbook; Chapter - Forests : Our\nLifeline.\n“The Children learnt about the history of the village. It surprised them that the villages and the\nagricultural fields of that area were created after clearing the forests about sixty years ago”.\nWhich of the following objectives of science education does the above excerpt indicate ?\n(A) Nurture the aesthetic sense and creativity in science & technology.\n(B) Develop a historical and developmental perspective of science.\n(C) Appreciate issues at interface of Science, Society & Technology.\n(D) Understand methods of generation of Scientific knowledge.\nOptions :",
   "options": [
-   "B&O",
-   "(A) & (B)",
-   "(C) & (D)",
-   "(A&C"
+   "(B) and (C)",
+   "(A) and (B)",
+   "(C) and (D)",
+   "(A) and (C)"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2160,8 +2160,8 @@
   "question": "Which of the following is incorrect ?\nSkill _____ Examples\nInference _____ * Identify conductors and insulators on the basis of experimentation.",
   "options": [
    "_____ * Identify acids and bases using litmus paper. Classification * Identify parts of a flower. * Identify the causes of sudden thunderstorm at night. Observation * Notice different shapes of leaves. * Differentiate between sounds of different frequencies. Experimentation |* Test for presence of starch in food items. (4) _____ * Examine effect of resistance on flow of current in a circuit. Prfatad 4 8 ar a wat rete? BRT _____ Sq * yan & ova 1 areral aie areal HT Tea | (1)) fread * forena te (Wa) & sar a area SR areat Ht Tea | * Wy & anit al Wear",
-   "| ater * ofa a afecagin & spar SA HRT Ht Vea HAT * adi at fat arepfedi a ear Sar",
-   "| stare * fra argia at eatral 4 Fe er * ara veri a nis (zed) Ht soeafa wt ara",
+   "ater * of a a afecagin & spar SA HRT Ht Vea HAT * adi at fat arepfedi a ear Sar",
+   "stare * fra argia at eatral 4 Fe er * ara veri a nis (zed) Ht soeafa wt ara",
    ") arr * afta Fan yore we wate & yore at is SET"
   ],
   "flags": [
@@ -2286,8 +2286,8 @@
   "set": "Evening",
   "qno": 91,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question that follow by choosing\nthe most appropriate option from the ones given below :",
+  "context": "Read the following passage carefully and answer the question that follow by choosing",
+  "question": "the most appropriate option from the ones given below :",
   "options": [
    "Marie was born in 1867 in Warsaw, Poland, where her father was a Professor of Physics. At an early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for learning prompted her to continue with her studies after high school. She became disgruntled, however, when she learned that the university in Warsaw was closed to women.",
    "Determined to receive a higher education, she defiantly left Poland and in 1891 entered the Sorbonne, a French university, where she earned her master’s degree and doctorate in physics. Marie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her day, one of whom was Pierre Curie. Marie and Pierre were married in 1895 and spent many productive years working together in the physics laboratory. Ashort time after they discovered radium, Pierre was killed by a horse-drawn wagon in 1906. Marie was stunned by this horrible misfortune and endured heartbreaking anguish.",
@@ -2313,8 +2313,8 @@
   "set": "Evening",
   "qno": 92,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question that follow by choosing\nthe most appropriate option from the ones given below :",
+  "context": "Read the following passage carefully and answer the question that follow by choosing",
+  "question": "the most appropriate option from the ones given below :",
   "options": [
    "Marie was born in 1867 in Warsaw, Poland, where her father was a Professor of Physics. At an early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for learning prompted her to continue with her studies after high school. She became disgruntled, however, when she learned that the university in Warsaw was closed to women.",
    "Determined to receive a higher education, she defiantly left Poland and in 1891 entered the Sorbonne, a French university, where she earned her master’s degree and doctorate in physics. Marie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her day, one of whom was Pierre Curie. Marie and Pierre were married in 1895 and spent many productive years working together in the physics laboratory. Ashort time after they discovered radium, Pierre was killed by a horse-drawn wagon in 1906. Marie was stunned by this horrible misfortune and endured heartbreaking anguish.",
@@ -2340,8 +2340,8 @@
   "set": "Evening",
   "qno": 93,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question that follow by choosing\nthe most appropriate option from the ones given below :",
+  "context": "Read the following passage carefully and answer the question that follow by choosing",
+  "question": "the most appropriate option from the ones given below :",
   "options": [
    "Marie was born in 1867 in Warsaw, Poland, where her father was a Professor of Physics. At an early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for learning prompted her to continue with her studies after high school. She became disgruntled, however, when she learned that the university in Warsaw was closed to women.",
    "Determined to receive a higher education, she defiantly left Poland and in 1891 entered the Sorbonne, a French university, where she earned her master’s degree and doctorate in physics. Marie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her day, one of whom was Pierre Curie. Marie and Pierre were married in 1895 and spent many productive years working together in the physics laboratory. Ashort time after they discovered radium, Pierre was killed by a horse-drawn wagon in 1906. Marie was stunned by this horrible misfortune and endured heartbreaking anguish.",
@@ -2367,8 +2367,8 @@
   "set": "Evening",
   "qno": 94,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question that follow by choosing\nthe most appropriate option from the ones given below :",
+  "context": "Read the following passage carefully and answer the question that follow by choosing",
+  "question": "the most appropriate option from the ones given below :",
   "options": [
    "Marie was born in 1867 in Warsaw, Poland, where her father was a Professor of Physics. At an early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for learning prompted her to continue with her studies after high school. She became disgruntled, however, when she learned that the university in Warsaw was closed to women.",
    "Determined to receive a higher education, she defiantly left Poland and in 1891 entered the Sorbonne, a French university, where she earned her master’s degree and doctorate in physics. Marie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her day, one of whom was Pierre Curie. Marie and Pierre were married in 1895 and spent many productive years working together in the physics laboratory. Ashort time after they discovered radium, Pierre was killed by a horse-drawn wagon in 1906. Marie was stunned by this horrible misfortune and endured heartbreaking anguish.",
@@ -2394,8 +2394,8 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question that follow by choosing\nthe most appropriate option from the ones given below :",
+  "context": "Read the following passage carefully and answer the question that follow by choosing",
+  "question": "the most appropriate option from the ones given below :",
   "options": [
    "Marie was born in 1867 in Warsaw, Poland, where her father was a Professor of Physics. At an early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for learning prompted her to continue with her studies after high school. She became disgruntled, however, when she learned that the university in Warsaw was closed to women.",
    "Determined to receive a higher education, she defiantly left Poland and in 1891 entered the Sorbonne, a French university, where she earned her master’s degree and doctorate in physics. Marie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her day, one of whom was Pierre Curie. Marie and Pierre were married in 1895 and spent many productive years working together in the physics laboratory. Ashort time after they discovered radium, Pierre was killed by a horse-drawn wagon in 1906. Marie was stunned by this horrible misfortune and endured heartbreaking anguish.",
@@ -2421,8 +2421,8 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question that follow by choosing\nthe most appropriate option from the ones given below :",
+  "context": "Read the following passage carefully and answer the question that follow by choosing",
+  "question": "the most appropriate option from the ones given below :",
   "options": [
    "Marie was born in 1867 in Warsaw, Poland, where her father was a Professor of Physics. At an early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for learning prompted her to continue with her studies after high school. She became disgruntled, however, when she learned that the university in Warsaw was closed to women.",
    "Determined to receive a higher education, she defiantly left Poland and in 1891 entered the Sorbonne, a French university, where she earned her master’s degree and doctorate in physics. Marie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her day, one of whom was Pierre Curie. Marie and Pierre were married in 1895 and spent many productive years working together in the physics laboratory. Ashort time after they discovered radium, Pierre was killed by a horse-drawn wagon in 1906. Marie was stunned by this horrible misfortune and endured heartbreaking anguish.",
@@ -2448,8 +2448,8 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question that follow by choosing\nthe most appropriate option from the ones given below :",
+  "context": "Read the following passage carefully and answer the question that follow by choosing",
+  "question": "the most appropriate option from the ones given below :",
   "options": [
    "Marie was born in 1867 in Warsaw, Poland, where her father was a Professor of Physics. At an early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for learning prompted her to continue with her studies after high school. She became disgruntled, however, when she learned that the university in Warsaw was closed to women.",
    "Determined to receive a higher education, she defiantly left Poland and in 1891 entered the Sorbonne, a French university, where she earned her master’s degree and doctorate in physics. Marie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her day, one of whom was Pierre Curie. Marie and Pierre were married in 1895 and spent many productive years working together in the physics laboratory. Ashort time after they discovered radium, Pierre was killed by a horse-drawn wagon in 1906. Marie was stunned by this horrible misfortune and endured heartbreaking anguish.",
@@ -2475,8 +2475,8 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question that follow by choosing\nthe most appropriate option from the ones given below :",
+  "context": "Read the following passage carefully and answer the question that follow by choosing",
+  "question": "the most appropriate option from the ones given below :",
   "options": [
    "Marie was born in 1867 in Warsaw, Poland, where her father was a Professor of Physics. At an early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for learning prompted her to continue with her studies after high school. She became disgruntled, however, when she learned that the university in Warsaw was closed to women.",
    "Determined to receive a higher education, she defiantly left Poland and in 1891 entered the Sorbonne, a French university, where she earned her master’s degree and doctorate in physics. Marie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her day, one of whom was Pierre Curie. Marie and Pierre were married in 1895 and spent many productive years working together in the physics laboratory. Ashort time after they discovered radium, Pierre was killed by a horse-drawn wagon in 1906. Marie was stunned by this horrible misfortune and endured heartbreaking anguish.",
@@ -2503,8 +2503,8 @@
   "set": "Evening",
   "qno": 99,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question that follow by choosing\nthe most appropriate option from the ones given below :",
+  "context": "Read the following passage carefully and answer the question that follow by choosing",
+  "question": "the most appropriate option from the ones given below :",
   "options": [
    "Marie was born in 1867 in Warsaw, Poland, where her father was a Professor of Physics. At an early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for learning prompted her to continue with her studies after high school. She became disgruntled, however, when she learned that the university in Warsaw was closed to women.",
    "Determined to receive a higher education, she defiantly left Poland and in 1891 entered the Sorbonne, a French university, where she earned her master’s degree and doctorate in physics. Marie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her day, one of whom was Pierre Curie. Marie and Pierre were married in 1895 and spent many productive years working together in the physics laboratory. Ashort time after they discovered radium, Pierre was killed by a horse-drawn wagon in 1906. Marie was stunned by this horrible misfortune and endured heartbreaking anguish.",
@@ -2530,13 +2530,13 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.",
-  "question": "A Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun __\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End\nThe main idea of the poem is to show opposition between the :",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.\nA Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End",
+  "question": "The main idea of the poem is to show opposition between the :",
   "options": [
    "bounded and the limitless",
    "religious and the secular",
    "past and present",
-   "_ self and nature"
+   "self and nature"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -2555,8 +2555,8 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.",
-  "question": "A Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun __\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End\nIn line 9, ‘Him’ refers to",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.\nA Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End",
+  "question": "In line 9, ‘Him’ refers to",
   "options": [
    "acitizen of paradise",
    "the sun",
@@ -2582,8 +2582,8 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.",
-  "question": "A Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun __\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End\nWhich literary device is used in ‘A citizen of paradise’ ?",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.\nA Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End",
+  "question": "Which literary device is used in ‘A citizen of paradise’ ?",
   "options": [
    "Metaphor",
    "Personification",
@@ -2607,8 +2607,8 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.",
-  "question": "A Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun __\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End\nThe literary device used in lines 5-9 in the poem is :",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.\nA Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End",
+  "question": "The literary device used in lines 5-9 in the poem is :",
   "options": [
    "Allusion",
    "Symbolism",
@@ -2632,13 +2632,13 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.",
-  "question": "A Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun __\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End\nThe poet wants to convey the message that :",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.\nA Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End",
+  "question": "The poet wants to convey the message that :",
   "options": [
-   "| Friends are important in life",
+   "Friends are important in life",
    "The grave is the final resting place",
    "Sun, sea and land are beautiful parts of life",
-   "| Earth is a paradise to live in"
+   "Earth is a paradise to live in"
   ],
   "flags": [
    "ocr-noise"
@@ -2659,8 +2659,8 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.\nA Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun __\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End\nWhich of the following lines shows that the speaker is alluding to God ?",
-  "question": "(A) A citizen of paradise\n(B) To Him who on its small Repose\n(C) Bestows a single friend",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.\nA Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End",
+  "question": "Which of thefollowing lines shows that the speaker is alluding to God ?\n(A) A citizen of paradise\n(B) To Him who on its small Repose\n(C) Bestows a single friend",
   "options": [
    "only (A)",
    "Both (A) and (C)",
@@ -2712,7 +2712,7 @@
   "context": null,
   "question": "Which of the following is NOT true for characteristics of Language ?",
   "options": [
-   "Language isa system of symbols",
+   "Language is a system of symbols",
    "Language is static",
    "Symbols of language are arbitrary",
    "Language is unique"
@@ -2764,7 +2764,7 @@
   "options": [
    "Cultural differences",
    "Lack of attention and interest",
-   "| Physical Disability",
+   "Physical Disability",
    "Active listening"
   ],
   "flags": [
@@ -2839,7 +2839,7 @@
   "context": null,
   "question": "The objective of NIPUN Bharat Mission are set in the form of lakshya or targets to be\nachieved by the year 2026-27. The targets for literacy in class 3 are that the child :",
   "options": [
-   "_ reads simple words comprising of at least 2 to 3 alphabets.",
+   "reads simple words comprising of at least 2 to 3 alphabets.",
    "reads small sentences consisting of atleast 4 to 5 simple words in an age appropriate unknown text.",
    "read with meaning 45-60 words per minute.",
    "read with meaning at least 60 words per minute."
@@ -2989,7 +2989,7 @@
   "context": null,
   "question": "For assessing her students teachers gives them a task to compile portfolios of their written\nwork for summative assessment e.g. choosing their best six pieces of writing. This type of\nassessment :",
   "options": [
-   "_ reflects teacher’s authority",
+   "reflects teacher’s authority",
    "is student friendly",
    "is not appropriate",
    "does not help in assessing child’s progress"
@@ -3012,7 +3012,7 @@
   "qno": 119,
   "part": "IV",
   "context": null,
-  "question": "A teacher creates Input rich environmentin the class to help her primary graders in language\nlearning. This type of environment will help the child to :",
+  "question": "A teacher creates Input rich environment in the class to help her primary graders in language\nlearning. This type of environment will help the child to :",
   "options": [
    "memorise the grammatical rules of the target language",
    "understand the structure of language",
@@ -3039,7 +3039,7 @@
   "context": null,
   "question": "The steps in process writing begin with :",
   "options": [
-   "_ brainstorming",
+   "brainstorming",
    "creating a draft",
    "reviewing",
    "publishing"

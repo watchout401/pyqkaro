@@ -739,7 +739,7 @@
    "Jean Piaget",
    "Lev Vygotsky",
    "Howard Gardner",
-   "Lawrence Kohlberg M (10) IMPORTANT : Candidates have to do questions 31 to 90 EITHER from Part - II (Mathematics and Science) OR from Part - III (Social Studies / Social Science)."
+   "Lawrence Kohlberg"
   ],
   "flags": [],
   "source": "colsplit",
@@ -875,7 +875,7 @@
    "₹540",
    "₹580",
    "₹600",
-   "₹640 5x – 7 4x – 3 + 4x , then the"
+   "₹640"
   ],
   "flags": [],
   "source": "bbox",
@@ -900,7 +900,7 @@
    "6",
    "7",
    "9",
-   "13 M   3:5        34.   12  ,    5:7            (1) 32 (2) 40 (3) 48 (4) 56      ` 840    35.        15%     ,     19%            ? (1) ` 540 (2) ` 580 (3) ` 600 (4) ` 640 5x – 7 4x – 3  + 4x , "
+   "13 M   3:5        34.   12  ,    5:7            (1) 32 (2) 40 (3) 48 (4) 56      ₹840    35.        15%     ,     19%            ? (1) ₹540 (2) ₹580 (3) ₹600 (4) ₹640 5x – 7 4x – 3  + 4x , "
   ],
   "flags": [
    "math-layout",
@@ -926,12 +926,12 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "Let\nP = 12xy – 10y2 – 18x2,\nQ = 14x2 + 12y2 + 9xy, and\nR = 5y2 – x2 + xy\nthen (P + Q) – R =",
+  "question": "Let\nP = 12xy – 10y² – 18x²,\nQ = 14x² + 12y² + 9xy, and\nR = 5y² – x² + xy\nthen (P + Q) – R =",
   "options": [
-   "22xy – 3x2 + 3y2",
-   "22xy + 3x2 – 3y2",
-   "20xy – 7x2 – 3y2",
-   "20xy – 3x2 – 3y2 1"
+   "22xy – 3x² + 3y²",
+   "22xy + 3x² – 3y²",
+   "20xy – 7x² – 3y²",
+   "20xy – 3x² – 3y²"
   ],
   "flags": [],
   "source": "colsplit",
@@ -978,7 +978,7 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "If 15x2 – 26x + 8 = (Ax + B) (Cx + D),\nwhere A and C are positive integers,\nthen what is the value of (2A + B – C –\n2D) ?",
+  "question": "If 15x² – 26x + 8 = (Ax + B) (Cx + D),\nwhere A and C are positive integers,\nthen what is the value of (2A + B – C –\n2D) ?",
   "options": [
    "0",
    "1",
@@ -1111,7 +1111,7 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "In trapezium PQRS, PQ || SR and the\nratio of PQ to SR is 3:2. If the area of\nthe trapezium is 480 cm2 and the\ndistance between PQ and SR is 12 cm,\nthen the length of SR is",
+  "question": "In trapezium PQRS, PQ || SR and the\nratio of PQ to SR is 3:2. If the area of\nthe trapezium is 480 cm² and the\ndistance between PQ and SR is 12 cm,\nthen the length of SR is",
   "options": [
    "24 cm",
    "32 cm",
@@ -1163,7 +1163,7 @@
   "qno": 46,
   "part": "II",
   "context": null,
-  "question": "The volume of a cube is 2197 cm3.\nWhat is its lateral surface area\n(in cm2)?",
+  "question": "The volume of a cube is 2197 cm³.\nWhat is its lateral surface area\n(in cm²)?",
   "options": [
    "676",
    "576",
@@ -1365,7 +1365,7 @@
   "qno": 54,
   "part": "II",
   "context": null,
-  "question": "Consider the following statements :\nA = If n is even, then n2 is even.\nB = If n2 is not even, n is not even.\nC = If n2 is even, then n is even.\nD = If n is not even, then n2 is not even.\nWhich of the following statements is\ntrue ?",
+  "question": "Consider the following statements : A = If n is even, then n² is even. B = If n² is not even, n is not even. C = If n² is even, then n is even. D = If n is not even, then n² is not even. Which of the following statements is true ?",
   "options": [
    "C is converse of A.",
    "D is converse of A.",
@@ -1522,7 +1522,7 @@
    "< < 14 13 17 15 13 11",
    "< < 17 14 13 11 15 13",
    "< < 13 17 14 11 13 15",
-   "< < 13 14 17 M 6-         58.      (1) 3 (2) 4 (3) 5 (4) 6  8-   179x091y, 88  59.  ,  (x – y)     ? (1) 1 (2) 2 (3) 3 (4) 4 11 13 15    a = 13, b = 14  c = 17 60.            ? 13 11 15 (1) < < 14 13 17 15 13 11 (2) < < 17 14 13 11 15 13 (3) < < 13 17 14 11 13 15 (4) < < 13 14 17 M (20) Directions : Answer the following questions by selecting the correct/most appropriate options."
+   "< < 13 14 17 M 6-         58.      (1) 3 (2) 4 (3) 5 (4) 6  8-   179x091y, 88  59.  ,  (x – y)     ? (1) 1 (2) 2 (3) 3 (4) 4 11 13 15    a = 13, b = 14  c = 17 60.            ? 13 11 15 (1) < < 14 13 17 15 13 11 (2) < < 17 14 13 11 15 13 (3) < < 13 17 14 11 13 15 (4) < < 13 14 17"
   ],
   "flags": [
    "math-layout",
@@ -1728,7 +1728,7 @@
    "It will be virtual and of same size.",
    "It will be real and enlarged.",
    "It will be virtual and enlarged.",
-   "No image will be formed. M        : 65.  -       A    B    C    D              ? (1) A (2) B (3) C (4) D          66.       - (1)   (2)   (3)   (4)    ‘X’,  ‘Y’   - 67.        Z                    ? (1) X (2) Y (3) Z        (4)          68.      :                       ? (1)         (2)       (3)       (4)     "
+   "No image will be formed. M        : 65.  -       A    B    C    D              ? (1)"
   ],
   "flags": [
    "merged-columns",
@@ -2209,7 +2209,7 @@
    "a  b  c",
    "c  b  a",
    "b  c  a",
-   "b  a  c P-II          84.    ,        ,      (1)                       (2)             (3)         (4)                      85.    – a.           b.             c.          d.             (1) a, b, c (2) a, c, d  b (3)  a (4)         86.      (1)      (2)     (3) ,      (4)              87.               a.                 b.                 c.            1       a  b  c (1) c  b  a (2) b  c  a (3) b  a  c (4)"
+   "b  a  c"
   ],
   "flags": [
    "merged-columns",
@@ -2289,7 +2289,7 @@
    "The larvae of silk moths are called as caterpillars.",
    "The pupa develops into caterpillar.",
    "Silk fibres are proteins secreted by caterpillars.",
-   "The silk yarn is obtained from the cocoon of the silk moth. M (28) IMPORTANT : Candidates have to do Question Nos. 31 to 90 EITHER from Part - II (Mathematics and Science) OR from Part - III (Social Studies / Social Science)."
+   "The silk yarn is obtained from the cocoon of the silk moth."
   ],
   "flags": [],
   "source": "colsplit",
@@ -3889,7 +3889,7 @@
    "Verb",
    "Adjective",
    "Adverb",
-   "Particle M"
+   "Particle"
   ],
   "flags": [
    "needs-visual"
@@ -4018,7 +4018,7 @@
    "day to day",
    "week to week",
    "morning to night",
-   "year to year (46)"
+   "year to year"
   ],
   "flags": [],
   "source": "bbox",
@@ -4037,7 +4037,7 @@
   "set": "M",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the poem given below and\nanswer the questions (Q. Nos. 100 –\n105) that follow by selecting the\ncorrect/most appropriate options :\nThat time of year thou mayst in me behold,\nWhen yellow leaves, or none, or few do hang\nUpon those boughs which shake against the cold\nBare ruined choirs, where late the sweet birds sang.\nIn me thou seest the twilight of such day,\nAs after sunset fadeth in the west,\nWhich by and by black night doth take away,\nDeath’s second self that seals up all in rest.\nIn me thou seest the glowing of such fire,\nThat on the ashes of his youth doth lie,\nAs the death-bed, whereon it must expire,\nConsumed with that which it was nourished by.\nThis thou perceiv’st, which makes thy love\nmore strong,\nTo love that well, which thou must leave ere\nlong.\n100. The poet’s life, today, is like ______\nseason.\n(1)   spring\n(2)   autumn\n(3)   winter\n(4)   summer\n101. In this season the branches have\n_______ leaves.\n(i)    few\n(ii)   no\n(1)   only (i)\n(2)   only (ii)\n(3)   either (i) or (ii)\n(4)   neither (i) nor (ii)\nP-II      (47)",
+  "context": "Directions : Read the poem given below and\nanswer the questions (Q. Nos. 100 –\n105) that follow by selecting the\ncorrect/most appropriate options :\nThat time of year thou mayst in me behold,\nWhen yellow leaves, or none, or few do hang\nUpon those boughs which shake against the cold\nBare ruined choirs, where late the sweet birds sang.\nIn me thou seest the twilight of such day,\nAs after sunset fadeth in the west,\nWhich by and by black night doth take away,\nDeath’s second self that seals up all in rest.\nIn me thou seest the glowing of such fire,\nThat on the ashes of his youth doth lie,\nAs the death-bed, whereon it must expire,\nConsumed with that which it was nourished by.\nThis thou perceiv’st, which makes thy love\nmore strong,\nTo love that well, which thou must leave ere\nlong.",
   "question": "What did the branches of the trees\nenjoy earlier ?",
   "options": [
    "a ruined group of singers",
@@ -4062,7 +4062,7 @@
   "set": "M",
   "qno": 103,
   "part": "IV",
-  "context": "Directions : Read the poem given below and\nanswer the questions (Q. Nos. 100 –\n105) that follow by selecting the\ncorrect/most appropriate options :\nThat time of year thou mayst in me behold,\nWhen yellow leaves, or none, or few do hang\nUpon those boughs which shake against the cold\nBare ruined choirs, where late the sweet birds sang.\nIn me thou seest the twilight of such day,\nAs after sunset fadeth in the west,\nWhich by and by black night doth take away,\nDeath’s second self that seals up all in rest.\nIn me thou seest the glowing of such fire,\nThat on the ashes of his youth doth lie,\nAs the death-bed, whereon it must expire,\nConsumed with that which it was nourished by.\nThis thou perceiv’st, which makes thy love\nmore strong,\nTo love that well, which thou must leave ere\nlong.\n100. The poet’s life, today, is like ______\nseason.\n(1)   spring\n(2)   autumn\n(3)   winter\n(4)   summer\n101. In this season the branches have\n_______ leaves.\n(i)    few\n(ii)   no\n(1)   only (i)\n(2)   only (ii)\n(3)   either (i) or (ii)\n(4)   neither (i) nor (ii)\nP-II      (47)",
+  "context": "Directions : Read the poem given below and\nanswer the questions (Q. Nos. 100 –\n105) that follow by selecting the\ncorrect/most appropriate options :\nThat time of year thou mayst in me behold,\nWhen yellow leaves, or none, or few do hang\nUpon those boughs which shake against the cold\nBare ruined choirs, where late the sweet birds sang.\nIn me thou seest the twilight of such day,\nAs after sunset fadeth in the west,\nWhich by and by black night doth take away,\nDeath’s second self that seals up all in rest.\nIn me thou seest the glowing of such fire,\nThat on the ashes of his youth doth lie,\nAs the death-bed, whereon it must expire,\nConsumed with that which it was nourished by.\nThis thou perceiv’st, which makes thy love\nmore strong,\nTo love that well, which thou must leave ere\nlong.",
   "question": "What does ‘Death’s second self’ stand\nfor ?",
   "options": [
    "sleep that gives rest",
@@ -4087,7 +4087,7 @@
   "set": "M",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the poem given below and\nanswer the questions (Q. Nos. 100 –\n105) that follow by selecting the\ncorrect/most appropriate options :\nThat time of year thou mayst in me behold,\nWhen yellow leaves, or none, or few do hang\nUpon those boughs which shake against the cold\nBare ruined choirs, where late the sweet birds sang.\nIn me thou seest the twilight of such day,\nAs after sunset fadeth in the west,\nWhich by and by black night doth take away,\nDeath’s second self that seals up all in rest.\nIn me thou seest the glowing of such fire,\nThat on the ashes of his youth doth lie,\nAs the death-bed, whereon it must expire,\nConsumed with that which it was nourished by.\nThis thou perceiv’st, which makes thy love\nmore strong,\nTo love that well, which thou must leave ere\nlong.\n100. The poet’s life, today, is like ______\nseason.\n(1)   spring\n(2)   autumn\n(3)   winter\n(4)   summer\n101. In this season the branches have\n_______ leaves.\n(i)    few\n(ii)   no\n(1)   only (i)\n(2)   only (ii)\n(3)   either (i) or (ii)\n(4)   neither (i) nor (ii)\nP-II      (47)",
+  "context": "Directions : Read the poem given below and\nanswer the questions (Q. Nos. 100 –\n105) that follow by selecting the\ncorrect/most appropriate options :\nThat time of year thou mayst in me behold,\nWhen yellow leaves, or none, or few do hang\nUpon those boughs which shake against the cold\nBare ruined choirs, where late the sweet birds sang.\nIn me thou seest the twilight of such day,\nAs after sunset fadeth in the west,\nWhich by and by black night doth take away,\nDeath’s second self that seals up all in rest.\nIn me thou seest the glowing of such fire,\nThat on the ashes of his youth doth lie,\nAs the death-bed, whereon it must expire,\nConsumed with that which it was nourished by.\nThis thou perceiv’st, which makes thy love\nmore strong,\nTo love that well, which thou must leave ere\nlong.",
   "question": "‘That on the ashes of his youth doth\nlie’,\nWhich figure of speech has been used\nin the underlined phrase ?",
   "options": [
    "Simile",
@@ -4114,13 +4114,13 @@
   "set": "M",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the poem given below and\nanswer the questions (Q. Nos. 100 –\n105) that follow by selecting the\ncorrect/most appropriate options :\nThat time of year thou mayst in me behold,\nWhen yellow leaves, or none, or few do hang\nUpon those boughs which shake against the cold\nBare ruined choirs, where late the sweet birds sang.\nIn me thou seest the twilight of such day,\nAs after sunset fadeth in the west,\nWhich by and by black night doth take away,\nDeath’s second self that seals up all in rest.\nIn me thou seest the glowing of such fire,\nThat on the ashes of his youth doth lie,\nAs the death-bed, whereon it must expire,\nConsumed with that which it was nourished by.\nThis thou perceiv’st, which makes thy love\nmore strong,\nTo love that well, which thou must leave ere\nlong.\n100. The poet’s life, today, is like ______\nseason.\n(1)   spring\n(2)   autumn\n(3)   winter\n(4)   summer\n101. In this season the branches have\n_______ leaves.\n(i)    few\n(ii)   no\n(1)   only (i)\n(2)   only (ii)\n(3)   either (i) or (ii)\n(4)   neither (i) nor (ii)\nP-II      (47)",
+  "context": "Directions : Read the poem given below and\nanswer the questions (Q. Nos. 100 –\n105) that follow by selecting the\ncorrect/most appropriate options :\nThat time of year thou mayst in me behold,\nWhen yellow leaves, or none, or few do hang\nUpon those boughs which shake against the cold\nBare ruined choirs, where late the sweet birds sang.\nIn me thou seest the twilight of such day,\nAs after sunset fadeth in the west,\nWhich by and by black night doth take away,\nDeath’s second self that seals up all in rest.\nIn me thou seest the glowing of such fire,\nThat on the ashes of his youth doth lie,\nAs the death-bed, whereon it must expire,\nConsumed with that which it was nourished by.\nThis thou perceiv’st, which makes thy love\nmore strong,\nTo love that well, which thou must leave ere\nlong.",
   "question": "The theme of the poem is",
   "options": [
    "the idea of death",
    "the change of seasons",
    "love",
-   "songs of the birds M Directions : Answer the following questions by selecting the most appropriate options."
+   "songs of the birds"
   ],
   "flags": [],
   "source": "bbox",
@@ -4420,7 +4420,7 @@
    "using the languages of learners for teaching-learning of languages and content subjects.",
    "teaching-learning of at least three languages and content in mother tongue.",
    "teaching of all subjects in English medium and teaching Indian languages as a language.",
-   "teaching of a foreign language along with Indian languages through the medium of the state language. M"
+   "teaching of a foreign language along with Indian languages through the medium of the state language."
   ],
   "flags": [],
   "source": "bbox",
@@ -4495,7 +4495,7 @@
    "Official Language",
    "Associate Official Language",
    "National Language",
-   "Link Language M (50)  – IV  – I  P-II  :   – IV .. 91  120)           – I              ( 91  99 )                -                                      , ‘         ?         ,       ?  -             ’                      , ‘           ? ’        , ‘                 ’             ,            , ‘ ,  ,         ,       ’                        ,        ,              ,         -                                1960    100 , 200   4  100                                    91.   -    (1)    (2)    (3)    (4)       ,   92.      (1)      (2)      (3)       (4)       _____ 93.          (1)       (2)       (3)          (4)      ‘ - ’    - 94.    (1)    (2)    (3)     (4) P-II (51) ‘   ’      - 95.   (1)   (2)   (3)   (4) ‘   ’    , : 96.  –  (1)  –  (2)  –  (3)  –  (4) ‘  -      …….’ 97.          -   (1)   (2)   (3)   (4)        , 98.   -      (1)      (2)      (3)     (4)         99.     ?    (1)    (2)    (3)    (4) M        ( . 100  105 )         :      ,               ,                ,  -           ,               ,                            ,               ? 100. (1)      (2)       (3)        (4)             101.   ? (1)        (2)       (3)  -       (4)                102.     ? (1)         (2)         (3)         (4)          M (52)     ‘  ’   - 103.  (1)  (2)  (3)  (4)          104.  -  (1)  (2)  (3)  (4)      - 105.    (1)    (2)    (3)    (4)  –             :       – 106.     (1)    (2)     (3)     (4) P-II    -    107.         -      (1)          (2)             (3)          (4)             108.     -       (1)           (2)       (3)           (4) , , ,   _____ 109.           (1)   (2)  (3)  (4)          110.      _____          (1) -   (2)     (3) -   (4) P-II (53)      -  111.         ? (1) - (2)   (3)    (4)           112. -       ? (1)         (2)    -      (3)    :     (4)                 113.     ____   ____   (1) ,  (2) ,  (3) ,     (4)    ,       _____  114.      (1)  (2)  (3)  (4)           115.           _____        (1)     (2)      (3)     (4)      M         116.   _____      (1)   (2)   (3)       (4)             ? 117. (1)                (2)                (3)       -      (4)                         118.          _____     (1)    (2)    (3)    (4)             119. ‘   ’                 (1)  (2)  (3)  (4)  -      120.      - (1)      (2)      (3)       (4)       "
+   "Link Language"
   ],
   "flags": [
    "merged-columns",
@@ -4519,7 +4519,7 @@
   "set": "M",
   "qno": 121,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 128).\nThe richness of her childhood experience came from living a life, which embraced tradition on one hand and exposure to the world of change, of questioning and questing on the other. Her father’s progressive ideas, his involvement in bringing about change in the restricted Brahminical society, his encouragement of Kamaladevi to follow her own inclinations and yet give her an opportunity to study in a school and participate in all the social functions with which he was involved, as a Senior Revenue Official, gave her confidence. The example of her grandmother, who lived the life of a scholar and fearless woman, who travelled alone without any fear of any social disapproval or adverse consequences, was a fitting example to Kamaladevi, who later travelled all over the world, often risking her life. Girjabai, her mother was a dominant influence throughout her childhood and youth who set an example by overcoming all difficulties without a murmur. She discarded meaningless social customs and observances. She championed the cause of women. Her conviction was that a woman must educate herself, so that she could be independent and her insistence that Kamaladevi should not only study, but also participate in cultural activities and sports, enriched her daughter’s life. Kamaladevi went with her mother to Seva Sadan and saw her exhorting women even older than her to become literate. She heard her read to them from the newspapers, magazines and extracts from books by social reformers and nationalists, followed by discussions and saw their attitudes changing. Girjabai’s love for music was shared by Kamaladevi and she was encouraged to learn North Indian and Carnatic music. This love of music was a great source of peace for Kamaladevi in her later years.",
   "question": "Her father did not believe in",
   "options": [
    "removing brahminical restrictions",
@@ -4544,7 +4544,7 @@
   "set": "M",
   "qno": 122,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 128).\nThe richness of her childhood experience came from living a life, which embraced tradition on one hand and exposure to the world of change, of questioning and questing on the other. Her father’s progressive ideas, his involvement in bringing about change in the restricted Brahminical society, his encouragement of Kamaladevi to follow her own inclinations and yet give her an opportunity to study in a school and participate in all the social functions with which he was involved, as a Senior Revenue Official, gave her confidence. The example of her grandmother, who lived the life of a scholar and fearless woman, who travelled alone without any fear of any social disapproval or adverse consequences, was a fitting example to Kamaladevi, who later travelled all over the world, often risking her life. Girjabai, her mother was a dominant influence throughout her childhood and youth who set an example by overcoming all difficulties without a murmur. She discarded meaningless social customs and observances. She championed the cause of women. Her conviction was that a woman must educate herself, so that she could be independent and her insistence that Kamaladevi should not only study, but also participate in cultural activities and sports, enriched her daughter’s life. Kamaladevi went with her mother to Seva Sadan and saw her exhorting women even older than her to become literate. She heard her read to them from the newspapers, magazines and extracts from books by social reformers and nationalists, followed by discussions and saw their attitudes changing. Girjabai’s love for music was shared by Kamaladevi and she was encouraged to learn North Indian and Carnatic music. This love of music was a great source of peace for Kamaladevi in her later years.",
   "question": "Which of the following statements is\nNOT correct of her grandmother ?",
   "options": [
    "She believed that women should lead a secure life.",
@@ -4569,7 +4569,7 @@
   "set": "M",
   "qno": 123,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 128).\nThe richness of her childhood experience came from living a life, which embraced tradition on one hand and exposure to the world of change, of questioning and questing on the other. Her father’s progressive ideas, his involvement in bringing about change in the restricted Brahminical society, his encouragement of Kamaladevi to follow her own inclinations and yet give her an opportunity to study in a school and participate in all the social functions with which he was involved, as a Senior Revenue Official, gave her confidence. The example of her grandmother, who lived the life of a scholar and fearless woman, who travelled alone without any fear of any social disapproval or adverse consequences, was a fitting example to Kamaladevi, who later travelled all over the world, often risking her life. Girjabai, her mother was a dominant influence throughout her childhood and youth who set an example by overcoming all difficulties without a murmur. She discarded meaningless social customs and observances. She championed the cause of women. Her conviction was that a woman must educate herself, so that she could be independent and her insistence that Kamaladevi should not only study, but also participate in cultural activities and sports, enriched her daughter’s life. Kamaladevi went with her mother to Seva Sadan and saw her exhorting women even older than her to become literate. She heard her read to them from the newspapers, magazines and extracts from books by social reformers and nationalists, followed by discussions and saw their attitudes changing. Girjabai’s love for music was shared by Kamaladevi and she was encouraged to learn North Indian and Carnatic music. This love of music was a great source of peace for Kamaladevi in her later years.",
   "question": "Which of the following statements is\ncorrect about her mother ?",
   "options": [
    "She struggled through life smilingly.",
@@ -4594,7 +4594,7 @@
   "set": "M",
   "qno": 124,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 128).\nThe richness of her childhood experience came from living a life, which embraced tradition on one hand and exposure to the world of change, of questioning and questing on the other. Her father’s progressive ideas, his involvement in bringing about change in the restricted Brahminical society, his encouragement of Kamaladevi to follow her own inclinations and yet give her an opportunity to study in a school and participate in all the social functions with which he was involved, as a Senior Revenue Official, gave her confidence. The example of her grandmother, who lived the life of a scholar and fearless woman, who travelled alone without any fear of any social disapproval or adverse consequences, was a fitting example to Kamaladevi, who later travelled all over the world, often risking her life. Girjabai, her mother was a dominant influence throughout her childhood and youth who set an example by overcoming all difficulties without a murmur. She discarded meaningless social customs and observances. She championed the cause of women. Her conviction was that a woman must educate herself, so that she could be independent and her insistence that Kamaladevi should not only study, but also participate in cultural activities and sports, enriched her daughter’s life. Kamaladevi went with her mother to Seva Sadan and saw her exhorting women even older than her to become literate. She heard her read to them from the newspapers, magazines and extracts from books by social reformers and nationalists, followed by discussions and saw their attitudes changing. Girjabai’s love for music was shared by Kamaladevi and she was encouraged to learn North Indian and Carnatic music. This love of music was a great source of peace for Kamaladevi in her later years.",
   "question": "Study the following statements :\nA. Kamaladevi’s mother read to\nher from newspapers and\nmagazines.\nB. Music was a source of great\ncomfort to her.",
   "options": [
    "A is right and B is wrong.",
@@ -4619,7 +4619,7 @@
   "set": "M",
   "qno": 125,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 128).\nThe richness of her childhood experience came from living a life, which embraced tradition on one hand and exposure to the world of change, of questioning and questing on the other. Her father’s progressive ideas, his involvement in bringing about change in the restricted Brahminical society, his encouragement of Kamaladevi to follow her own inclinations and yet give her an opportunity to study in a school and participate in all the social functions with which he was involved, as a Senior Revenue Official, gave her confidence. The example of her grandmother, who lived the life of a scholar and fearless woman, who travelled alone without any fear of any social disapproval or adverse consequences, was a fitting example to Kamaladevi, who later travelled all over the world, often risking her life. Girjabai, her mother was a dominant influence throughout her childhood and youth who set an example by overcoming all difficulties without a murmur. She discarded meaningless social customs and observances. She championed the cause of women. Her conviction was that a woman must educate herself, so that she could be independent and her insistence that Kamaladevi should not only study, but also participate in cultural activities and sports, enriched her daughter’s life. Kamaladevi went with her mother to Seva Sadan and saw her exhorting women even older than her to become literate. She heard her read to them from the newspapers, magazines and extracts from books by social reformers and nationalists, followed by discussions and saw their attitudes changing. Girjabai’s love for music was shared by Kamaladevi and she was encouraged to learn North Indian and Carnatic music. This love of music was a great source of peace for Kamaladevi in her later years.",
   "question": "‘which embraced tradition’\nThe word ‘embraced’ here means",
   "options": [
    "disused",
@@ -4644,7 +4644,7 @@
   "set": "M",
   "qno": 126,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 128).\nThe richness of her childhood experience came from living a life, which embraced tradition on one hand and exposure to the world of change, of questioning and questing on the other. Her father’s progressive ideas, his involvement in bringing about change in the restricted Brahminical society, his encouragement of Kamaladevi to follow her own inclinations and yet give her an opportunity to study in a school and participate in all the social functions with which he was involved, as a Senior Revenue Official, gave her confidence. The example of her grandmother, who lived the life of a scholar and fearless woman, who travelled alone without any fear of any social disapproval or adverse consequences, was a fitting example to Kamaladevi, who later travelled all over the world, often risking her life. Girjabai, her mother was a dominant influence throughout her childhood and youth who set an example by overcoming all difficulties without a murmur. She discarded meaningless social customs and observances. She championed the cause of women. Her conviction was that a woman must educate herself, so that she could be independent and her insistence that Kamaladevi should not only study, but also participate in cultural activities and sports, enriched her daughter’s life. Kamaladevi went with her mother to Seva Sadan and saw her exhorting women even older than her to become literate. She heard her read to them from the newspapers, magazines and extracts from books by social reformers and nationalists, followed by discussions and saw their attitudes changing. Girjabai’s love for music was shared by Kamaladevi and she was encouraged to learn North Indian and Carnatic music. This love of music was a great source of peace for Kamaladevi in her later years.",
   "question": "‘an example by overcoming all\ndifficulties’\nThe word ‘overcoming’ means",
   "options": [
    "reaching",
@@ -4669,13 +4669,13 @@
   "set": "M",
   "qno": 127,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 128).\nThe richness of her childhood experience came from living a life, which embraced tradition on one hand and exposure to the world of change, of questioning and questing on the other. Her father’s progressive ideas, his involvement in bringing about change in the restricted Brahminical society, his encouragement of Kamaladevi to follow her own inclinations and yet give her an opportunity to study in a school and participate in all the social functions with which he was involved, as a Senior Revenue Official, gave her confidence. The example of her grandmother, who lived the life of a scholar and fearless woman, who travelled alone without any fear of any social disapproval or adverse consequences, was a fitting example to Kamaladevi, who later travelled all over the world, often risking her life. Girjabai, her mother was a dominant influence throughout her childhood and youth who set an example by overcoming all difficulties without a murmur. She discarded meaningless social customs and observances. She championed the cause of women. Her conviction was that a woman must educate herself, so that she could be independent and her insistence that Kamaladevi should not only study, but also participate in cultural activities and sports, enriched her daughter’s life. Kamaladevi went with her mother to Seva Sadan and saw her exhorting women even older than her to become literate. She heard her read to them from the newspapers, magazines and extracts from books by social reformers and nationalists, followed by discussions and saw their attitudes changing. Girjabai’s love for music was shared by Kamaladevi and she was encouraged to learn North Indian and Carnatic music. This love of music was a great source of peace for Kamaladevi in her later years.",
   "question": "‘living a life, which embraced\ntradition,\nWhich part of speech is the underlined\nword ?",
   "options": [
    "Adjective",
    "Adverb",
    "Pronoun",
-   "Determiner (55) M 128. Which two contradictory kinds of experience did Kamaladevi have in her childhood ? (1) Questioning and Questing (2) Tradition and Change (3) Childlike and Adult (4) Social and Individual"
+   "Determiner"
   ],
   "flags": [
    "merged-columns",
@@ -4698,7 +4698,7 @@
   "set": "M",
   "qno": 128,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 128).\nThe richness of her childhood experience came from living a life, which embraced tradition on one hand and exposure to the world of change, of questioning and questing on the other. Her father’s progressive ideas, his involvement in bringing about change in the restricted Brahminical society, his encouragement of Kamaladevi to follow her own inclinations and yet give her an opportunity to study in a school and participate in all the social functions with which he was involved, as a Senior Revenue Official, gave her confidence. The example of her grandmother, who lived the life of a scholar and fearless woman, who travelled alone without any fear of any social disapproval or adverse consequences, was a fitting example to Kamaladevi, who later travelled all over the world, often risking her life. Girjabai, her mother was a dominant influence throughout her childhood and youth who set an example by overcoming all difficulties without a murmur. She discarded meaningless social customs and observances. She championed the cause of women. Her conviction was that a woman must educate herself, so that she could be independent and her insistence that Kamaladevi should not only study, but also participate in cultural activities and sports, enriched her daughter’s life. Kamaladevi went with her mother to Seva Sadan and saw her exhorting women even older than her to become literate. She heard her read to them from the newspapers, magazines and extracts from books by social reformers and nationalists, followed by discussions and saw their attitudes changing. Girjabai’s love for music was shared by Kamaladevi and she was encouraged to learn North Indian and Carnatic music. This love of music was a great source of peace for Kamaladevi in her later years.",
   "question": "       ,  -        ",
   "options": [
    "               ",
@@ -4726,7 +4726,7 @@
   "set": "M",
   "qno": 129,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 129 to 135).\nThe goal of independence was achieved in India through a prolonged struggle, during which, the far-sightedness of the leaders of the freedom movement resulted in giving a final shape to our social and economic goals to be achieved after freedom. This vision imagined to build a self-reliant nation through maximum utilization of the resources in men and materials, and the establishment of a noble and liberal society. It has been an article of faith amongst the policy planners in India that while economic strength determined the scope and quality of political freedom for millions, the quality of freedom depends on increased work and production in factories. It leads to just and equal distribution of wealth among the people so that the poor can also enjoy the benefit of freedom. This, it is recognized, is possible only through increased employment opportunities in the society. In human terms, democracy means availability of equal opportunities to all the people irrespective of caste, creed, sex and religion to develop their personalities. It means access to education in Arts, Science and Humanities and also awareness of our age old values and traditions. It needs to be emphasized that the Indian policy has been based on a concern for the individual not only as a worker working for the economic development of the society but also as an end in itself. In the Indian context, the concept of national development goes far beyond economic growth; it is concerned with the creation of a nation united in one purpose, of people speaking different languages, professing different religions and rooted in a variety of cultures.",
   "question": "Our leaders’ vision of independent\nIndia was based on",
   "options": [
    "boycott of foreign goods",
@@ -4751,7 +4751,7 @@
   "set": "M",
   "qno": 130,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 129 to 135).\nThe goal of independence was achieved in India through a prolonged struggle, during which, the far-sightedness of the leaders of the freedom movement resulted in giving a final shape to our social and economic goals to be achieved after freedom. This vision imagined to build a self-reliant nation through maximum utilization of the resources in men and materials, and the establishment of a noble and liberal society. It has been an article of faith amongst the policy planners in India that while economic strength determined the scope and quality of political freedom for millions, the quality of freedom depends on increased work and production in factories. It leads to just and equal distribution of wealth among the people so that the poor can also enjoy the benefit of freedom. This, it is recognized, is possible only through increased employment opportunities in the society. In human terms, democracy means availability of equal opportunities to all the people irrespective of caste, creed, sex and religion to develop their personalities. It means access to education in Arts, Science and Humanities and also awareness of our age old values and traditions. It needs to be emphasized that the Indian policy has been based on a concern for the individual not only as a worker working for the economic development of the society but also as an end in itself. In the Indian context, the concept of national development goes far beyond economic growth; it is concerned with the creation of a nation united in one purpose, of people speaking different languages, professing different religions and rooted in a variety of cultures.",
   "question": "In addition to economic growth our\nsociety, as a consequence, also needs",
   "options": [
    "development of countryside.",
@@ -4776,7 +4776,7 @@
   "set": "M",
   "qno": 131,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 129 to 135).\nThe goal of independence was achieved in India through a prolonged struggle, during which, the far-sightedness of the leaders of the freedom movement resulted in giving a final shape to our social and economic goals to be achieved after freedom. This vision imagined to build a self-reliant nation through maximum utilization of the resources in men and materials, and the establishment of a noble and liberal society. It has been an article of faith amongst the policy planners in India that while economic strength determined the scope and quality of political freedom for millions, the quality of freedom depends on increased work and production in factories. It leads to just and equal distribution of wealth among the people so that the poor can also enjoy the benefit of freedom. This, it is recognized, is possible only through increased employment opportunities in the society. In human terms, democracy means availability of equal opportunities to all the people irrespective of caste, creed, sex and religion to develop their personalities. It means access to education in Arts, Science and Humanities and also awareness of our age old values and traditions. It needs to be emphasized that the Indian policy has been based on a concern for the individual not only as a worker working for the economic development of the society but also as an end in itself. In the Indian context, the concept of national development goes far beyond economic growth; it is concerned with the creation of a nation united in one purpose, of people speaking different languages, professing different religions and rooted in a variety of cultures.",
   "question": "Study the following statements :\nA. Along with economic growth, we\nalso want to develop a united\nnation with one aim.\nB. A noble and liberal society\ndepends entirely on economic\nwealth.",
   "options": [
    "A is right and B is wrong.",
@@ -4801,7 +4801,7 @@
   "set": "M",
   "qno": 132,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 129 to 135).\nThe goal of independence was achieved in India through a prolonged struggle, during which, the far-sightedness of the leaders of the freedom movement resulted in giving a final shape to our social and economic goals to be achieved after freedom. This vision imagined to build a self-reliant nation through maximum utilization of the resources in men and materials, and the establishment of a noble and liberal society. It has been an article of faith amongst the policy planners in India that while economic strength determined the scope and quality of political freedom for millions, the quality of freedom depends on increased work and production in factories. It leads to just and equal distribution of wealth among the people so that the poor can also enjoy the benefit of freedom. This, it is recognized, is possible only through increased employment opportunities in the society. In human terms, democracy means availability of equal opportunities to all the people irrespective of caste, creed, sex and religion to develop their personalities. It means access to education in Arts, Science and Humanities and also awareness of our age old values and traditions. It needs to be emphasized that the Indian policy has been based on a concern for the individual not only as a worker working for the economic development of the society but also as an end in itself. In the Indian context, the concept of national development goes far beyond economic growth; it is concerned with the creation of a nation united in one purpose, of people speaking different languages, professing different religions and rooted in a variety of cultures.",
   "question": "‘while economic strength determined\nthe scope’\nThe word ‘determined’ means",
   "options": [
    "established",
@@ -4826,7 +4826,7 @@
   "set": "M",
   "qno": 133,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 129 to 135).\nThe goal of independence was achieved in India through a prolonged struggle, during which, the far-sightedness of the leaders of the freedom movement resulted in giving a final shape to our social and economic goals to be achieved after freedom. This vision imagined to build a self-reliant nation through maximum utilization of the resources in men and materials, and the establishment of a noble and liberal society. It has been an article of faith amongst the policy planners in India that while economic strength determined the scope and quality of political freedom for millions, the quality of freedom depends on increased work and production in factories. It leads to just and equal distribution of wealth among the people so that the poor can also enjoy the benefit of freedom. This, it is recognized, is possible only through increased employment opportunities in the society. In human terms, democracy means availability of equal opportunities to all the people irrespective of caste, creed, sex and religion to develop their personalities. It means access to education in Arts, Science and Humanities and also awareness of our age old values and traditions. It needs to be emphasized that the Indian policy has been based on a concern for the individual not only as a worker working for the economic development of the society but also as an end in itself. In the Indian context, the concept of national development goes far beyond economic growth; it is concerned with the creation of a nation united in one purpose, of people speaking different languages, professing different religions and rooted in a variety of cultures.",
   "question": "‘our social and economic goal’\nPart of speech of the underlined word\nis",
   "options": [
    "Pronoun",
@@ -4853,7 +4853,7 @@
   "set": "M",
   "qno": 134,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 129 to 135).\nThe goal of independence was achieved in India through a prolonged struggle, during which, the far-sightedness of the leaders of the freedom movement resulted in giving a final shape to our social and economic goals to be achieved after freedom. This vision imagined to build a self-reliant nation through maximum utilization of the resources in men and materials, and the establishment of a noble and liberal society. It has been an article of faith amongst the policy planners in India that while economic strength determined the scope and quality of political freedom for millions, the quality of freedom depends on increased work and production in factories. It leads to just and equal distribution of wealth among the people so that the poor can also enjoy the benefit of freedom. This, it is recognized, is possible only through increased employment opportunities in the society. In human terms, democracy means availability of equal opportunities to all the people irrespective of caste, creed, sex and religion to develop their personalities. It means access to education in Arts, Science and Humanities and also awareness of our age old values and traditions. It needs to be emphasized that the Indian policy has been based on a concern for the individual not only as a worker working for the economic development of the society but also as an end in itself. In the Indian context, the concept of national development goes far beyond economic growth; it is concerned with the creation of a nation united in one purpose, of people speaking different languages, professing different religions and rooted in a variety of cultures.",
   "question": "‘In the Indian context, the concept of’\nThe word ‘concept’ means",
   "options": [
    "Curiosity",
@@ -4878,13 +4878,13 @@
   "set": "M",
   "qno": 135,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 129 to 135).\nThe goal of independence was achieved in India through a prolonged struggle, during which, the far-sightedness of the leaders of the freedom movement resulted in giving a final shape to our social and economic goals to be achieved after freedom. This vision imagined to build a self-reliant nation through maximum utilization of the resources in men and materials, and the establishment of a noble and liberal society. It has been an article of faith amongst the policy planners in India that while economic strength determined the scope and quality of political freedom for millions, the quality of freedom depends on increased work and production in factories. It leads to just and equal distribution of wealth among the people so that the poor can also enjoy the benefit of freedom. This, it is recognized, is possible only through increased employment opportunities in the society. In human terms, democracy means availability of equal opportunities to all the people irrespective of caste, creed, sex and religion to develop their personalities. It means access to education in Arts, Science and Humanities and also awareness of our age old values and traditions. It needs to be emphasized that the Indian policy has been based on a concern for the individual not only as a worker working for the economic development of the society but also as an end in itself. In the Indian context, the concept of national development goes far beyond economic growth; it is concerned with the creation of a nation united in one purpose, of people speaking different languages, professing different religions and rooted in a variety of cultures.",
   "question": "The Independence was achieved in\nIndia",
   "options": [
    "through a long struggle",
    "by self-reliant leadership",
    "through violent means",
-   "by making use of every resource available P-II (57) Directions : Answer the following questions by selecting the most appropriate options."
+   "by making use of every resource available"
   ],
   "flags": [],
   "source": "bbox",
@@ -4959,7 +4959,7 @@
    "Discriminating between intonation compounds",
    "Discriminating between phonemes",
    "Recognising prominent details",
-   "Recognising the topic M"
+   "Recognising the topic"
   ],
   "flags": [],
   "source": "bbox",
@@ -5259,7 +5259,7 @@
    "knowing the rules of a grammatical item.",
    "knowing how to do a grammatical item.",
    "knowing the ideas and concepts in learning.",
-   "knowing to use a dictionary P-II (59)  – V  – II  M  :   – V .. 121  150)           – II              (.. 121  128 )                                                             – “       –     !                                  -       ,        ,              ,                ,             -   ,                      , -                               ,              - ?    ,   ,                -              ? ”                                    ,      ,                                                              – “    !                 ,     -            ,                                  ,           ”"
+   "knowing to use a dictionary"
   ],
   "flags": [
    "odd-chars",

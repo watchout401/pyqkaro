@@ -109,7 +109,7 @@
   "qno": 5,
   "part": "I",
   "context": null,
-  "question": "Children modify their mental schemas when they encounter new infromation. In Jean Piaget's\nterms, this process is called",
+  "question": "Children modify their mental schemas when they encounter new information. In Jean Piaget's\nterms, this process is called",
   "options": [
    "Imitation",
    "Accommodation",
@@ -184,7 +184,7 @@
   "qno": 8,
   "part": "I",
   "context": null,
-  "question": "Thecorrect squence of levels of moral development according to Lawrence Kohlberg is :",
+  "question": "Thecorrect sequence of levels of moral development according to Lawrence Kohlberg is :",
   "options": [
    "Pre-conventional, Conventional, Post-conventional",
    "Pre-conventional, Non-conventional, Post-conventional",
@@ -389,7 +389,7 @@
    "considered irrelevant to the teaching-learning process.",
    "valued and considered important for teaching-learning process.",
    "ignored and avoided to be included in teaching-learning process.",
-   "considered ‘inferior’ than socio-cultural knowledge carried by other studetns."
+   "considered ‘inferior’ than socio-cultural knowledge carried by other students."
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -734,7 +734,7 @@
   "qno": 30,
   "part": "I",
   "context": null,
-  "question": "Which of the following skill should notbe promoted among students ?",
+  "question": "Which of the following skill should not be promoted among students ?",
   "options": [
    "Metacognition",
    "Reflection",
@@ -759,7 +759,7 @@
   "qno": 31,
   "part": "II",
   "context": null,
-  "question": "IfA and B are digits and\n623\n-41A\nBos\nthen which of the following is true ?",
+  "question": "If A and B are digits and 623 − 41A = B08, then which of the following is true ?",
   "options": [
    "A=5,B=2",
    "A=1,B=2",
@@ -837,9 +837,9 @@
   "question": "Latheef wrote numbers 2 to 50 on a sheet of paper. He encircled 2 and struck of all multiples of\n2. Then, he encircled the least number which was not encircled or struck off. Then, he struck of\nall multiples of that least number, He repeats this process until all the numbers are over. Then,\n|. 17 is encircled.\nll. 17 is a prime number.\nNow, which of the following options is correct ?",
   "options": [
    "Lis true and II is a correct explanation for it.",
-   "| is not true, but Il is true.",
-   "| is true, but II is not a correct explanation for it.",
-   "| is not true and Il is not a correct explanation for it."
+   "is not true, but Il is true.",
+   "is true, but II is not a correct explanation for it.",
+   "is not true and Il is not a correct explanation for it."
   ],
   "flags": [
    "ocr-noise"
@@ -991,7 +991,7 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "The following letters represent money :\nA=2 10.00; B= 220.00; C=25.00;\nD=22.00;E=20.50.\nWhich of the following combination is not equal to 45.50 ?",
+  "question": "The following letters represent money : A = ₹10.00; B = ₹20.00; C = ₹5.00; D = ₹2.00; E = ₹0.50. Which of the following combination is not equal to ₹45.50 ?",
   "options": [
    "A=4,B=0,C=0,D=2,E=3",
    "A=0,B=2,C=1,D=0,E=1",
@@ -1120,7 +1120,7 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "Identify the next two entries in the following pattern :\n1,273,.F, 5; 6.7) EOI. n 5",
+  "question": "Identify the next two entries in the following pattern : 1, 2, 3, F, 5, 6, 7, E, 9, 10, ____ , ____",
   "options": [
    "11, T",
    "T, 12",
@@ -1170,7 +1170,7 @@
   "qno": 47,
   "part": "II",
   "context": null,
-  "question": "Ateacher asks a child to draw a quadrilateral and then to convert it into a parallelogram. The\nchild is able to do it. At which level of Van-Hiele’s theory of geometric thinking is the child ?",
+  "question": "A teacher asks a child to draw a quadrilateral and then to convert it into a parallelogram. The\nchild is able to do it. At which level of Van-Hiele’s theory of geometric thinking is the child ?",
   "options": [
    "Axiomatic",
    "Visualization",
@@ -1277,7 +1277,7 @@
    "It is more important to know how to develop mathematical thinking and ability to handle abstractions in children than to focus on how much mathematics a child knows.",
    "Mathematics education should focus on including only those topics in Mathematics curriculum which are useful in daily life.",
    "Mathematics is useful in daily life hence solving problems in mathematics will mathematize the child’s mind.",
-   "Itis important to know how to solve various problems in mathematics, hence focus should be on including maximum topics in mathematics curriculum."
+   "It is important to know how to solve various problems in mathematics, hence focus should be on including maximum topics in mathematics curriculum."
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1297,7 +1297,7 @@
   "qno": 52,
   "part": "II",
   "context": null,
-  "question": "Achild solved the problem on addition of fractions in the following way :\n1.1.2\nogee\n2\nWhich of the following is least appropriate in the given context ?",
+  "question": "A child solved the problem on addition of fractions in the following way :\n1.1.2\nogee\n2\nWhich of the following is least appropriate in the given context ?",
   "options": [
    "The child does not know the algorithm of addition of two fractions.",
    "The child does not know how to find L.C.M.",
@@ -1399,10 +1399,10 @@
   "context": null,
   "question": "The contrapositive of the statement “If 10 is greater than 7, then 11 is greater than 8 is”",
   "options": [
-   "If 11 is greater than 8, then 10 is greater than",
-   "If 11 is not greater than 8, then 10 is not greater than",
-   "If 11 is not greater than 8, then 10 is greater than",
-   "If 11 is greater than 8, then 10 is not greater than"
+   "If 11 is greater than 8, then 10 is greater than 7.",
+   "If 11 is not greater than 8, then 10 is not greater than 7.",
+   "If 11 is not greater than 8, then 10 is greater than 7.",
+   "If 11 is greater than 8, then 10 is not greater than 7."
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1631,7 +1631,7 @@
   "qno": 65,
   "part": "III",
   "context": null,
-  "question": "The sanitation facilites created by the Sulabh are used by over 10 million people everyday.\nWho is the founder of Sulabh International ?",
+  "question": "The sanitation facilities created by the Sulabh are used by over 10 million people everyday.\nWho is the founder of Sulabh International ?",
   "options": [
    "Bindeshwar Pathak",
    "Vinoba Bhave",
@@ -1683,7 +1683,7 @@
   "context": null,
   "question": "An EVS teacher of class V asked the students to list the anthropogenic causes of earthquake.\nRavi wrote the correct cause as",
   "options": [
-   "Voleanic eruption",
+   "Volcanic eruption",
    "Mining activities",
    "Movement of tectonic plates",
    "Landslide induced earthquake"
@@ -2122,7 +2122,7 @@
   "qno": 84,
   "part": "III",
   "context": null,
-  "question": "Gopaba asks students to bring rose flowers to teach the process of making Gulkand. Hetal\ncomplains to Gopaba that Rashi has stolen rose from the neighbouring house. What should\nGopaba do ?\nA. He should teach the students the process of making Gulkand.\nB. He should make a plan to develop a school garden with the help of gardener\nto plant flowering plants.\nC. He should make a plan to develop a school garden with the help of students\nto plant flowering plants.\nD. He should ask Hetal to plant a rose plant in school garden and take its care\nuntill it flowers.",
+  "question": "Gopaba asks students to bring rose flowers to teach the process of making Gulkand. Hetal\ncomplains to Gopaba that Rashi has stolen rose from the neighbouring house. What should\nGopaba do ?\nA. He should teach the students the process of making Gulkand.\nB. He should make a plan to develop a school garden with the help of gardener\nto plant flowering plants.\nC. He should make a plan to develop a school garden with the help of students\nto plant flowering plants.\nD. He should ask Hetal to plant a rose plant in school garden and take its care\nuntil it flowers.",
   "options": [
    "AandB",
    "A and C",
@@ -2282,7 +2282,7 @@
   "qno": 90,
   "part": "III",
   "context": null,
-  "question": "The most appropriate strategy for teaching water availability and its reuse or recycling in EVS\ncanbe",
+  "question": "The most appropriate strategy for teaching water availability and its reuse or recycling in EVS\ncan be",
   "options": [
    "Discussion",
    "Projects and discussion",
@@ -2533,8 +2533,8 @@
   "set": "Morning",
   "qno": 100,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nItis the loveliest gift of all.",
-  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. _____ 13\nAccording to the poet the best gift is the gift of _____ P",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation.\nThe gift of knowledge, they say\nIt is the loveliest gift of all.\nLet us offer this gift\nTo those whose needs are small.\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed.",
+  "question": "According to the poet the best gift is the gift of _____",
   "options": [
    "wealth",
    "customs",
@@ -2558,8 +2558,8 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nItis the loveliest gift of all.",
-  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. _____ 13\nWhich of the following is the main idea of this poem?",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation.\nThe gift of knowledge, they say\nIt is the loveliest gift of all.\nLet us offer this gift\nTo those whose needs are small.\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed.",
+  "question": "Which of the following is the main idea of this poem?",
   "options": [
    "To spread light amongst people",
    "To spread literacy",
@@ -2583,8 +2583,8 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nIt is the loveliest gift of all.",
-  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. 13\nThe inability to read or write is known as",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation.\nThe gift of knowledge, they say\nIt is the loveliest gift of all.\nLet us offer this gift\nTo those whose needs are small.\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. 13",
+  "question": "The inability to read or write is known as",
   "options": [
    "famine",
    "ignorance",
@@ -2608,8 +2608,8 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nItis the loveliest gift of all.",
-  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. _____ 13\nAccording to the poet, which of the following statements is not true ?",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation.\nThe gift of knowledge, they say\nIt is the loveliest gift of all.\nLet us offer this gift\nTo those whose needs are small.\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed.",
+  "question": "According to the poet, which of the following statements is not true ?",
   "options": [
    "We should teach at least one person.",
    "We should advertise about our coaching centres.",
@@ -2633,8 +2633,8 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nItis the loveliest gift of all.",
-  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. _____ 13\n‘deed’ in line 13 relates to something that you",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation.\nThe gift of knowledge, they say\nIt is the loveliest gift of all.\nLet us offer this gift\nTo those whose needs are small.\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed.",
+  "question": "‘deed’ in line 13 relates to something that you",
   "options": [
    "speak",
    "write",
@@ -2658,8 +2658,8 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation. _____ 5\nThe gift of knowledge, they say\nIt is the loveliest gift of all.",
-  "question": "Let us offer this gift\nTo those whose needs are small. _____ 9\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. 13\nThe rhyme pattern in the second stanza is",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation.\nThe gift of knowledge, they say\nIt is the loveliest gift of all.\nLet us offer this gift\nTo those whose needs are small.\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. 13",
+  "question": "The rhyme pattern in the second stanza is",
   "options": [
    "abeb",
    "abab",
@@ -2811,7 +2811,7 @@
   "qno": 111,
   "part": "IV",
   "context": null,
-  "question": "What is nottrue about errors in the following statement?",
+  "question": "What is not true about errors in the following statement?",
   "options": [
    "Errors hinder the language learning process.",
    "Errors are not always bad.",
@@ -2888,10 +2888,10 @@
   "context": null,
   "question": "Which of the following statement is not true?\nLiterature should be used with students because",
   "options": [
-   "itis very motivating.",
-   "itis not found in the syllabus.",
+   "it is very motivating.",
+   "it is not found in the syllabus.",
    "it helps students to understand another culture.",
-   "itis the basis for language acquisition."
+   "it is the basis for language acquisition."
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -3036,7 +3036,7 @@
   "qno": 120,
   "part": "IV",
   "context": null,
-  "question": "In aclassroom based on emergent literacy approach, children should use",
+  "question": "In a classroom based on emergent literacy approach, children should use",
   "options": [
    "conventional primers.",
    "interact with different kinds of written and spoken material.",

@@ -134,12 +134,12 @@
   "qno": 6,
   "part": "I",
   "context": null,
-  "question": "_____—s was used by Jean Piaget to describe cognitive mental concepts.",
+  "question": "_____ was used by Jean Piaget to describe cognitive mental concepts.",
   "options": [
    "Scaffolding",
    "Object Permanence",
    "Schema",
-   "Zone of Proximal Development at yan site fare art dara ae aaa Fave"
+   "Zone of Proximal Development"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -359,7 +359,7 @@
   "qno": 15,
   "part": "I",
   "context": null,
-  "question": "In order to assess critical thinking among students, which of the following should be choosen\nby a teacher ?",
+  "question": "In order to assess critical thinking among students, which of the following should be chosen\nby a teacher ?",
   "options": [
    "Open-ended questions requiring divergent thinking.",
    "Questions requiring ‘yes’ or ‘no’ answers.",
@@ -761,7 +761,7 @@
   "qno": 31,
   "part": "II",
   "context": null,
-  "question": "Alibrary has 5690 books. 425 books were issued to students on Monday and 273 new books\nwere deposited in the library on the same day. What is the number of books now present in the\nlibrary ?",
+  "question": "A library has 5690 books. 425 books were issued to students on Monday and 273 new books were deposited in the library on the same day. What is the number of books now present in the library ?",
   "options": [
    "5842",
    "5822",
@@ -786,7 +786,7 @@
   "qno": 32,
   "part": "II",
   "context": null,
-  "question": "How many + are there in 3 2",
+  "question": "How many 1/12 are there in 1/3 ?",
   "options": [
    "6",
    "4",
@@ -811,7 +811,7 @@
   "qno": 33,
   "part": "II",
   "context": null,
-  "question": "Anumber is larger than half of 80. It is more than 4 tens and less than 6 tens. The sum of its\ndigits is 6. Its tens digit is double the ones digit. What is the number ?",
+  "question": "A number is larger than half of 80. It is more than 4 tens and less than 6 tens. The sum of its digits is 6. Its tens digit is double the ones digit. What is the number ?",
   "options": [
    "46",
    "51",
@@ -890,10 +890,10 @@
   "context": null,
   "question": "In which of the following divisions, will the remainder be more than the remainder you get when\nyou divide 176 by 3 ?",
   "options": [
-   "173+5",
-   "17424",
-   "175+3",
-   "176=2"
+   "173 ÷ 5",
+   "174 ÷ 4",
+   "175 ÷ 3",
+   "176 ÷ 2"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1019,7 +1019,7 @@
   "qno": 41,
   "part": "II",
   "context": null,
-  "question": "Look at the following table :\nStation _____ Train 1 Train 2 Train 3\nPatna (Departure) 17:42 _____ 20:45 _____ 21:10\nKolkata (Arrival) _____ 3:32 _____ 5:15 _____ 6:55\n(next day)\nWhich train takes the least time to reach Kolkata from Patna ?",
+  "question": "Look at the following table : Patna (Departure): Train 1 at 17:42, Train 2 at 20:45, Train 3 at 21:10; Kolkata (Arrival, next day): Train 1 at 3:32, Train 2 at 5:15, Train 3 at 6:55. Which train takes the least time to reach Kolkata from Patna ?",
   "options": [
    "Train 1",
    "Train 2",
@@ -1044,7 +1044,7 @@
   "qno": 42,
   "part": "II",
   "context": null,
-  "question": "800cm+80m+8km=",
+  "question": "800 cm + 80 m + 8 km =",
   "options": [
    "88m",
    "8008 m",
@@ -1071,10 +1071,10 @@
   "context": null,
   "question": "A drum contains 263 L 520 mL of oil. This oil is filled into 45 containers each of equal size.\nHow much oil is there in 25 such containers ?",
   "options": [
-   "144-6L",
-   "146-4 L",
-   "142-8L",
-   "150-5 L"
+   "144.6 L",
+   "146.4 L",
+   "142.8 L",
+   "150.5 L"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1094,12 +1094,12 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "The rate list of spices is given below :\nSpices _____ Price per kg\nCoriander _____ = 270\nCloves _____ = 550\nCumin _____ = 190\nCardamom _____ 2950\nBlack pepper _____ 2480\nWhich of the following is not correct ?",
+  "question": "The rate list of spices is given below : Coriander: ₹270 per kg; Cloves: ₹550 per kg; Cumin: ₹190 per kg; Cardamom: ₹950 per kg; Black pepper: ₹480 per kg. Which of the following is not correct ?",
   "options": [
    "Cardamom’s price (per kg) is five times of cumin’s price (per kg).",
    "Coriander’s price (per kg) is almost half of clove’s price (per kg).",
    "Clove's price (per kg) is exact three times of cumin’s price (per kg).",
-   "Clove's price (per kg) is only 2 70 costlier than price of black pepper (per kg)."
+   "Clove’s price (per kg) is only ₹70 costlier than price of black pepper (per kg)."
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1301,7 +1301,7 @@
   "qno": 52,
   "part": "II",
   "context": null,
-  "question": "Achild in a primary mathematics class says that :\n“| have 3 pencils”, “| have 5 coloured pens”, “I have 1 sister’.\nThe child is referring to",
+  "question": "A child in a primary mathematics class says that :\n“| have 3 pencils”, “| have 5 coloured pens”, “I have 1 sister’.\nThe child is referring to",
   "options": [
    "Numerals",
    "Cardinal numbers",
@@ -1555,7 +1555,7 @@
   "qno": 62,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements about “Khejadi” tree :\nA. This tree is found mainly in desert areas.\nB. Itdoes not need much water to grow.\nC._ Its bark is used to make medicines and its wood is not affected by insects.\nD. Its trunk can store water and the people use thin pipe to drink it.\nE. Itis nota shady tree.\nThe correct statements are",
+  "question": "Consider the following statements about “Khejadi” tree :\nA. This tree is found mainly in desert areas.\nB. Itdoes not need much water to grow.\nC._ Its bark is used to make medicines and its wood is not affected by insects.\nD. Its trunk can store water and the people use thin pipe to drink it.\nE. It is not a shady tree.\nThe correct statements are",
   "options": [
    "A, Band C",
    "B, C andD",
@@ -2213,7 +2213,7 @@
   "qno": 88,
   "part": "III",
   "context": null,
-  "question": "Which of the following will be effective in breaking ‘subject boundaries’ related to a problem or\naconcern in EVS ?",
+  "question": "Which of the following will be effective in breaking ‘subject boundaries’ related to a problem or\na concern in EVS ?",
   "options": [
    "Group discussions",
    "Demonstrations",
@@ -2287,7 +2287,7 @@
   "set": "Morning",
   "qno": 91,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n41. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of munciple\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nteach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of muncipal solid, wet and construction wastes can\ngenerate nearly = 30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nTeport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n1. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of municipal\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nreach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of municipal solid, wet and construction wastes can\ngenerate nearly ₹30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nreport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
   "question": "The purpose of the report on status of muncipal waste in India is to",
   "options": [
    "highlight civil society's failure in tackling the challenge posed by municipal waste.",
@@ -2312,7 +2312,7 @@
   "set": "Morning",
   "qno": 92,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n41. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of munciple\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nteach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of muncipal solid, wet and construction wastes can\ngenerate nearly = 30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nTeport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n1. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of municipal\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nreach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of municipal solid, wet and construction wastes can\ngenerate nearly ₹30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nreport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
   "question": "What is the percentage of dry waste in solid waste generated daily ?",
   "options": [
    "46%",
@@ -2337,7 +2337,7 @@
   "set": "Morning",
   "qno": 93,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n41. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of munciple\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nteach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of muncipal solid, wet and construction wastes can\ngenerate nearly = 30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nTeport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n1. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of municipal\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nreach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of municipal solid, wet and construction wastes can\ngenerate nearly ₹30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nreport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
   "question": "According to the report, dumping of recyalables should be avoided because it",
   "options": [
    "is the only cause of airborne diseases.",
@@ -2365,7 +2365,7 @@
   "set": "Morning",
   "qno": 94,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n41. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of munciple\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nteach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of muncipal solid, wet and construction wastes can\ngenerate nearly = 30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nTeport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n1. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of municipal\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nreach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of municipal solid, wet and construction wastes can\ngenerate nearly ₹30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nreport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
   "question": "According to the report, a major share of the dry waste is",
   "options": [
    "concrete",
@@ -2390,7 +2390,7 @@
   "set": "Morning",
   "qno": 95,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n41. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of munciple\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nteach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of muncipal solid, wet and construction wastes can\ngenerate nearly = 30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nTeport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n1. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of municipal\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nreach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of municipal solid, wet and construction wastes can\ngenerate nearly ₹30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nreport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
   "question": "Identify the statement which is not true.",
   "options": [
    "The report has recommended tax on dumping waste.",
@@ -2415,7 +2415,7 @@
   "set": "Morning",
   "qno": 96,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n41. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of munciple\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nteach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of muncipal solid, wet and construction wastes can\ngenerate nearly = 30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nTeport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n1. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of municipal\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nreach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of municipal solid, wet and construction wastes can\ngenerate nearly ₹30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nreport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
   "question": "The word, ‘prevented’ as used in para 1 means",
   "options": [
    "Shunned",
@@ -2440,7 +2440,7 @@
   "set": "Morning",
   "qno": 97,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n41. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of munciple\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nteach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of muncipal solid, wet and construction wastes can\ngenerate nearly = 30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nTeport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n1. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of municipal\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nreach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of municipal solid, wet and construction wastes can\ngenerate nearly ₹30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nreport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
   "question": "The word opposite in meaning to the word ‘spurt’ as used in para 4 is",
   "options": [
    "Failure",
@@ -2465,7 +2465,7 @@
   "set": "Morning",
   "qno": 98,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n41. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of munciple\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nteach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of muncipal solid, wet and construction wastes can\ngenerate nearly = 30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nTeport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n1. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of municipal\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nreach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of municipal solid, wet and construction wastes can\ngenerate nearly ₹30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nreport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.",
   "question": "The word ‘complete’ in “ The ministry has recommended complete ban _____ \"is alan",
   "options": [
    "Adverb",
@@ -2492,7 +2492,7 @@
   "set": "Morning",
   "qno": 99,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n41. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of munciple\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nteach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of muncipal solid, wet and construction wastes can\ngenerate nearly = 30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nTeport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.\nWhich part of the following sentence contains an error ?",
+  "context": "Directions : Read the passage given below and answer the questions by choosing the\nbest/most appropriate options :\n1. New Delhi: Highlighting how a large share of municipal waste can be prevented from getting\ndumped at landfills by recycling them, a report prepared by the housing and urban\ndevelopment ministry has recommended complete ban on disposal of recyclables at such\nsites. It has also recommended State pollution control boards and urban development and\nindustry departments to introduce a tax for dumping of all municipal waste in landfills.\n2. The report comes at a time when cities are struggling to get rid of mountains of municipal\nwastes, including the three such big legacy dump sites in Delhi. Cities are also finding it difficult\nto find new landfill sites.\n3. The report titled ‘Circular Economy in Municipal Solid and Liquid Waste’ said : “Disposing of\nrecyclables in landfills/dump sites not only leads to loss of valued resources but also causes\nenvironment pollution.” It has also recommended that the government should reduce the GST\nand other taxes on products made from recycled materials to 5% to encourage recycling of\nwaste.\n4. The report prepared by experts from the IITs, reputed research institutes and government\nentities gains importance as a large share of untreated and unprocessed municipal wastes\nreach dump yards or get into waterbodies and pose a major crisis amid a spurt in urbanisation\nwith little planning to tackle such challenges.\n5. It has estimated that proper treatment of municipal solid, wet and construction wastes can\ngenerate nearly ₹30,000 crore revenue per annum and create employment opportunities for\nmore than one crore people by 2025. Currently, India generates approximately 1.4 lakh tonnes\nof solid waste daily and 35% of this is dry waste. A major share of the dry waste is plastic. The\nreport says that approximately 26,000 tonnes of plastic waste is generated daily and out of this\nonly 15,600 tonnes is recycled. Around 9,400 tonnes is left uncollected and these go to the\nlandfills or water bodies.\nWhich part of the following sentence contains an error ?",
   "question": "The jar contains _____ fewer than\n(a) _____ (b)\n20 litres of clean potable water\n(co) _____ (d)",
   "options": [
    "(d)",
@@ -2520,8 +2520,8 @@
   "set": "Morning",
   "qno": 100,
   "part": "IV",
-  "context": "Directions : Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf's a flower,\nBut only so an hour. _____ 4\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.",
-  "question": "Nothing gold can stay. _____ 8\nThe main idea conveyed in the poem is that",
+  "context": "Directions : Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf's a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
+  "question": "The main idea conveyed in the poem is that",
   "options": [
    "nature is a great source of joy.",
    "nothing precious can last forever.",
@@ -2545,8 +2545,8 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions ; Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour. _____ 4\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.",
-  "question": "Nothing gold can stay. _____ 8\nNature in the first stanza is described as a mother",
+  "context": "Directions ; Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
+  "question": "Nature in the first stanza is described as a mother",
   "options": [
    "doing her best to empower her young ones.",
    "who is mesmerised by the beauty of her young ones.",
@@ -2570,8 +2570,8 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf's a flower,\nBut only so an hour. _____ 4\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.",
-  "question": "Nothing gold can stay. _____ 8\nThe image of the flower which lasts an hour is suggestive of",
+  "context": "Directions : Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf's a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
+  "question": "The image of the flower which lasts an hour is suggestive of",
   "options": [
    "transitoriness of beauty.",
    "nature’s marvellous creation.",
@@ -2597,8 +2597,8 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions ; Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour. _____ 4\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.",
-  "question": "Nothing gold can stay. _____ 8\nWhat idea links the natural world and the human world ?",
+  "context": "Directions ; Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
+  "question": "What idea links the natural world and the human world ?",
   "options": [
    "Inevitability of sorrow",
    "The overpowering effect of beauty",
@@ -2622,8 +2622,8 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf's a flower,\nBut only so an hour. _____ 4\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.",
-  "question": "Nothing gold can stay. _____ 8\nIdentify and name the figure of speech used in, ‘Nothing gold can stay’.",
+  "context": "Directions : Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf's a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
+  "question": "Identify and name the figure of speech used in, ‘Nothing gold can stay’.",
   "options": [
    "Metonymy",
    "Metaphor",
@@ -2649,8 +2649,8 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions ; Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour. _____ 4\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.",
-  "question": "Nothing gold can stay. _____ 8\nWhich figure of speech has been used in the line, ‘Her hardest hue to hold’ ?",
+  "context": "Directions ; Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
+  "question": "Which figure of speech has been used in the line, ‘Her hardest hue to hold’ ?",
   "options": [
    "Simile",
    "Metaphor",

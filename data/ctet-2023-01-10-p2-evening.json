@@ -61,7 +61,7 @@
   "context": null,
   "question": "Children learn their societal role through the processes of :",
   "options": [
-   "_ socialization and acculturation",
+   "socialization and acculturation",
    "assimilation and accommodation",
    "adaptation and accommodation",
    "adaptation and acculturation"
@@ -213,7 +213,7 @@
   "context": null,
   "question": "In a child-centered classroom, the teacher :",
   "options": [
-   "| Classifies the learners on the basis of their abilities",
+   "Classifies the learners on the basis of their abilities",
    "Uses fear as a mechanism to elicit desirable behavior from the learners",
    "Considers herself/himself as the ultimate source of knowledge",
    "Pays individual attention to each learner"
@@ -315,10 +315,10 @@
   "context": null,
   "question": "What kind of diversities should a teacher include in her classrooms ?\n(i) Economic\n(ii) Regional\n(iii) Linguistic\n(iv) Socio-cultural",
   "options": [
-   "@@)",
-   "(i) Gi) (iv)",
-   "(ii) Gii) (iv)",
-   "(i) (ii) Gi) Gv)"
+   "(i) (ii)",
+   "(i) (iii) (iv)",
+   "(ii) (iii) (iv)",
+   "(i) (ii) (iii) (iv)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -721,7 +721,7 @@
    "Shalu works hard to be first in the class so that she can dominate others",
    "Reena completes her project work so that she gets first position",
    "Rani is working on a given assignment to avoid punishment",
-   "| Urmil researches on her project because the topic interests her"
+   "Urmil researches on her project because the topic interests her"
   ],
   "flags": [
    "ocr-noise"
@@ -748,7 +748,7 @@
    "Socio-constructivist perspective",
    "Behaviouristic perspective",
    "Psycho-dynamic perspective",
-   "| Psycho-sexual perspective"
+   "Psycho-sexual perspective"
   ],
   "flags": [
    "ocr-noise"
@@ -820,11 +820,11 @@
   "qno": 33,
   "part": "II",
   "context": null,
-  "question": "The value of [(—1)9+(—2)!+(—3)2+ (—4)3] x (1)-3 is :",
+  "question": "The value of [(−1)⁰ + (−2)¹ + (−3)² + (−4)³] × (1)⁻³ is :",
   "options": [
    "52",
-   "56",
-   "57",
+   "−56",
+   "−57",
    "168"
   ],
   "flags": [],
@@ -932,7 +932,7 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "One-sixth of a number is 8 less than half of 28. What is one-fourth of that number ?\nqd) 9\n(2) 15\n(3) 27\n(4) 36\nwe den a + aT 28 ant B 8a 3) sa den Hw Usa a we ST?\n6",
+  "question": "One-sixth of a number is 8 less than half of 28. What is one-fourth of that number ?",
   "options": [
    "9",
    "15",
@@ -982,7 +982,7 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "3\n3) 5\n(4) 7\naie (2x − 3)(x +4) + 2(x-3)(x-1) = 4x2 +2y-11 @, Tt (2x43) BI AM BM SM?\n@) 1\n2) 3\nGB) 5\n(4) 7",
+  "question": "3\n3) 5\n(4) 7\naie (2x − 3)(x +4) + 2(x-3)(x-1) = 4x2 +2y-11 @, It (2x43) BI AM BM SM?\n@) 1\n2) 3\nGB) 5\n(4) 7",
   "options": [
    "",
    "",
@@ -1096,7 +1096,7 @@
   "qno": 43,
   "part": "II",
   "context": null,
-  "question": "Ina AABC, BD and CD are respectively the angle bisectors of ZB and ZC. If ZBAC=110°,\nthen what is the measure of 7D of ABDC ?",
+  "question": "In a AABC, BD and CD are respectively the angle bisectors of ZB and ZC. If ZBAC=110°,\nthen what is the measure of 7D of ABDC ?",
   "options": [
    "55°",
    "70°",
@@ -1234,7 +1234,7 @@
   "qno": 48,
   "part": "II",
   "context": null,
-  "question": "A cylindrical can with base radius 10 cm has milk up to a height of 77 cm. Up to what\nheight (in cm) will the milk reach when it is poured in a cuboidal can with square base of\n22\nside 22 cm ? (use T=)\n7",
+  "question": "A cylindrical can with base radius 10 cm has milk up to a height of 77 cm. Up to what height (in cm) will the milk reach when it is poured in a cuboidal can with square base of side 22 cm ? (use π = 22/7)",
   "options": [
    "16",
    "50",
@@ -2059,10 +2059,10 @@
   "context": null,
   "question": "Match the process in Column-I with its description in Column-II.\nColumn-I _____ Column-II\n(A) Pasteurisation _____ (i) Adding specific substances to food items to prevent its\nspoilage\n(B) Fermentation _____ (ii) Boiling and sudden cooling of milk to prevent the growth of\nbacteria\n(C) Vaccination _____ (iii) Conversion of sugar into alcohol by the action of yeast\n(D) Preservative _____ (iv) Introducing inactive or weakened disease causing\nmicro-organism into an animal’s body to trigger its\nimmunity response",
   "options": [
-   "(A}-Gii), (B)-Gv), (C)-@, (D)-Gi)",
-   "(A)-(ii), (B)-Gii), (C)-(iv), (D)-(i)",
+   "(A)-(iii), (B)-(iv), (C)-(i), (D)-(ii)",
+   "(A)-(ii), (B)-(iii), (C)-(iv), (D)-(i)",
    "(A)-(iv), (B)-(i), (C)-(iii), (D)-(iii)",
-   "(A}Gi), (B)-Gii), (C)-(i), (D)-(iv)"
+   "(A)-(ii), (B)-(iii), (C)-(i), (D)-(iv)"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2492,7 +2492,7 @@
    "(A), (B) and (D)",
    "(A), (C) and (D)",
    "(A), (B) and (C)",
-   "(@), (C) and (D)"
+   "(B), (C) and (D)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2920,7 +2920,7 @@
   "options": [
    "Pull factor and Immigration",
    "Push factor and Immigration",
-   "| Pull factor and Emigration",
+   "Pull factor and Emigration",
    "Push factor and Emigration"
   ],
   "flags": [
@@ -2998,7 +2998,7 @@
    "Non - Government organization",
    "Government Project",
    "United Nation Development Programme",
-   "| Private Company"
+   "Private Company"
   ],
   "flags": [
    "ocr-noise"
@@ -3273,7 +3273,7 @@
   "question": "Consider the two statements on the Periodisation of Indian history for the teaching of\nIndia’s pasts and choose an appropriate option.\nStatement (I) :\nBritish historians divided the history of India into three periods : Hindu, Muslim and\nBritish.\nStatement (II) :\nThis periodisation was based on the idea that the religion of rulers was the only important\nhistorical change.\nOptions :",
   "options": [
    "Only statement (I) is true.",
-   "| Only statement (II) is true.",
+   "Only statement (II) is true.",
    "Both statements are correct and statement (II) is correct explanation of statement (I).",
    "Both statements are correct but statement (II) is an incorrect explanation of statement (I)."
   ],
@@ -3430,7 +3430,7 @@
   "context": null,
   "question": "Consider the following statement.\nStatement :\nWritten texts are subject to a multiplicity of reading and meanings.\nThe above statement implies that :",
   "options": [
-   "_ All efforts to reach a common understanding within a classroom are futile.",
+   "All efforts to reach a common understanding within a classroom are futile.",
    "The teacher's role involves giving the most appropriate explanation of the text book.",
    "Teachers need to re - select, re - define and re-interpret text material while teaching.",
    "Text book knowledge is to be rendered ‘given’ with very little scope for interpretation."
@@ -3455,7 +3455,7 @@
   "context": null,
   "question": "Which of the following will promote social learning of rules and regulations ?",
   "options": [
-   "| Reading textbooks loudly in class",
+   "Reading textbooks loudly in class",
    "Writing essay",
    "Engaging in Elocution",
    "Group discussion"
@@ -3507,7 +3507,7 @@
   "context": null,
   "question": "Choose the most appropriate option. ‘Cartoons’ in Social Science text books.",
   "options": [
-   "_ have no role and creates controversies.",
+   "have no role and creates controversies.",
    "make class enjoyable as social science is very monotonous.",
    "attract the learners to the text books and the class.",
    "raises basic issues of the larger society with which learners can relate to."
@@ -3790,7 +3790,7 @@
   "set": "Evening",
   "qno": 91,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. Wearea privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. | Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
+  "context": "Read the passage given below and answer the question that follow.\n1. We are a privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
   "question": "“Human beings are a privileged lot”. How ?",
   "options": [
    "Sages made choices for us.",
@@ -3817,10 +3817,10 @@
   "set": "Evening",
   "qno": 92,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. Wearea privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. | Tohelp us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. | Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.\n“... a strong desire Whichholds theintellecthostage ....’",
+  "context": "Read the passage given below and answer the question that follow.\n1. We are a privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. | Tohelp us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.\n“... a strong desire Whichholds theintellecthostage ....’",
   "question": "The underlined is a/an _____ clause,",
   "options": [
-   "| Principal",
+   "Principal",
    "Noun",
    "Adjective",
    "Adverb"
@@ -3845,7 +3845,7 @@
   "set": "Evening",
   "qno": 93,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. Wearea privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. | Tohelp us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. | Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
+  "context": "Read the passage given below and answer the question that follow.\n1. We are a privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. | Tohelp us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
   "question": "Which of the following quotes captures the essence of the passage ?",
   "options": [
    "Every action has an impact; choose wisely the impact you want to have. - Mindy Hall",
@@ -3872,7 +3872,7 @@
   "set": "Evening",
   "qno": 94,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. Wearea privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. | Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
+  "context": "Read the passage given below and answer the question that follow.\n1. We are a privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
   "question": "Which of the following statements is incorrect in the context of the passage ?",
   "options": [
    "Impulse leads to bad choices.",
@@ -3897,7 +3897,7 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. Wearea privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. | Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
+  "context": "Read the passage given below and answer the question that follow.\n1. We are a privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
   "question": "is closest in meaning to the word ‘ephemeral’ as used in para 5 of the passage.",
   "options": [
    "Transient",
@@ -3922,7 +3922,7 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. Wearea privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. | Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose, Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.\nGiven below are two statements marked as Assertion (A) and Reason (R). Read both the\nstatements carefully and choose the correct alternative from the following.\nAssertion (A) : Sages were renowned for their wisdom.",
+  "context": "Read the passage given below and answer the question that follow.\n1. We are a privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose, Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.\nGiven below are two statements marked as Assertion (A) and Reason (R). Read both the\nstatements carefully and choose the correct alternative from the following.\nAssertion (A) : Sages were renowned for their wisdom.",
   "question": "Reason (R): — Sages protected kings from taking rash, arrogant decisions.",
   "options": [
    "Both (A) and (R) are true and (R) follows (A).",
@@ -3947,11 +3947,11 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. Wearea privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. | Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
+  "context": "Read the passage given below and answer the question that follow.\n1. We are a privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
   "question": "What is the best kind of choices to make ?",
   "options": [
    "Ones made on impulse",
-   "| Ones made by peer pressure",
+   "Ones made by peer pressure",
    "Ones based on values",
    "Ones based on intelligence"
   ],
@@ -3974,7 +3974,7 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. Wearea privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. | Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
+  "context": "Read the passage given below and answer the question that follow.\n1. We are a privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
   "question": "The reason for denying choice to children is",
   "options": [
    "due to their poorly developed intelligence.",
@@ -3999,7 +3999,7 @@
   "set": "Evening",
   "qno": 99,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. Wearea privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. | Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
+  "context": "Read the passage given below and answer the question that follow.\n1. We are a privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose. Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
   "question": "Which of the following words from para 4 means the same as ‘hard’?",
   "options": [
    "arduous",
@@ -4108,10 +4108,10 @@
   "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nIload my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting thee\nwhite bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.",
   "question": "Why is the poet burying his face in his arms ? The poet is",
   "options": [
-   "_ sleeping",
+   "sleeping",
    "crying",
    "ashamed",
-   "embarassed"
+   "embarrassed"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4310,7 +4310,7 @@
   "options": [
    "Conducting regular test to understand their level.",
    "Teaching language from the textbook.",
-   "| Providing them opportunity to talk and interact in target language.",
+   "Providing them opportunity to talk and interact in target language.",
    "Using realia in task and activities."
   ],
   "flags": [
@@ -4337,7 +4337,7 @@
   "options": [
    "creating a competitive atmosphere in class.",
    "assessing teacher's efficiency in teaching.",
-   "| providing qualitative feedback to learners to imporve.",
+   "providing qualitative feedback to learners to imporve.",
    "conducting tests in a week."
   ],
   "flags": [
@@ -4387,7 +4387,7 @@
   "context": null,
   "question": "How can a teacher develop good writing skill in the budding writers ?",
   "options": [
-   "_ By giving clear instruction on the topic and word limit.",
+   "By giving clear instruction on the topic and word limit.",
    "By praising learners what they did well and making specific comments to improve further.",
    "By asking learners to write in a good handwriting.",
    "By giving learners detailed feedback on grammatical errors only."
@@ -4490,7 +4490,7 @@
    "brainstorming",
    "drafting",
    "— editing",
-   "_ revising"
+   "revising"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4540,7 +4540,7 @@
    "One should pronounce like a native speaker of language when we learn second language.",
    "First language interfers in the learning of other languages.",
    "First language supports in learning other language.",
-   "| Grammar learning is essential for learning a language."
+   "Grammar learning is essential for learning a language."
   ],
   "flags": [
    "ocr-noise"

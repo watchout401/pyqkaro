@@ -2345,7 +2345,7 @@
    "fell down",
    "appeared",
    "drove up",
-   "looked up P-I !"
+   "looked up"
   ],
   "flags": [
    "needs-visual"
@@ -2505,7 +2505,7 @@
    "it was a dark spot, so it might be a case of robbery.",
    "only Pat, a woman was sitting beside him.",
    "both (1) and",
-   "in the cold, the car may not start again. P-I !"
+   "in the cold, the car may not start again."
   ],
   "flags": [
    "merged-columns"
@@ -2632,7 +2632,7 @@
    "The bridegroom was rich and handsome.",
    "He was old and dull looking.",
    "The bride was young and beautiful.",
-   "She was not eagerly waiting for the ceremony. P-I !"
+   "She was not eagerly waiting for the ceremony."
   ],
   "flags": [],
   "source": "layout",
@@ -2832,7 +2832,7 @@
    "A textbook is the final thing for the teacher and the student.",
    "It helps to achieve the objectives laid down in the curriculum.",
    "It is a planning of educational activities for the session.",
-   "A textbook is irreplaceable. P-I !"
+   "A textbook is irreplaceable."
   ],
   "flags": [],
   "source": "layout",
@@ -3032,7 +3032,7 @@
    "Natural",
    "Bilingual",
    "Audio-lingual",
-   "Direct P-I !"
+   "Direct"
   ],
   "flags": [],
   "source": "layout",
@@ -3159,7 +3159,7 @@
    "article",
    "preposition",
    "adverb",
-   "conjunction P-I !"
+   "conjunction"
   ],
   "flags": [
    "needs-visual"
@@ -3315,7 +3315,7 @@
    "(a) is right and (b) is wrong.",
    "(b) is right and (a) is wrong.",
    "Both (a) and (b) are right.",
-   "Both (a) and (b) are wrong. P-I !"
+   "Both (a) and (b) are wrong."
   ],
   "flags": [],
   "source": "layout",
@@ -3570,7 +3570,7 @@
    "First generation",
    "Second generation",
    "Marginalized",
-   "Minority P-I !"
+   "Minority"
   ],
   "flags": [],
   "source": "layout",
@@ -3799,7 +3799,7 @@
    "teaching outcomes",
    "learning outcomes",
    "numeracy outcomes",
-   "foundational literacy outcomes P-I !"
+   "foundational literacy outcomes"
   ],
   "flags": [],
   "source": "layout",

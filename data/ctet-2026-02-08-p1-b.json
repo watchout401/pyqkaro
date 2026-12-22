@@ -1477,7 +1477,7 @@
   "qno": 58,
   "part": "II",
   "context": null,
-  "question": "How many twin primes are there in the numbers from 1 to 50 ?\n1",
+  "question": "How many twin primes are there in the numbers from 1 to 50 ?",
   "options": [
    "6",
    "5",
@@ -2384,7 +2384,7 @@
    "shout",
    "request",
    "talk",
-   "quarrel P-I !"
+   "quarrel"
   ],
   "flags": [],
   "source": "layout",
@@ -2536,7 +2536,7 @@
    "alliteration",
    "personification",
    "oxymoron",
-   "transferred epithet P-I !"
+   "transferred epithet"
   ],
   "flags": [
    "needs-visual"
@@ -2738,7 +2738,7 @@
    "Write about their food preferences.",
    "Read a short story between shopkeeper and customers.",
    "Draw the scene between shopkeeper and customers.",
-   "Write short dialogue between shopkeeper and customers. P-I !"
+   "Write short dialogue between shopkeeper and customers."
   ],
   "flags": [],
   "source": "layout",
@@ -2913,7 +2913,7 @@
    "retain the interest of children.",
    "to give them opportunity to draw such pictures.",
    "help to present language in unfamiliar and memorable contexts.",
-   "support content. P-I !"
+   "support content."
   ],
   "flags": [],
   "source": "layout",
@@ -3038,7 +3038,7 @@
    "written with the purpose to be used in textbooks",
    "written by well known writers",
    "they are in simple language",
-   "authentic and are in natural language P-I !"
+   "authentic and are in natural language"
   ],
   "flags": [],
   "source": "layout",
@@ -3164,7 +3164,7 @@
    "Adjective",
    "Preposition",
    "Conjunction",
-   "Noun P-I !"
+   "Noun"
   ],
   "flags": [
    "needs-visual"
@@ -3345,7 +3345,7 @@
    "Present Perfect",
    "Past Tense",
    "Past Perfect",
-   "Present Tense P-I !"
+   "Present Tense"
   ],
   "flags": [],
   "source": "layout",
@@ -3595,7 +3595,7 @@
    "the official language.",
    "their home language.",
    "English medium.",
-   "the medium of instruction. P-I !"
+   "the medium of instruction."
   ],
   "flags": [],
   "source": "layout",
@@ -3795,7 +3795,7 @@
    "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
    "(A) is true, but (R) is false.",
    "(A) is false, but (R) is true.",
-   "Both (A) and (R) are true, and (R) is the correct explanation of (A). P-I !"
+   "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
   ],
   "flags": [],
   "source": "layout",

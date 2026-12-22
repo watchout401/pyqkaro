@@ -38,7 +38,7 @@
   "context": null,
   "question": "The rate of development of each child :",
   "options": [
-   "_ is determined at the time of conception and environment does not play much role in it.",
+   "is determined at the time of conception and environment does not play much role in it.",
    "unfolds in a dynamic manner through the interaction of heredity and environment.",
    "can be accurately predicted by looking at the developmental milestones.",
    "cannot be predicted at all since it happens in a random manner."
@@ -138,7 +138,7 @@
   "context": null,
   "question": "Which of the following is a correctly matched pair ?",
   "options": [
-   "| Sensorimotor period-Application of logic to concrete problems",
+   "Sensorimotor period-Application of logic to concrete problems",
    "Pre-operational stage-Reversibility and decentration",
    "Concrete operational stage-Object permanence and animistic thinking",
    "Formal operational stage-Abstract thinking"
@@ -470,7 +470,7 @@
    "Provide least restrictive environment in the classroom.",
    "Eliminate unnecessary obstacles from classroom.",
    "Present the concepts in multiple ways.",
-   "Focus on segregation of the students and always make them sit seperately."
+   "Focus on segregation of the students and always make them sit separately."
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -642,10 +642,10 @@
   "context": null,
   "question": "Which of the following are effective problem-solving strategies ?\n(i) — Analogical thinking\n(ii) Functional fixedness\n(iii) Convergent thinking\n(iv) Algorithms",
   "options": [
-   "(i, (iii)",
-   "@, (iv)",
-   "(i), Gi), Gv)",
-   "@), (i), Gil), Gv)"
+   "(i), (iii)",
+   "(i), (iv)",
+   "(i), (ii), (iv)",
+   "(i), (ii), (iii), (iv)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -795,7 +795,7 @@
   "qno": 32,
   "part": "II",
   "context": null,
-  "question": "If A and B are digits such that\n3A\n+B7\n, then the value of twice of AB is :\n6 2",
+  "question": "If A and B are digits such that 3A + B7 = 62 (3A, B7 and AB are two-digit numbers), then the value of twice of AB is :",
   "options": [
    "52",
    "102",
@@ -820,9 +820,9 @@
   "qno": 33,
   "part": "II",
   "context": null,
-  "question": "Sum of all the factors of 6 (except itself) is equal to 6. Which of the following numbers\ndepicts the same type of property ?\n(l) 27\n(2) 36\n(3) 32\n(4) 28\n6h at PASS (cas Hl StS SX) HI AMT 6 H aaa S1 ETA A SA-a Gen sa VaR HT\nAl Weheta sect S?",
+  "question": "Sum of all the factors of 6 (except itself) is equal to 6. Which of the following numbers depicts the same type of property ?",
   "options": [
-   "(27",
+   "27",
    "36",
    "32",
    "28"
@@ -847,10 +847,10 @@
   "context": null,
   "question": "A square number is divisible by 6. Then, which of the following statements need not\nalways be true about that square number ?",
   "options": [
-   "_ Itis divisible by 36",
-   "_ Its square root is divisible by 6",
+   "It is divisible by 36",
+   "Its square root is divisible by 6",
    "Its square root is divisible by 3",
-   "_ Itis divisible by 24"
+   "It is divisible by 24"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -920,7 +920,7 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "When Babu purchased a new Nissan Micra in 2020, its price was % 5,00,000. Every year,\nits price will decrease 4% from that years price. What will be its price (in %) in the year\n2022 ?",
+  "question": "When Babu purchased a new Nissan Micra in 2020, its price was ₹5,00,000. Every year, its price will decrease 4% from that years price. What will be its price (in ₹) in the year 2022 ?",
   "options": [
    "4,80,000",
    "4,60,800",
@@ -1452,7 +1452,7 @@
   "qno": 57,
   "part": "II",
   "context": null,
-  "question": "While solving the equation x +2=8, the students ina mathematics class came up with the following\nsolutions :\nx=2-8; x=8+2; x+2+8=0 and x = 5. The students have NOT acquired the concept of :",
+  "question": "While solving the equation x +2=8, the students in a mathematics class came up with the following\nsolutions :\nx=2-8; x=8+2; x+2+8=0 and x = 5. The students have NOT acquired the concept of :",
   "options": [
    "Proportionality",
    "Equality",
@@ -1627,7 +1627,7 @@
   "qno": 64,
   "part": "II",
   "context": null,
-  "question": "Ina distance - time graph, motion of two cars A & B is plotted in the form of a Straight line. If the\nline on the graph is steeper for A as compared to B, What can you infer from the graph ?",
+  "question": "In a distance - time graph, motion of two cars A & B is plotted in the form of a Straight line. If the\nline on the graph is steeper for A as compared to B, What can you infer from the graph ?",
   "options": [
    "Speed of A is greater than speed of B",
    "Distance travelled by A is greater than distance travelled by B",
@@ -1687,7 +1687,7 @@
    "Both assertion and reason are correct and reason is the correct explanation of the assertion",
    "Both assertion and reason are correct and reason is not the correct explanation of the assertion",
    "Assertion is true but reason is false",
-   "| Assertion is false but reason is true"
+   "Assertion is false but reason is true"
   ],
   "flags": [
    "ocr-noise"
@@ -2045,7 +2045,7 @@
    "Cell membrane is present in both animal and plants cells",
    "Cell wall is absent in plant cell while present in animal cell",
    "Plastids are present in plant cells only",
-   "| Cytoplasm is present in both animal and plant cells"
+   "Cytoplasm is present in both animal and plant cells"
   ],
   "flags": [
    "ocr-noise"
@@ -2277,7 +2277,7 @@
    "(A) and (B)",
    "(A) and (C)",
    "(B) and (C)",
-   "(C)and (D)"
+   "(C) and (D)"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2350,7 +2350,7 @@
   "question": "Match the following columns and choose the appropriate option.\nColumn-A _____ Column-B\n(a) Nigel Wordon _____ (i) | The economy of subsistence agriculture\n(b) KS. Singh _____ (ii) Songs of the Maikal\n(c) Cohn, Clarke and Haswell _____ (iii) The chains thatbind us: A History of Slavery\nat the Cape.\n(d) Verrier Elwin and _____ (iv) Birsa Munda and His Movement\nShamrao Hivale\nOptions :",
   "options": [
    "@@), (b)-(i), (C)-Gv), ()-(iii)",
-   "(a}(ii), (b)-G@), (€)-Gii), (d)-(iv) (8) (a}(iv), (b)-(), (C)-Gi), ()-(iii) (4) (a(iii), (b)-(iv), (C)-(0), (4)-() frafatad atest ar fran aif six srqee faney ar gaa aif : mies - A _____ mica - B (a) Wesel asa _____ (i) fe gatas ait aforetg wit (b) mua. fae _____ (i) ara site fe tora (c) Weare wa aa (ii) Ure ee oes are-u fest site Tad We < eT (a) after tear wa ural fearat (iv) fara dear us fest qariz facnea : (1) (a}(i), (b)-(ii), (C)-(év), (A)-(iii) (2) (aii), (b)-(), (C)-(iii), (d)-(iv)",
+   "(a}(ii), (b)-G@), (€)-Gii), (d)-(iv) (8) (a}(iv), (b)-(), (C)-Gi), ()-(iii) (4) (a(iii), (b)-(iv), (C)-(0), (4)-() frafatad atest ar fran aif six srqee faney ar gaa aif : mies - A _____ mica - B (a) Wesel as a _____ (i) fe gatas ait aforetg wit (b) mua. fae _____ (i) ara site fe tora (c) Weare wa aa (ii) Ure ee oes are-u fest site Tad We < eT (a) after tear wa ural fearat (iv) fara dear us fest qariz facnea : (1) (a}(i), (b)-(ii), (C)-(év), (A)-(iii) (2) (aii), (b)-(), (C)-(iii), (d)-(iv)",
    "(a)-€iv), (b)-@), (c)-(éi), (d)-(iii)",
    "(aii), (b)-(iv), (C)-@, (d)-(ii)"
   ],
@@ -2666,9 +2666,9 @@
   "context": null,
   "question": "Arrange the following events, which contributed to the nation building after India’s\nindependence, in a chronological order.\n(A) First conference of non-aligned countries at Bandung.\n(B) Formation of state of Andhra on linguistic basis.\n(C) Setting up of Planning Commission.\n(D) First General Elections.\nOptions :",
   "options": [
-   "(C), @), (A), (B)",
-   "(C), (@), (@), (A)",
-   "(DB), (C), (B), (A)",
+   "(C), (D), (A), (B)",
+   "(C), (D), (B), (A)",
+   "(D), (C), (B), (A)",
    "(D), (B), (C), (A)"
   ],
   "flags": [],
@@ -3138,8 +3138,8 @@
   "options": [
    "Pandita Ramabai",
    "Uma Chakravarti",
-   "| Rokeya Sakhawat Hossain",
-   "| Ismat Chugstai"
+   "Rokeya Sakhawat Hossain",
+   "Ismat Chugstai"
   ],
   "flags": [
    "ocr-noise"
@@ -3271,7 +3271,7 @@
   "context": null,
   "question": "The Constitution of India tries to ensure cultural justice to distinct cultural and religious\ngroups by granting different forms of cultural rights. This has been done to ensure that\nthe culture of these groups",
   "options": [
-   "| can be protected from the various communities",
+   "can be protected from the various communities",
    "is not dominated by the culture of the majority community",
    "can be at par with that of the culture of majority communities",
    "can be duly recognised by others"
@@ -3523,9 +3523,9 @@
   "qno": 79,
   "part": "III",
   "context": null,
-  "question": "Which of the following would be the best example to challenge students’ stereotypes\nregarding ‘gender and behaviour’ ?",
+  "question": "Which of the following would be the best example to challenge students’ stereotypes regarding ‘gender and behaviour’ ?",
   "options": [
-   "Girls ery",
+   "Girls cry",
    "Boys don’t cry",
    "Girls laugh loud",
    "Boys are naughty"
@@ -3678,7 +3678,7 @@
    "(A) and (B)",
    "(B) and (C)",
    "(A) and (D)",
-   "(B), (C) and &)"
+   "(B), (C) and (D)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3850,10 +3850,10 @@
   "context": "Read the passage given below and answer the question that follow :\n1. Satellites are an important part of our ordinary lives e.g. the weather forecasts are\nsent by satellites. Some satellites have cameras that take photographs of the earth to\nshow how clouds move. Satellites are used to connect our international calls.\nComputer connections of the world wide web and internet also use satellites.\nAeroplane pilots also sometimes use a satellite to help them find their exact location.\n2. We use satellites to send television pictures from one part of the world to another.\nThey are usually 35,880 kilometres above the equator. Sometimes we can see a satellite\nin the sky and it seems to stay at the same place. This is because it is moving at\naround 11,000 kms an hour, exactly the same speed that the earth rotates. Sometimes\nit moves away from its orbit, so there are little rockets on it which are used to put the\nsatellite back in the right position. This usually happens every five or six days.\n3. Space is not empty. Every week, more and more satellites are sent into space to orbit\nthe earth. A satellite usually works for about ten to twelve years. Sometimes, broken\nsatellites are repaired by astronauts or sometimes brought back to earth to be repaired.\nOften, very old or broken satellites are left in space to orbit the earth for a long time.\nThis is very serious because some satellites crash into each other.\n4. In the 1950s, both the United States and the Soviet Union decided to try rocketing\nobjects into space that could be used as spy monitoring devices or may be as weapons.\nThe very first satellite propelled into space by humans was the Russia made Sputnik\n1, launched in 1957. Today, there are thousands of satellites circling earth. “It is\nconstantly ‘falling’ to the Earth, but it moves sideways so quickly that the Earth\ncurves away from beneath it faster than it can fall. Thus it remains in the orbit,\nnever hitting the ground.” How are satellites powered once they are launched into\nspace? “Most satellites use solar power to produce electricity a few use nuclear\npower”.",
   "question": "Why does the satellite move in the sky relatively at the some velocity at which the earth\nrotates ?",
   "options": [
-   "_ to take photographs of the earth",
+   "to take photographs of the earth",
    "to move away from its orbit easily",
    "to send television pictures",
-   "to stay ina certain position in the orbit."
+   "to stay in a certain position in the orbit."
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -3975,7 +3975,7 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. Satellites are an important part of our ordinary lives e.g. the weather forecasts are\nsent by satellites. Some satellites have cameras that take photographs of the earth to\nshow how clouds move. Satellites are used to connect our international calls.\nComputer connections of the world wide web and internet also use satellites.\nAeroplane pilots also sometimes use a satellite to help them find their exact location.\n2. We use satellites to send television pictures from one part of the world to another.\nThey are usually 35,880 kilometres above the equator. Sometimes we can see a satellite\nin the sky and it seems to stay at the same place. This is because it is moving at\naround 11,000 kms an hour, exactly the same speed that the earth rotates. Sometimes\nit moves away from its orbit, so there are little rockets on it which are used to put the\nsatellite back in the right position. This usually happens every five or six days.\n3. Space is not empty. Every week, more and more satellites are sent into space to orbit\nthe earth. A satellite usually works for about ten to twelve years. Sometimes, broken\nsatellites are repaired by astronauts or sometimes brought back to earth to be repaired.\nOften, very old or broken satellites are left in space to orbit the earth for a long time.\nThis is very serious because some satellites crash into each other.\n4. In the 1950s, both the United States and the Soviet Union decided to try rocketing\nobjects into space that could be used as spy monitoring devices or may be as weapons.\nThe very first satellite propelled into space by humans was the Russia made Sputnik\n1, launched in 1957. Today, there are thousands of satellites circling earth. “Tt is\nconstantly ‘falling’ to the Earth, but it moves sideways so quickly that the Earth\ncurves away from beneath it faster than it can fall. Thus it remains in the orbit,\nnever hitting the ground.” How are satellites powered once they are launched into\nspace? “Most satellites use solar power to produce electricity a few use nuclear\npower”.",
+  "context": "Read the passage given below and answer the question that follow :\n1. Satellites are an important part of our ordinary lives e.g. the weather forecasts are\nsent by satellites. Some satellites have cameras that take photographs of the earth to\nshow how clouds move. Satellites are used to connect our international calls.\nComputer connections of the world wide web and internet also use satellites.\nAeroplane pilots also sometimes use a satellite to help them find their exact location.\n2. We use satellites to send television pictures from one part of the world to another.\nThey are usually 35,880 kilometres above the equator. Sometimes we can see a satellite\nin the sky and it seems to stay at the same place. This is because it is moving at\naround 11,000 kms an hour, exactly the same speed that the earth rotates. Sometimes\nit moves away from its orbit, so there are little rockets on it which are used to put the\nsatellite back in the right position. This usually happens every five or six days.\n3. Space is not empty. Every week, more and more satellites are sent into space to orbit\nthe earth. A satellite usually works for about ten to twelve years. Sometimes, broken\nsatellites are repaired by astronauts or sometimes brought back to earth to be repaired.\nOften, very old or broken satellites are left in space to orbit the earth for a long time.\nThis is very serious because some satellites crash into each other.\n4. In the 1950s, both the United States and the Soviet Union decided to try rocketing\nobjects into space that could be used as spy monitoring devices or may be as weapons.\nThe very first satellite propelled into space by humans was the Russia made Sputnik\n1, launched in 1957. Today, there are thousands of satellites circling earth. “It is\nconstantly ‘falling’ to the Earth, but it moves sideways so quickly that the Earth\ncurves away from beneath it faster than it can fall. Thus it remains in the orbit,\nnever hitting the ground.” How are satellites powered once they are launched into\nspace? “Most satellites use solar power to produce electricity a few use nuclear\npower”.",
   "question": "Sometimes, it moves away from its orbit\nThe underlined is used as a/an:",
   "options": [
    "verb",
@@ -4052,11 +4052,11 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face.\nOne of God’s beauties, what a wonderful place___8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you _____ 12\nsmile !",
+  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face.\nOne of God’s beauties, what a wonderful place___8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you\nsmile !",
   "question": "The poet wants to feel _____ on his face.",
   "options": [
-   "| fierce wind",
-   "_ soft breeze",
+   "fierce wind",
+   "soft breeze",
    "warm wind",
    "seasonal wind"
   ],
@@ -4079,7 +4079,7 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face.\nOne of God’s beauties, what a wonderful place___8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you _____ 12\nsmile !",
+  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face.\nOne of God’s beauties, what a wonderful place___8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you\nsmile !",
   "question": "Which of the following activities is not scheduled by the poet to be done on the beach?",
   "options": [
    "watching crashing waves",
@@ -4104,7 +4104,7 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face.\nOne of God's beauties, what a wonderful place__8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you _____ 12\nsmile !",
+  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face.\nOne of God's beauties, what a wonderful place__8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you\nsmile !",
   "question": "The reader feels his time at the beach to be",
   "options": [
    "copious",
@@ -4131,7 +4131,7 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face.\nOne of God’s beauties, what a wonderful place___8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you _____ 12\nsmile !",
+  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face.\nOne of God’s beauties, what a wonderful place___8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you\nsmile !",
   "question": "The reader can infer that the speaker in the poem :",
   "options": [
    "wants to stand in the way of the waves at the beach",
@@ -4156,10 +4156,10 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face.\nOne of God's beauties, what a wonderful place__8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you _____ 12\nsmile !",
+  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face.\nOne of God's beauties, what a wonderful place__8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you\nsmile !",
   "question": "The poet imagines beach to be a _____ place",
   "options": [
-   "| beautiful",
+   "beautiful",
    "cold",
    "damp",
    "noisy"
@@ -4184,10 +4184,10 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face\nOne of God's beauties, what a wonderful place__8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you _____ 12\nsmile !\n‘whispering sweet nothings to each’",
+  "context": "Read the poem given below and answer the question that follow :\nWhy not long walks on the beach\nwhispering sweet nothings to each\nwalking bare foot in the sand\nwalking together hand in hand___4\nWatching the waves come crashing in\nFeeling the dampness on my skin\nFeeling the gentle breeze on my face\nOne of God's beauties, what a wonderful place__8\nLooking up towards all the stars\nOn this magic night, this will be all ours\nLove the ocean once in a while\nForgetting your problems and making you\nsmile !\n‘whispering sweet nothings to each’",
   "question": "The underlined phrase means :",
   "options": [
-   "_ not to talk at all",
+   "not to talk at all",
    "no serious conversation",
    "to speak meaningless words",
    "to indulge in loose talk"
@@ -4414,7 +4414,7 @@
   "context": null,
   "question": "A teacher of class VIII having completed a reading text on environment summed up the\ntext in 15 points and gave it to learners in a shuffled manner. Learners have to rearrange\nto create a coherent summary of the text. What is the teacher trying to do ?",
   "options": [
-   "| She is creating jumbled sentences exercise",
+   "She is creating jumbled sentences exercise",
    "She is creating a learning text",
    "She is creating a sub text for reading",
    "She is promoting individual reading"
@@ -4491,7 +4491,7 @@
   "context": null,
   "question": "_____ 4. _____ * _____ 5 :\n) Continuous comprehensive evaluation is :",
   "options": [
-   "_ considering every activity of learner in and outside the classroom as assessment.",
+   "considering every activity of learner in and outside the classroom as assessment.",
    "periodic assessment of learners through various modes.",
    "assessment without break.",
    "assessment of teaching and learning in the classroom."
@@ -4546,7 +4546,7 @@
   "context": null,
   "question": "If children hear two languages spoken around them, this exposure of two languages will",
   "options": [
-   "| place children at a disadvantage",
+   "place children at a disadvantage",
    "place children at an advantage",
    "not make any difference",
    "interfere mutually with the other"

@@ -11,10 +11,10 @@
   "context": null,
   "question": "Which of the following characterize the process of development ?\n(i) It is a process limited to childhood.\n(ii) It is a life long process.\n(iii) It begins at birth.\n(iv) It begins at conception.\nChoose the correct option :",
   "options": [
-   "@ Gi)",
-   "(Gv)",
-   "i) Gi)",
-   "Gi) iv)"
+   "(i) (iii)",
+   "(i) (iv)",
+   "(ii) (iii)",
+   "(ii) (iv)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -874,7 +874,7 @@
   "qno": 35,
   "part": "II",
   "context": null,
-  "question": "The value of (1222 }+(1+92}+(1+2) is:\n3 _____ 5 _____ 9",
+  "question": "The value of (1 ÷ 2 2/3) + (1 ÷ 3 1/5) + (1 ÷ 2/9) is :",
   "options": [
    "5.1785",
    "5.1875",
@@ -899,7 +899,7 @@
   "qno": 36,
   "part": "II",
   "context": null,
-  "question": "x,y and zare three natural numbers such that x? + 2xy+y? =100, y2+ 2yz+z?=256 and\ne+ y+ 224 2xy +2yz+2zx =400. Then, the value of yz − x is;",
+  "question": "x, y and z are three natural numbers such that x² + 2xy + y² = 100, y² + 2yz + z² = 256 and x² + y² + z² + 2xy + 2yz + 2zx = 400. Then, the value of yz − x is :",
   "options": [
    "56",
    "54",
@@ -955,7 +955,7 @@
   "context": null,
   "question": "A factory requires 84 machines to produce a certain number of articles in 126 days. How\nmany more or less machines would be required to produce the same number of machines\nin 108 days ?",
   "options": [
-   "(98 more",
+   "98 more",
    "98 less",
    "14 more",
    "14 less"
@@ -1005,12 +1005,12 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "If the coefficients of x, y and xy in the sum of the expressions 5x − 7y +2, 3y − 4x + 2xy\nand 2x − 3xy − 5 are p, q and r, respectively, then the value of p+q-—r is :",
+  "question": "If the coefficients of x, y and xy in the sum of the expressions 5x − 7y + 2, 3y − 4x + 2xy and 2x − 3xy − 5 are p, q and r, respectively, then the value of p + q − r is :",
   "options": [
    "6",
    "0",
-   "-2",
-   "-6"
+   "−2",
+   "−6"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1111,12 +1111,12 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "PORS is a quadrilateral in which PQ=PS and RO=RS. If PR and QS intersect at O, then\nwhich of the following is true ?",
+  "question": "PQRS is a quadrilateral in which PQ = PS and RQ = RS. If PR and QS intersect at O, then which of the following is true ?",
   "options": [
-   "PRand QS are equal and bisect each other.",
-   "PRand QS are equal but do not bisect each other.",
-   "PRand QS are perpendicular to each other and O is the mid-point of PR.",
-   "PRand QS are perpendicular to each other and O is the mid-point of QS."
+   "PR and QS are equal and bisect each other.",
+   "PR and QS are equal but do not bisect each other.",
+   "PR and QS are perpendicular to each other and O is the mid-point of PR.",
+   "PR and QS are perpendicular to each other and O is the mid-point of QS."
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1281,7 +1281,7 @@
   "context": null,
   "question": "The mean of the observations 29, x + 1, 33, 44, x +3, x +6 and 46 is 39. Then, the median\nof the observations is :",
   "options": [
-   "415",
+   "41.5",
    "40",
    "39.5",
    "38"
@@ -1406,7 +1406,7 @@
   "context": null,
   "question": "Mathematical modelling refers to :",
   "options": [
-   "_ the process that uses the abstractions of mathematics to solve problems in the real world",
+   "the process that uses the abstractions of mathematics to solve problems in the real world",
    "using models made up of cardboards and other materials to teach mathematical concepts",
    "teaching mathematics as a model subject to learn other subjects",
    "developing different strategies with the help of mathematical concepts"
@@ -1431,7 +1431,7 @@
   "context": null,
   "question": "One of the innovative ways to teach multiplication of two binomial algebraic expressions with like\nterms in class VIII is :",
   "options": [
-   "_ to give the stepwise algorithm for multiplication",
+   "to give the stepwise algorithm for multiplication",
    "to form groups of students with few high achievers and allow them to help others",
    "to use the concept of area of rectangle in which the length and breadth represent each of the algebraic expressions",
    "to ask a bright student to perform the multiplication on the blackboard."
@@ -1947,7 +1947,7 @@
   "qno": 76,
   "part": "II",
   "context": null,
-  "question": "Two plane mirrors are parallel to each other and distance between them is 30 cm. How many\nimages are formed of a coin placed in between them ?\n() 4\n(2) 6\n(3) 3\n(4) Infinite\na aa SO Uh aR GA Ss SI Sa HEA S30 SA. 1 Sew ata A vay us fees & fet\nwfateta ait 2",
+  "question": "Two plane mirrors are parallel to each other and distance between them is 30 cm. How many\nimages are formed of a coin placed in between them ?\n() 4\n(2) 6\n(3) 3\n(4) Infinite\na aa SO Uh aR GA Ss SI Sa HEA S30 SA. 1 Sew at a A vay us fees & fet\nwfateta ait 2",
   "options": [
    "4",
    "6",
@@ -2008,7 +2008,7 @@
   "options": [
    "Sulphur oxide, Sulphuric acid, blue, red",
    "Sulphur dioxide, sulphurous acid, blue, red",
-   "Sulphur oxide, sulphorous acid, red, blue",
+   "Sulphur oxide, sulphurous acid, red, blue",
    "Sulphur dioxide, sulphuric acid, red, blue"
   ],
   "flags": [],
@@ -2286,7 +2286,7 @@
    "It is a collection of all of students all worksheets gathered overtime",
    "It represents learners growth",
    "It provides opportunities for learners to reflect on their own learning",
-   "It potrays the learner’s knowledge, skills and abilities"
+   "It portrays the learner’s knowledge, skills and abilities"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2356,7 +2356,7 @@
   "qno": 32,
   "part": "III",
   "context": null,
-  "question": "Given below are the location of four archeaological sites in India.\n(A) Paiyampalli\n(B) Bhimbetka\n(C) Hunsgi\n(D) Burzhom\nWhich among the following presents the correct order of their locations from North to\nSouth ?",
+  "question": "Given below are the location of four archaeological sites in India.\n(A) Paiyampalli\n(B) Bhimbetka\n(C) Hunsgi\n(D) Burzhom\nWhich among the following presents the correct order of their locations from North to\nSouth ?",
   "options": [
    "(A), (B), (C), (B)",
    "(B), (C), (A), (B)",
@@ -2439,7 +2439,7 @@
   "question": "Which of these statements is/are true about the idea of Sulh-i-kul ?\n(A) This idea focussed on a system of ethics-honesty, justices and peace.\n(B) Aneffort was made to frame a vision of governance around this idea.\n(C) This principle of governance was not followed by Jahangir and Shahjahan.\n(D) Some amount of discrimination between people of different religions was required.\nOptions :",
   "options": [
    "Only (A), (B) and (C)",
-   "| Only (A) and (B)",
+   "Only (A) and (B)",
    "Only (B) and (C)",
    "Only (A)"
   ],
@@ -2567,7 +2567,7 @@
   "options": [
    "Lala Lajpat Rai",
    "Chitta Ranjan Das",
-   "| Vallabhbhai Patel",
+   "Vallabhbhai Patel",
    "Balgangadhar Tilak"
   ],
   "flags": [
@@ -2592,7 +2592,7 @@
   "context": null,
   "question": "Mahatma Gandhi was initially opposed to women’s participation in Salt Satyagraha. Who\npersuaded him to allow women to join the movement ?",
   "options": [
-   "| Ambabai",
+   "Ambabai",
    "Pandita Ramabai",
    "Tarabai Shinde",
    "Sarojini Naidu"
@@ -2647,7 +2647,7 @@
    "Stratosphere",
    "Troposphere",
    "|Thermosphere",
-   "| Mesosphere"
+   "Mesosphere"
   ],
   "flags": [
    "ocr-noise"
@@ -3037,7 +3037,7 @@
    "Government has the power to make decisions but not to enforce its decision",
    "Without laws the government's power to make decisions is not of much use",
    "In representative democracy people do participate directly",
-   "Ina democratic government few adults are allowed to vote"
+   "In a democratic government few adults are allowed to vote"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3237,7 +3237,7 @@
   "context": null,
   "question": "In 2005, a high level committee chaired by Justice Rajinder Sachar studied and examine\nthe _____ status of the Muslim community in India\n(A) Economic _____ (B) Political\n(C) Social _____ (D) Educational\nChoose the correct combinations to fill in the blank.",
   "options": [
-   "| Economic, Political and Social",
+   "Economic, Political and Social",
    "Economic, Political and Educational",
    "Political, Educational and Social",
    "Economic, Social and Educational 2005 4 arated Usa Ger ct eae A Saree afafa 4 aed A fers ayers wt"
@@ -3313,7 +3313,7 @@
   "qno": 72,
   "part": "III",
   "context": null,
-  "question": "The following are statements regarding interdisciplinary approach to social sciences.\n(A) All themes must be discussed in an interdisciplinary manner\n(B) For an enabling curriculum, interdisciplinary thinking is required\n(C) The boundaries of disciplines need to be opened up, and a plurality of approaches\nare applied to understand a given phenomenon\n(D) The discipline that make up the social sciencesi.e., history, geography, political science\netc. have distinct methodologies.\nChoose the option comprising correct statements",
+  "question": "The following are statements regarding interdisciplinary approach to social sciences.\n(A) All themes must be discussed in an interdisciplinary manner\n(B) For an enabling curriculum, interdisciplinary thinking is required\n(C) The boundaries of disciplines need to be opened up, and a plurality of approaches\nare applied to understand a given phenomenon\n(D) The discipline that make up the social sciences.e., history, geography, political science\netc. have distinct methodologies.\nChoose the option comprising correct statements",
   "options": [
    "(A), (B) and (C)",
    "(B), (C) and (D)",
@@ -3441,9 +3441,9 @@
   "question": "Which of the following activities are appropriate to analyse and imagine the concept of\ncolonialism by the middle level students ?\n(A) Watching the movie Lagaan or similar movie in any modern Indian language\n(B) Deliver a lecture on the topic based on the textbook contents\n(C) Role play on the life of Mahatma Gandhi in one of the movements\n(D) Dictate the details of important points on the way colonialism practised during\nBritish India\nChoose the appropriate option.",
   "options": [
    "(A) and (D)",
-   "@) and (C)",
+   "(B) and (C)",
    "(A) and (C)",
-   "@) and (D)"
+   "(B) and (D)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3465,7 +3465,7 @@
   "context": null,
   "question": "Cultural activities provide opportunities to social science students for",
   "options": [
-   "_ Self-expression",
+   "Self-expression",
    "Discrimination",
    "Self-centredness",
    "Alienation"
@@ -3490,7 +3490,7 @@
   "context": null,
   "question": "Which of the following should be done by a social science teacher in order to address the\ndiversity existed in the class and in society ?\n(A) Include examples of multiple cultures in the class discussions\n(B) Take up only example that are relevant to the majority\n(C) Encourage students to share their personal experiences in the class\n(D) Guide the students to appreciate the diversity\nChoose the correct option.",
   "options": [
-   "(A), (8) and (C)",
+   "(A), (B) and (C)",
    "(A), (B) and (D)",
    "(A), (C) and (D)",
    "(B), (C) and (D)"
@@ -3588,7 +3588,7 @@
   "qno": 83,
   "part": "III",
   "context": null,
-  "question": "With regard to understanding social science asa discipline, consider the following statements\nand choose the correct option.\nI. The disciplines in social science have distinct methodologies and hence disciplinary\nboundaries should be preserved for a better understanding of the social phenomena.\nII. Social science as a discipline is interpretative in nature and hence do not lend itself\nto scientific inquiry.",
+  "question": "With regard to understanding social science as a discipline, consider the following statements\nand choose the correct option.\nI. The disciplines in social science have distinct methodologies and hence disciplinary\nboundaries should be preserved for a better understanding of the social phenomena.\nII. Social science as a discipline is interpretative in nature and hence do not lend itself\nto scientific inquiry.",
   "options": [
    "Only Tis correct",
    "Only I and I are correct",
@@ -3643,7 +3643,7 @@
    "(A), (B) and (C)",
    "(B), (C) and (D)",
    "(A) and (D)",
-   "(8) and (D)"
+   "(B) and (D)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3712,7 +3712,7 @@
   "set": "Evening",
   "qno": 91,
   "part": "IV",
-  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It’s one of\nthose college boys. He won’t hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man ina shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There's one standing at the corner”.\n“1...” said the umbrella man. “... that is ... you know how these things happen ; if that’s your\n“\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“It’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.\n“We have orders to let them shout\n”",
+  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It’s one of\nthose college boys. He won’t hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man in a shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There's one standing at the corner”.\n“1...” said the umbrella man. “... that is ... you know how these things happen ; if that’s your\n“\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“It’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.\n“We have orders to let them shout\n”",
   "question": "“them” in the above sentence stands for",
   "options": [
    "drunkards",
@@ -3787,7 +3787,7 @@
   "set": "Evening",
   "qno": 94,
   "part": "IV",
-  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It’s one of\nthose college boys. He won't hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man in a shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There’s one standing at the corner”,\n“1...” said the umbrella man. “... that is ... you know how these things happen ; if that’s your\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“Tt’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.",
+  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It’s one of\nthose college boys. He won't hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man in a shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There’s one standing at the corner”,\n“1...” said the umbrella man. “... that is ... you know how these things happen ; if that’s your\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“It’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.",
   "question": "After reading the passage we can infer that Soapy was a _____ person.",
   "options": [
    "poetic",
@@ -3812,7 +3812,7 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It’s one of\nthose college boys. He won't hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man in a shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There’s one standing at the corner”,\n“1...” said the umbrella man. “... that is ... you know how these things happen ; if that’s your\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“Tt’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.",
+  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It’s one of\nthose college boys. He won't hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man in a shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There’s one standing at the corner”,\n“1...” said the umbrella man. “... that is ... you know how these things happen ; if that’s your\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“It’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.",
   "question": "Island is a piece of land which is",
   "options": [
    "surrounded by water from all sides.",
@@ -3837,7 +3837,7 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It's one of\nthose college boys. He won't hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man ina shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There's one standing at the corner”.\n“1...” said the umbrella man. “.,. that is ... you know how these things happen ; if that’s your\numbrella. I’m very sorry. I found it this morning in a restaurant.”\n“Tt’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.",
+  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It's one of\nthose college boys. He won't hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man in a shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There's one standing at the corner”.\n“1...” said the umbrella man. “.,. that is ... you know how these things happen ; if that’s your\numbrella. I’m very sorry. I found it this morning in a restaurant.”\n“It’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.",
   "question": "After taking away the umbrella, Soapy walked slowly because he",
   "options": [
    "didn’t want to draw attention towards himself.",
@@ -3862,7 +3862,7 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It’s one of\nthose college boys. He won’t hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man ina shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There's one standing at the corner”.\n“1...” said the umbrella man. “... that is ... you know how these things happen ; if that’s your\n“\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“It's mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.\nRead the following sentences.\n(A) The umbrella man was purchasing groceries from the shop.",
+  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It’s one of\nthose college boys. He won’t hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man in a shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There's one standing at the corner”.\n“1...” said the umbrella man. “... that is ... you know how these things happen ; if that’s your\n“\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“It's mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.\nRead the following sentences.\n(A) The umbrella man was purchasing groceries from the shop.",
   "question": "(B) It was a cold, windy day.",
   "options": [
    "Both (A) and (B) are true.",
@@ -3887,7 +3887,7 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It’s one of\nthose college boys. He won't hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man in a shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There’s one standing at the corner”,\n“1...” said the umbrella man. “... that is ... you know how these things happen ; if that’s your\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“Tt’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.",
+  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It’s one of\nthose college boys. He won't hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man in a shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There’s one standing at the corner”,\n“1...” said the umbrella man. “... that is ... you know how these things happen ; if that’s your\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“It’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.",
   "question": "4“\ncried Soapy, with anger in his voice”. Here ‘anger’ is used as a/an :",
   "options": [
    "adverb",
@@ -3912,7 +3912,7 @@
   "set": "Evening",
   "qno": 99,
   "part": "IV",
-  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It's one of\nthose college boys. He won't hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man ina shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There's one standing at the corner”.\n“1...” said the umbrella man. “.,. that is ... you know how these things happen ; if that’s your\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“Tt’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.\nIn the sentence “ ..... you know how these things happen”.",
+  "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It's one of\nthose college boys. He won't hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man in a shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There's one standing at the corner”.\n“1...” said the umbrella man. “.,. that is ... you know how these things happen ; if that’s your\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“It’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.\nIn the sentence “ ..... you know how these things happen”.",
   "question": "‘how these things happen, is used as a/an :",
   "options": [
    "noun clause",
@@ -3992,7 +3992,7 @@
   "context": "Read the following poem and answer the question that follow :\nI have a little shadow that goes in and out with me,\nAnd what can be the use of him is more than I can see.\nHe is very very like me from the heels up to the head;\nAnd I see him jump before me, when I jump into my bed.\nThe funniest things about him is the way he likes to grow\nNot at all like proper children, which is always very slow;\nFor he sometimes shoots up taller like an India-rubber ball;\nAnd he sometimes get so little that there’s none of him at all.\nHe hasn’t a notion of how children ought to play,\nAnd can only make a fool of me in every sort of way.\nHe stays so close behind me, he is a coward you can see;\nI'd think shame to stick to nursie as that shadow sticks to me.",
   "question": "The poet says that his shadow is a coward because it :",
   "options": [
-   "_ stays close to the boy",
+   "stays close to the boy",
    "jumps into the bed",
    "is very lazy",
    "shoots like an India-rubber ball"
@@ -4149,7 +4149,7 @@
    "asking them to read aloud",
    "asking close-ended questions",
    "allowing them to express their feelings",
-   "| encouraging them to participate in different speaking activities."
+   "encouraging them to participate in different speaking activities."
   ],
   "flags": [
    "ocr-noise"
@@ -4174,7 +4174,7 @@
   "question": "Which statement is NOT true ?",
   "options": [
    "Reading generally refers to decoding the text.",
-   "| While reading, the reader actively constructs meaning.",
+   "While reading, the reader actively constructs meaning.",
    "A good writer should know his audience well.",
    "To be able to read and write well in a language, one must have a substantial amount of vocabulary."
   ],
@@ -4225,8 +4225,8 @@
   "context": null,
   "question": "How canan enthusiastic teacher help the learners to develop language skills in a traditional\nclassroom ?",
   "options": [
-   "_ by following a predetermined syllabus.",
-   "_ by using prescribed textbook.",
+   "by following a predetermined syllabus.",
+   "by using prescribed textbook.",
    "by giving additional information through self-prepared material.",
    "by giving them weekly tests."
   ],
@@ -4252,9 +4252,9 @@
   "context": null,
   "question": "Writing is a thinking process of considerable complexity. However, to be a good writer\nDOES NOT require to :",
   "options": [
-   "| spend considerable time to plan",
-   "_ think of the audience for their product",
-   "_ revisit the writing and, if required, rewrite and finalize the draft",
+   "spend considerable time to plan",
+   "think of the audience for their product",
+   "revisit the writing and, if required, rewrite and finalize the draft",
    "ignore the process and focus on the product"
   ],
   "flags": [
@@ -4281,7 +4281,7 @@
   "options": [
    "Listening, speaking, reading and writing are language skills.",
    "Written language can be different from the language of speech.",
-   "| Writing is for pleasure and hence, not reader directed.",
+   "Writing is for pleasure and hence, not reader directed.",
    "Speaking may not be planned, but writing needs to be planned meticulously."
   ],
   "flags": [
@@ -4309,7 +4309,7 @@
    "Write an e-mail requesting information about hotel accommodations.",
    "Write notes during a lecture and summarize them.",
    "Prepare texts and slides for a class presentation.",
-   "| Giving a task to learners that focusses on learning the forms and rules of language."
+   "Giving a task to learners that focusses on learning the forms and rules of language."
   ],
   "flags": [
    "ocr-noise"
@@ -4333,10 +4333,10 @@
   "context": null,
   "question": "A Japanese studentin the seminar could fluently speak English, French, Hindiand Japanese.\nShe is probably a _____ \"1",
   "options": [
-   "| language learner",
+   "language learner",
    "monolingual",
    "multilingual",
-   "_ bilingual"
+   "bilingual"
   ],
   "flags": [
    "ocr-noise"
@@ -4360,7 +4360,7 @@
   "context": null,
   "question": "Language teaching at school must necessarily go beyond textbooks. In light of the\nstatement, which resources/activities would you suggest to middle school learners to\nenrich their language learning ?",
   "options": [
-   "| reading authentic literature",
+   "reading authentic literature",
    "reading prescribed books",
    "using bilingual dictionary",
    "solving worksheets prepared by the teacher"
@@ -4413,9 +4413,9 @@
   "question": "Which strategy cannot be used to train students for good speech ?",
   "options": [
    "Demonstrating correct pronunciation.",
-   "| Practising the correct position of the tongue and lips.",
-   "| Practising eye movement to follow words.",
-   "| Providing an opportunity to learners to speak for a minute to enable you to diagnose the error."
+   "Practising the correct position of the tongue and lips.",
+   "Practising eye movement to follow words.",
+   "Providing an opportunity to learners to speak for a minute to enable you to diagnose the error."
   ],
   "flags": [
    "ocr-noise"
@@ -4439,7 +4439,7 @@
   "context": null,
   "question": "Receptive language skills are :",
   "options": [
-   "_ being able to self-correct while using language.",
+   "being able to self-correct while using language.",
    "using grammatical structures accurately.",
    "writing in range of styles.",
    "listening and reading for information."

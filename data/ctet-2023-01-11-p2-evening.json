@@ -109,7 +109,7 @@
   "qno": 5,
   "part": "I",
   "context": null,
-  "question": "In Piaget's theory, what process describes an infant's action when she changes the way she holds\nher hand as she reaches for round objects as oppossed to square ones ?",
+  "question": "In Piaget's theory, what process describes an infant's action when she changes the way she holds\nher hand as she reaches for round objects as opposed to square ones ?",
   "options": [
    "Accommodation",
    "Conditioning",
@@ -209,12 +209,12 @@
   "qno": 9,
   "part": "I",
   "context": null,
-  "question": "Ina _____ classroom the child is an active participant in the learning process and learns as\nper her own pace, needs and capacities.",
+  "question": "In a _____ classroom the child is an active participant in the learning process and learns as\nper her own pace, needs and capacities.",
   "options": [
    "progressive",
    "teacher-centered",
    "behaviouristic",
-   "textbook-centric mara Fae chat at vie 8 ates anitent axa é sik a ati ofa, Seedi sie aaanst agar thea €1"
+   "textbook-centric mara Fae chat at vie 8 ates anitent axa é sik a ati of a, Seedi sie aaanst agar thea €1"
   ],
   "flags": [
    "ocr-options"
@@ -241,7 +241,7 @@
    "a set of general abilities.",
    "a fixed IQ determined at the time of birth.",
    "different cognitive abilities in different amounts.",
-   "_ five types of cognitive abilities,"
+   "five types of cognitive abilities,"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -515,7 +515,7 @@
   "context": null,
   "question": "Learning :",
   "options": [
-   "isa passive process.",
+   "is a passive process.",
    "is influenced by personal factors.",
    "occurs independent of socio-cultural context.",
    "is a process of only recall and reproduction of information."
@@ -618,7 +618,7 @@
    "(iii), (iv)",
    "(ii), (iii), (iv)",
    "(i), (ii), (iii), (iv)",
-   "(@), (ii), Gi), (v), (v)"
+   "(i), (ii), (iii), (iv), (v)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -665,10 +665,10 @@
   "context": null,
   "question": "Children learn by :\n(i) experimentation and exploration\n(ii) listening and talking\n(iii) discussing and reflecting\n(iv) making and doing things",
   "options": [
-   "@, ii, Gti), iv)",
-   "@, Gi), (ii",
-   "(@, Gi), Gv)",
-   "Gi), (ii), Gv)"
+   "(i), (ii), (iii), (iv)",
+   "(i), (ii), (iii)",
+   "(i), (iii), (iv)",
+   "(ii), (iii), (iv)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -813,7 +813,7 @@
   "qno": 33,
   "part": "II",
   "context": null,
-  "question": "Value of /0.000081 is :\n(I) 0.9\n(2) 0.09\n(3) 0.009\n(4) 0.0009\n0.000081 FAM:",
+  "question": "Value of √0.000081 is :",
   "options": [
    "0.9",
    "0.09",
@@ -920,12 +920,12 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "On subtracting (12a − 9ab − 2) from the sum of (4a − 7ab − 4b − 5) and (a+3) (b − 4), we\nget:",
+  "question": "On subtracting (12a − 9ab − 2) from the sum of (4a − 7ab − 4b − 5) and (a + 3)(b − 4), we get :",
   "options": [
    "12a − 3ab − b − 15",
-   "-12a+3ab-—15",
-   "—12a+3ab − b-15",
-   "—12a − 15ab − b-—19"
+   "−12a + 3ab − 15",
+   "−12a + 3ab − b − 15",
+   "−12a − 15ab − b − 19"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -970,7 +970,7 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "Ina class, ratio of number of boys to that of girls is 2:3. When three boys leave the class\nand 3 new girls join the class, the ratio becomes 3: 7. How many girls were there in the\nclass initially ?",
+  "question": "In a class, ratio of number of boys to that of girls is 2 : 3. When three boys leave the class and 3 new girls join the class, the ratio becomes 3 : 7. How many girls were there in the class initially ?",
   "options": [
    "6",
    "10",
@@ -1024,7 +1024,7 @@
   "qno": 41,
   "part": "II",
   "context": null,
-  "question": "How many triangles can be drawn having its angles as 30",
+  "question": "How many triangles can be drawn having its angles as 30°, 40° and 110° ?",
   "options": [
    "One",
    "Two",
@@ -1106,9 +1106,9 @@
   "question": "The sides of a triangle are 3 cm, 4 cm and (x+1) cm, where x is an integer. Then, x can\ntake the value/values :",
   "options": [
    "From 0 cm to 6 cm",
-   "From 1 cm to6 cm",
-   "Fromi1cmto5cm",
-   "Only 4cm"
+   "From 1 cm to 6 cm",
+   "From 1 cm to 5 cm",
+   "Only 4 cm"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1371,7 +1371,7 @@
    "developing conceptual understanding in mathematics",
    "various assessment strategies to know the progress of learners",
    "misconceptions developed by students in mathematics",
-   "_ only solving problems in mathematics"
+   "only solving problems in mathematics"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1471,7 +1471,7 @@
    "Estimation is the pre-skill of measurement",
    "Estimation skills lead to develop problem-solving abilities",
    "Estimation skills help to strengthen measurement skills",
-   "| Estimation skills reduce the need for learning measurement skills"
+   "Estimation skills reduce the need for learning measurement skills"
   ],
   "flags": [
    "ocr-noise"
@@ -1595,7 +1595,7 @@
   "qno": 63,
   "part": "II",
   "context": null,
-  "question": "A train starts from Guwahati on 315t August at 13:40 and reaches Banglore on pnd September at\n15:20. If the distance between Guwahati and Banglore is 2084 km, what is the average speed of\nthe train ?",
+  "question": "A train starts from Guwahati on 315t August at 13:40 and reaches Banglore on and September at\n15:20. If the distance between Guwahati and Banglore is 2084 km, what is the average speed of\nthe train ?",
   "options": [
    "42 km/h",
    "81.2 km/h",
@@ -1850,7 +1850,7 @@
   "question": "Identify the correct statement from among the following,",
   "options": [
    "Bases are sour in taste",
-   "Bases give pink colour in phenolphthalian",
+   "Bases give pink colour in phenolphthalein",
    "Bases have a pH value of less than 7",
    "Bases turn blue litmus red"
   ],
@@ -1875,8 +1875,8 @@
   "question": "Read the following sentence and identify the set of words which would correctly fill the blanks in\nthe given order :\nIn humans the production of male hormone or __(i) _ and female hormone or __(ii)__ is under the\ncontrol of another hormone secreted from _ (iii) _ gland.",
   "options": [
    "(i) - testosterone, (ii) - estrogen, (iii) - thyroid",
-   "(i) - estrogen, (ii) - testosterone, (iii) - pitutiary",
-   "(i) - testosterone, (ii) - estrogen, (iii) - pitutiary",
+   "(i) - estrogen, (ii) - testosterone, (iii) - pituitary",
+   "(i) - testosterone, (ii) - estrogen, (iii) - pituitary",
    "(i) - testosterone, (ii) - adrenalin, (iii) - thyroid"
   ],
   "flags": [],
@@ -2106,11 +2106,11 @@
   "qno": 83,
   "part": "II",
   "context": null,
-  "question": "To teach her students about the conditions required for photosynthesis to take place in plants, a\nclass 8 teacher began by defining the process of pholosynthesis and then listing the various factors\nrequired for photosynthesis viz. sunlight, water and air. She then engaged her students in a\ngroup project in which they themselves verified the importance of each factor over the next few\ndays. How would you evaluate this strategy from the point of view of inquiry-oriented pedagogy.",
+  "question": "To teach her students about the conditions required for photosynthesis to take place in plants, a\nclass 8 teacher began by defining the process of photosynthesis and then listing the various factors\nrequired for photosynthesis viz. sunlight, water and air. She then engaged her students in a\ngroup project in which they themselves verified the importance of each factor over the next few\ndays. How would you evaluate this strategy from the point of view of inquiry-oriented pedagogy.",
   "options": [
    "The strategy is appropriate because conceptual framework was laid out right in the beginning",
    "The strategy is inappropriate because the teacher should have explained the chemical reaction of photosynthesis also in the beginning",
-   "The strategy is appropriate but it should have been done as individual activity and not asa group project",
+   "The strategy is appropriate but it should have been done as individual activity and not as a group project",
    "The strategy is in appropriate because it is prescriptive and there is no scope for investigation"
   ],
   "flags": [],
@@ -2211,7 +2211,7 @@
    "Hypothesis are always formed prior to experiments",
    "Sharing of work among scientists can be beneficial",
    "Scientific studies require special apparatus",
-   "Scientists are ususlly young people"
+   "Scientists are usually young people"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2236,7 +2236,7 @@
    "Organizing a class discussion in which students share their experiences",
    "Taking students to a visit to a planetarium and answering their questions",
    "Asking students to observe the night sky for two months and record and discuss their observations",
-   "Bringing a good encylopedia on science to class to explain the relevant topics"
+   "Bringing a good encyclopedia on science to class to explain the relevant topics"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2539,9 +2539,9 @@
   "context": null,
   "question": "Which of the following statements is true in case of social reform and caste abolition ?\n(A) Rammohun Roy wrote pamphlets written as a dialogue to spread his ideas.\n(B) Singh Sabha leaders promoted modern education and Sikh teachings.\n(C) Periyar’s teachings promoted the idea of equality through religion.\nChoose the correct option.",
   "options": [
-   "| Only (A) and (B)",
+   "Only (A) and (B)",
    "Only (B) and (C)",
-   "| Only (A) and (C)",
+   "Only (A) and (C)",
    "(A), (B) and (C)"
   ],
   "flags": [
@@ -2719,7 +2719,7 @@
   "question": "The longitude of 82 42° E is treated as the standard meridian for India. It passes through\nwhich of the following region ?",
   "options": [
    "Great Indian Desert",
-   "| Western Ghats",
+   "Western Ghats",
    "Sunderban Delta",
    "Eastern Ghats"
   ],
@@ -3101,7 +3101,7 @@
    "Weaver is supplied the new material by the merchant.",
    "Weaver has to bear the cost of transportation of clothes to market.",
    "Weaver has no control over pricing of cloth in market and the merchant walks away with the profit.",
-   "| Weaver has to work from his/her home in weaving the yarn into cloth."
+   "Weaver has to work from his/her home in weaving the yarn into cloth."
   ],
   "flags": [
    "ocr-noise"
@@ -3178,7 +3178,7 @@
    "Right against exploitation",
    "Right to Constitutional Remedies",
    "Right to Life",
-   "| Right to Personal Liberties"
+   "Right to Personal Liberties"
   ],
   "flags": [
    "ocr-noise"
@@ -3229,7 +3229,7 @@
   "options": [
    "There is no hierarchy between different levels of the judiciary.",
    "The Chief Justice of a High Court is the highest judge in the country.",
-   "| Anappeal can be made in a High Court against a judgement passed by the Supreme Court.",
+   "Anappeal can be made in a High Court against a judgement passed by the Supreme Court.",
    "Different levels of court are connected with each other through an appellate system."
   ],
   "flags": [
@@ -3384,7 +3384,7 @@
    "making it compulsory to sing the National Anthem before every class.",
    "having activities to develop a sense of belongingness and responsibility to the nation and its people.",
    "praising the efforts of all the socio-religious information without subjecting them to any enquiry.",
-   "_ giving lectures on golden ancient pasts without talking about the ‘social context’."
+   "giving lectures on golden ancient pasts without talking about the ‘social context’."
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3538,7 +3538,7 @@
    "the views of government only.",
    "the opinion of the majority.",
    "a golden past and avoid/contested topics.",
-   "_ the views of all sections of the larger society."
+   "the views of all sections of the larger society."
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3886,12 +3886,12 @@
   "qno": 94,
   "part": "IV",
   "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition\n2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
-  "question": "All of these allow a person to come true in very unusal circumstances. The expression\n‘allows a person to come true’ here refers to :",
+  "question": "All of these allow a person to come true in very unusual circumstances. The expression\n‘allows a person to come true’ here refers to :",
   "options": [
    "come face to face with",
    "come out with his power",
    "bring out his inner vanities",
-   "_ bring out the devil in him"
+   "bring out the devil in him"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -3913,7 +3913,7 @@
   "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition\n2, In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
   "question": "‘Trekking in today’s world has become an accepted vacation activity due to :",
   "options": [
-   "_ its affordability.",
+   "its affordability.",
    "the availability of advanced protective gears.",
    "more of physical and mental ability.",
    "more opportunities of spending on adventure."
@@ -4042,7 +4042,7 @@
   "options": [
    "Metaphor",
    "Alliteration",
-   "| Onomatopoeia",
+   "Onomatopoeia",
    "Simile"
   ],
   "flags": [
@@ -4276,7 +4276,7 @@
    "it provides important cues about what is happening in the story",
    "it helps them in improving their handwriting",
    "it makes them confident and good writer",
-   "| it makes them auditory learner"
+   "it makes them auditory learner"
   ],
   "flags": [
    "needs-visual",

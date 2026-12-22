@@ -411,7 +411,7 @@
   "qno": 17,
   "part": "I",
   "context": null,
-  "question": "In aclassroom having students from diverse socio-economic backgrounds, a teacher should",
+  "question": "In a classroom having students from diverse socio-economic backgrounds, a teacher should",
   "options": [
    "set and maintain low expectations from students belonging to subordinate groups.",
    "use inclusive language such as ‘our school’, ‘our class’.",
@@ -638,7 +638,7 @@
   "qno": 26,
   "part": "I",
   "context": null,
-  "question": "Which of the following is nota part of metacognitive skills ?",
+  "question": "Which of the following is not a part of metacognitive skills ?",
   "options": [
    "Planning",
    "Monitoring",
@@ -816,11 +816,11 @@
   "qno": 33,
   "part": "II",
   "context": null,
-  "question": "How many pieces of wire of length 4 metres each can be cut from a roll of wire measuring\n4\n119 metres ?\n— _____ ?",
+  "question": "How many pieces of wire of length 3/4 metres each can be cut from a roll of wire measuring 11 1/4 metres ?",
   "options": [
    "15",
    "12",
-   "14",
+   "11",
    "10"
   ],
   "flags": [],
@@ -866,7 +866,7 @@
   "qno": 35,
   "part": "II",
   "context": null,
-  "question": "If0.239 + 2.93 − 1.29 = 3.92 − k, then what should be added to k to make it 3 ?",
+  "question": "If 0.239 + 2.93 − 1.29 = 3.92 − k, then what should be added to k to make it 3 ?",
   "options": [
    "0.995",
    "0.949",
@@ -916,7 +916,7 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "Rama has only 2 50 and 2 100 notes with her. If the total number of notes she has is 25 and\nthe amount of money with her is 1600, then the number of = 50 and = 100 notes with her\nare respectively",
+  "question": "Rama has only ₹50 and ₹100 notes with her. If the total number of notes she has is 25 and the amount of money with her is ₹1600, then the number of ₹50 and ₹100 notes with her are respectively",
   "options": [
    "10 and 15",
    "15 and 10",
@@ -1520,7 +1520,7 @@
   "qno": 61,
   "part": "III",
   "context": null,
-  "question": "A person observed the lifestyle of the people of rural areas of a State and expressed his view\nas under “The living is very simple. People grow eatables such as tapioca and coconut in their\ncourtyands and they enjoy eating the food prepared using these eatables.”\nThis State must be",
+  "question": "A person observed the lifestyle of the people of rural areas of a State and expressed his view\nas under “The living is very simple. People grow eatables such as tapioca and coconut in their\ncourtyards and they enjoy eating the food prepared using these eatables.”\nThis State must be",
   "options": [
    "Kerala",
    "Assam",
@@ -1649,7 +1649,7 @@
   "qno": 66,
   "part": "III",
   "context": null,
-  "question": "Aperson visited most of the rural areas of a State and gave the following description about the\nstructure of houses in which the people live.\n“Because of heavy rains the houses are made almost 3 m to 3.5 m (10-12 feet) above the\nground on the strong bamboo pillars. People use ladder to enter their houses and at night the\nladder is removed. The insides of the houses are made of wood and the roofs are sloping.”\nThis State must be",
+  "question": "A person visited most of the rural areas of a State and gave the following description about the\nstructure of houses in which the people live.\n“Because of heavy rains the houses are made almost 3 m to 3.5 m (10-12 feet) above the\nground on the strong bamboo pillars. People use ladder to enter their houses and at night the\nladder is removed. The insides of the houses are made of wood and the roofs are sloping.”\nThis State must be",
   "options": [
    "Himachal Pradesh",
    "Mizoram",
@@ -2205,7 +2205,7 @@
   "qno": 88,
   "part": "III",
   "context": null,
-  "question": "EVS teaching should encourage process skills, which are the core of inquiry-based hands-on\nlearning. Which of the following is nota skill ?",
+  "question": "EVS teaching should encourage process skills, which are the core of inquiry-based hands-on\nlearning. Which of the following is not a skill ?",
   "options": [
    "Determining",
    "Observing",
@@ -2795,7 +2795,7 @@
   "qno": 111,
   "part": "IV",
   "context": null,
-  "question": "Achild might be awarded high marks for ‘overall language use’, even if he or she has misspelt\nmany words under _____ approach.",
+  "question": "A child might be awarded high marks for ‘overall language use’, even if he or she has misspelt\nmany words under _____ approach.",
   "options": [
    "Whole language",
    "Constructivist",
@@ -2995,7 +2995,7 @@
   "qno": 119,
   "part": "IV",
   "context": null,
-  "question": "Alearning plan is",
+  "question": "A learning plan is",
   "options": [
    "Non-flexible in nature",
    "Teacher-centric",

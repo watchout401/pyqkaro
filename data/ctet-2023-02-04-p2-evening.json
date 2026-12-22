@@ -34,7 +34,7 @@
   "qno": 2,
   "part": "I",
   "context": null,
-  "question": "Which of the following statements are correct regarding child development ?\n(i) Acchild’s cognitive and social development depends only on the environment\n(ii) | Heredity is the only factor influential for the development of a child\n(iii) Heredity and environment are inter-related in development of a child\n(iv) The relative effects of heredity and environment vary in different areas of child\ndevelopment\nOptions :",
+  "question": "Which of the following statements are correct regarding child development ?\n(i) A child’s cognitive and social development depends only on the environment\n(ii) | Heredity is the only factor influential for the development of a child\n(iii) Heredity and environment are inter-related in development of a child\n(iv) The relative effects of heredity and environment vary in different areas of child\ndevelopment\nOptions :",
   "options": [
    "(ii), (iv)",
    "@)",
@@ -113,7 +113,7 @@
   "context": null,
   "question": "Proximodistal principle of development is related to -",
   "options": [
-   "| Physical development",
+   "Physical development",
    "Cognitive development",
    "Emotional development",
    "Personality development"
@@ -163,7 +163,7 @@
   "qno": 7,
   "part": "I",
   "context": null,
-  "question": "What term/ phrase does Piaget use for ‘Mental structures which are the building blocks of\nhinking’ ?",
+  "question": "What term/phrase does Piaget use for ‘Mental structures which are the building blocks of thinking’ ?",
   "options": [
    "Equilibration",
    "Maturation",
@@ -190,7 +190,7 @@
   "context": null,
   "question": "Which of the following is a correctly matched pair ?",
   "options": [
-   "| Sensorimotor period - Achievement of conservation and seriation",
+   "Sensorimotor period - Achievement of conservation and seriation",
    "Pre-operational stage - Hypo-thetico deductive reasoning",
    "Concrete operational stage - Application of logic to concrete problems",
    "Formal operational stage - Emergence of symbolic functions; animistic thinking"
@@ -244,7 +244,7 @@
   "options": [
    "Post operational",
    "Post conventional",
-   "| Preoperational",
+   "Preoperational",
    "Preconventional"
   ],
   "flags": [
@@ -372,7 +372,7 @@
    "What is the readiness level of the students ?",
    "Which method of assessment would give me insights into pedagogy ?",
    "How can I label and segregate students ?",
-   "| What are the various ways to find out about the learning curves of individual students ?"
+   "What are the various ways to find out about the learning curves of individual students ?"
   ],
   "flags": [
    "ocr-noise"
@@ -646,10 +646,10 @@
   "context": null,
   "question": "When students attribute their failure at a task to _____ and _____ factors\nthey are likely to put in more hard work.",
   "options": [
-   "_ Internal; controllable",
+   "Internal; controllable",
    "Internal; uncontrollable",
    "External; controllable",
-   "| External; uncontrollable"
+   "External; uncontrollable"
   ],
   "flags": [
    "ocr-noise"
@@ -673,8 +673,8 @@
   "context": null,
   "question": "Effective problem-solving is NOT promoted by-",
   "options": [
-   "| Encouraging children to brainstorm and have discussions.",
-   "| Encouraging children to make intuitive guesses.",
+   "Encouraging children to brainstorm and have discussions.",
+   "Encouraging children to make intuitive guesses.",
    "Focusing on reproduction of knowledge as it is.",
    "Focusing on bringing multiple perspectives."
   ],
@@ -775,7 +775,7 @@
   "context": null,
   "question": "Which of the following is a false statement ?",
   "options": [
-   "| There exists a rational number which does not have a reciprocal.",
+   "There exists a rational number which does not have a reciprocal.",
    "There are only two rational numbers which are equal to their reciprocals.",
    "The multiplicative inverse of 5 is; — re",
    "The rational number 3/8 lies between the rational numbers ; and >"
@@ -830,9 +830,9 @@
   "context": null,
   "question": "Which of the following statements is false ?",
   "options": [
-   "| Zero is the smallest whole number.",
+   "Zero is the smallest whole number.",
    "The predecessor of 208090 is 208089.",
-   "| All natural numbers are whole numbers.",
+   "All natural numbers are whole numbers.",
    "The successor of a two digit number is always a two digit number."
   ],
   "flags": [
@@ -857,10 +857,10 @@
   "context": null,
   "question": "Which of the following is not correct ?",
   "options": [
-   "2104360587 is divisible by",
-   "15128751 is not divisible by",
-   "All possible values of digit z in the number 3125 so that this number is a multiple of 3 are 3, 6 and",
-   "For the number 21y5 to be a multiple of 9, the digit y must be"
+   "2104360587 is divisible by 9.",
+   "15128751 is not divisible by 9.",
+   "All possible values of digit z in the number 31z5 so that this number is a multiple of 3 are 3, 6 and 9.",
+   "For the number 21y5 to be a multiple of 9, the digit y must be 1."
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -880,12 +880,12 @@
   "qno": 35,
   "part": "II",
   "context": null,
-  "question": "1 _____ 2\nA film show lasted for a5 hours during which, for act hours advertisements were shown.\nThen, the actual duration of the film show was :\n4",
+  "question": "A film show lasted for 3 1/9 hours during which, for 1 2/3 hours advertisements were shown. Then, the actual duration of the film show was :",
   "options": [
-   "1 hours 1",
-   "ae hours 3",
-   "1 hours us",
-   "15 hours"
+   "1 4/9 hours",
+   "2 1/3 hours",
+   "1 3/5 hours",
+   "1 1/9 hours"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1146,10 +1146,10 @@
   "context": null,
   "question": "Which of the following construction is possible ?",
   "options": [
-   "Triangle AABC with measures of ZA=60",
-   "Triangle AABC with measures of ZA=85",
-   "Triangle AXYZ with sides XY=3 cm, YZ= 4 cm and XZ=5 cm",
-   "Triangle APOR with sides of PQ=3 cm, PR=2 cm and QR=6 cm"
+   "Triangle ΔABC with measures of ∠A = 60°, ∠C = 120° and AB = 5 cm",
+   "Triangle ΔABC with measures of ∠A = 85°, ∠B = 115° and AB = 5 cm",
+   "Triangle ΔXYZ with sides XY = 3 cm, YZ = 4 cm and XZ = 5 cm",
+   "Triangle ΔPQR with sides of PQ = 3 cm, PR = 2 cm and QR = 6 cm"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1226,12 +1226,12 @@
   "qno": 48,
   "part": "II",
   "context": null,
-  "question": "If the parallel sides of trapezium are 12 m and 6 m respectively and its area is equal to the\narea of a square having diagonal as 6V2 m, then the distance between the two parallel\nsides of the trapezium is :",
+  "question": "If the parallel sides of trapezium are 12 m and 6 m respectively and its area is equal to the area of a square having diagonal as 6√2 m, then the distance between the two parallel sides of the trapezium is :",
   "options": [
-   "4m",
-   "6m",
-   "8m",
-   "10m"
+   "4 m",
+   "6 m",
+   "8 m",
+   "10 m"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1336,7 +1336,7 @@
    "Memorisation",
    "Use of identities",
    "Induction",
-   "| Transposition"
+   "Transposition"
   ],
   "flags": [
    "ocr-noise"
@@ -1439,8 +1439,8 @@
   "options": [
    "Sum of all interior angles of any polygon is 360 degree",
    "Sum of all interior angles of a quadrilateral is three times the sum of all the interior angles of a triangle",
-   "| When the number of sides increases the sum of the measures of interior angles of a polygon increases",
-   "| When the number of sides increases the sum of the measures of exterior angles of a polygon decreases"
+   "When the number of sides increases the sum of the measures of interior angles of a polygon increases",
+   "When the number of sides increases the sum of the measures of exterior angles of a polygon decreases"
   ],
   "flags": [
    "ocr-noise"
@@ -1564,10 +1564,10 @@
   "context": null,
   "question": "The cells of an onion peel can be observed in a microscope. The Boundary of onion cell is\ncalled _(A)__ which is covered by another thick covering called __(B) _. The central dense\nround body in the centre of cell is called __(C) _. The jelly-like substance between A and\nCis called _(D)__. Identify A, B, C, and D.",
   "options": [
-   "| A-cytoplasm; B-cell wall; C-nucleus; D-plastids",
+   "A-cytoplasm; B-cell wall; C-nucleus; D-plastids",
    "A-cell wall; B-cytoplasm; C-nucleus; D-cell membrane",
-   "| A-cytoplasm; B-cell membrane; C-plastids; D-nucleus",
-   "| A-cell membrane; B-cell wall; C-nucleus; D-cytoplasm"
+   "A-cytoplasm; B-cell membrane; C-plastids; D-nucleus",
+   "A-cell membrane; B-cell wall; C-nucleus; D-cytoplasm"
   ],
   "flags": [
    "ocr-noise"
@@ -1803,7 +1803,7 @@
    "Decantation, distillation, evaporation",
    "Sublimation, decantation, evaporation",
    "Decantation, filteration, sublimation",
-   "| Evaporation, crystallization, sublimation"
+   "Evaporation, crystallization, sublimation"
   ],
   "flags": [
    "ocr-noise"
@@ -1852,7 +1852,7 @@
   "context": null,
   "question": "AB and CD are two bars such that :\n(i) end A is repelled by end C\n(ii) ends B and C are attracted towards each other\n(iii) ends B and D repel each other\nWhich of the following options is true ?",
   "options": [
-   "AB isa magnet but CD is not magnet",
+   "AB is a magnet but CD is not magnet",
    "AB is not a magnet but CD is a magnet",
    "Both AB and CD are magnets",
    "Both AB and CD are not magnets"
@@ -1906,7 +1906,7 @@
   "options": [
    "Paper is non-combustible",
    "Paper does not reach ignition temperature",
-   "| Water has low specific heat",
+   "Water has low specific heat",
    "Paper has high specific heat"
   ],
   "flags": [
@@ -1987,7 +1987,7 @@
    "Zero",
    "Less than its weight",
    "More than its weight",
-   "| Equal to its weight"
+   "Equal to its weight"
   ],
   "flags": [
    "ocr-noise"
@@ -2088,7 +2088,7 @@
   "options": [
    "Observing free fall of objects and comparing their relative speeds",
    "Adding different oils to water (soybean oil, mustard oil, olive oil) and observing the layers",
-   "Pushing anempty closed plastic bottle into a bucket of water and making observations",
+   "Pushing an empty closed plastic bottle into a bucket of water and making observations",
    "Holding a strip of paper to the bottom lip and then blowing air from mouth across the strip. Observing the direction in which the strip of paper moves"
   ],
   "flags": [],
@@ -2137,9 +2137,9 @@
   "question": "Which of the following is NOT aligned according to the contemporary view of assessment\nin science ?",
   "options": [
    "Assessment in science promotes scientific inquiry among students",
-   "| Assessment in science is comprehensive in nature",
+   "Assessment in science is comprehensive in nature",
    "Assessment in science is based on students memorisation of scientific principles and theories",
-   "| Assessment in science facilitates development of process skills among students"
+   "Assessment in science facilitates development of process skills among students"
   ],
   "flags": [
    "ocr-noise"
@@ -2163,10 +2163,10 @@
   "context": null,
   "question": "Which among the following is an open-ended question ?",
   "options": [
-   "| State ways in which animal life is affected by deforestation ?",
+   "State ways in which animal life is affected by deforestation ?",
    "What would happen if we had no wood ?",
-   "| How does deforestation lead to reduced rainfall ?",
-   "| What factors are affecting biodiversity in your area ?"
+   "How does deforestation lead to reduced rainfall ?",
+   "What factors are affecting biodiversity in your area ?"
   ],
   "flags": [
    "ocr-noise"
@@ -2193,7 +2193,7 @@
    "I will write a clear meaning of ‘conduction’ on the board and explain it carefully to my students. This will be followed by activity to find out which materials are good conductors",
    "I will list materials on the board and ask students to categorize them as conducting and non-conducting. This will be followed by verifying their hypothesis through the activity.",
    "I will begin by having my students explore each material by placing it in the circuit. I would use their observations as the basis for categorizing materials as good or bad conductors of electricity.",
-   "I will demonstrate the activity by placing each material in the circuit and asking students to notedown their observations. This will be followed by encouraging them, to verify their observations from the textbook."
+   "I will demonstrate the activity by placing each material in the circuit and asking students to note down their observations. This will be followed by encouraging them, to verify their observations from the textbook."
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2241,8 +2241,8 @@
   "question": "Which of the following statements is true about science ?",
   "options": [
    "Experiments are principal route to generation of scientific knowledge",
-   "| Empirical evidence is used to support and refine ideas in science",
-   "| Evidence accumulated carefully will result in sure knowledge",
+   "Empirical evidence is used to support and refine ideas in science",
+   "Evidence accumulated carefully will result in sure knowledge",
    "Scientific conclusions are always reviewed for accuracy"
   ],
   "flags": [
@@ -2365,12 +2365,12 @@
   "qno": 32,
   "part": "III",
   "context": null,
-  "question": "Match the following in the context of places of primary sources for understanding the\npast and choose the correct option.\nA _____ B\n(A) Paiyampalli _____ (I) Rice and cattle\n(B) Koldihwa _____ (I) Mortar and Pestles, Jadeite\n(C) Daojali Hading _____ (II) Black gram, millet, cattle, sheep, pig\n(D) Mahagara _____ (IV) Rice, fragmentary animal bones\nOptions :",
+  "question": "Match the following in the context of places of primary sources for understanding the past and choose the correct option. A : (A) Paiyampalli (B) Koldihwa (C) Daojali Hading (D) Mahagara. B : (I) Rice and cattle (II) Mortar and Pestles, Jadeite (III) Black gram, millet, cattle, sheep, pig (IV) Rice, fragmentary animal bones",
   "options": [
-   "(A) - (A), (B) - (IV), (C) - @), (D) - (C)",
-   "(A) - GY), (B) - GD, (C) - aD, (D) - (C)",
-   "(A) - @), (B) - @), (C) - (IV), (D) -",
-   "(A) - @), (B) - Cl), (C) - (IV), (D) - (I)"
+   "(A) - (III), (B) - (IV), (C) - (II), (D) - (I)",
+   "(A) - (IV), (B) - (III), (C) - (II), (D) - (I)",
+   "(A) - (III), (B) - (I), (C) - (IV), (D) - (II)",
+   "(A) - (I), (B) - (III), (C) - (IV), (D) - (II)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2442,7 +2442,7 @@
   "context": null,
   "question": "In 1651, the first English factory was set up :",
   "options": [
-   "_ at Kolkata",
+   "at Kolkata",
    "at Goa",
    "on the banks of river Hugli",
    "on the banks of river Sabarmati"
@@ -2774,10 +2774,10 @@
   "context": null,
   "question": "Which among the following is the correct order from crust to core in which minerals are\nfound ?",
   "options": [
-   "_ sima, sial, nife",
-   "_ sial, sima, nife",
+   "sima, sial, nife",
+   "sial, sima, nife",
    "sima, nife, sial",
-   "_ sial, nife, sima"
+   "sial, nife, sima"
   ],
   "flags": [
    "ocr-options"
@@ -2826,9 +2826,9 @@
   "context": null,
   "question": ") Swimmers can float in the dead sea because",
   "options": [
-   "| salt content is high",
+   "salt content is high",
    "density of water is high because of salt content is high",
-   "| density of water is less",
+   "density of water is less",
    "density of water is equal to density of human body"
   ],
   "flags": [
@@ -2905,7 +2905,7 @@
   "options": [
    "Only (A) and (B)",
    "Only (B) and (C)",
-   "| Only (A) and (C)",
+   "Only (A) and (C)",
    "(A), (B) and (C)"
   ],
   "flags": [
@@ -3085,7 +3085,7 @@
    "(A), (B) and (C)",
    "(B), (C) and (D)",
    "(A), (C) and (D)",
-   "(A), (8), (C) and (D)"
+   "(A), (B), (C) and (D)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3180,7 +3180,7 @@
   "qno": 68,
   "part": "III",
   "context": null,
-  "question": "In the context of a case involving eviction of slumdewellers the Supreme Court of India\nhas said “No person can live without the means of living”. The courtis drawing aconnection\nbetween which two rights through this statement ?",
+  "question": "In the context of a case involving eviction of slum dwellers the Supreme Court of India\nhas said “No person can live without the means of living”. The courtis drawing a connection\nbetween which two rights through this statement ?",
   "options": [
    "Right to Life and Right to Food",
    "Right to Life and Right to Livelihood",
@@ -3257,7 +3257,7 @@
   "context": null,
   "question": "History curriculum is expected to discuss mainly about\n(A) contradictions\n(B) peaceful living of people\n(C) power and dominance\n(D) discoveries\nChoose the appropriate option.",
   "options": [
-   "Only @)",
+   "Only (B)",
    "Only (A) and (B)",
    "(A), (C) and (D)",
    "(A), (B), (C) and (D)"
@@ -3338,10 +3338,10 @@
   "context": null,
   "question": "In a social science classroom, while making a choice between alternative routes from one\nplace to another the students need to be guided for the following steps. Arrange the steps\nin order from step (A) to step (D) :\n(A) Study the consequence of each possible route\n(B) Identify various alternative routes\n(C) Listing choice with list of reasons for selection\n(D) Comparing each possible route according to same set of characteristics\nOptions :",
   "options": [
-   "(B), (C), (A), (C)",
+   "(B), (D), (A), (C)",
    "(D), (A), (B), (C)",
-   "(B), (A), (B), (C)",
-   "(D), (A), (C), @)"
+   "(B), (A), (D), (C)",
+   "(D), (A), (C), (B)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3469,8 +3469,8 @@
   "context": null,
   "question": "If you have to introduce ‘nomads/banjaras’ during Medievel India based on sources, you\nwould portray them as :",
   "options": [
-   "acolourful and fun loving community",
-   "an agressive and violent community",
+   "a colourful and fun loving community",
+   "an aggressive and violent community",
    "an important trading community",
    "an isolated community with no past"
   ],
@@ -3617,7 +3617,7 @@
   "qno": 87,
   "part": "III",
   "context": null,
-  "question": "Which of the following questions assess the procedural understanding of students ?\n(A) How we file a case ina Consumer Forum ?\n(B) Mention three ways in which Koya tribe are dependent upon the forests around\nthem.\n(C) Name four districts of Rajasthan which are sharing boundary with Pakistan.\n(D) Think about and describe the ways to restore groundwater in your area.\nOptions :",
+  "question": "Which of the following questions assess the procedural understanding of students ?\n(A) How we file a case in a Consumer Forum ?\n(B) Mention three ways in which Koya tribe are dependent upon the forests around\nthem.\n(C) Name four districts of Rajasthan which are sharing boundary with Pakistan.\n(D) Think about and describe the ways to restore groundwater in your area.\nOptions :",
   "options": [
    "(A), (B) and (C)",
    "(A), (B) and D",
@@ -3694,10 +3694,10 @@
   "context": null,
   "question": "Which of the following statements shows that student understood the concept of population\npyramid ?\nPopulation pyramid presents :",
   "options": [
-   "_ the population density of an area is so high that people live in tall buildings",
+   "the population density of an area is so high that people live in tall buildings",
    "a graphical presentation of the age, sex composition of a population",
    "pattern of population distribution in large urban areas",
-   "_ pattern of population distribution in small urban and rural areas"
+   "pattern of population distribution in small urban and rural areas"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3716,8 +3716,8 @@
   "set": "Evening",
   "qno": 91,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question by choosing the most\nappropriate option from the given choice.",
+  "context": "Read the following passage carefully and answer the question by choosing the most",
+  "question": "appropriate option from the given choice.",
   "options": [
    "The atmosphere is a mixture of several gases. There are about ten chemical elements, which remain permanently in gaseous form in the atmosphere under all natural conditions. Of these permanent gases, oxygen makes up about 21 per cent and nitrogen about 78 percent. Several other gases, such as argon, carbondioxide, hydrogen, neon, krpton and xenon, comprise the remaining one percent of the volume of dry air. The amount of water vapour, and its variations in amount and distribution is of extraordinary importance in weather changes. Atmospheric gases hold in suspension great quantities of dust, pollen, smoke, and other impurities which are always present in considerable but variable amounts. The atmosphere has three well defined strata.",
    "The layer of the air next to the earth, which extends upward for about ten miles is known as the troposphere. On the whole, it makes up about 75 per cent of all the weight of the atmosphere. It is the warmest part of the atmosphere because most of the solar radiation is absorbed by the earth's surface which warms the air immediately surrounding it. A steady decrease of temperature with increasing elevation is a most striking characteristic. The upper layers are colder because of their greater distance from the earth’s surface and rapid radiation of heat into space.",
@@ -3744,8 +3744,8 @@
   "set": "Evening",
   "qno": 92,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question by choosing the most\nappropriate option from the given choices.",
+  "context": "Read the following passage carefully and answer the question by choosing the most",
+  "question": "appropriate option from the given choices.",
   "options": [
    "The atmosphere is a mixture of several gases. There are about ten chemical elements, which remain permanently in gaseous form in the atmosphere under all natural conditions. Of these permanent gases, oxygen makes up about 21 per cent and nitrogen about 78 percent. Several other gases, such as argon, carbondioxide, hydrogen, neon, krpton and xenon, comprise the remaining one percent of the volume of dry air. The amount of water vapour, and its variations in amount and distribution is of extraordinary importance in weather changes. Atmospheric gases hold in suspension great quantities of dust, pollen, smoke, and other impurities which are always present in considerable but variable amounts. The atmosphere has three well defined strata.",
    "The layer of the air next to the earth, which extends upward for about ten miles is known as the troposphere. On the whole, it makes up about 75 per cent of all the weight of the atmosphere. It is the warmest part of the atmosphere because most of the solar radiation is absorbed by the earth’s surface which warms the air immediately surrounding it. A steady decrease of temperature with increasing elevation is a most striking characteristic. The upper layers are colder because of their greater distance from the earth's surface and rapid radiation of heat into space.",
@@ -3772,8 +3772,8 @@
   "set": "Evening",
   "qno": 93,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question by choosing the most\nappropriate option from the given choices.",
+  "context": "Read the following passage carefully and answer the question by choosing the most",
+  "question": "appropriate option from the given choices.",
   "options": [
    "The atmosphere is a mixture of several gases. There are about ten chemical elements, which remain permanently in gaseous form in the atmosphere under all natural conditions. Of these permanent gases, oxygen makes up about 21 per cent and nitrogen about 78 percent. Several other gases, such as argon, carbondioxide, hydrogen, neon, krpton and xenon, comprise the remaining one percent of the volume of dry air, The amount of water vapour, and its variations in amount and distribution is of extraordinary importance in weather changes. Atmospheric gases hold in suspension great quantities of dust, pollen, smoke, and other impurities which are always present in considerable but variable amounts. The atmosphere has three well defined strata.",
    "The layer of the air next to the earth, which extends upward for about ten miles is known as the troposphere. On the whole, it makes up about 75 per cent of all the weight of the atmosphere. It is the warmest part of the atmosphere because most of the solar radiation is absorbed by the earth’s surface which warms the air immediately surrounding it. A steady decrease of temperature with increasing elevation is a most striking characteristic. The upper layers are colder because of their greater distance from the earth's surface and rapid radiation of heat into space.",
@@ -3800,8 +3800,8 @@
   "set": "Evening",
   "qno": 94,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question by choosing the most\nappropriate option from the given choices.",
+  "context": "Read the following passage carefully and answer the question by choosing the most",
+  "question": "appropriate option from the given choices.",
   "options": [
    "The atmosphere is a mixture of several gases. There are about ten chemical elements, which remain permanently in gaseous form in the atmosphere under all natural conditions. Of these permanent gases, oxygen makes up about 21 per cent and nitrogen about 78 percent. Several other gases, such as argon, carbondioxide, hydrogen, neon, krpton and xenon, comprise the remaining one percent of the volume of dry air. The amount of water vapour, and its variations in amount and distribution is of extraordinary importance in weather changes. Atmospheric gases hold in suspension great quantities of dust, pollen, smoke, and other impurities which are always present in considerable but variable amounts. The atmosphere has three well defined strata.",
    "The layer of the air next to the earth, which extends upward for about ten miles is known as the troposphere. On the whole, it makes up about 75 per cent of all the weight of the atmosphere. It is the warmest part of the atmosphere because most of the solar radiation is absorbed by the earth’s surface which warms the air immediately surrounding it. A steady decrease of temperature with increasing elevation is a most striking characteristic. The upper layers are colder because of their greater distance from the earth's surface and rapid radiation of heat into space.",
@@ -3828,8 +3828,8 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question by choosing the most\nappropriate option from the given choices.",
+  "context": "Read the following passage carefully and answer the question by choosing the most",
+  "question": "appropriate option from the given choices.",
   "options": [
    "The atmosphere is a mixture of several gases. There are about ten chemical elements, which remain permanently in gaseous form in the atmosphere under all natural conditions. Of these permanent gases, oxygen makes up about 21 per cent and nitrogen about 78 percent. Several other gases, such as argon, carbondioxide, hydrogen, neon, krpton and xenon, comprise the remaining one percent of the volume of dry air. The amount of water vapour, and its variations in amount and distribution is of extraordinary importance in weather changes. Atmospheric gases hold in suspension great quantities of dust, pollen, smoke, and other impurities which are always present in considerable but variable amounts. The atmosphere has three well defined strata.",
    "The layer of the air next to the earth, which extends upward for about ten miles is known as the troposphere. On the whole, it makes up about 75 per cent of all the weight of the atmosphere. It is the warmest part of the atmosphere because most of the solar radiation is absorbed by the earth’s surface which warms the air immediately surrounding it. A steady decrease of temperature with increasing elevation is a most striking characteristic. The upper layers are colder because of their greater distance from the earth's surface and rapid radiation of heat into space.",
@@ -3856,8 +3856,8 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question by choosing the most\nappropriate option from the given choices.",
+  "context": "Read the following passage carefully and answer the question by choosing the most",
+  "question": "appropriate option from the given choices.",
   "options": [
    "The atmosphere is a mixture of several gases. There are about ten chemical elements, which remain permanently in gaseous form in the atmosphere under all natural conditions. Of these permanent gases, oxygen makes up about 21 per cent and nitrogen about 78 percent. Several other gases, such as argon, carbondioxide, hydrogen, neon, krpton and xenon, comprise the remaining one percent of the volume of dry air. The amount of water vapour, and its variations in amount and distribution is of extraordinary importance in weather changes. Atmospheric gases hold in suspension great quantities of dust, pollen, smoke, and other impurities which are always present in considerable but variable amounts. The atmosphere has three well defined strata.",
    "The layer of the air next to the earth, which extends upward for about ten miles is known as the troposphere. On the whole, it makes up about 75 per cent of all the weight of the atmosphere. It is the warmest part of the atmosphere because most of the solar radiation is absorbed by the earth’s surface which warms the air immediately surrounding it. A steady decrease of temperature with increasing elevation is a most striking characteristic. The upper layers are colder because of their greater distance from the earth's surface and rapid radiation of heat into space.",
@@ -3884,8 +3884,8 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question by choosing the most\nappropriate option from the given choices.",
+  "context": "Read the following passage carefully and answer the question by choosing the most",
+  "question": "appropriate option from the given choices.",
   "options": [
    "The atmosphere is a mixture of several gases. There are about ten chemical elements, which remain permanently in gaseous form in the atmosphere under all natural conditions. Of these permanent gases, oxygen makes up about 21 per cent and nitrogen about 78 percent. Several other gases, such as argon, carbondioxide, hydrogen, neon, krpton and xenon, comprise the remaining one percent of the volume of dry air. The amount of water vapour, and its variations in amount and distribution is of extraordinary importance in weather changes. Atmospheric gases hold in suspension great quantities of dust, pollen, smoke, and other impurities which are always present in considerable but variable amounts. The atmosphere has three well defined strata.",
    "The layer of the air next to the earth, which extends upward for about ten miles is known as the troposphere, On the whole, it makes up about 75 per cent of all the weight of the atmosphere. It is the warmest part of the atmosphere because most of the solar radiation is absorbed by the earth’s surface which warms the air immediately surrounding it. A steady decrease of temperature with increasing elevation is a most striking characteristic. The upper layers are colder because of their greater distance from the earth’s surface and rapid radiation of heat into space.",
@@ -3912,8 +3912,8 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question by choosing the most\nappropriate option from the given choices.",
+  "context": "Read the following passage carefully and answer the question by choosing the most",
+  "question": "appropriate option from the given choices.",
   "options": [
    "The atmosphere is a mixture of several gases. There are about ten chemical elements, which remain permanently in gaseous form in the atmosphere under all natural conditions. Of these permanent gases, oxygen makes up about 21 per cent and nitrogen about 78 percent. Several other gases, such as argon, carbondioxide, hydrogen, neon, krpton and xenon, comprise the remaining one percent of the volume of dry air, The amount of water vapour, and its variations in amount and distribution is of extraordinary importance in weather changes. Atmospheric gases hold in suspension great quantities of dust, pollen, smoke, and other impurities which are always present in considerable but variable amounts. The atmosphere has three well defined strata.",
    "The layer of the air next to the earth, which extends upward for about ten miles is known as the troposphere. On the whole, it makes up about 75 per cent of all the weight of the atmosphere. It is the warmest part of the atmosphere because most of the solar radiation is absorbed by the earth’s surface which warms the air immediately surrounding it. A steady decrease of temperature with increasing elevation is a most striking characteristic. The upper layers are colder because of their greater distance from the earth’s surface and rapid radiation of heat into space.",
@@ -3941,8 +3941,8 @@
   "set": "Evening",
   "qno": 99,
   "part": "IV",
-  "context": null,
-  "question": "Read the following passage carefully and answer the question by choosing the most\nappropriate option from the given choices.",
+  "context": "Read the following passage carefully and answer the question by choosing the most",
+  "question": "appropriate option from the given choices.",
   "options": [
    "The atmosphere is a mixture of several gases. There are about ten chemical elements, which remain permanently in gaseous form in the atmosphere under all natural conditions. Of these permanent gases, oxygen makes up about 21 per cent and nitrogen about 78 percent. Several other gases, such as argon, carbondioxide, hydrogen, neon, krpton and xenon, comprise the remaining one percent of the volume of dry air, The amount of water vapour, and its variations in amount and distribution is of extraordinary importance in weather changes. Atmospheric gases hold in suspension great quantities of dust, pollen, smoke, and other impurities which are always present in considerable but variable amounts. The atmosphere has three well defined strata.",
    "The layer of the air next to the earth, which extends upward for about ten miles is known as the troposphere. On the whole, it makes up about 75 per cent of all the weight of the atmosphere. It is the warmest part of the atmosphere because most of the solar radiation is absorbed by the earth’s surface which warms the air immediately surrounding it. A steady decrease of temperature with increasing elevation is a most striking characteristic. The upper layers are colder because of their greater distance from the earth’s surface and rapid radiation of heat into space.",
@@ -3969,13 +3969,13 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI meta traveller from an antique land,\nwho said-” Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown, _____ 4\nAnd wrinkled lip, and sneer of cold command.\nTell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed _____ 8\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair!”",
-  "question": "Nothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.” _____ 14\nThe central theme of the poem is :",
+  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI met a traveller from an antique land,\nwho said-” Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown,\nAnd wrinkled lip, and sneer of cold command.\nTell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair!”\nNothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.”",
+  "question": "The central theme of the poem is :",
   "options": [
    "All things are mutable and prone to destruction.",
-   "| Despotism is remembered while benevolence is forgotten.",
+   "Despotism is remembered while benevolence is forgotten.",
    "The artist is usually at the mercy of the powerful.",
-   "| Travellers are rarely to be trusted when recounting their journeys."
+   "Travellers are rarely to be trusted when recounting their journeys."
   ],
   "flags": [
    "ocr-stem",
@@ -3998,13 +3998,13 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI meta traveller from an antique land,\nwho said-”Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown, _____ 4\nAnd wrinkled lip, and sneer of cold command.\nTell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed _____ 8\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair!”",
-  "question": "Nothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.” _____ 14\nThe ‘hand’ and the ‘heart’ in line 8 belong respectively, to which of the poem's subjects ?",
+  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI met a traveller from an antique land,\nwho said-”Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown,\nAnd wrinkled lip, and sneer of cold command.\nTell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair!”\nNothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.”",
+  "question": "The ‘hand’ and the ‘heart’ in line 8 belong respectively, to which of the poem's subjects ?",
   "options": [
-   "_ the sculptor and ozymandias",
-   "_ the sculptor and the speaker",
+   "the sculptor and ozymandias",
+   "the sculptor and the speaker",
    "the traveller and the speaker",
-   "_ the traveller and the sculptor"
+   "the traveller and the sculptor"
   ],
   "flags": [
    "ocr-stem"
@@ -4025,8 +4025,8 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI meta traveller from an antique land,\nwho said-” Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown, _____ 4\nAnd wrinkled lip, and sneer of cold command.\nTell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed _____ 8\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair!”",
-  "question": "Nothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.” _____ 14\nIn line 8,‘mocked’ means :",
+  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI met a traveller from an antique land,\nwho said-” Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown,\nAnd wrinkled lip, and sneer of cold command.\nTell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair!”\nNothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.”",
+  "question": "In line 8,‘mocked’ means :",
   "options": [
    "derided and discovered",
    "imitated and derided",
@@ -4053,10 +4053,10 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI meta traveller from an antique land,\nwho said-” Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown, _____ 4\nAnd wrinkled lip, and sneer of cold command.\nTell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed _____ 8\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair!”",
-  "question": "Nothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.” _____ 14\nThe poem is in the form of :",
+  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI met a traveller from an antique land,\nwho said-” Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown,\nAnd wrinkled lip, and sneer of cold command.\nTell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair!”\nNothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.”",
+  "question": "The poem is in the form of :",
   "options": [
-   "_ lyric",
+   "lyric",
    "ballad",
    "sonnet",
    "spensarian stanza"
@@ -4080,7 +4080,7 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI meta traveller from an antique land,\nwho said-”Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown, _____ 4\nAnd wrinkled lip, and sneer of cold command.\nTell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed _____ 8\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair!”\nNothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.” _____ 14\nWhich poetic device is used in the following line ?",
+  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI met a traveller from an antique land,\nwho said-”Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown,\nAnd wrinkled lip, and sneer of cold command.\nTell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair!”\nNothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.”\nWhich poetic device is used in the following line ?",
   "question": "“The lone and level sands stretch far away.”",
   "options": [
    "alliteration",
@@ -4107,8 +4107,8 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI meta traveller from an antique land,\nwho said-” Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown, _____ 4\nAnd wrinkled lip, and sneer of cold command.",
-  "question": "Tell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed _____ 8\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair\nad\nNothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.” _____ 14\nThe expression on the face of the statue is one of",
+  "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option from the ones given below.\nI met a traveller from an antique land,\nwho said-” Two vast and trunkless legs of stone\nstand in the desert....Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown,\nAnd wrinkled lip, and sneer of cold command.\nTell that its sculptor well those passions read\nWhich yet survive, stamped on those lifeless things\nThe hand that mocked them, and the heart that fed\nAnd on the pedestal these words appear:\n“My name is Ozymandias, king of kings,\nLook on my works, ye mighty and despair\nNothing beside remains, Round the decay\nof that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.”",
+  "question": "The expression on the face of the statue is one of",
   "options": [
    "admiration",
    "anger",

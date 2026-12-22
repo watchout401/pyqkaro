@@ -163,10 +163,10 @@
   "context": null,
   "question": "During a group work in class, Ramesh finds his students struggling to solve a given question.\nIn order to scaffold them Ramesh should :",
   "options": [
-   "_ Tell them to copy the answer from book",
+   "Tell them to copy the answer from book",
    "Ask them to withdraw given assignment and move on next task",
    "Give cues and hints relevant to the problem",
-   "Complicate the question by ambigous instructions"
+   "Complicate the question by ambiguous instructions"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -191,7 +191,7 @@
    "Social isolation",
    "Use of cultural tools",
    "Rote memorisation",
-   "Passive imutation"
+   "Passive imitation"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -264,7 +264,7 @@
   "question": "While practising cooperative learning, a teacher should",
   "options": [
    "make same ability based groups",
-   "_ instruct students to follow only prescribed procedure",
+   "instruct students to follow only prescribed procedure",
    "restrict use of discussions and debates",
    "make groups of diverse learners"
   ],
@@ -338,7 +338,7 @@
   "context": null,
   "question": "Formative assessment is done :",
   "options": [
-   "_ only at the beginning of the session",
+   "only at the beginning of the session",
    "throughout the session for all students",
    "at the end of the session only",
    "only for students facing learning challenges"
@@ -363,9 +363,9 @@
   "context": null,
   "question": "Which of the following question will promote critical thinking among students ?",
   "options": [
-   "| What is the Capital of Sri Lanka ?",
+   "What is the Capital of Sri Lanka ?",
    "When is teacher day celebrated in India ?",
-   "| Which is the largest city in Asia ?",
+   "Which is the largest city in Asia ?",
    "How would you resolve water crisis in your city ?"
   ],
   "flags": [
@@ -440,10 +440,10 @@
   "context": null,
   "question": "While students with Autism faces several challenges in certain domains, they have strength\nwhich can be utilised by the teacher in teaching - learning process.",
   "options": [
-   "_ to pay attention for minute details",
+   "to pay attention for minute details",
    "for social communication",
    "of expressing themselves without hesitation in front of large groups",
-   "_ of easily adjusting to frequent changes in schedule"
+   "of easily adjusting to frequent changes in schedule"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -465,7 +465,7 @@
   "context": null,
   "question": "Which of the following mode should be avoided while teaching students with visual\nimpairment ?",
   "options": [
-   "_ verbally explaining the content written on board",
+   "verbally explaining the content written on board",
    "providing tactile maps",
    "allowing use of assistive devices",
    "using written tests to assess learning"
@@ -491,9 +491,9 @@
   "question": "Which of the following is not a characteristic of students with ‘giftedness’ ?",
   "options": [
    "above - average intelligence level",
-   "_ higher order problem-solving skills",
+   "higher order problem-solving skills",
    "high motivation to master skills",
-   "_ slow in processing information"
+   "slow in processing information"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -565,7 +565,7 @@
   "context": null,
   "question": "Richa, a school teacher wants to promote conceptual understanding among her students.\nTo do so, she should :",
   "options": [
-   "_ ask students to solve questions in prescribed manner only.",
+   "ask students to solve questions in prescribed manner only.",
    "focus on procedural knowledge and metacognitive skills.",
    "emphasise on rote memorisation of content.",
    "discourage students to establish connections between sub-concepts."
@@ -590,7 +590,7 @@
   "context": null,
   "question": "Which of the following characterizes a socio- constructivist classroom ?",
   "options": [
-   "| Teacher inculcating competition-oriented attitude among students",
+   "Teacher inculcating competition-oriented attitude among students",
    "An environment conducive for discovery learning",
    "Pedagogy geared to focus on rote memorisation",
    "Curriculum which is standardised and does not consider cultural differences"
@@ -645,7 +645,7 @@
   "context": null,
   "question": "To facilitate students’ learning, a teacher should conduct activities which are :",
   "options": [
-   "_ relevant to their everyday life",
+   "relevant to their everyday life",
    "mechanical and require passive listening",
    "decontextualised",
    "presented in progressive sequence from complex to simple"
@@ -697,7 +697,7 @@
   "options": [
    "dependent solely on personal factors.",
    "dependent solely on environmental factors.",
-   "independent of both personsal and environmental factors.",
+   "independent of both personal and environmental factors.",
    "dependent on interaction of personal and environmental factors."
   ],
   "flags": [],
@@ -720,10 +720,10 @@
   "context": null,
   "question": "Alternative conceptions of students.",
   "options": [
-   "| should be discouraged by ignoring them",
+   "should be discouraged by ignoring them",
    "are not related to thier experiences",
    "are always extremely erroneous and represents irrational thinking process",
-   "_ illustrates their ‘naive’ theories constructed in the process of meaning-making"
+   "illustrates their ‘naive’ theories constructed in the process of meaning-making"
   ],
   "flags": [
    "ocr-noise"
@@ -770,7 +770,7 @@
   "qno": 31,
   "part": "II",
   "context": null,
-  "question": "If x=(2019)? + 2019 + 2020 , then the value of (2x − 1) is :",
+  "question": "If x = √[(2019)² + 2019 + 2020], then the value of (2x − 1) is :",
   "options": [
    "4040",
    "4038",
@@ -936,12 +936,12 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "What is the sum of coefficients of x2 and x in the following expression ?\n(x-2)(2x? + x − 15) − (x+2)(x? + 11x +10)",
+  "question": "What is the sum of coefficients of x² and x in the following expression ? (x − 2)(2x² + x − 15) − (x + 2)(x² + 11x + 10)",
   "options": [
    "35",
-   "-49",
+   "−49",
    "65",
-   "-65"
+   "−65"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1130,7 +1130,7 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "If x, y and z are the number of faces, edges and vertices respectively of a pentagonal\npyramid, then what is the value of 7 +1?\n. _____ . _____ xty − z 2",
+  "question": "If x, y and z are the number of faces, edges and vertices respectively of a pentagonal pyramid, then what is the value of ((x + y − z)/2)² + 1 ?",
   "options": [
    "22",
    "24",
@@ -1157,10 +1157,10 @@
   "context": null,
   "question": "In which of the following cases, the construction of a quadrilateral ABCD is not possible ?",
   "options": [
-   "AB=4.8 cm, BC=4.3 em, CD=3.6 cm, AD=4.2 cm and AC=6 cm",
-   "AB=7 cm, BC=8 cm, AD=10 cm, ZA=120",
-   "AB=9 cm, BC=7.6 cm, ZA=60",
-   "AB=8 cm, BC=10 cm, ZA=75"
+   "AB = 4.8 cm, BC = 4.3 cm, CD = 3.6 cm, AD = 4.2 cm and AC = 6 cm",
+   "AB = 7 cm, BC = 8 cm, AD = 10 cm, ∠A = 120° and ∠B = 80°",
+   "AB = 9 cm, BC = 7.6 cm, ∠A = 60°, ∠B = 120° and ∠D = 80°",
+   "AB = 8 cm, BC = 10 cm, ∠A = 75°, ∠B = 150° and ∠C = 135°"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1207,12 +1207,12 @@
   "qno": 47,
   "part": "II",
   "context": null,
-  "question": "The height of a solid right circular cylinder is 15 cm. If 4 times its curved surface area is\nequal to 6 times the sum of areas of its bases, then its volume (in cm’) is equal to :",
+  "question": "The height of a solid right circular cylinder is 15 cm. If 4 times its curved surface area is equal to 6 times the sum of areas of its bases, then its volume (in cm³) is equal to :",
   "options": [
-   "900 7",
-   "1200 7",
-   "1350 7",
-   "1500 7"
+   "900 π",
+   "1200 π",
+   "1350 π",
+   "1500 π"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1234,10 +1234,10 @@
   "context": null,
   "question": "The internal length of a rectangular water tank is 5 m and depth is 1.5 m. If it can hold\n30000 litres of water, what is the internal width of the tank ?",
   "options": [
-   "35m",
-   "4m",
-   "42m",
-   "45m"
+   "3.5 m",
+   "4 m",
+   "4.2 m",
+   "4.5 m"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1287,7 +1287,7 @@
   "qno": 50,
   "part": "II",
   "context": null,
-  "question": "Numbers 35, 36, 37, . . ., 64 are written on cards (one number on one card) and put ina\nbox. A card is drawn at random from the box. What is the probability that the number on\nthe card drawn is divisible by 3 or 5 ?\n1\nQM 5\n7\nQ) 45\n1\nGB) 3\n13\n(4) a9\nHEMT 35, 36, 37,..., 64 fart aref ue ferat ait S (wee aS HUH GET) ak fie SE UH\naaa 8 cre fear aren $1 aaa FS un rs ages SOS Praren Se Sse Pape Te ars fore\nPen 3 a5 a fas &, saat en wise Ss ?\n1\nsf —\na 5\n2) 45\npy\n1\n6) 5\n3 _____ Rab\n@) 39\n4 _____ 13",
+  "question": "Numbers 35, 36, 37, . . ., 64 are written on cards (one number on one card) and put in a\nbox. A card is drawn at random from the box. What is the probability that the number on\nthe card drawn is divisible by 3 or 5 ?\n1\nQM 5\n7\nQ) 45\n1\nGB) 3\n13\n(4) a9\nHEMT 35, 36, 37,..., 64 fart aref ue ferat ait S (wee aS HUH GET) ak fie SE UH\naaa 8 cre fear aren $1 aaa FS un rs ages SOS Praren Se Sse Pape Te ars fore\nPen 3 a5 a fas &, saat en wise Ss ?\n1\nsf —\na 5\n2) 45\npy\n1\n6) 5\n3 _____ Rab\n@) 39\n4 _____ 13",
   "options": [
    "",
    "",
@@ -1393,9 +1393,9 @@
   "context": null,
   "question": "While measuring the length of a straight line, a child in the class states that, “Any point\non my scale/ruler can be taken as the starting point”.",
   "options": [
-   "| The child is unable to conserve the idea of measurement",
+   "The child is unable to conserve the idea of measurement",
    "The child needs to be corrected as only 0 can be used as the starting point",
-   "| The child is able to conserve the idea of measurement",
+   "The child is able to conserve the idea of measurement",
    "Such responses need to be discouraged in a mathematics classroom"
   ],
   "flags": [
@@ -1472,7 +1472,7 @@
   "options": [
    "Counting ability",
    "Proportional thinking",
-   "| Ability of measurement",
+   "Ability of measurement",
    "Rote memorization"
   ],
   "flags": [
@@ -1497,8 +1497,8 @@
   "context": null,
   "question": "Which of the following statement regarding mathematics teaching - learning is NOT correct ?",
   "options": [
-   "| Mathematical knowledge can be created in primary classes through observation of patterns and generalisations",
-   "| Mathematical learning is also a social process involving dialogue",
+   "Mathematical knowledge can be created in primary classes through observation of patterns and generalisations",
+   "Mathematical learning is also a social process involving dialogue",
    "Culture and context has no role in constructing mathematical knowledge",
    "A good mathematics teacher can enhance the interest of students in mathematics"
   ],
@@ -2068,7 +2068,7 @@
   "context": null,
   "question": "What should be the characteristics of a fuse ?",
   "options": [
-   "| Thin wire, low resistivity, low melting point",
+   "Thin wire, low resistivity, low melting point",
    "Thick wire, low resistivity, high melting point",
    "Thin wire, high resistivity, low melting point",
    "Thick wire, high resistivity, low melting point"
@@ -2120,9 +2120,9 @@
   "context": null,
   "question": "Which of the following is/are true about scientific theories ?\n(A) Scientific theories give a systematic explanation of natural phenomena.\n(B) Scientific theories make huge demands on our imagination for their understanding.\n(C) Scientific theories should predict new phenomena which are verifiable by experimentation,\n(D) Scientific theories are always tentative.",
   "options": [
-   "(A), (C), and (D)",
+   "(A), (C) and (D)",
    "(B), (C) and (D)",
-   "(A), @), (C) and (D)",
+   "(A), (B), (C) and (D)",
    "(A), (B) and (D)"
   ],
   "flags": [],
@@ -2845,7 +2845,7 @@
    "(A) and (B)",
    "(A) and (C)",
    "(B) and (D)",
-   "(C)and (D)"
+   "(C) and (D)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2867,7 +2867,7 @@
   "context": null,
   "question": "Which of the following is/are true about Amazon basin ?\n(A) The river Nile flows through this region.\n(B) Both days and nights are almost equally hot and humid here.\n(C) Atnight the temperature goes down but the humidity remains high.\nChoose the correct option.",
   "options": [
-   "Only (8) is true",
+   "Only (B) is true",
    "Only (C) is true",
    "(A) and (B) are true",
    "(B) and (C) are true"
@@ -2940,7 +2940,7 @@
   "qno": 54,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements.\n(A) Rock is anaggregate of one or more minerals with definite composition of constituent minerals.\n(B) Minerals are created by natural process without any human interference.\nChoose the correct option.",
+  "question": "Consider the following statements.\n(A) Rock is an aggregate of one or more minerals with definite composition of constituent minerals.\n(B) Minerals are created by natural process without any human interference.\nChoose the correct option.",
   "options": [
    "Both (A) and (B) are true",
    "Both (A) and (B) are false",
@@ -2992,7 +2992,7 @@
   "context": null,
   "question": "Which of the following factors leads to shortage in supply of fresh water ?\n(A) Increasing urbanisation\n(B) Rising standards of living\n(C) Generating electricity through reservoir of dams\n(D) Rising demand of food and cash crops\nChoose the correct options :",
   "options": [
-   "(A), @), and (D)",
+   "(A), (B), and (D)",
    "(A), (C) and (D)",
    "(B), (C) and (D)",
    "All of the above"
@@ -3017,7 +3017,7 @@
   "context": null,
   "question": "Choose the most appropriate option.\nChange in the land use pattern leads to cultural changes in society because it",
   "options": [
-   "inereases the per capita income of that area",
+   "increases the per capita income of that area",
    "spreads modern values and practices",
    "affects the local natural resources and settings",
    "increases the infrastructural facilities"
@@ -3197,10 +3197,10 @@
   "context": null,
   "question": "Which of the following are valid reasons for arguing that there is a lesser possibility of famine in a\ndemocratic country ?\n(A) People are free to practice faith of their choice.\n(B) Government is likely to respond quickly fearing its defeat in the next election.\n(C) Opposition can draw attention to hunger and starvation.\n(D) Free Press can report suffering from famine.\nChoose the correct option.",
   "options": [
-   "(A) and (B) only",
+   "Only (A) and (B)",
    "Only (A), (B) and (C)",
    "Only (B), (C) and (D)",
-   "Only (A), (8) and (D)"
+   "Only (A), (B) and (D)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3349,7 +3349,7 @@
   "context": null,
   "question": "Which of the following statements are correct with reference to Bhopal Gas Tragedy ?",
   "options": [
-   "Union Carbide was taken by surprise when the tragedy occured.",
+   "Union Carbide was taken by surprise when the tragedy occurred.",
    "Union Carbide cleaned up the toxic chemicals before leaving the country.",
    "Most of those exposed to the poison gas came from poor working class families.",
    "The survivors accepted the compensation given by the company without appealing against the settlement in Supreme Court."
@@ -3524,10 +3524,10 @@
   "context": null,
   "question": "To strengthen the concept of markets and their functions, a teacher has three topics in her unit\nplan.\n(A) Markets and value addition\n(B) Neighbourhood markets\n(C) Chain of markets\nWhich of the following sequence of teaching is most suitable ?",
   "options": [
-   "(A), @) and (C)",
+   "(A), (B) and (C)",
    "(B), (C) and (A)",
    "(B), (A) and (C)",
-   "(A), (C) and"
+   "(A), (C) and (B)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3706,7 +3706,7 @@
    "‘Provide a plethora of details, facts and information to students’.",
    "‘Textbook must be seen as the ultimate source of knowledge’.",
    "‘Social sciences do not lend themselves to scientific inquiry hence it is easy’.",
-   "‘Social science is indispensible for laying the foundations of an analytical mind’."
+   "‘Social science is indispensable for laying the foundations of an analytical mind’."
   ],
   "flags": [],
   "section": "Social Studies",
@@ -4062,7 +4062,7 @@
   "set": "Evening",
   "qno": 99,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. If | were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts.\n2. On the first day, I should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. 1, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.",
+  "context": "Read the passage given below and answer the question that follow.\n1. If I were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts.\n2. On the first day, I should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. 1, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.",
   "question": "Which of the following words is the opposite of the word ‘haunts’ as used in the passage\n(para-5) ?",
   "options": [
    "frequent",
@@ -4089,13 +4089,13 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow.\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.",
-  "question": "Freedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,\nThis poem gives the message of :",
+  "context": "Read the poem given below and answer the question that follow.\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.\nFreedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,",
+  "question": "This poem gives the message of :",
   "options": [
    "the importance of freedom from monotonous routine",
    "the importance of being good citizens",
    "the importance of fighting for one’s freedom",
-   "| the importance of accepting one’s fate which is devoid of any freedom"
+   "the importance of accepting one’s fate which is devoid of any freedom"
   ],
   "flags": [
    "ocr-noise"
@@ -4116,13 +4116,13 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.",
-  "question": "Freedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,\nThe phrase ‘puppet world’ means :",
+  "context": "Read the poem given below and answer the question that follow\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.\nFreedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,",
+  "question": "The phrase ‘puppet world’ means :",
   "options": [
-   "_ that India is like a puppet under the British rule.",
+   "that India is like a puppet under the British rule.",
    "that all countries without freedom are like puppets.",
-   "_ that the British liked to make puppets of people.",
-   "_ that the world had become a world full of puppets instead of people."
+   "that the British liked to make puppets of people.",
+   "that the world had become a world full of puppets instead of people."
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4141,8 +4141,8 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.",
-  "question": "Freedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,\nThe phrase ‘burden of ages’ refers to :\n(A) old customs\n(B) sleepless nights\n(C) _ social evils\n(D) _ religious beliefs\n(E) _ scientific inventions\n(F) superstitious beliefs",
+  "context": "Read the poem given below and answer the question that follow\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.\nFreedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,",
+  "question": "The phrase ‘burden of ages’ refers to :\n(A) old customs\n(B) sleepless nights\n(C) _ social evils\n(D) _ religious beliefs\n(E) _ scientific inventions\n(F) superstitious beliefs",
   "options": [
    "(A), 8), (C)",
    "(A), (C), (C)",
@@ -4168,8 +4168,8 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.",
-  "question": "Freedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,\nThe figure of speech used in the line, “burden of ages ,bending your head, breaking your\nback” is :",
+  "context": "Read the poem given below and answer the question that follow\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.\nFreedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,",
+  "question": "The figure of speech used in the line, “burden of ages ,bending your head, breaking your\nback” is :",
   "options": [
    "simile",
    "metaphor",
@@ -4195,13 +4195,13 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.",
-  "question": "Freedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,\nThe phrase “beckoning call of the future” does Not refer to :",
+  "context": "Read the poem given below and answer the question that follow\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.\nFreedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,",
+  "question": "The phrase “beckoning call of the future” does Not refer to :",
   "options": [
    "future promises for India",
    "freedom and independence for India",
    "brighter years ahead for India",
-   "asimilar darkness in the future of India"
+   "a similar darkness in the future of India"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4220,13 +4220,13 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.",
-  "question": "Freedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,\nThe third wish of the speaker for India is to :",
+  "context": "Read the poem given below and answer the question that follow\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.\nFreedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,",
+  "question": "The third wish of the speaker for India is to :",
   "options": [
-   "_ to be free of the illogical, orthodox beliefs and superstitions",
+   "to be free of the illogical, orthodox beliefs and superstitions",
    "to gain freedom from the colonial yoke",
    "to overcome her fear of taking risks and dare to walk on an adventurous path",
-   "_ to be free from the humiliation of having to live a life of a slave"
+   "to be free from the humiliation of having to live a life of a slave"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4273,7 +4273,7 @@
   "context": null,
   "question": "Which of the following is true for Direct method ?",
   "options": [
-   "| Direct method does not aim to help students use language in everyday situations",
+   "Direct method does not aim to help students use language in everyday situations",
    "Direct method aims to help students use language in the classroom only",
    "Direct method aims to help students use language in everyday situations",
    "Direct method aims to help students use language grammar and vocabulary by translating the text ."
@@ -4404,7 +4404,7 @@
   "context": null,
   "question": "Devina gave the following passage to her students ;\n“Today I went to the _____ and bought some bread and peanut butter. I knew it\nwas going to rain , but I forgot to take my _____ and got wet on the way.””\nShe instructs her students to fill in the blanks with words that they think best fits the\npassage.\nIn order to fill in the blanks Devina’s students need to be able to :",
   "options": [
-   "| Understand the context and know the words that best fit the passage",
+   "Understand the context and know the words that best fit the passage",
    "Understand the rules of grammar only",
    "Understand the syntax of the sentence",
    "Understand the content of the lesson"
@@ -4456,8 +4456,8 @@
   "context": null,
   "question": "Presentation in syllabus design concerns itself with :",
   "options": [
-   "| the procedures by which lexical and grammatical content is chosen",
-   "_ the principles by which the organization and sequencing of content is determined",
+   "the procedures by which lexical and grammatical content is chosen",
+   "the principles by which the organization and sequencing of content is determined",
    "the technique of presenting information",
    "using specific procedures to teach language"
   ],
@@ -4509,7 +4509,7 @@
   "question": "The language classroom should NOT be",
   "options": [
    "child friendly",
-   "_ lively",
+   "lively",
    "resourceful",
    "autocratic"
   ],
@@ -4560,7 +4560,7 @@
   "options": [
    "dialect",
    "accent",
-   "_ slangs",
+   "slangs",
    "jargon"
   ],
   "flags": [

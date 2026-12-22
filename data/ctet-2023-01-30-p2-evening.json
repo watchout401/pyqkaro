@@ -61,7 +61,7 @@
   "context": null,
   "question": "Socialization is a _____ process in which connections among various agencies of\nsocialization are",
   "options": [
-   "_ simple; important",
+   "simple; important",
    "simple; not so important",
    "complex; important",
    "complex; not so important"
@@ -111,7 +111,7 @@
   "context": null,
   "question": "According to Jean Piaget, children learn meaningfully :",
   "options": [
-   "| through the process of conditioning of stimuli and response.",
+   "through the process of conditioning of stimuli and response.",
    "when offerred rewards and punishment.",
    "when adults take control and provide explanations.",
    "through self-initiated activity and discovery."
@@ -165,8 +165,8 @@
   "options": [
    "focus on how cultural factors and gender influences moral development",
    "good or bad is determined by the consequences of obeying or disobeying rules",
-   "_ the individual strives to maintain the expectations of others rather than focus on the consequences of one’s actions",
-   "| Self-chosen ethical principles that are universal"
+   "the individual strives to maintain the expectations of others rather than focus on the consequences of one’s actions",
+   "Self-chosen ethical principles that are universal"
   ],
   "flags": [
    "ocr-noise"
@@ -188,7 +188,7 @@
   "qno": 8,
   "part": "I",
   "context": null,
-  "question": "Lev Vygotsky suggested that children’s cognitive developmentis _____ by interactions\nwith people who are more capable.",
+  "question": "Lev Vygotsky suggested that children’s cognitive development is _____ by interactions\nwith people who are more capable.",
   "options": [
    "not impacted",
    "negatively impacted",
@@ -215,7 +215,7 @@
   "context": null,
   "question": "According to Lev Vygotsky, learning :",
   "options": [
-   "| is a measurable change in behaviour.",
+   "is a measurable change in behaviour.",
    "cannot be separated from it’s social context.",
    "depends on positive and negative reinforcement.",
    "includes attentional processes and stores of memory."
@@ -242,9 +242,9 @@
   "context": null,
   "question": "The abilities in Intrapersonal intelligence include :",
   "options": [
-   "_ capacity to think in images and pictures, to visualise accurately and abstractly.",
+   "capacity to think in images and pictures, to visualise accurately and abstractly.",
    "awareness of one’s feelings and knowing one’s capabilities.",
-   "_ sensitivity to rhythm, pitch, meter, tone, melody.",
+   "sensitivity to rhythm, pitch, meter, tone, melody.",
    "ability to distinguish between specific pitches, tones and rhythms that other may miss."
   ],
   "flags": [],
@@ -292,12 +292,12 @@
   "qno": 12,
   "part": "I",
   "context": null,
-  "question": "_____ ‘ _____ 5\n> Ina progressive classroom, the curriculum :",
+  "question": "_____ ‘ _____ 5\n> In a progressive classroom, the curriculum :",
   "options": [
-   "_ is rigid and highly structured without giving any autonomy to the child.",
+   "is rigid and highly structured without giving any autonomy to the child.",
    "is organized into fragmented subjects with no correlation amongst them.",
    "is organized according to the capabilities and interests of the children.",
-   "_ is presented in disconnected chunks of information."
+   "is presented in disconnected chunks of information."
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -394,10 +394,10 @@
   "context": null,
   "question": "Inclusion as a philosophy and practice is situated in the context of diversity which includes :\n(i) Linguistic diversity\n(ii) Gender diversity\n(iii) Socio-cultural diversity\n(iv) ‘Ability’ and ‘disability’",
   "options": [
-   "@), (ai)",
+   "(i), (iii)",
    "(i), (iv)",
-   "Gi), Gi), (iv)",
-   "@, (i), Gi), (iv)"
+   "(ii), (iii), (iv)",
+   "(i), (ii), (iii), (iv)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -471,7 +471,7 @@
   "context": null,
   "question": "An assistive technology to aid vision is :",
   "options": [
-   "| Large print worksheets",
+   "Large print worksheets",
    "Voice activated computer",
    "Calculators",
    "Magnifying glass"
@@ -498,7 +498,7 @@
   "context": null,
   "question": "Typical identifying characteristics of creative children include :",
   "options": [
-   "| Flexibility, fluency and originality of ideas",
+   "Flexibility, fluency and originality of ideas",
    "High intellectual, social and emotional maturity",
    "Preference for simple tasks and low risk taking",
    "Convergent and rigid thinking"
@@ -575,7 +575,7 @@
   "context": null,
   "question": "Meaningful learning of students is NOT promoted by encouraging children for :",
   "options": [
-   "| Exploration and experimentation",
+   "Exploration and experimentation",
    "Metacognition",
    "Discussion and debate",
    "Passive listening"
@@ -600,12 +600,12 @@
   "qno": 24,
   "part": "I",
   "context": null,
-  "question": "The broad prespective of schools and especially teachers to understand failure of students\nshould be that it :",
+  "question": "The broad perspective of schools and especially teachers to understand failure of students\nshould be that it :",
   "options": [
    "reflects poorly on the students’ academic capabilities.",
    "reflects poorly on the teacher's abilities.",
    "is a systemic issue and there is a need to reflect on the school systems.",
-   "_ is an issue of communities since children belonging to poor economic class cannot be educated in the same set-up as other children."
+   "is an issue of communities since children belonging to poor economic class cannot be educated in the same set-up as other children."
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -627,10 +627,10 @@
   "context": null,
   "question": "Children form naive theories or alternative conceptions because :",
   "options": [
-   "| their thinking is much inferior to adults.",
-   "_ they are blank slates.",
-   "_ they are thinking beings who are constructing knowledge by interacting with the world.",
-   "| their thinking is illogical and irrational."
+   "their thinking is much inferior to adults.",
+   "they are blank slates.",
+   "they are thinking beings who are constructing knowledge by interacting with the world.",
+   "their thinking is illogical and irrational."
   ],
   "flags": [
    "ocr-noise"
@@ -754,10 +754,10 @@
   "context": null,
   "question": "Which of the following factors influences learning ?\n(i)  Socio-cultural context of the student\n(ii) Age of the student\n(iii) Pedagogical strategies to teach a concept\n(iv) Teacher's beliefs about the student's ability",
   "options": [
-   "@), (iii)",
+   "(i), (iii)",
    "(ii), (iii)",
-   "@), (i), (i)",
-   "@, (i), Gi), (iv)"
+   "(i), (ii), (iii)",
+   "(i), (ii), (iii), (iv)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -834,7 +834,7 @@
   "qno": 33,
   "part": "II",
   "context": null,
-  "question": "If 21168 = p4qr?, where p, q and r are prime numbers, then the value of (4p + 3q − 2r) is :",
+  "question": "If 21168 = p⁴q³r², where p, q and r are prime numbers, then the value of (4p + 3q − 2r) is :",
   "options": [
    "6",
    "7",
@@ -859,7 +859,7 @@
   "qno": 34,
   "part": "II",
   "context": null,
-  "question": "The value of [(—20) +4] x(—2)+6x3-1 is :",
+  "question": "The value of [(−20) ÷ 4] × (−2) + 6 × 3 − 1 is :",
   "options": [
    "27",
    "22",
@@ -997,12 +997,12 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "1\n(4) -10\nWMA (x − 2)(x − 3)(x − 5) F x2 Hr Oe :",
+  "question": "In the product (x − 2)(x − 3)(x − 5), the co-efficient of x² is :",
   "options": [
-   "-30",
+   "−30",
    "10",
    "1",
-   "-10"
+   "−10"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1183,7 +1183,7 @@
   "qno": 46,
   "part": "II",
   "context": null,
-  "question": "The heights of two right circular cylinders are in the ratio of 8 : 5 and their radii of bases\nare in the ratio of 1; 2. The ratio of their volumes is :",
+  "question": "The heights of two right circular cylinders are in the ratio of 8 : 5 and their radii of bases are in the ratio of 1 : 2. The ratio of their volumes is :",
   "options": [
    "2:5",
    "1:4",
@@ -1567,7 +1567,7 @@
   "qno": 61,
   "part": "II",
   "context": null,
-  "question": "How does a periscope work in a submarine ? Choose the correct options.\n(A) Light from an object strikes the top mirror at 45° and bounces off at the same angle to the\nlower mirror so that a person can see the view outside.\n(B) Light from the lower mirror enters the top mirror at 90\nmirror to make the top view visible.\n(C) Itis based on laws of reflection.\n(D) It is based on laws of refraction.",
+  "question": "How does a periscope work in a submarine ? Choose the correct options.\n(A) Light from an object strikes the top mirror at 45° and bounces off at the same angle to the\nlower mirror so that a person can see the view outside.\n(B) Light from the lower mirror enters the top mirror at 90\nmirror to make the top view visible.\n(C) It is based on laws of reflection.\n(D) It is based on laws of refraction.",
   "options": [
    "(A) and ()",
    "(B) and (C)",
@@ -1798,7 +1798,7 @@
   "qno": 70,
   "part": "II",
   "context": null,
-  "question": "Consider the following set of reactions :\n(A) Mg + CuO > MgO +Cu\n(B) 2Na + MgO NaO +Mg\n(C) Zn + CuO > ZnO +Cu\nWhat can you infer from the above set of reactions ?",
+  "question": "Consider the following set of reactions : (A) Mg + CuO → MgO + Cu (B) 2Na + MgO → Na₂O + Mg (C) Zn + CuO → ZnO + Cu. What can you infer from the above set of reactions ?",
   "options": [
    "Reactivity of Cu is more than Mg but less than Na",
    "Reactivity of Cu is greater than Zn",
@@ -2117,7 +2117,7 @@
   "context": null,
   "question": "Concept mapping is NOT used as a tool for :",
   "options": [
-   "_ eliciting ideas of learners",
+   "eliciting ideas of learners",
    "lesson planning",
    "assessment",
    "mapping student's progress"
@@ -2142,10 +2142,10 @@
   "context": null,
   "question": "The NCERT, Grade 8, Science textbook asks children to talk to grandparents and other elderly\npeople in the neighborhood and find out from them the sewage disposal systems available in their\ntime. What is the purpose of such kind of activities ?\n(a) It helps students to understand the changes that have taken place during recent years.\n(b) It helps students be thankful for new advancements and judge the past.\n(c) It helps students to go out for a fun activity and break the monotony of classroom activities.\n(d) It helps students to develop skills of making a question, asking questions, gathering\ninformation, etc.\n(e) It helps students explore different sources of information other than textbooks.",
   "options": [
-   "(a), 6), (C)",
-   "(b), (a), (e)",
-   "(a), (A), (@)",
-   "(a), (b), (d), (C)"
+   "(a), (b), (c)",
+   "(b), (d), (e)",
+   "(a), (d), (e)",
+   "(a), (b), (d), (e)"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2904,7 +2904,7 @@
   "context": null,
   "question": "Which of the following industries is called backbone of modern industries ?",
   "options": [
-   "| Iron and steel industry",
+   "Iron and steel industry",
    "Cotton textile industry",
    "Chemical industry",
    "Automobile industry"
@@ -3137,7 +3137,7 @@
    "It provides women with equal share in the Parent's property",
    "It provides more property share to daughters in comparison with sons",
    "It transfers the entire property in daughter’s name",
-   "_ It provides distribution preference to daughters over the sons in family property"
+   "It provides distribution preference to daughters over the sons in family property"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3282,9 +3282,9 @@
   "qno": 71,
   "part": "III",
   "context": null,
-  "question": "Which of the following statements are true regarding the nature of History asa discipline\nof knowledge ?\n(A) History relies solely on the past without examination of how the past has influenced\nthe present\n(B) History is the story of the growth of human consciousness, both in its individual and\ncollective aspects\n(C) History is a dialogue between the events of the past and progressive changes in\nfuture\n(D) Continuity and coherence are the necessary requisites of history\nChoose the appropriate option.",
+  "question": "Which of the following statements are true regarding the nature of History as a discipline\nof knowledge ?\n(A) History relies solely on the past without examination of how the past has influenced\nthe present\n(B) History is the story of the growth of human consciousness, both in its individual and\ncollective aspects\n(C) History is a dialogue between the events of the past and progressive changes in\nfuture\n(D) Continuity and coherence are the necessary requisites of history\nChoose the appropriate option.",
   "options": [
-   "(A), @) and (C)",
+   "(A), (B) and (C)",
    "(B), (C) and (D)",
    "(A), (C) and (D)",
    "(A), (B) and (D)"
@@ -3511,7 +3511,7 @@
   "context": null,
   "question": "Social science textbooks themselves can act as a good teaching-learning resource for a\nclassroom discussion if the teacher",
   "options": [
-   "_ asks her students to read a loud from the textbook",
+   "asks her students to read a loud from the textbook",
    "asks students to engage with the in text questions and do develop answers for the- end-of the chapter questions",
    "discourages students to read books and other materials outside of textbooks",
    "encourages students to have a look at the textbook"
@@ -3537,9 +3537,9 @@
   "question": "A social science teacher wanted her students to engage in a critical inquiry on the issue\n“Why plastic should be banned?”. Which would be the most appropriate activity for\nthis ?",
   "options": [
    "Organizing visit to a plastic toys manufacturing factory",
-   "| Showing a documentary on how plastic affected the sea creatures and later discussing its effect on ecosystem",
-   "| Asking students to collect various samples of products made up of plastic",
-   "| Asking students to prepare a story board on various uses of plastic"
+   "Showing a documentary on how plastic affected the sea creatures and later discussing its effect on ecosystem",
+   "Asking students to collect various samples of products made up of plastic",
+   "Asking students to prepare a story board on various uses of plastic"
   ],
   "flags": [
    "ocr-noise"
@@ -3640,7 +3640,7 @@
   "context": null,
   "question": "Which of the following questions assess the evaluation aspect of cognitive process ?\n(A) What can be done to promote fair trade amongst the countries ?\n(B) Green Revolution has made India self-sufficient in food grains. Explain.\n(C) Would you hold Aurangzeb responsible for the downfall of the Mughal empire ?\n(D) What changes did Turks introduce in the art of constructing building ?\nOptions :",
   "options": [
-   "(A), @) and (C)",
+   "(A), (B) and (C)",
    "(B), (C) and (D)",
    "(A), (C) and (D)",
    "(A), (B) and (D)"
@@ -3765,7 +3765,7 @@
   "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\nLy One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shawl wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn’t looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3.  Twalked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn’t\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
   "question": "When the author was wandering down the Tehri Road, it was a/an",
   "options": [
-   "| moonless night",
+   "moonless night",
    "full moon night",
    "moon-lit night",
    "eclipse"
@@ -3897,7 +3897,7 @@
   "question": "Which of the following is the correct meaning of the word, ‘recess’ as used in para 2 of the\npassage ?",
   "options": [
    "break time in school",
-   "| supper time at home",
+   "supper time at home",
    "interval during a formal occasion",
    "hollowed out space in a building"
   ],
@@ -4027,7 +4027,7 @@
   "options": [
    "averting the rain",
    "bullying the powerless",
-   "| spreading love among the weaklings",
+   "spreading love among the weaklings",
    "making the weather pleasant."
   ],
   "flags": [
@@ -4080,10 +4080,10 @@
   "context": "Read the following poem and answer the question that follow by choosing the most\nappropriate option out of those given below.\nWind, come softly.\nDon’t break the shutters of the windows.\nDon’t scatter the papers.\nDon’t throw down the books on the shelf.\nThere, look what you did-you threw them all down.\nYou tore the papers of the books. You brought rain again.\nYou're very clever at poking fun at weaklings. Trail crumbling houses,\nCrumbling doors, crumbling rafters, crumbling wood.\nCrumbling bodies, crumbling lives, crumbling hearts-\nThe wind God winnows and crushes them all.\nHe won't do what you tell him. So, come, let's build strong homes,\nLet's join the doors firmly, Practice to firm the body.",
   "question": "How does wind make its presence feel on books ?",
   "options": [
-   "| shakes them and tear their pages to pieces.",
+   "shakes them and tear their pages to pieces.",
    "tears the pages and scatters them on shelf.",
    "throws them down the shelf and tears their pages.",
-   "_ scatters the papers all over."
+   "scatters the papers all over."
   ],
   "flags": [
    "ocr-noise"
@@ -4261,7 +4261,7 @@
   "context": null,
   "question": "Which one of the is NOT a typical step in a reading lesson ?",
   "options": [
-   "| Inferencing from a specific sentence in the passage",
+   "Inferencing from a specific sentence in the passage",
    "Writing a summary of the passage",
    "Understanding the connections between different ideas in a paragraph",
    "Identifying parts of speech of individual words in the passage"
@@ -4363,7 +4363,7 @@
   "context": null,
   "question": "Which one of the following is NOT correct about teaching grammar effectively ?",
   "options": [
-   "| Present the form in genuine communication",
+   "Present the form in genuine communication",
    "Elicit relevant rules of grammar in contexts",
    "Provide the form in practice in real life-like communication",
    "Learn grammar by memorizing its rule and through drills"
@@ -4415,7 +4415,7 @@
   "context": null,
   "question": "Which one of the following statement is NOT true about a language classroom ?",
   "options": [
-   "| A noisy class means a class has involved learners in learning.",
+   "A noisy class means a class has involved learners in learning.",
    "A disciplined class is one where learners sit quietly and teacher teaches well.",
    "Think, pair, share are the ways to engage the whole class in an activity.",
    "A teacher makes learners to role play the story."

@@ -11,7 +11,7 @@
   "context": null,
   "question": "The course of development of children -",
   "options": [
-   "_ Is fixed at birth.",
+   "Is fixed at birth.",
    "Can be altered with appropriate support from the environment.",
    "Is uniform and follows the same pace across cultures.",
    "Is totally unpredictable since it is disorderly."
@@ -211,7 +211,7 @@
   "qno": 10,
   "part": "I",
   "context": null,
-  "question": "Ina progressive classroom -",
+  "question": "In a progressive classroom -",
   "options": [
    "children engage in purposeful activities that realises their potential.",
    "teacher is at the centre of all the teaching - learning activities.",
@@ -241,7 +241,7 @@
    "Logico - mathematical intelligence",
    "Bodily - kinesthetic intelligence",
    "Interpersonal intelligence",
-   "Musical intelligence ad ofa faire ei, oa otk ae ola sie eA A we ada 2 fa Gea A ae aw"
+   "Musical intelligence ad of a faire ei, oa otk ae ola sie eA A we ada 2 fa Gea A ae aw"
   ],
   "flags": [
    "ocr-options"
@@ -343,7 +343,7 @@
    "aim at eliminating the discriminatory and exclusionary practices that are a result of an attitude towards an individual or a group.",
    "identify, classify and appropriately label group of children who have specific learning needs.",
    "make provisions for special education of children who are ‘not normal’ only.",
-   "seggregate children based on academic abilities."
+   "segregate children based on academic abilities."
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -1180,7 +1180,7 @@
   "question": "Observations 29, 32, 48, 50, x, x +2, 72, 78, 84 and 95 are written in ascending order. If\nmedian of these observations is 63, then mean of the data is :",
   "options": [
    "60.4",
-   "614",
+   "61.4",
    "62",
    "64"
   ],
@@ -1261,7 +1261,7 @@
    "They can be used to establish other mathematical truths",
    "They are accepted without proofs",
    "There are only a few number of axioms",
-   "Anaxiom can be used to disprove other axioms"
+   "An axiom can be used to disprove other axioms"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1311,7 +1311,7 @@
    "Tell the student that it is difficult to measure the area of such a leaf",
    "Encourage the student by involving other students of the class and help them to explore various ways to find the area of the leaf",
    "Ask the student to go back home and find it on google",
-   "_ Tell the student not to ask such irrelevant questions"
+   "Tell the student not to ask such irrelevant questions"
   ],
   "flags": [
    "needs-visual"
@@ -1463,7 +1463,7 @@
   "question": "At primary level, which of the following is most appropriate to be assessed in\nmathematics ?",
   "options": [
    "Assessing facts and formulae learnt by students",
-   "| Step-wise solution replicated in solving the problem",
+   "Step-wise solution replicated in solving the problem",
    "Use of alternate strategies and procedures",
    "Assessing the ability to use formal algorithms only"
   ],
@@ -1621,7 +1621,7 @@
   "context": null,
   "question": "Which of the following is not a recommended practice to prevent rusting of iron ?",
   "options": [
-   "| Mixing iron with carbon, chromium, nickel and manganese",
+   "Mixing iron with carbon, chromium, nickel and manganese",
    "Depositing a layer of zinc or chromium on iron",
    "Greasing the piece of iron",
    "Keeping an iron piece in a humid atmosphere"
@@ -1650,7 +1650,7 @@
   "options": [
    "Climate is same as weather of that place",
    "Climate is the day to day condition of the atmosphere at a place",
-   "Climate reports are prepared by the meterological department on everyday basis",
+   "Climate reports are prepared by the meteorological department on everyday basis",
    "Climate is the average weather pattern taken over a long period of time"
   ],
   "flags": [],
@@ -1701,7 +1701,7 @@
    "Human heart is a four chambered structure",
    "Pulmonary artery carries carbon dioxide rich blood to the lungs",
    "Rhythmic contraction and relaxation of muscles in chambers of heart constitute heartbeat",
-   "The upper two chambers are called ventricles and the lower ones are artria"
+   "The upper two chambers are called ventricles and the lower ones are atria"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1865,7 +1865,7 @@
    "Force has a magnitude as well as direction.",
    "Force acting on an object may cause change in its shape.",
    "Force can act on an object without being in contact with it.",
-   "| Force is applied to an object only when one pushes it."
+   "Force is applied to an object only when one pushes it."
   ],
   "flags": [
    "ocr-noise"
@@ -2020,7 +2020,7 @@
   "options": [
    "Laboratory method",
    "Demonstration",
-   "| Project work",
+   "Project work",
    "Field work"
   ],
   "flags": [
@@ -2198,7 +2198,7 @@
    "Both (A) and (B) are formative assessment",
    "Both (A) and (B) are summative assessment",
    "(A) is summative and (B) is formative assessment",
-   "| (A) is formative and (B) is summative assessment"
+   "(A) is formative and (B) is summative assessment"
   ],
   "flags": [
    "ocr-noise"
@@ -2534,7 +2534,7 @@
    "Abolition of Caste",
    "Abolition of Sati",
    "Abolition of Purdah",
-   "| Abolition of Child Marriage"
+   "Abolition of Child Marriage"
   ],
   "flags": [
    "ocr-noise"
@@ -2726,7 +2726,7 @@
    "(A) and (B) only",
    "(B) and (C) only",
    "(A) and (C) only",
-   "@(B) only"
+   "(B) only"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2825,7 +2825,7 @@
   "context": "Read the given statements about high tides and identify which among the following is/\nare correct ?\n(A) High tides help in navigation.",
   "question": "(B) High tides help in fishing.",
   "options": [
-   "_ Both (A) and (B) are true.",
+   "Both (A) and (B) are true.",
    "Both (A) and (B) are false.",
    "(A) is true but (B) is false.",
    "(A) is false, (B) is true."
@@ -2850,9 +2850,9 @@
   "context": null,
   "question": "What is river's mouth ?",
   "options": [
-   "| Place from which river originates.",
+   "Place from which river originates.",
    "Place where one river joins another river.",
-   "| Place where the river joins another water body.",
+   "Place where the river joins another water body.",
    "Place where river dries out during dry season."
   ],
   "flags": [
@@ -2902,7 +2902,7 @@
   "context": null,
   "question": "Type of farming wherein people move from place to place with their animals for fodder\nand water, is known as :",
   "options": [
-   "| Intensive Subsistence Farming",
+   "Intensive Subsistence Farming",
    "Shifting Cultivation",
    "Nomadic Herding",
    "Mixed Farming"
@@ -2957,7 +2957,7 @@
   "question": "Stereotyping particular communities i.e. Adivasis may lead people to _____ against\nsuch groups.\n(A) Appreciate\n(B) Make biased opinions\n(C) Discriminate\n(D) Ridicule\nChoose the appropriate option :",
   "options": [
    "(A), (B) and (C)",
-   "(C), (C) and (D)",
+   "(B), (C) and (D)",
    "(A), (C) and (D)",
    "(A), (B) and (D)"
   ],
@@ -3238,7 +3238,7 @@
   "question": "Choose the incorrect statement from the following statements regarding Adivasis and\nDevelopment.",
   "options": [
    "Adivasis have been increasingly compelled to migrate to live as workers in plantations, domestic workers, etc. due to various forces.",
-   "| Adivasis lose only source of income when they are displaced.",
+   "Adivasis lose only source of income when they are displaced.",
    "Apart from losing source of income Adivasis lose their traditions and custom when they are displaced.",
    "When Adivasis are displaced, they often get caught in a cycle of poverty and deprivation."
   ],
@@ -3497,7 +3497,7 @@
    "(A) and (i)",
    "(A) and (iv)",
    "(B) and (iii)",
-   "@) and (i)"
+   "(D) and (i)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -4177,7 +4177,7 @@
    "phonology",
    "semantics",
    "pragmatics",
-   "| grammar"
+   "grammar"
   ],
   "flags": [
    "ocr-noise"
@@ -4253,9 +4253,9 @@
   "context": null,
   "question": "The term ‘comprehensible input’ in language learning means :",
   "options": [
-   "| providing language input to the children which is one level above the learner’s language",
+   "providing language input to the children which is one level above the learner’s language",
    "providing language input to the children which is at the same level as the learner's language",
-   "| providing maximum exposure to the target language to the child",
+   "providing maximum exposure to the target language to the child",
    "making language learning interesting through story telling pedagogy"
   ],
   "flags": [
@@ -4308,7 +4308,7 @@
    "usefulness, simplicity and teachability.",
    "function, classification, and frequency.",
    "fossilization, categorization and stabilization.",
-   "| prediction, production and grouping."
+   "prediction, production and grouping."
   ],
   "flags": [
    "ocr-noise"
@@ -4333,7 +4333,7 @@
   "question": "A language teacher gives his learners a detective story without an ending. Learners are\nasked to solve the mystery given in the story and to suggest the ending. This task will help\nto assess the language learning of learners at :",
   "options": [
    "lower order thinking skill level",
-   "| middle order thinking skill level",
+   "middle order thinking skill level",
    "higher order thinking skill level",
    "comprehension thinking skill level"
   ],
@@ -4361,8 +4361,8 @@
   "options": [
    "Providing opportunities for learning language in context.",
    "Providing opportunities for children to interact with one another in classroom.",
-   "| Planning activities in which children communicate for meaningful purposes.",
-   "| Arranging effective models for the talk of native speakers of that language and asking children to imitate them."
+   "Planning activities in which children communicate for meaningful purposes.",
+   "Arranging effective models for the talk of native speakers of that language and asking children to imitate them."
   ],
   "flags": [
    "ocr-noise"
@@ -4412,7 +4412,7 @@
   "question": "Which one of the statement is TRUE ?",
   "options": [
    "The writing involves composition but not transcription.",
-   "| The writing involves transcription but not composition.",
+   "The writing involves transcription but not composition.",
    "Some writing involves both composition and transcription.",
    "All writing involves both composition and transcription."
   ],
@@ -4440,8 +4440,8 @@
   "options": [
    "Persuasive essays",
    "Narrative essays",
-   "| Argumentative essays",
-   "_ Expository essays"
+   "Argumentative essays",
+   "Expository essays"
   ],
   "flags": [
    "ocr-noise"
@@ -4465,7 +4465,7 @@
   "context": null,
   "question": "The age when a child is most receptive to learn a language is :\n8 _____ P' _____ gag",
   "options": [
-   "_ silent period",
+   "silent period",
    "critical period",
    "linguistic period",
    "awareness period"

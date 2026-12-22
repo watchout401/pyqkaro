@@ -340,7 +340,7 @@
   "options": [
    "at the end of session.",
    "through standardised tests only.",
-   "thoughout the teaching-learning process.",
+   "throughout the teaching-learning process.",
    "by a special educator only."
   ],
   "flags": [],
@@ -586,7 +586,7 @@
   "qno": 24,
   "part": "I",
   "context": null,
-  "question": "Which of the following is nota part of universal design for learning guidelines ?",
+  "question": "Which of the following is not a part of universal design for learning guidelines ?",
   "options": [
    "Multiple means of engagement",
    "Multiple means of discrimination",
@@ -761,7 +761,7 @@
   "qno": 31,
   "part": "II",
   "context": null,
-  "question": "A168m long rope is cut into equal pieces of length ot m. How many such pieces of the rope\nare obtained ?",
+  "question": "A 168 m long rope is cut into equal pieces of length 9 1/3 m. How many such pieces of the rope are obtained ?",
   "options": [
    "16",
    "17",
@@ -786,7 +786,7 @@
   "qno": 32,
   "part": "II",
   "context": null,
-  "question": "Obtain (K + P) from the following addition :\n5843103\n+26K7P92\n8521095",
+  "question": "Obtain (K + P) from the following addition : 5843103 + 26K7P92 = 8521095",
   "options": [
    "14",
    "15",
@@ -888,12 +888,12 @@
   "qno": 36,
   "part": "II",
   "context": null,
-  "question": "Shweta cut a cake on her birthday. She gave half of the cake to her three friends, kept + of it\nfor her sister and the rest for herself. Later, two more friends came and she divided her part in\nthree equal pieces and they ate together.\nHow much part of the original cake could she eat ?",
+  "question": "Shweta cut a cake on her birthday. She gave half of the cake to her three friends, kept 1/4 of it for her sister and the rest for herself. Later, two more friends came and she divided her part in three equal pieces and they ate together. How much part of the original cake could she eat ?",
   "options": [
-   "4 3",
-   "4 6",
-   "4 8",
-   "4 12"
+   "1/3",
+   "1/6",
+   "1/8",
+   "1/12"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -991,7 +991,7 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "A train started at 8:50 am. It covered a distance of 420 km with a speed of 70 km/h and a\ndistance of 120 km with a speed of 80 knvh. In between the journey, the train stopped at 3\nstations for 5 minutes, 8 minutes and 12 minutes respectively. At what time did it reach its\ndestination ?",
+  "question": "A train started at 8:50 am. It covered a distance of 420 km with a speed of 70 km/h and a distance of 120 km with a speed of 80 km/h. In between the journey, the train stopped at 3 stations for 5 minutes, 8 minutes and 12 minutes respectively. At what time did it reach its destination ?",
   "options": [
    "4:05 pm",
    "4:45 pm",
@@ -1068,12 +1068,12 @@
   "qno": 43,
   "part": "II",
   "context": null,
-  "question": "What comes next is the following pattern ?\n1Z1,2Y4,3X9,4W 16,",
+  "question": "What comes next in the following pattern ? 1Z1, 2Y4, 3X9, 4W16, ____",
   "options": [
    "5U 25",
    "5V 25",
    "6V 25",
-   "6U36"
+   "6U 36"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1121,7 +1121,7 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "The temperatures of five cities on a day at 2 am and 2 pm are given below :\nCity _____ Temperature at Temperature at\n2am (in\nChennai _____ 21.4 _____ 36.3\nDelhi _____ 18.9 _____ 28.5\nKolkata _____ 12 _____ 28.1\nMumbai _____ 15.2 _____ 38\nSrinagar _____ 23 _____ 12\nWhich city shows the least rise in temperature ?",
+  "question": "The temperatures (in °C) of five cities on a day at 2 am and 2 pm are given below : Chennai: 21.4 and 36.3; Delhi: 18.9 and 28.5; Kolkata: 12 and 28.1; Mumbai: 15.2 and 38; Srinagar: 2.3 and 12. Which city shows the least rise in temperature ?",
   "options": [
    "Chennai",
    "Delhi",
@@ -1173,10 +1173,10 @@
   "context": null,
   "question": "Identify the proper mathematical symbol for “If P then Q”.",
   "options": [
-   "P=Q",
-   "P3Q",
-   "Q3P",
-   "P2Q"
+   "P = Q",
+   "P ⇒ Q",
+   "Q ⇒ P",
+   "P ⇔ Q"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1246,7 +1246,7 @@
   "qno": 50,
   "part": "II",
   "context": null,
-  "question": "According to National Curriculum Framework, 2005\nmathematics at primary level.",
+  "question": "According to National Curriculum Framework, 2005 _____ must be given least importance in mathematics at primary level.",
   "options": [
    "Logical reasoning",
    "Precision",
@@ -1353,7 +1353,7 @@
    "It helps to identify gifted children in a mathematics class.",
    "It helps children to excel in competitive exams.",
    "It is beneficial only for children with special needs.",
-   "Itis done to overcome difficulties in learning mathematics."
+   "It is done to overcome difficulties in learning mathematics."
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1677,7 +1677,7 @@
   "qno": 67,
   "part": "III",
   "context": null,
-  "question": "Based on the physical charateristics, Pumpkin plant can be classified as a",
+  "question": "Based on the physical characteristics, Pumpkin plant can be classified as a",
   "options": [
    "Climber",
    "Shrub",
@@ -2008,7 +2008,7 @@
   "qno": 80,
   "part": "III",
   "context": null,
-  "question": "Rupal, aclass V student, tells her teacher that when her younger sister cries, her grandmother\nsays to her to stop crying otherwise an old man sitting on the moon will take her away. What\nwill you do if you are Rupal's teacher ?",
+  "question": "Rupal, a class V student, tells her teacher that when her younger sister cries, her grandmother\nsays to her to stop crying otherwise an old man sitting on the moon will take her away. What\nwill you do if you are Rupal's teacher ?",
   "options": [
    "Talk to Rupal’s grandmother and forbid her from saying so.",
    "Talk to Rupal and explain that her grandmother is lying.",
@@ -2191,7 +2191,7 @@
   "options": [
    "Provide models of birds along with their names to your students for them to memorise.",
    "Ask students to write about ‘Birds’ in their own words.",
-   "Use nature walk to identify local birds, their habits and habiats.",
+   "Use nature walk to identify local birds, their habits and habitats.",
    "Show a video on birds followed by digital presentation."
   ],
   "flags": [],
@@ -2290,7 +2290,7 @@
   "set": "Morning",
   "qno": 91,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“L mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it’s stereotypes one quip at a time.",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that I get so much material,” Nidhi says, laughing.\n“L mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it’s stereotypes one quip at a time.",
   "question": "“Nidhi’s family developed its own brand of humour.” What was this humour based on?",
   "options": [
    "Disability need not be pitied.",
@@ -2317,7 +2317,7 @@
   "set": "Morning",
   "qno": 92,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“L mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it’s stereotypes one quip at a time.\nOn the basis of the passage, pick the option that correctly classifies the facts (F) and opinions\n(C) of the following statements.\nStatement 1 : Nidhi has a good sense of humour.\nStatement 2 : Nidhi’s family developed her sense of humour.\nStatement 3 : Nidhi is an activist.",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that I get so much material,” Nidhi says, laughing.\n“L mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it’s stereotypes one quip at a time.\nOn the basis of the passage, pick the option that correctly classifies the facts (F) and opinions\n(C) of the following statements.\nStatement 1 : Nidhi has a good sense of humour.\nStatement 2 : Nidhi’s family developed her sense of humour.\nStatement 3 : Nidhi is an activist.",
   "question": "Statement 4 : India is notorious for disability unfriendly spaces.",
   "options": [
    "F:4, 2, 3; 0:4",
@@ -2344,7 +2344,7 @@
   "set": "Morning",
   "qno": 93,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India's notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It’s a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...\"\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.\nPick the correct sequence of events that happened in Nidhi’s life.",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India's notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It’s a shame that I get so much material,” Nidhi says, laughing.\n“I mean, it's good for me...\"\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.\nPick the correct sequence of events that happened in Nidhi’s life.",
   "question": "A. Stand-up comedy\nB. Losing eyesight\nC. Wanted to be a portrait artist\nD. Dabbled in the performing arts in college",
   "options": [
    "A, B,D, C",
@@ -2371,7 +2371,7 @@
   "set": "Morning",
   "qno": 94,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India's notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It’s a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...\"\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.\nWhy does Nidhi say “It’s a shame that | get so much material’?\nA. India is a notorious country.\nB. Prejudice against women and differently-abled still exists.\nC. Lack of disability-friendly spaces.",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India's notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It’s a shame that I get so much material,” Nidhi says, laughing.\n“I mean, it's good for me...\"\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.\nWhy does Nidhi say “It’s a shame that I get so much material’?\nA. India is a notorious country.\nB. Prejudice against women and differently-abled still exists.\nC. Lack of disability-friendly spaces.",
   "question": "D. Society is still not sensitive to disability.",
   "options": [
    "Only A",
@@ -2396,7 +2396,7 @@
   "set": "Morning",
   "qno": 95,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“L mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it’s stereotypes one quip at a time.",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that I get so much material,” Nidhi says, laughing.\n“L mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it’s stereotypes one quip at a time.",
   "question": "According to the passage, which of the following statements is not true?",
   "options": [
    "In Nidhi’s family, there was only one child who was not differently-abled.",
@@ -2421,7 +2421,7 @@
   "set": "Morning",
   "qno": 96,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It’s a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi’s family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It’s a shame that I get so much material,” Nidhi says, laughing.\n“I mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.",
   "question": "Which of the following is the correct usage of the idiom “elephant in the room” as used in the\npassage?",
   "options": [
    "There is an elephant in the room, run for your lives.",
@@ -2446,7 +2446,7 @@
   "set": "Morning",
   "qno": 97,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi's family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi's family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that I get so much material,” Nidhi says, laughing.\n“I mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.",
   "question": "Find a word from para 1 which means the same as ‘eloquent’.",
   "options": [
    "articulate",
@@ -2473,7 +2473,7 @@
   "set": "Morning",
   "qno": 98,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi's family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi's family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that I get so much material,” Nidhi says, laughing.\n“I mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.",
   "question": "The word in para 4 which is the antonym of ‘unbias' is",
   "options": [
    "ignorance",
@@ -2498,7 +2498,7 @@
   "set": "Morning",
   "qno": 99,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi's family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that | get so much material,” Nidhi says, laughing.\n“| mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.\nWhich part of speech is the underlined word in the following sentence?",
+  "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1, From the age of four, Nidhi Goyal loved to paint, and wanted to be a portrait artist. When\nNidhi was diagnosed with a degenerative eye disorder, at age 15, the loss of this dream was\nthe biggest blow. Articulate, chatty, and quick to laugh, this through-and-through Mumbai girl\neventually found a different creative outlet to suit her personality. A few years ago, she turned\nto stand-up comedy, both as a form of self-expression and as a way to extend the advocacy\nwork.\n2. With two visually impaired children and one sighted one, Nidhi's family developed its own\nbrand of humour, which treated prejudice — not disability — as something to be pitied or\nmocked. “To do comedy,” Nidhi tells us, “you need to be strong enough to point to that\nelephant in the room, which everyone is pretending is not there. And that’s something I’ve done\nsince childhood,”\n3. Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened. But she eventually chose a career in mass media and then transitioned to\ntights-based work for people with disabilities. She had never considered comedy, beyond the\nusual mainstream artists.\n4. In May 2015, while chatting with activist Pramada Menon, the two of them were in splits over\nsome of Nidhi’s insights about the way disabled people are treated. Menon insisted that Nidhi\nperform too. So, Nidhi recorded instances of ignorance or prejudice that she encountered,\ntanging from misconceptions about disability and sexuality, to observations about navigating\npublic spaces.\n5. Nidhi has done stand-up in mainstream clubs, at conferences and for corporates, while\ncontinuing with her advocacy work. On top of all this, it's almost easy to overlook her\nachievement in navigating India’s notoriously disability-unfriendly spaces — all the while taking\nnotes for future jokes of course.\"It's a shame that I get so much material,” Nidhi says, laughing.\n“I mean, it's good for me...”\n6. She may not have become a portrait painter, but Nidhi has succeeded in holding a mirror up\nto society, challenging it's stereotypes one quip at a time.\nWhich part of speech is the underlined word in the following sentence?",
   "question": "Nidhi dabbled in the performing arts in college, exploring every creative endeavour as her\neyesight worsened.",
   "options": [
    "Adverb",
@@ -2525,7 +2525,7 @@
   "set": "Morning",
   "qno": 100,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nI wonder where the green grass went, ......\nAll buried under the new cement.\nI wonder where the birds have flown,\nThey have gone to find another home.\nI wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\nI wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before I knew it was fate.",
   "question": "Identify the tone of the poem.",
   "options": [
    "Lamenting",
@@ -2550,7 +2550,7 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nI wonder where the green grass went, ......\nAll buried under the new cement.\nI wonder where the birds have flown,\nThey have gone to find another home.\nI wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\nI wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before I knew it was fate.",
   "question": "Which one of the following statements is not correct?",
   "options": [
    "Development comes at a cost.",
@@ -2575,7 +2575,7 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nI wonder where the green grass went, ......\nAll buried under the new cement.\nI wonder where the birds have flown,\nThey have gone to find another home.\nI wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\nI wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before I knew it was fate.",
   "question": "The rhyme scheme in lines 1-4 is",
   "options": [
    "aabb",
@@ -2600,7 +2600,7 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies. 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.\nFind the poetic device in the following line.",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nI wonder where the green grass went, ......\nAll buried under the new cement.\nI wonder where the birds have flown,\nThey have gone to find another home.\nI wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\nI wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies. 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before I knew it was fate.\nFind the poetic device in the following line.",
   "question": "“| wonder where the green grass went”",
   "options": [
    "Personification",
@@ -2627,7 +2627,7 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nI wonder where the green grass went, ......\nAll buried under the new cement.\nI wonder where the birds have flown,\nThey have gone to find another home.\nI wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\nI wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before I knew it was fate.",
   "question": "Find the word which has a similar meaning to ‘waste’.",
   "options": [
    "garbage",
@@ -2654,7 +2654,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\n| wonder where the green grass went, ......\nAll buried under the new cement.\n| wonder where the birds have flown,\nThey have gone to find another home.\n| wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\n| wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before | knew it was fate.",
+  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nI wonder where the green grass went, ......\nAll buried under the new cement.\nI wonder where the birds have flown,\nThey have gone to find another home.\nI wonder where the footpath’s gone,\nRight underneath your car, my son...... 6\nI wonder where the old folks go,\nThe nursing homes GB surely know.\nWhat grows so fast before my eyes?\nA garbage dump, a million flies...... 10\nIs this the place you celebrate?\nIn prose you made it sound so great!\nIt was........ before I knew it was fate.",
   "question": "What would have been the probable reason for narrowing down of footpaths?",
   "options": [
    "Deforestation",
@@ -2857,7 +2857,7 @@
   "qno": 113,
   "part": "IV",
   "context": null,
-  "question": "This approach involves looking at language as a whole and concentrating on the meaning\ntather than the grammatical structures and individual words.",
+  "question": "This approach involves looking at language as a whole and concentrating on the meaning rather than the grammatical structures and individual words.",
   "options": [
    "Top-down approach",
    "Bottom-up approach",
@@ -2882,7 +2882,7 @@
   "qno": 114,
   "part": "IV",
   "context": null,
-  "question": "Ateacher designs a test to find out the cause of the poor grades of his learners through a/an",
+  "question": "A teacher designs a test to find out the cause of the poor grades of his learners through a/an",
   "options": [
    "diagnostic test",
    "proficiency test",
@@ -3032,7 +3032,7 @@
   "qno": 120,
   "part": "IV",
   "context": null,
-  "question": "Which one of the following is nottrue about dysgraphia, a learning disability?",
+  "question": "Which one of the following is not true about dysgraphia, a learning disability?",
   "options": [
    "It affects the learners’ ability to write coherently.",
    "It hinders in organising letters, numbers, or words on papers.",

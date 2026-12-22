@@ -114,7 +114,7 @@
    "Sensory Experience, Reversible Mental Operation, Hypothetical Thinking, Symbolic and Intuitive Thoughts",
    "Sensory Experience, Symbolic and Intuitive Thoughts, Reversible Mental Operation, Hypothetical Thinking",
    "Symbolic and Intuitive Thoughts, Hypothetical Thinking, Sensory Experience, Reversible Mental Operation",
-   "| Reversible Mental Operation, Hypothetical Thinking, Symbolic and Intuitive Thoughts, Sensory Experiences"
+   "Reversible Mental Operation, Hypothetical Thinking, Symbolic and Intuitive Thoughts, Sensory Experiences"
   ],
   "flags": [
    "ocr-noise"
@@ -236,7 +236,7 @@
   "qno": 10,
   "part": "I",
   "context": null,
-  "question": "Ina progressive classroom :",
+  "question": "In a progressive classroom :",
   "options": [
    "exams are held only at the end of the year determine the teaching-learning",
    "children are respected and teachers have trust in the capacity of each child",
@@ -463,10 +463,10 @@
   "context": null,
   "question": "Which of the following are effective accommodations in the classroom environment as per the\nneeds of students with partial hearing loss ?\n(i) allow them to seat near the teacher\n(ii) minimize background noise\n(iii) use lecture method\n(iv) Give handouts using graphic organizers and mind maps",
   "options": [
-   "@ Gi) Gv)",
-   "@) Gi) Gi) Gv)",
-   "(@ Gi)",
-   "(@) Gi)"
+   "(i) (ii) (iv)",
+   "(i) (ii) (iii) (iv)",
+   "(i) (ii)",
+   "(i) (iii)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -516,7 +516,7 @@
    "Intrinsic motivation ; extrinsic motivation",
    "Competition ; co-operation",
    "Performance-oriented goals ; mastery",
-   "Failure accepting goals ; failure aviodance goals"
+   "Failure accepting goals ; failure avoidance goals"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -688,10 +688,10 @@
   "context": null,
   "question": "Which of the following strategies are helpful in facilitating meaningful learning ?\n(i) Explaining to a peer\n(ii) Making concept maps\n(iii) Using imageries and creating flowcharts\n(iv) Thinking of examples and non-examples\n(v)  Self-questioning",
   "options": [
-   "Gi) Gi) Gv)",
-   "@ @) Gy)",
-   "(i) Gi) Gi) Gv)",
-   "(i) @) Gi) (iv) (v)"
+   "(ii) (iii) (iv)",
+   "(i) (ii) (iv)",
+   "(i) (ii) (iii) (iv)",
+   "(i) (ii) (iii) (iv) (v)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -938,12 +938,12 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "(x+22)2 − 16x? is equal to :",
+  "question": "(x + 2z)² − 16x² is equal to :",
   "options": [
-   "(x+2z) (6x − 2z)",
-   "(6x+2z) (2z − 3x)",
-   "(@x+2z) (2z − 5x)",
-   "(6x+2z) (2z-3x)"
+   "(5x + 2z)(5x − 2z)",
+   "(5x + 2z)(2z − 3x)",
+   "(3x + 2z)(2z − 5x)",
+   "(3x + 2z)(2z − 3x)"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -963,12 +963,12 @@
   "qno": 38,
   "part": "II",
   "context": null,
-  "question": "_____ 16x _____ 7x\nThe solution of the equation x+7 − 9g = 12= > is also the solution of the equation :",
+  "question": "The solution of the equation x + 7 − 16x/3 = 12 − 7x/2 is also the solution of the equation :",
   "options": [
-   "2x-10=5",
-   "5x+4 =—26",
-   "3x-7=25",
-   "2x+15=4 16 _____ 7"
+   "2x − 10 = 5",
+   "5x + 4 = −26",
+   "3x − 7 = 25",
+   "2x + 15 = 4"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1151,10 +1151,10 @@
   "context": null,
   "question": "Points P and S lie on the same side of line segment QR such that PQ=SR and PR=SQ.\nThen, which of the following is true ?",
   "options": [
-   "APQR = ASOR",
-   "APQR = ASRQ",
-   "APQR = ARQS",
-   "APQR = AQRS"
+   "ΔPQR ≅ ΔSQR",
+   "ΔPQR ≅ ΔSRQ",
+   "ΔPQR ≅ ΔRQS",
+   "ΔPQR ≅ ΔQRS"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1174,7 +1174,7 @@
   "qno": 46,
   "part": "II",
   "context": null,
-  "question": "The cost of fencing a circular field at the rate of\nthe field(in m2) is [use _ 2) ,",
+  "question": "The cost of fencing a circular field at the rate of ₹5 per meter is ₹440. Then, the area of the field (in m²) is (Use π = 22/7) :",
   "options": [
    "308",
    "616",
@@ -1316,7 +1316,7 @@
    "Using a powerpoint presentation with animated videos about solid shapes",
    "Telling students to tabulate the information about number of vertices, edges etc. using real solid shapes and explore the formula",
    "Explaining the formula and giving worksheets to students to be completed at home",
-   "| Asking the students to find about Euler’s formula at home using internet"
+   "Asking the students to find about Euler’s formula at home using internet"
   ],
   "flags": [
    "ocr-noise"
@@ -1340,8 +1340,8 @@
   "context": null,
   "question": "A teacher makes the following symbolic representation on the blackboard in a 6\" grade\nmath class.\n+5=34\nWhich of the following concepts is least appropriate to be taught using the above model ?",
   "options": [
-   "| Transposition",
-   "| Algebraic variables like x, y, a etc",
+   "Transposition",
+   "Algebraic variables like x, y, a etc",
    "Linear equations",
    "Algebraic expressions"
   ],
@@ -1497,7 +1497,7 @@
   "question": "According to NCERT, which of the following is NOT a part of mathematics curriculum\nat secondary level ?",
   "options": [
    "Algebra",
-   "| Probability",
+   "Probability",
    "Trigonometry",
    "Calculus"
   ],
@@ -1601,7 +1601,7 @@
   "question": "Identify the following :\nSubstance _____ Mode of storage in lab\nA _____ in kerosene\nB _____ in glass bottle\nCc _____ under water\nD _____ in plastic bottle",
   "options": [
    "A-Sodium, B-Sodium hydroxide pellets, C-Phosphorus, D-Mercury",
-   "| A-Phosphorus, B-Mercury, C-Sodium, D-Sodium hydroxide pellets",
+   "A-Phosphorus, B-Mercury, C-Sodium, D-Sodium hydroxide pellets",
    "A-Sodium, B-Mercury, C-Phosphorus, D-Sodium hydroxide pellets",
    "A-Phosphorus, B-Mercury, C-Sodium, D-Sodium hydroxide"
   ],
@@ -1652,10 +1652,10 @@
   "context": null,
   "question": "Sunita wants to buy a container to store mango pickle. She should buy a :",
   "options": [
-   "_ steel container as steel does not rust",
+   "steel container as steel does not rust",
    "plastic container as it is inexpensive",
    "glass container as it does not react",
-   "_ tin container as it does not react"
+   "tin container as it does not react"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1675,7 +1675,7 @@
   "qno": 65,
   "part": "II",
   "context": null,
-  "question": "6), (C),)\n(4) (A) and (C)\nfrafatad 4 8 ar vad & Vise & afreemn a staReTT Ta SI\n(A) Gat seit se\n(B) ae Set afrat\n(C) eel eefrat\n(D) 4, aera\n(2) Ae at ge & ae ofa",
+  "question": "6), (C),)\n(4) (A) and (C)\nfrafatad 4 8 ar vad & Vise & afreemn a staReTT Ta SI\n(A) Gat seit se\n(B) ae Set afrat\n(C) eel eefrat\n(D) 4, aera\n(2) Ae at ge & ae of a",
   "options": [
    "(A), (B) 38 (D)",
    "@) aR (C)",
@@ -1732,7 +1732,7 @@
   "context": null,
   "question": "Tn human beings, fraternal twins are formed by :",
   "options": [
-   "_ fertilisation of one egg by one sperm",
+   "fertilisation of one egg by one sperm",
    "— fertilisation of one egg by two sperms",
    "fertilisation of two eggs by one sperm",
    "fertilisation of two eggs by two sperms"
@@ -1807,7 +1807,7 @@
   "context": null,
   "question": "An electromagnet is :",
   "options": [
-   "| strong and permanent",
+   "strong and permanent",
    "strong and temporary",
    "weak and permanent",
    "weak and temporary"
@@ -2071,10 +2071,10 @@
   "context": null,
   "question": "Hormones from A. stimulate B to release C in females.\nA, B, C respectively are :",
   "options": [
-   "_ thyroid, ovary, estrogen",
+   "thyroid, ovary, estrogen",
    "pituitary, ovary, estrogen",
    "pituitary, uterus, estrogen",
-   "_ thyroid, uterus, estrogen"
+   "thyroid, uterus, estrogen"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2096,7 +2096,7 @@
   "context": null,
   "question": "Which of the following questions is open ended ?",
   "options": [
-   "| Why are stems of cactus succelent ?",
+   "Why are stems of cactus succelent ?",
    "Why potato is a stem ?",
    "List two differences between stem and root.",
    "What would happen if there is no stem ?"
@@ -2201,7 +2201,7 @@
    "Data and evidence are same",
    "Results are influenced by the procedure",
    "There is no one scientific method",
-   "| Socio-cultural context of scientist influences conclusions"
+   "Socio-cultural context of scientist influences conclusions"
   ],
   "flags": [
    "ocr-noise"
@@ -2225,7 +2225,7 @@
   "context": null,
   "question": "Which of the following statements best describe the difference between a ‘Law’ and a\n‘Theory’ in Science ?",
   "options": [
-   "| Laws are generalisations whereas theories are explanations.",
+   "Laws are generalisations whereas theories are explanations.",
    "Laws are named after a scientist whereas theories are not.",
    "Laws are very old whereas theories are modern.",
    "Laws are universal whereas theories are personal and contextual."
@@ -2589,7 +2589,7 @@
   "context": null,
   "question": "The main motive for the British to divide Bengal in 1905 was",
   "options": [
-   "_ that Bengal was a big province at that time.",
+   "that Bengal was a big province at that time.",
    "the demand by the people of Bengal.",
    "for administrative convenience.",
    "to curtail the influence of Bengali nationalists and to split the people."
@@ -2843,7 +2843,7 @@
   "qno": 50,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements about ‘Deserts’ and choose the appropriate option :\n(A) Desert is an arid region.\n(B) Desert area is characterised only by extreme hot temperature.\n(C) Desert area could have gravel plains and plateaus besides vast streches of sands.\nOptions :",
+  "question": "Consider the following statements about ‘Deserts’ and choose the appropriate option :\n(A) Desert is an arid region.\n(B) Desert area is characterised only by extreme hot temperature.\n(C) Desert area could have gravel plains and plateaus besides vast stretches of sands.\nOptions :",
   "options": [
    "(A) and (B) are true",
    "(B) and (C) are true",
@@ -3022,9 +3022,9 @@
   "context": null,
   "question": "Arrange in descending order the amount of raw material required for the manufacture of steel.\n(A) Iron ore\n(B) Coal\n(C) Lime stone\nOptions :",
   "options": [
-   "(A)-8)-(C)",
-   "(A)-(C)-@)",
-   "(B)-(A)-(C)",
+   "(A) - (B) - (C)",
+   "(A) - (C) - (B)",
+   "(B) - (A) - (C)",
    "(A) & (B) in equal amount but more than (C)"
   ],
   "flags": [],
@@ -3197,7 +3197,7 @@
   "context": null,
   "question": "Majority of the members of the Rajya Sabha are elected by :",
   "options": [
-   "_ the people of the states,",
+   "the people of the states,",
    "the political parties that oppose the majority party.",
    "the elected members or ministers of different areas.",
    "the elected members of the legislative Assemblies of various states."
@@ -3600,7 +3600,7 @@
   "qno": 80,
   "part": "III",
   "context": null,
-  "question": "What are the perceptions surrounding Social Science that can be dispelled with effective classroom\nengagement ?\n(A) It is non-Utilitarian.\n(B) Itis all about rote memorisation.\n(C) It does not require problem solving skills.\nOptions :",
+  "question": "What are the perceptions surrounding Social Science that can be dispelled with effective classroom\nengagement ?\n(A) It is non-Utilitarian.\n(B) It is all about rote memorisation.\n(C) It does not require problem solving skills.\nOptions :",
   "options": [
    "Only (A) and (B)",
    "Only (B) and (C)",
@@ -3781,7 +3781,7 @@
   "options": [
    "‘Moon and sun are in straight line with earth’",
    "‘Moon is pulling huge water bodies on Earth from one side and sun from another direction’",
-   "‘Tt is windy’",
+   "‘It is windy’",
    "‘Ocean currents become warn’"
   ],
   "flags": [],
@@ -3884,7 +3884,7 @@
    "goes to a fair in the company of his parents.",
    "was forbidden by his parents from going near the flowers.",
    "refused to be controlled by the strict behaviour of his father.",
-   "_ gets lost outside the city gates."
+   "gets lost outside the city gates."
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4109,8 +4109,8 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\nona table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.",
-  "question": "Being the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly\nThe opening stanza of the poem focuses attention on the :",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\non a table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.\nBeing the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly",
+  "question": "The opening stanza of the poem focuses attention on the :",
   "options": [
    "crazy nature of the deceased father.",
    "things left behind by the now dead father.",
@@ -4134,11 +4134,11 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\nona table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.",
-  "question": "Being the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly\nThe condition of the house the father left behind was :",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\non a table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.\nBeing the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly",
+  "question": "The condition of the house the father left behind was :",
   "options": [
    "surrounded by natural beauty",
-   "ina bad shape",
+   "in a bad shape",
    "that it was mortgaged",
    "both (2) and"
   ],
@@ -4162,8 +4162,8 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\nona table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.",
-  "question": "Being the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly\nThe expression ‘Being the burning type’ suggests :",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\non a table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.\nBeing the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly",
+  "question": "The expression ‘Being the burning type’ suggests :",
   "options": [
    "angry nature of the father",
    "very fragile physical frame",
@@ -4187,8 +4187,8 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\nona table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.",
-  "question": "Being the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly\nReference to the ‘eye coins’ tells us about the family being :",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\non a table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.\nBeing the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly",
+  "question": "Reference to the ‘eye coins’ tells us about the family being :",
   "options": [
    "very uneducated",
    "orthodox",
@@ -4214,11 +4214,11 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\nona table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.",
-  "question": "Being the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly\nThe grandson was :",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\non a table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.\nBeing the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly",
+  "question": "The grandson was :",
   "options": [
    "much loved",
-   "anuisance for the family",
+   "a nuisance for the family",
    "named by his grandfather proudly",
    "too young to go to school"
   ],
@@ -4239,10 +4239,10 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\nona table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.",
-  "question": "Being the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly\nBeing burning type\nhe burned properly\nas before,\nIdentify the poetic device used in these lines :",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect/most appropriate option :\nFather, when he passed on\nleft dust\non a table full of papers,\nleft debts and daughters,\na bed wetting grandson,\nnamed by chance\nafter him.\nA house that leans\nslowly through our growing\nyears on a bent coconut\ntree in the yard.\nBeing the burning type\nhe burned properly\nas before, easily\nand at both ends,\nleft his eye coins\nin the ashes that didn’t\nlook one bit different\nand some rough half-burned\nspinal discs for sons\nto pick gingerly",
+  "question": "Being burning type\nhe burned properly\nas before,\nIdentify the poetic device used in these lines :",
   "options": [
-   "_ Personification",
+   "Personification",
    "Metaphor",
    "Alliteration",
    "Irony"
@@ -4322,7 +4322,7 @@
   "question": "Given below are 4 arguments pertaining to language learning. Choose the option which\nperfectly states the core argument of the Nativism school of thought.",
   "options": [
    "Nature has no role in language learning.",
-   "Acchild is born with a language learning device.",
+   "A child is born with a language learning device.",
    "Practice of language pattern reinforces learning.",
    "Children learn language from their parents."
   ],
@@ -4422,9 +4422,9 @@
   "qno": 112,
   "part": "IV",
   "context": null,
-  "question": "Ina reading comprehension question the learner has to :",
+  "question": "In a reading comprehension question the learner has to :",
   "options": [
-   "_ translate in the mother tongue in the mind.",
+   "translate in the mother tongue in the mind.",
    "appreciate the beauty of the language.",
    "make meaning from the text.",
    "find meaning in a dictionary and read,"
@@ -4500,7 +4500,7 @@
   "question": "Pick the option that best completes the difference between learning and acquisition\nlearning is _____ acquisition is",
   "options": [
    "reading-writing. . . listening-speaking",
-   "asystematic process. . . not a systematic process",
+   "a systematic process. . . not a systematic process",
    "deliberate, instructional. . . spontaneous, natural",
    "led by students... . led by teachers"
   ],
@@ -4600,9 +4600,9 @@
   "question": "Analyse the errors given, made by students in class 8, and choose the appropriate action\nto be taken.\nMany of the students are unable to use the correct form of verbs for stating a routine\nactivity, past actions and expressing attitude and intentions.",
   "options": [
    "they are not able to understand and they should memorise the rules.",
-   "_ they are fossilized errors and cannot be removed.",
+   "they are fossilized errors and cannot be removed.",
    "they are structural errors needing more practice in correct forms.",
-   "| they are application errors, and will go with time."
+   "they are application errors, and will go with time."
   ],
   "flags": [
    "ocr-noise"
@@ -4626,10 +4626,10 @@
   "context": null,
   "question": "Which of the following will be a more appropriate assessment of language learning at a\nHOTS level ?",
   "options": [
-   "| Write a newspaper report using the verbal clues given.",
+   "Write a newspaper report using the verbal clues given.",
    "Complete the crossword puzzle using given the up and down clues.",
    "Your village is facing acute water shortage . Your parents travel hours to fetch water. Make an analysis of the situation and write to the panchayat president your solution",
-   "| Write an article on ‘water shortage’ in your village."
+   "Write an article on ‘water shortage’ in your village."
   ],
   "flags": [
    "ocr-noise"

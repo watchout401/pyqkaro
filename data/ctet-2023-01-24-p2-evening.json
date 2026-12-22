@@ -36,9 +36,9 @@
   "context": null,
   "question": "Which factors determine and influence development of children ?\n(i) Heredity\n(ii) Physical environment\n(iii) Socio-cultural factors",
   "options": [
-   "(@ and (iii)",
+   "(i) and (iii)",
    "(i) and (ii)",
-   "i) and (iii)",
+   "(ii) and (iii)",
    "(i), (ii) and (iii)"
   ],
   "flags": [],
@@ -259,7 +259,7 @@
   "qno": 11,
   "part": "I",
   "context": null,
-  "question": "Assertion (A): Ina progressive classroom the teacher should be diadactic and keep the children\nin control by maintaining ‘pin-drop’ silence.\nReason (R) : Children learn only when teachers exercise total control over them.\nChoose the correct option.",
+  "question": "Assertion (A): In a progressive classroom the teacher should be didactic and keep the children\nin control by maintaining ‘pin-drop’ silence.\nReason (R) : Children learn only when teachers exercise total control over them.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -340,8 +340,8 @@
   "options": [
    "(i) and (ii)",
    "(ii), (iii) and (iv)",
-   "(i) and (iii)",
-   "(@), (ii, (ii) and (iv)"
+   "(ii) and (iii)",
+   "(i), (ii), (iii) and (iv)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -665,9 +665,9 @@
   "context": null,
   "question": "During the teaching-learning process, children are constantly encouraged by the teacher to create\nnew knowledge through exploration, games, and various practical activities. This is an example\nof :\n(i) A progressive classroom in which children have the opportunity to learn by doing and their\nactive participation.\n(ii) A traditional classroom in which there is active participation of teacher rather than students\nin the teaching-learning process.\n(iii) A classroom in which the teacher focuses on child-centered methods of learning rather than\ntextbook knowledge.\n(iv) A progressive classroom where the students are expected to be passive recipients of knowledge.",
   "options": [
-   "(i), ii)",
-   "(i, @)",
-   "(iii), Gv)",
+   "(i), (iii)",
+   "(i), (ii)",
+   "(iii), (iv)",
    "(ii), (iv)"
   ],
   "flags": [],
@@ -848,7 +848,7 @@
   "qno": 34,
   "part": "II",
   "context": null,
-  "question": "BA\nx 6\nA7 8\nwhere A and B are digits, then :",
+  "question": "If BA × 6 = A78, where A and B are digits (BA is a two-digit number and A78 is a three-digit number), then :",
   "options": [
    "A=8, B=4",
    "A=3, B=6",
@@ -963,12 +963,12 @@
   "qno": 38,
   "part": "II",
   "context": null,
-  "question": "1\nThe simple interest on a certain sum for 25 years at 12% per annum is % 600 less than the\n1\nsimple interest on the same sum for 45 years at 8% per annum. Then, the sum is :",
+  "question": "The simple interest on a certain sum for 2 1/2 years at 12% per annum is ₹600 less than the simple interest on the same sum for 4 1/2 years at 8% per annum. Then, the sum is :",
   "options": [
-   "% 20,000",
-   "% 16,000",
-   "% 10,000",
-   "= 8,000"
+   "₹20,000",
+   "₹16,000",
+   "₹10,000",
+   "₹8,000"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1150,12 +1150,12 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "Points A and D are on the same side of line segment BC such that ZABC = 90\nand AB=DC. Then,",
+  "question": "Points A and D are on the same side of line segment BC such that ∠ABC = 90°, ∠DCB = 90° and AB = DC. Then,",
   "options": [
-   "AABC = ADBC, by RHS",
-   "AABC = ADBC, by SAS",
-   "AABC = ADCB, by RHS",
-   "AABC = ADCB, by SAS"
+   "ΔABC ≅ ΔDBC, by RHS",
+   "ΔABC ≅ ΔDBC, by SAS",
+   "ΔABC ≅ ΔDCB, by RHS",
+   "ΔABC ≅ ΔDCB, by SAS"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1230,12 +1230,12 @@
   "qno": 48,
   "part": "II",
   "context": null,
-  "question": "The volume of a closed right circular cylinder of base radius 7 m is 462 m>. Total surface\narea of the cylinder is [use 12] ‘",
+  "question": "The volume of a closed right circular cylinder of base radius 7 m is 462 m³. Total surface area of the cylinder is (Use π = 22/7) :",
   "options": [
-   "220 m2",
-   "264 m2",
-   "308 m2",
-   "440 m2"
+   "220 m²",
+   "264 m²",
+   "308 m²",
+   "440 m²"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1283,7 +1283,7 @@
   "qno": 50,
   "part": "II",
   "context": null,
-  "question": "All the letters of the word PERIMETER are written on 9 separate paper slips and put ina\nbox. One slip is drawn from the box without looking at it. What is the difference between\nthe probability of getting a consonant and the probability of getting a letter I ?\n5\nQM 9\n4\nQ 5\n3\n8) 5\n2\n4 5\neq PERIMETER & Ot Seni wl 9 yaw Hers Ht Ufa ax foraant ws feed F ca fea are z1\nfan 26, so fea Fa uw vel Feet rel 21 Wee ie GIN Uh Sa rd HEA HT aan\nHl PM Bae T?\n5\nQ 9\n4\nQQ 9\n3\n3) 9g\n2\n4 9",
+  "question": "All the letters of the word PERIMETER are written on 9 separate paper slips and put in a\nbox. One slip is drawn from the box without looking at it. What is the difference between\nthe probability of getting a consonant and the probability of getting a letter I ?\n5\nQM 9\n4\nQ 5\n3\n8) 5\n2\n4 5\neq PERIMETER & Ot Seni wl 9 yaw Hers Ht Ufa ax foraant ws feed F ca fea are z1\nfan 26, so fea Fa uw vel Feet rel 21 Wee ie GIN Uh Sa rd HEA HT aan\nHl PM Bae T?\n5\nQ 9\n4\nQQ 9\n3\n3) 9g\n2\n4 9",
   "options": [
    "",
    "",
@@ -1314,7 +1314,7 @@
   "context": null,
   "question": "Which is the most important prerequisite knowledge for the teaching and learning of\nmonomials, binomials, trinomials etc in algebra and algebraic expressions ?",
   "options": [
-   "| Like and unlike terms",
+   "Like and unlike terms",
    "Algebraic identities",
    "Operations of algebraic expressions",
    "Degree of variables"
@@ -1367,10 +1367,10 @@
   "context": null,
   "question": "Which of the following activities show mathematization of a child’s mind according to\nNational Curriculum Framework, 2005 ?",
   "options": [
-   "Achild promptly solves mathematical problems",
-   "Achild has memorized all important mathematical formulae",
+   "A child promptly solves mathematical problems",
+   "A child has memorized all important mathematical formulae",
    "A child understands and makes connections across concepts",
-   "Acchild knows all the standard algorithms of solving problems"
+   "A child knows all the standard algorithms of solving problems"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1473,7 +1473,7 @@
   "question": "Which among the following is NOT true about axioms in mathematics ?",
   "options": [
    "Axioms are consistent.",
-   "| Axioms are propositions which are assumed and accepted without any evidence to prove it.",
+   "Axioms are propositions which are assumed and accepted without any evidence to prove it.",
    "Axioms are available only in geometry.",
    "Axioms are adequate."
   ],
@@ -1526,7 +1526,7 @@
   "options": [
    "Using simple, friendly, and clear language that relates with local language",
    "Introducing mathematical ideas, symbols and signs by connecting them with child’s own language",
-   "| Discouraging the use of local language to express mathematical terms in the classroom",
+   "Discouraging the use of local language to express mathematical terms in the classroom",
    "Facilitating learners to associate number concepts, vocabulary, quantities etc to express their thoughts"
   ],
   "flags": [
@@ -1624,12 +1624,12 @@
   "qno": 63,
   "part": "II",
   "context": null,
-  "question": "(A)__ reacts with oxygen and water to form a compound __(B) _. This compound\nturns __(C) litmus __(D) and becomes milky on passing __(E) _ gas.\n(A), (B), (C), (D), (E) respectively are :",
+  "question": "__(A)__ reacts with oxygen and water to form a compound __(B)__. This compound turns __(C)__ litmus __(D)__ and becomes milky on passing __(E)__ gas. (A), (B), (C), (D), (E) respectively are :",
   "options": [
    "Magnesium, Magnesium oxide, red, blue, Sulphur dioxide",
    "Calcium, Calcium hydroxide, red, blue, Carbon dioxide",
    "Magnesium, Magnesium oxide, blue, red, Carbon dioxide",
-   "Calcium, Calcium hydroxide, blue, red, Carbon dioxide (A) diets ai of 4 siftiean ae wep aif (B) ae Frat eee f1 ae Afr"
+   "Calcium, Calcium hydroxide, blue, red, Carbon dioxide"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2020,7 +2020,7 @@
   "qno": 78,
   "part": "II",
   "context": null,
-  "question": "__(X)__ is a vitamin which is needed for absorbtion of __(Y) _.\nX and Y are :",
+  "question": "__(X)__ is a vitamin which is needed for absorption of __(Y) _.\nX and Y are :",
   "options": [
    "Vitamin B, Calcium",
    "Vitamin C, Iron",
@@ -2070,7 +2070,7 @@
   "qno": 80,
   "part": "II",
   "context": null,
-  "question": "Identify the type of cells on the basis of the information about cell organelles.\n‘A’ Cell Wall, Vacuole, Mitochondria, Nucleus\n‘B’ Cell membane, Vacuole, Mitochondria, Nucleus\n‘C’ Cell membrane, Plastids, Mitochondria, Cytoplasm",
+  "question": "Identify the type of cells on the basis of the information about cell organelles.\n‘A’ Cell Wall, Vacuole, Mitochondria, Nucleus\n‘B’ Cell membrane, Vacuole, Mitochondria, Nucleus\n‘C’ Cell membrane, Plastids, Mitochondria, Cytoplasm",
   "options": [
    "‘A’ and ‘C’ are plant cells, ‘B’ is animal cell",
    "‘A’, “BY, ‘C’ are plant cells",
@@ -2098,9 +2098,9 @@
   "question": "Which of the following questions is best suited to assess divergent thinking in learners ?",
   "options": [
    "Draw and label water cycle",
-   "| Which process is responsible for formation of clouds ?",
-   "| What would happen if there was no water cycle ?",
-   "| Why do we sweat more on a humid day ?"
+   "Which process is responsible for formation of clouds ?",
+   "What would happen if there was no water cycle ?",
+   "Why do we sweat more on a humid day ?"
   ],
   "flags": [
    "ocr-noise"
@@ -2199,7 +2199,7 @@
   "context": null,
   "question": "S1: Plants contain chlorophyll in the cells of their leaves.\n$2: Plants need sunlight, water and carbon dioxode for photosynthesis.",
   "options": [
-   "| S1 is fact and 82 is inference",
+   "S1 is fact and 82 is inference",
    "Sl is inference and $2 is fact",
    "Both SI and $2 are facts",
    "Both S1 and S82 are inferences"
@@ -2229,7 +2229,7 @@
    "No single scientific method exists",
    "Culture plays a role in development of scientific knowledge",
    "Creativity has no role in science",
-   "| There is subjectivity in development of scientific knowledge"
+   "There is subjectivity in development of scientific knowledge"
   ],
   "flags": [
    "ocr-noise"
@@ -2251,7 +2251,7 @@
   "qno": 87,
   "part": "II",
   "context": null,
-  "question": "A student takes a boiled potato paste in a test tube and puts few drops of idodine solution.\nShe writes the following statements in her copy.\n(A) Potato turns blue black in colour\n(B) Potato contains starch\nWhich of the following statements is true ?",
+  "question": "A student takes a boiled potato paste in a test tube and puts few drops of iodine solution.\nShe writes the following statements in her copy.\n(A) Potato turns blue black in colour\n(B) Potato contains starch\nWhich of the following statements is true ?",
   "options": [
    "Both (A) and (B) are observations",
    "Both (A) and (B) are inferences",
@@ -2278,7 +2278,7 @@
   "context": null,
   "question": "While discussing the properties of water a class VI learner says that ‘water in the drain is\nbrown in colour ; hence the colour of water is brown’\nA science teachers’ response should be :",
   "options": [
-   "| Ignoring the statement",
+   "Ignoring the statement",
    "Asserting that his logic is incorrect",
    "Emphasing that water is colourless",
    "Accept the response and explain the logic"
@@ -2530,9 +2530,9 @@
   "context": null,
   "question": "In the colonial period the British approach to tribals was such that",
   "options": [
-   "_ their life continued as it was before colonisation.",
+   "their life continued as it was before colonisation.",
    "tribal chiefs retained administrative power over their areas.",
-   "_ tribal chiefs retained titles over clusters of villages.",
+   "tribal chiefs retained titles over clusters of villages.",
    "rights over forest produce remained with adivasi people"
   ],
   "flags": [],
@@ -3197,7 +3197,7 @@
   "set": "Evening",
   "qno": 64,
   "part": "III",
-  "context": "Read the following statements on democracy in India.\n(A) A democracy must be based on a free and fair election.\n(B) Ina democracy the final decision making power must rest with those elected by the people.",
+  "context": "Read the following statements on democracy in India.\n(A) A democracy must be based on a free and fair election.\n(B) In a democracy the final decision making power must rest with those elected by the people.",
   "question": "Choose the correct option :",
   "options": [
    "(A) is correct, (B) is incorrect",
@@ -3608,7 +3608,7 @@
   "context": null,
   "question": "Which of the following examples would you give to best challenge the stereotypical gender depiction\nin discussing ‘Advertisements’ ?\n(A) A female driving in a car endorsement.\n(B) A male cooking in a refined oil endorsement.\n(C) A female washing clothes in a detergent endorsement.\n(D) A working female in a clothing endorsement.\nOptions :",
   "options": [
-   "(A) and @(B)",
+   "(A) and (B)",
    "(A) and (D)",
    "(B) and (C)",
    "(B) and (D)"
@@ -3989,7 +3989,7 @@
   "context": "Read the passage given below and answer that follow by selecting the correct / most appropriate\noption :\n1. The art of academic writing is not easy to master. It is a formal skill, which requires\nprecision and accuracy, and is perfected by continuous and dedicated practice. Academic\nwriting is the skillful exposition and explanation of an argument, which the writer has\ncarefully researched and developed over a sustained period of time. It is a time -\nconsuming activity and demands patience and perseverance. But the joy of reading\nand sharing with others, one’s succinctly composed piece of argument, is incomparable.\n2. Before beginning to write, the writer must ask himself a few questions - Why am I\nwriting ? What is it that I intend to share with others ? What purpose will my writing\nserve ? Have I read enough about the topic or theme about which I am going to write ?\nIf one is hesitant to answer even one of the aforementioned questions, one better not\nwrite at all! Because academic writing is a serious activity - it makes one part of a\nshared community of readers and writers who wish to disseminate and learn from\nwell - argued pieces of writing.\n3. The Structure of an argumentative essay should take the form of - Introduction (Which\nshould be around ten percent of the entire essay), Body (it should constitute eighty\npercent of the piece) and the Conclusion (again, ten percent of the essay). The\nintroduction should function as the hook which draws the reader in and holds his\nattention, the body should include cogent and coherently linked paragraphs and the\nconclusion should re - state the argument and offer a substantial ending to the piece.",
   "question": "Which of the following statements is NOT true about academic writing ?",
   "options": [
-   "It isa formal skill",
+   "It is a formal skill",
    "It gives dual joys of reading and sharing",
    "It requires less time and patience",
    "It is not easy to perfect"
@@ -4090,8 +4090,8 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": null,
-  "question": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me. - 3\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound. - 6\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost. - 9\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather. - 12\nWhich of the following statements is not true ?",
+  "context": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me.\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound.\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost.\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather.",
+  "question": "Which of the following statements is not true ?",
   "options": [
    "The tree has witnessed many storms.",
    "Fate brought the tree and the poet together.",
@@ -4115,8 +4115,8 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": null,
-  "question": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me. - 3\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound. - 6\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost. - 9\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather. - 12\nThe word ‘weather’ in the last line refers to :",
+  "context": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me.\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound.\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost.\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather.",
+  "question": "The word ‘weather’ in the last line refers to :",
   "options": [
    "futuristic dreams",
    "emotional feelings",
@@ -4142,7 +4142,7 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me. - 3\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound. - 6\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost. - 9\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather. - 12\nRead the following statements carefully :\n(A) The tree is silent and resilient.",
+  "context": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me.\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound.\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost.\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather.\nRead the following statements carefully :\n(A) The tree is silent and resilient.",
   "question": "(B) It is concerned with poet's welfare.",
   "options": [
    "(A) is correct, (B) is incorrect.",
@@ -4169,8 +4169,8 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": null,
-  "question": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me. - 3\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound. - 6\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost. - 9\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather. - 12\nThe phrase ‘taken and tossed’ in stanza 3 implies :",
+  "context": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me.\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound.\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost.\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather.",
+  "question": "The phrase ‘taken and tossed’ in stanza 3 implies :",
   "options": [
    "The tree has woken from slumber.",
    "The tree has been uprooted",
@@ -4194,8 +4194,8 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": null,
-  "question": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me. - 3\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound. - 6\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost. - 9\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather. - 12\nIn line 4 ‘Vague dream-head lifted out of the ground’, the figure of speech used in the expression\n‘dream-head’ is :",
+  "context": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me.\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound.\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost.\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather.",
+  "question": "In line 4 ‘Vague dream-head lifted out of the ground’, the figure of speech used in the expression\n‘dream-head’ is :",
   "options": [
    "simile",
    "personification",
@@ -4221,8 +4221,8 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": null,
-  "question": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me. - 3\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound. - 6\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost. - 9\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather. - 12\nIdentify the figure of speech in the expression ‘light tongues’ in line 6.",
+  "context": "Read the stanzas given below and answer that follow by selecting the correct / most appropriate\noption :\nTree at my window, window tree,\nMy sash is lowered when night comes on ;\nBut let there never be curtain drawn between you and me.\nVague dream - head lifted out of the ground,\nAnd thing next most diffuse to cloud ;\nNot all your light tongues talking aloud could be profound.\nBut tree, I have seen you taken and tossed,\nAnd if you have seen me when I slept ;\nYou have seen me when I was taken and swept and all but lost.\nThat day she put our heads together,\nFate and her imagination about her ;\nYour head so much concerned with outer, mine with inner, weather.",
+  "question": "Identify the figure of speech in the expression ‘light tongues’ in line 6.",
   "options": [
    "alliteration",
    "metanomy",
@@ -4329,7 +4329,7 @@
    "challenges the notion of keeping languages separate in classrooms.",
    "sees language as a ‘verb’ instead of an ‘adverb’.",
    "places the issue of translation at the center of language education.",
-   "_ shifts the focus from using English to using Indian languages in classrooms."
+   "shifts the focus from using English to using Indian languages in classrooms."
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4351,7 +4351,7 @@
   "context": null,
   "question": "Which of the following is NOT TRUE of creativity ?",
   "options": [
-   "| Gives pleasure.",
+   "Gives pleasure.",
    "Evokes fictional imaginative worlds.",
    "Encourages rote learning.",
    "Recreate the familiar worlds in new ways."
@@ -4455,7 +4455,7 @@
   "context": null,
   "question": "‘I was teaching a grammar item, voice and tense the other day. I found this really good\ntext full of lots of examples. I pointed out the examples and explained the use of passives.\nIt appeared the students had understood. However, when I gave them practice activity,\nvery few could do it.” Suggestions for this teacher are provided below. Choose the one\nthat does NOT fit.",
   "options": [
-   "_ It is possible that her approach to teaching grammar didn’t motivate the students.",
+   "It is possible that her approach to teaching grammar didn’t motivate the students.",
    "Work with students on their vocabulary.",
    "The level of the chosen text may not have been appropriate.",
    "Use simple explanations instead of long-winded and complex ones."
@@ -4482,7 +4482,7 @@
   "options": [
    "checking factual reading.",
    "checking inferential reading.",
-   "_ eliciting information.",
+   "eliciting information.",
    "checking a vocabulary concept."
   ],
   "flags": [],
@@ -4533,7 +4533,7 @@
    "Using listening for teaching grammar.",
    "Using incorrect student language to talk about errors in speaking.",
    "Creating mental images to make connections between words.",
-   "| Using a paragraph instead of sentences for teaching."
+   "Using a paragraph instead of sentences for teaching."
   ],
   "flags": [
    "ocr-noise"

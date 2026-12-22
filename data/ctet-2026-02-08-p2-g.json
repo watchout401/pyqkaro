@@ -972,7 +972,7 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "A swimming pool is 20 m in length, 15 m in breadth and 4 m in depth. What is the cost of\nplastering its floor and walls at ₹42 per m2 ?",
+  "question": "A swimming pool is 20 m in length, 15 m in breadth and 4 m in depth. What is the cost of\nplastering its floor and walls at ₹42 per m² ?",
   "options": [
    "",
    "",
@@ -1247,7 +1247,7 @@
   "qno": 49,
   "part": "II",
   "context": null,
-  "question": "One of the factors of 4x2+9y2+12xy−5(2x+3y)−14 is :\n4x2+9y2+12xy−5(2x+3y)−14",
+  "question": "One of the factors of 4x²+9y²+12xy−5(2x+3y)−14 is :\n4x²+9y²+12xy−5(2x+3y)−14",
   "options": [
    "2x+3y−7",
    "2x+3y+7",
@@ -1417,7 +1417,7 @@
   "qno": 55,
   "part": "II",
   "context": null,
-  "question": "The height of a cylinder is three times the radius of its base. If the area of the base is 616 cm2, then\n 22 \nwhat is the capacity (in litres) of the cylinder ?  Use π= \n 7 ",
+  "question": "The height of a cylinder is three times the radius of its base. If the area of the base is 616 cm², then\n 22 \nwhat is the capacity (in litres) of the cylinder ?  Use π= \n 7 ",
   "options": [
    "",
    "",
@@ -1815,7 +1815,7 @@
   "qno": 70,
   "part": "II",
   "context": null,
-  "question": "The free ends of an electric circuit comprising a cell and switch are connected one by one to wires\nA, B, C and D. Which of these wires would produce least amount of heat ?\nWire length (cm) Area of Cross-section (m2)\nA 10 10 ×10−8\nB 10 8 ×10−8\nC 12 6 ×10−8\nD 5 10 ×10−8",
+  "question": "The free ends of an electric circuit comprising a cell and switch are connected one by one to wires\nA, B, C and D. Which of these wires would produce least amount of heat ?\nWire length (cm) Area of Cross-section (m²)\nA 10 10 ×10−8\nB 10 8 ×10−8\nC 12 6 ×10−8\nD 5 10 ×10−8",
   "options": [
    "C",
    "D",
@@ -2797,7 +2797,7 @@
    "1854",
    "1855",
    "1852",
-   "1853 P-II !"
+   "1853"
   ],
   "flags": [],
   "source": "layout",
@@ -3984,7 +3984,7 @@
    "magnificent",
    "ordinary",
    "huge",
-   "high P-II !"
+   "high"
   ],
   "flags": [],
   "source": "layout",
@@ -4113,7 +4113,7 @@
    "nest",
    "stable",
    "burrows",
-   "ant’s mound P-II !"
+   "ant’s mound"
   ],
   "flags": [],
   "source": "layout",
@@ -4290,7 +4290,7 @@
    "(d) and (c) are true",
    "(a) and (d) are true",
    "(c) alone is true",
-   "(b) and (c) are true P-II !"
+   "(b) and (c) are true"
   ],
   "flags": [],
   "source": "layout",
@@ -4441,7 +4441,7 @@
    "Bottom-up strategy",
    "Paragraph dictation",
    "Schema creation",
-   "Top-down strategy P-II !"
+   "Top-down strategy"
   ],
   "flags": [],
   "source": "layout",
@@ -4616,7 +4616,7 @@
    "Skimming",
    "Critical reading",
    "Drawing Inference",
-   "Scanning P-II !"
+   "Scanning"
   ],
   "flags": [],
   "source": "layout",
@@ -4716,7 +4716,7 @@
    "developed",
    "liked",
    "loved",
-   "attracted P-II !"
+   "attracted"
   ],
   "flags": [],
   "source": "layout",
@@ -4845,7 +4845,7 @@
    "savage",
    "contained",
    "coagulate",
-   "triggered P-II !"
+   "triggered"
   ],
   "flags": [],
   "source": "layout",
@@ -5072,7 +5072,7 @@
    "Language register",
    "Cognitive Academic Language Proficiency",
    "Basic Interpersonal Communication Skills",
-   "Language for real-life purposes P-II !"
+   "Language for real-life purposes"
   ],
   "flags": [],
   "source": "layout",
@@ -5222,7 +5222,7 @@
    "Poetry is for pleasure.",
    "Poetry is for teaching grammar.",
    "Poetry is for exercising the imagination of learners.",
-   "Poetry is for working with language. P-II !"
+   "Poetry is for working with language."
   ],
   "flags": [],
   "source": "layout",
@@ -5372,7 +5372,7 @@
    "Skimming",
    "Scanning",
    "Glancing",
-   "Reviewing P-II !"
+   "Reviewing"
   ],
   "flags": [],
   "source": "layout",

@@ -91,9 +91,9 @@
   "question": "According to Jean Piaget’s theory of cognitive development, at which stage, children’s\nthinking becomes scientific ?",
   "options": [
    "Sensorimotor",
-   "| Pre-Operational",
+   "Pre-Operational",
    "Conerete Operational",
-   "| Formal Operational"
+   "Formal Operational"
   ],
   "flags": [
    "ocr-noise"
@@ -167,7 +167,7 @@
   "context": null,
   "question": "Which of the following is an effective way of scaffolding the students, when they are\nstuck on a problem ?",
   "options": [
-   "_ Directly telling the answer",
+   "Directly telling the answer",
    "Punishing for incorrect answer",
    "Providing half solved solutions",
    "Complicating the problem with irrelevant information"
@@ -217,10 +217,10 @@
   "context": null,
   "question": "_____ . _____ * _____ .\nProgressive education considers :",
   "options": [
-   "| students as active participants in knowledge construction",
-   "_ teachers as the foremost source of knowledge",
-   "students as passive recepient of knowledge",
-   "_ textbooks irrelevant in the process of knowledge construction"
+   "students as active participants in knowledge construction",
+   "teachers as the foremost source of knowledge",
+   "students as passive recipient of knowledge",
+   "textbooks irrelevant in the process of knowledge construction"
   ],
   "flags": [
    "ocr-noise"
@@ -242,7 +242,7 @@
   "qno": 10,
   "part": "I",
   "context": null,
-  "question": "Ashima is popular among her friends for her high ability toread the moods and motivations\nof others. As per Howard Gardner's theory of multiple intelligence, Ashima has higher\nlevels of _____ intelligence.",
+  "question": "Ashima is popular among her friends for her high ability to read the moods and motivations\nof others. As per Howard Gardner's theory of multiple intelligence, Ashima has higher\nlevels of _____ intelligence.",
   "options": [
    "Interpersonal",
    "Naturalist",
@@ -319,8 +319,8 @@
   "context": null,
   "question": "Tn order to cater the diverse learning needs of students, a teacher should not :",
   "options": [
-   "| present the content in various ways.",
-   "_ build learning and self-regulation skills among students.",
+   "present the content in various ways.",
+   "build learning and self-regulation skills among students.",
    "motivate students to frame mastery oriented goals.",
    "label and classify students based on their social context."
   ],
@@ -346,7 +346,7 @@
   "context": null,
   "question": "is not an effective mode of assessment to understand the learning gaps during\nthe activity.",
   "options": [
-   "| Assessment based on standardised tests",
+   "Assessment based on standardised tests",
    "Formative assessment",
    "Peer - assessment",
    "Self - assessment"
@@ -375,7 +375,7 @@
   "options": [
    "Multiply 523 by",
    "When did Haryana become an independent state ?",
-   "| Where is the Origin of river Ganga ?",
+   "Where is the Origin of river Ganga ?",
    "How would you resolve the problem of water - logging in your city ?"
   ],
   "flags": [
@@ -430,7 +430,7 @@
    "Autism",
    "Dyscalculia",
    "Dysgraphia",
-   "| Locomotor disability"
+   "Locomotor disability"
   ],
   "flags": [
    "ocr-noise"
@@ -454,8 +454,8 @@
   "context": null,
   "question": "In order to cater to the needs of students struggling with Attention Deficit Hyperactivity\nDisorder, a teacher should :",
   "options": [
-   "| give multiple tasks at the same time",
-   "| minimise the distractors in the surroundings",
+   "give multiple tasks at the same time",
+   "minimise the distractors in the surroundings",
    "assign assignments that require long duration of attention",
    "assign tasks which require passive listening to the peers"
   ],
@@ -482,7 +482,7 @@
   "question": "Which of the following provision should be ensured for successful inclusion of students\nwith locomotor disabilities ?",
   "options": [
    "ramps and lifts to make building accessible",
-   "frequent changes in seating arrangments",
+   "frequent changes in seating arrangements",
    "classes on the top floor of building",
    "designing activities which require frequent mobility"
   ],
@@ -506,8 +506,8 @@
   "context": null,
   "question": "Students with ‘giftedness’ typically :",
   "options": [
-   "_ take long time in learning new concept.",
-   "_ find it difficult to retain learning.",
+   "take long time in learning new concept.",
+   "find it difficult to retain learning.",
    "cannot search for relationships between sub concepts.",
    "have higher - order problem - solving skills."
   ],
@@ -556,7 +556,7 @@
   "context": null,
   "question": "Which of the following is the correct match of emotion likely to be experienced in by the\nstudents specified context ?",
   "options": [
-   "| Frustration - When activity is valued and there is low control of student over learning",
+   "Frustration - When activity is valued and there is low control of student over learning",
    "Anxiety - When success is expected",
    "Joy - When success is not achieved",
    "Gratitude - When failure is seen as caused by others"
@@ -583,7 +583,7 @@
   "context": null,
   "question": "Rajan, a school teacher, wants to facilitate development of meta cognitive skills among his\nstudents. To do so, he should :",
   "options": [
-   "_ Ask students to share the steps followed by them in solving a given problem",
+   "Ask students to share the steps followed by them in solving a given problem",
    "give content to memorise and repeat as it is",
    "assess students for their declarative knowledge only",
    "discourage students to reflect on procedural knowledge"
@@ -608,7 +608,7 @@
   "context": null,
   "question": "Socio-Constructivist environment is characterised by _____ and",
   "options": [
-   "_ fixed seating arrangement, standardised curriculum",
+   "fixed seating arrangement, standardised curriculum",
    "teacher centered pedagogies, focus on rote memorisation",
    "student centered pedagogies, conducive environment of knowledge construction",
    "culturally irrelevant curriculum, exam - centric pedagogies"
@@ -689,7 +689,7 @@
   "context": null,
   "question": "Tn order to facilitate reflective skills among students, a teacher should :",
   "options": [
-   "| encourage self - assessment and self - questioning by students",
+   "encourage self - assessment and self - questioning by students",
    "ask students to copy content from board without understanding",
    "focus on shaping students using stimulus - response conditioning",
    "emphasise on recall based and memorisation based learning"
@@ -716,10 +716,10 @@
   "context": null,
   "question": "Learning is positively influenced by :\n(i) Sense of belonging among students\n(ii) Exam - Centred pedagogies\n(iii) Experience of Humiliation\n(iv) Resource rich classroom environment",
   "options": [
-   "@), (ii)",
-   "(i), (ai)",
-   "(Gi), (ii)",
-   "@, (iv)"
+   "(i), (ii)",
+   "(i), (iii)",
+   "(ii), (iii)",
+   "(i), (iv)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -849,8 +849,8 @@
   "context": null,
   "question": "Which of the following numbers written in Roman numerals is not correct ?",
   "options": [
-   "LXXx",
-   "XXV1",
+   "LXXX",
+   "XXVI",
    "LLXXX",
    "LXXIV"
   ],
@@ -902,7 +902,7 @@
   "qno": 35,
   "part": "II",
   "context": null,
-  "question": "The value of /2352 x./9408 +/49 is equal to:",
+  "question": "The value of √2352 × √9408 ÷ √49 is equal to :",
   "options": [
    "792",
    "772",
@@ -1068,12 +1068,12 @@
   "qno": 41,
   "part": "II",
   "context": null,
-  "question": "In triangles PQR and ABC, ZP=90\nand BC=6.5 cm, then :",
+  "question": "In triangles PQR and ABC, ∠P = 90°, RP = 2.5 cm, QR = 6.5 cm, AB = 2.5 cm, ∠A = 90° and BC = 6.5 cm, then :",
   "options": [
-   "APQR = AABC, by SAS",
-   "APQR = AABC, by RHS",
-   "APQR = AACB, by SAS",
-   "APQR = AACB, by RHS"
+   "ΔPQR ≅ ΔABC, by SAS",
+   "ΔPQR ≅ ΔABC, by RHS",
+   "ΔPQR ≅ ΔACB, by SAS",
+   "ΔPQR ≅ ΔACB, by RHS"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1170,7 +1170,7 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "Tn which of the following cases, construction of triangle ABC is not possible ?",
+  "question": "In which of the following cases, construction of triangle ABC is not possible ?",
   "options": [
    "AB=5 cm, BC=8 cm and CA=6 cm",
    "AB=4 cm, BC=6 cm and CA=10 cm",
@@ -1333,7 +1333,7 @@
   "question": "In which of the following statements, number 5 is used in cardinal sense ?",
   "options": [
    "There are five team members in each group",
-   "_ Fifth ball was wide",
+   "Fifth ball was wide",
    "Bus number 5 goes to Gandhi nagar",
    "Environment day is celebrated on the fifth of June every year"
   ],
@@ -1437,7 +1437,7 @@
    "Measurement thinking",
    "Transposition",
    "Superimposition",
-   "| Proportional thinking"
+   "Proportional thinking"
   ],
   "flags": [
    "needs-visual",
@@ -1463,8 +1463,8 @@
   "question": "Deductive reasoning is an important foundation of mathematics. The correct sequence of\nsteps in deductive reasoning is :",
   "options": [
    "Theory—Hypothesis—Patterns—Confirmation",
-   "| Patterns>Theory—Confirmation—Hypothesis",
-   "| Confirmation—Hypothesis>Theory—Patterns",
+   "Patterns>Theory—Confirmation—Hypothesis",
+   "Confirmation—Hypothesis>Theory—Patterns",
    "Hypothesis—Patterns—Confirmation—Theory"
   ],
   "flags": [
@@ -1537,7 +1537,7 @@
   "qno": 59,
   "part": "II",
   "context": null,
-  "question": "A child in class V states that 3 is less than ; Here, the child is over generalising the\nidea of :",
+  "question": "A child in class V states that “1/2 is less than 1/3”. Here, the child is over generalising the idea of :",
   "options": [
    "Ratios",
    "Natural Numbers",
@@ -1903,7 +1903,7 @@
   "qno": 73,
   "part": "II",
   "context": null,
-  "question": "(B)(O>)(A)E)@)\n8) (C) (A)20)+8)@)\n(4) (B)>()>(C)>E)>(A)>@)\nTa & scorer ae Aa feu me 1 Se Bat A A rafters ifs\n(A) Spitreare at yo A Tar sre Sa Ser A aren Sra SI\n(B) Fer term Hlet BS Act SI\n(QC wel ae & ate a aes 2 FF ars wega at ofa & aa Gar ara S 1\n(D) cal 1 ais & free & fer stei al we Saga ATTA ee TH ferent Sra S|\n(E) 25-30 feat ane, seett urn ae ae 28 é sik Hits SrA WR aa ZI\n(F) pita Set Franca ara S1\nQ B2O37H 033\n(2) ()-OQ>()>-(A)- ®->\n3) E-A-O)-O-8®-\n(4) ()>=@(D)>-(C) > (FE) > (A) > &)",
+  "question": "(B)(O>)(A)E)@)\n8) (C) (A)20)+8)@)\n(4) (B)>()>(C)>E)>(A)>@)\nTa & scorer ae Aa feu me 1 Se Bat A A rafters ifs\n(A) Spitreare at yo A Tar sre Sa Ser A aren Sra SI\n(B) Fer term Hlet BS Act SI\n(QC wel ae & ate a aes 2 FF ars wega at of a & aa Gar ara S 1\n(D) cal 1 ais & free & fer stei al we Saga ATTA ee TH ferent Sra S|\n(E) 25-30 feat ane, seett urn ae ae 28 é sik Hits SrA WR aa ZI\n(F) pita Set Franca ara S1\nQ B2O37H 033\n(2) ()-OQ>()>-(A)- ®->\n3) E-A-O)-O-8®-\n(4) ()>=@(D)>-(C) > (FE) > (A) > &)",
   "options": [
    "",
    "",
@@ -2242,7 +2242,7 @@
   "context": null,
   "question": "Consider the following excerpt from Class VII, NCERT Science Textbook,\nChapter :- Forests : Our Lifeline.\nTibu told them that the forest is not just home to plants and animals. Many people also live in the\nforests. Some of them may belong to different tribes. Tibu explained that these people depend\nmostly on forests. The forest provides them with food, shelter, water and medicines. They have\ntraditional knowledge about many medicinal plants in the forest.\nWhich of the following objectives of Science education does the above excerpt highlight/ indicate ?\n(A) Understand the methods for generation of scientific knowledge.\n(B) Relate to environment, both local as well as global.\n(C) Nurture the aesthetic sense and creativity in science and technology.\n(D) View science as a social enterprise.",
   "options": [
-   "(A) and @)",
+   "(A) and (B)",
    "(B) and (C)",
    "(B) and (D)",
    "(A), (C) and (D)"
@@ -2417,7 +2417,7 @@
   "context": null,
   "question": "Consider the following statements and choose the correct option.\nStatement I :\nMinhaj-i-Siraj, a chronicler of Raziya Sulthan’s time, thought that the queen’s rule went\nagainst the ideal of social order.\nStatement II :\nRaziya changed her name on her inscriptions and pretended to be a man.\nOptions :",
   "options": [
-   "| Statement I is true but II is false.",
+   "Statement I is true but II is false.",
    "Statement I is false but II is true.",
    "Both statements I and II are true and I is the cause of II.",
    "Both statements I and II are true but I is not the cause of II."
@@ -2577,7 +2577,7 @@
   "context": null,
   "question": "Who among the following founded ‘Widows Home’ at Poona ?",
   "options": [
-   "_ Jyotirao Phule",
+   "Jyotirao Phule",
    "Veerasalingam Pantulu",
    "Tarabai Shinde",
    "Pandita Ramabai"
@@ -2683,7 +2683,7 @@
    "(A) and (D)",
    "(B) and (C)",
    "(A), (B) and (D)",
-   "(C)and (C)"
+   "(C) and (D)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3017,12 +3017,12 @@
   "qno": 57,
   "part": "III",
   "context": null,
-  "question": "It is June 215 and Aman has visited the Arctic Circle. He can expect which of the following\nsituation ?",
+  "question": "It is June 21st and Aman has visited the Arctic Circle. He can expect which of the following situation ?",
   "options": [
-   "O hours of daylight",
+   "0 hours of daylight",
    "12 hours of daylight",
    "10 hours of daylight",
-   "24 hours of daylight Bet 21 Set BT Sar Ya ga sem! ferrofeRaa HS as fear fear St stan wz wHar"
+   "24 hours of daylight"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3072,7 +3072,7 @@
   "context": null,
   "question": "The former official government policy in South Africa of separating people of different\nraces and making them live apart was called",
   "options": [
-   "_ ethnicity",
+   "ethnicity",
    "casteism",
    "apartheid",
    "racism."
@@ -3100,7 +3100,7 @@
    "Only (A) and (B) are correct",
    "Only (B) and (C) are correct",
    "Only (A) and (C) are correct",
-   "_ All (A), (B) and (C) are correct"
+   "All (A), (B) and (C) are correct"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3176,7 +3176,7 @@
   "context": "Read the following Assertion (A) and Reasoning (R) on the public facilities and choose\nthe correct option.\n(A): Government must undertake the responsibility of making public facilities\navailable to everyone.\n(R) : Private companies provide public facilities but at a price that only some people can\nafford.",
   "question": "Options :",
   "options": [
-   "_ Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
    "(A) is true but (R) is false.",
    "Both (A) and (R) are false."
@@ -3428,7 +3428,7 @@
   "context": null,
   "question": "A teacher asks students of her class to make rules for the whole class. Ideas were taken\nfrom everyone. Students discussed each rule and gave their comment to it. The laws were\nthen written down and pasted on the wall.\nThis activity could be an appropriate introductory activity for which of the following\ntopics ?",
   "options": [
-   "| Diversity and discrimination",
+   "Diversity and discrimination",
    "Marginalisation",
    "Judiciary",
    "Parliament"
@@ -3632,7 +3632,7 @@
   "context": null,
   "question": "Which of the following is not characteristic of constructivist social science classroom ?",
   "options": [
-   "| Activities are interactive and student centered",
+   "Activities are interactive and student centered",
    "Teacher acts as a facilitator",
    "Classroom learning is driven by teacher",
    "Classroom environment is democratic"
@@ -3835,11 +3835,11 @@
   "qno": 90,
   "part": "III",
   "context": null,
-  "question": "A teacher has asked the following question in her class :\n“What are the water related problems that you have faced in your daily life ?”\nThis can be considered as :",
+  "question": "A teacher has asked the following question in her class : ‘What are the water related problems that you have faced in your daily life ?’ This can be considered as :",
   "options": [
-   "aclose ended question",
+   "a close ended question",
    "an open ended question",
-   "aconcluding question",
+   "a concluding question",
    "convergent question"
   ],
   "flags": [],
@@ -3859,7 +3859,7 @@
   "set": "Evening",
   "qno": 91,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. | Twhoam blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
+  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. I who am blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
   "question": "By saying that we take life for granted, the writer wants to say that :",
   "options": [
    "we are grateful for some of the things that we have in life",
@@ -3884,7 +3884,7 @@
   "set": "Evening",
   "qno": 92,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. | Twhoam blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
+  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. I who am blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
   "question": "According to the writer, the blind and the deaf appreciate sight and sound the most\nbecause they :",
   "options": [
    "know how it feels to live a life without these faculties",
@@ -3909,7 +3909,7 @@
   "set": "Evening",
   "qno": 93,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. | Twhoam blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
+  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. I who am blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
   "question": "Which of the following quotes reflects the true meaning of the statement- ‘those who have\nnever suffered an impairment can never make the fullest use of these faculties’ ?",
   "options": [
    "All that glitters is not gold",
@@ -3934,7 +3934,7 @@
   "set": "Evening",
   "qno": 94,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for whatwe have until we lose it, of not being conscious\nof health until we are ill.\n3. | IT whoam blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.\nMatch the following pleasures of nature with the senses that are needed to enjoy them.",
+  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for whatwe have until we lose it, of not being conscious\nof health until we are ill.\n3. I who am blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.\nMatch the following pleasures of nature with the senses that are needed to enjoy them.",
   "question": "@ _____ (an)\n(A) | sight _____ (I) fragrance of flowers\n(B) auditory _____ (II) the touch of a feather\n(C) olfactory _____ (II) sound of the orchestra\n(D) _ tactile _____ (IV) beauty of the sunset",
   "options": [
    "(A) - (0), (B) - (ll), (C) - IV), (PB) -",
@@ -3961,7 +3961,7 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. | Twhoam blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
+  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. I who am blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
   "question": "The passage conveys the message of the importance of :",
   "options": [
    "being blind and deaf.",
@@ -3988,7 +3988,7 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. | IT whoam blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.\nWhich part of speech is the underlined word in the following sentence ?",
+  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. I who am blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.\nWhich part of speech is the underlined word in the following sentence ?",
   "question": "When we are in buoyant health, death is all but unimaginable.",
   "options": [
    "determiner",
@@ -4013,8 +4013,8 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for whatwe have until we lose it, of not being conscious\nof health until we are ill.\n3. | IT whoam blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.\nWhich part of the following sentence contains an error ?",
-  "question": "(A) _____ (8) _____ (C) _____ (D)",
+  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for whatwe have until we lose it, of not being conscious\nof health until we are ill.\n3. I who am blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.\nWhich part of the following sentence contains an error ?",
+  "question": "Which part of the following sentence contains an error ? I can only see (A) / through my fingertips (B) / the outline (C) / of face (D)",
   "options": [
    "option (A)",
    "option (B)",
@@ -4038,7 +4038,7 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. | Twhoam blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
+  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. I who am blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
   "question": "Which of the following words is most similar in meaning to the word ‘listless’ as used in\nthe passage (para-1) ?",
   "options": [
    "lethargic",
@@ -4065,7 +4065,7 @@
   "set": "Evening",
   "qno": 99,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. | Twhoam blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
+  "context": "Read the passage given below and answer the question that follow :\n1. Most of us take life for granted. We know that one day we must die, but usually we\npicture that day as far in the future. When we are in buoyant health,death is all but\nunimaginable. We seldom think of it. The days stretch out in an endless vista. So we\ngo about our petty tasks , hardly aware of our listless attitude towards life.\n2. The same lethargy, I am afraid,characterizes the use of all our faculties and senses.\nOnly the deaf appreciate hearing, only the blind realize the manifold blessings that\nlie in sight. Those who have never suffered impairment of sight or hearing seldom\nmake the fullest use of these blessed faculties. Their eyes and ears take in all sights\nand sounds hazily, without concentration and with little appreciation. It is the same\nold story of not being grateful for what we have until we lose it, of not being conscious\nof health until we are ill.\n3. I who am blind can give one hint to those who see: Use your eyes as if tomorrow you\nwould be stricken blind. Hear the music of voices, the song of a bird, the mighty\nstrains of an orchestra, as if you would be stricken deaf tomorrow. Touch each\nobject as if tomorrow your tactile sense would fail. Smell the perfume of flowers,\ntaste with relish each morsel, as if tomorrow you could never smell and taste again.\nMake the most of every sense: glory in all the facets of pleasure and beauty, which\nthe world reveals to you through the several means of contact which nature provides.",
   "question": "Which of the following words is the opposite of the word ‘relish’ as used in the passage ?",
   "options": [
    "appreciate",
@@ -4090,8 +4090,8 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!",
-  "question": "When night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars,\nThe fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams\nThe narrator of this poem is :",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!\nWhen night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars,\nThe fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams",
+  "question": "The narrator of this poem is :",
   "options": [
    "a patriot.",
    "assailor.",
@@ -4117,8 +4117,8 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!\nWhen night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars.",
-  "question": "The fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams\nThe underlying theme of the poem is NOT one of :",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!\nWhen night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars.\nThe fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams",
+  "question": "The underlying theme of the poem is NOT one of :",
   "options": [
    "childish longings",
    "childish games",
@@ -4145,13 +4145,13 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!\nWhen night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars.",
-  "question": "The fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams\nThe narrator writes the name of his village on his boats so that :",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!\nWhen night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars.\nThe fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams",
+  "question": "The narrator writes the name of his village on his boats so that :",
   "options": [
-   "| he becomes famous all around.",
+   "he becomes famous all around.",
    "he is envied by people living far and near.",
    "he can make friends with people living far away.",
-   "_ the person who finds the boat can know of his existence."
+   "the person who finds the boat can know of his existence."
   ],
   "flags": [
    "ocr-stem",
@@ -4173,13 +4173,13 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!\nWhen night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars.",
-  "question": "The fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams\nThe shiuli flowers have been called the ‘bloom of dawn’ to signify that :",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!\nWhen night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars.\nThe fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams",
+  "question": "The shiuli flowers have been called the ‘bloom of dawn’ to signify that :",
   "options": [
-   "_ they bloom early in the morning",
+   "they bloom early in the morning",
    "they can be found only in the morning",
    "they are white in colour",
-   "_ they have a beautiful fresh smell of the dawn"
+   "they have a beautiful fresh smell of the dawn"
   ],
   "flags": [
    "ocr-stem"
@@ -4200,8 +4200,8 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!\nWhen night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars.",
-  "question": "The fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams\nThe narrator imagines that the clouds in the sky are :",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!\nWhen night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars.\nThe fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams",
+  "question": "The narrator imagines that the clouds in the sky are :",
   "options": [
    "boats competing with his paper boats",
    "sending down the wind to help his boats to sail",
@@ -4227,11 +4227,11 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!\nWhen night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars.",
-  "question": "The fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams\nThe poetic device in the phrase ‘someone in some strange land’ is :",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running\nstream.\nIn big black letters I write my name on them and the name of\nthe village where I live.\nI hope that someone in some strange land will find them and\nknow who I am.\nI load my little boats with shiuli flower from our garden, and\nhope that these blooms of the dawn will be carried safely to land\nIn the night I launch my paper boats and look up into the sky and see the\nlittle clouds setting thee white bulging sails.\nI know not what playmate of mine in the sky sends them down\nthe air to race with my boats!\nWhen night comes I bury my face in my arms and dream that my\npaper boats float on and on under the midnight stars.\nThe fairies of sleep are sailing in them, and the lading ins\ntheir baskets full of dreams",
+  "question": "The poetic device in the phrase ‘someone in some strange land’ is :",
   "options": [
-   "_ personification",
-   "| enjambment",
+   "personification",
+   "enjambment",
    "alliteration",
    "metaphor"
   ],
@@ -4258,10 +4258,10 @@
   "context": null,
   "question": "Student's language and literacy development benefits enormously from exposure to, and\nengagement with :",
   "options": [
-   "_ limited resources without burdening the child",
+   "limited resources without burdening the child",
    "varied sources of natural speech and writing",
    "adapting the activities for advanced students",
-   "_ the books placed in the reading corner in the class"
+   "the books placed in the reading corner in the class"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4383,8 +4383,8 @@
   "context": null,
   "question": "The grammar tasks are :",
   "options": [
-   "_ to be contextualised",
-   "_ to be life-oriented",
+   "to be contextualised",
+   "to be life-oriented",
    "fully form focused",
    "memory focused"
   ],
@@ -4461,7 +4461,7 @@
    "It should be based on the student's interests",
    "It should be based on the students language level and language development",
    "The student's background should be kept in mind",
-   "| The books selected should strictly be from the Indian background"
+   "The books selected should strictly be from the Indian background"
   ],
   "flags": [
    "ocr-noise"

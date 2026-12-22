@@ -284,7 +284,7 @@
   "qno": 12,
   "part": "I",
   "context": null,
-  "question": "Seeing the role of boys at home and in the society, Mohan refused to play the role ofa girlina\nprogram organized in the school, saying that because he is a boy, he will not wear a girl’s\ndress. It shows",
+  "question": "Seeing the role of boys at home and in the society, Mohan refused to play the role of a girl in a\nprogram organized in the school, saying that because he is a boy, he will not wear a girl’s\ndress. It shows",
   "options": [
    "Gender role flexibility",
    "Gender equality",
@@ -459,7 +459,7 @@
   "qno": 19,
   "part": "I",
   "context": null,
-  "question": "Which of the learning materials is not suitable for children with hearing impariment ?",
+  "question": "Which of the learning materials is not suitable for children with hearing impairment ?",
   "options": [
    "Audiobooks",
    "Printed books",
@@ -509,7 +509,7 @@
   "qno": 21,
   "part": "I",
   "context": null,
-  "question": "Itis important to _____ experiences that a child brings to school.",
+  "question": "It is important to _____ experiences that a child brings to school.",
   "options": [
    "ignore",
    "dismiss",
@@ -844,7 +844,7 @@
   "qno": 34,
   "part": "II",
   "context": null,
-  "question": "Aten-digit number 774958 N; 96 Nz is divisible by 8 and 9. Then, the values of N; and Nocan\nbe respectively",
+  "question": "A ten-digit number 774958N₁96N₂ is divisible by 8 and 9. Then, the values of N₁ and N₂ can be respectively",
   "options": [
    "7,8",
    "0,8",
@@ -998,12 +998,12 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "Priya went to a shop with a = 500 note. She purchased one soap, one toothpaste, one hair\noil, one shampoo and one comb for = 36, = 85, = 110,\n= 160 and z 13 respectively. She gave to the shopkeeper = 500 note and he returned her\n= 95. She checked and found that",
+  "question": "Priya went to a shop with a ₹500 note. She purchased one soap, one toothpaste, one hair oil, one shampoo and one comb for ₹36, ₹85, ₹110, ₹160 and ₹13 respectively. She gave to the shopkeeper ₹500 note and he returned her ₹95. She checked and found that",
   "options": [
-   "Shopkeeper has returned Z 1 less.",
-   "Shopkeeper has returned Z 4 more.",
+   "Shopkeeper has returned ₹1 less.",
+   "Shopkeeper has returned ₹1 more.",
    "Returned amount is correct.",
-   "Returned amount is 2 9 less."
+   "Returned amount is ₹9 less."
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1050,10 +1050,10 @@
   "context": null,
   "question": "Water is filled in a tank, using a pipe such that after each 1 minute water level rises by 2 cm.\nKeerthi started measuring the height at 9:45 am. At 9:47 am, height of water was 23 cm. What\nwas the height of water level at 9:40 am ?",
   "options": [
-   "9 em",
-   "10cm",
-   "11.em",
-   "16cm"
+   "9 cm",
+   "10 cm",
+   "11 cm",
+   "16 cm"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1073,7 +1073,7 @@
   "qno": 43,
   "part": "II",
   "context": null,
-  "question": "The blood groups of 25 students of a certain class of a school are as follows :\nA, O, A, B, AB, O, A, O, A, B, O, B, A, AB,\nAB, A, B, A, B, O, B, AB, A, 0, B\nWhat is the difference of the number of students having blood groups A and AB ?",
+  "question": "The blood groups of 25 students of a certain class of a school are as follows : A, O, A, B, AB, O, A, O, A, B, O, B, A, AB, AB, A, B, A, B, O, B, AB, A, O, B. What is the difference of the number of students having blood groups A and AB ?",
   "options": [
    "1",
    "2",
@@ -1758,7 +1758,7 @@
   "qno": 70,
   "part": "III",
   "context": null,
-  "question": "Ina village in India, houses are made up of thick walls and are plastered with mud. The roofs\nof the houses are made of thorny bushes. This village is likely to be in a",
+  "question": "In a village in India, houses are made up of thick walls and are plastered with mud. The roofs\nof the houses are made of thorny bushes. This village is likely to be in a",
   "options": [
    "desert region",
    "snowy region",
@@ -2526,7 +2526,7 @@
   "set": "Morning",
   "qno": 100,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest | am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kdil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, | cannot stay, the fairy-folk are calling.",
+  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest I am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kdil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, I cannot stay, the fairy-folk are calling.",
   "question": "The poem is in the form of a conversation between",
   "options": [
    "a mother and her children.",
@@ -2551,7 +2551,7 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest | am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kdil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, | cannot stay, the fairy-folk are calling.",
+  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest I am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kdil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, I cannot stay, the fairy-folk are calling.",
   "question": "The speaker of the first and third stanza is the",
   "options": [
    "Mother",
@@ -2576,7 +2576,7 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest | am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kdil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, | cannot stay, the fairy-folk are calling.",
+  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest I am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kdil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, I cannot stay, the fairy-folk are calling.",
   "question": "What is the speaker of the first and the third stanza trying to do?",
   "options": [
    "Stop her mother from leaving the house",
@@ -2601,7 +2601,7 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest | am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kdil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, | cannot stay, the fairy-folk are calling.",
+  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest I am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kdil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, I cannot stay, the fairy-folk are calling.",
   "question": "The golden grain referred to in the first stanza refers to",
   "options": [
    "good food",
@@ -2626,7 +2626,7 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest | am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kdil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, | cannot stay, the fairy-folk are calling.",
+  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest I am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kdil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, I cannot stay, the fairy-folk are calling.",
   "question": "The speaker of the second and the third stanza is not interested in",
   "options": [
    "living a materialistic life.",
@@ -2651,7 +2651,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest | am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kéil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, | cannot stay, the fairy-folk are calling.",
+  "context": "Directions : Read the poem given below and answer the questions that follow :\nHoney, child, honey, child, whither are you going?\nWould you cast your jewels all to the breezes blowing?\nWould you leave the mother who on golden grain has fed you?\nWould you grieve the lover who is riding forth to wed you?\nMother mine, to the wild forest I am going,\nWhere upon the Champa boughs the Champa buds are blowing;\nTo the kéil-haunted river-isles where lotus lilies glisten,\nThe voices of the fairy-folk are calling me — O listen!\nHoney, child, honey, child, the world is full of pleasure,\nOf bridal-songs and cradle-songs and sandal-scented leisure.\nYour bridal robes are in the loom, silver and saffron glowing,\nYour bridal cakes are on the hearth: O whither are you going?\nThe bridal-songs and cradle-songs have cadences of sorrow,\nThe laughter of the sun to-day, the wind of death to-morrow.\nFar sweeter sound the forest-notes where forest-streams are falling;\nO mother mine, I cannot stay, the fairy-folk are calling.",
   "question": "Which of the following does the speaker of the first and third stanza not promise while tempting\nthe other speaker to stay at home ?",
   "options": [
    "Reminding her of her lover who was coming to marry her",
@@ -2879,7 +2879,7 @@
   "qno": 114,
   "part": "IV",
   "context": null,
-  "question": "Which one of the following is nota sub-skill of reading ?",
+  "question": "Which one of the following is not a sub-skill of reading ?",
   "options": [
    "Connecting",
    "Predicting",

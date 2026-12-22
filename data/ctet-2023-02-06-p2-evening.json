@@ -12,9 +12,9 @@
   "question": "A child’s growth and development is influenced by :\n(i) parenting styles\n(ii) genetic make - up\n(iii) schooling experiences\n(iv) personal interests",
   "options": [
    "(ii), (iii)",
-   "@), (ii)",
+   "(i), (ii)",
    "(i), (iii), (iv)",
-   "@), (ii), (iii), (iv)"
+   "(i), (ii), (iii), (iv)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -37,7 +37,7 @@
   "question": "Developmental changes in children :",
   "options": [
    "Are universal taking place at the same pace across cultures.",
-   "| Are unidimensional and linear.",
+   "Are unidimensional and linear.",
    "Are a complex interaction between hereditary and environmental factors.",
    "Are irreversible and proceed from toe to head."
   ],
@@ -114,7 +114,7 @@
   "question": "Seema is scared to eat sweets from the kitchen without her mother’s permission. She\nthinks that if her mother gets to know about it then she will be punished. Identify the\nstage of moral development of Seema according to Kohlberg’s theory of Moral development.",
   "options": [
    "Post Conventional Stage",
-   "| Pre-Conventional Stage",
+   "Pre-Conventional Stage",
    "Formal Stage",
    "Conventional Stage"
   ],
@@ -215,7 +215,7 @@
   "context": null,
   "question": "Which Psychologist formulated the theory in which interaction is considered the most\nimportant in language development of a child ?",
   "options": [
-   "_ Jean Piaget",
+   "Jean Piaget",
    "Lev Vygotsky",
    "BF Skinner",
    "Noam Chomsky"
@@ -241,7 +241,7 @@
   "question": "The abilities in logico-mathematical intelligence include :",
   "options": [
    "manipulating images , graphic skills and spatial reasoning - anything that would include more than two dimensions.",
-   "_ sensitivity to rhythm, pitch, meter, tone, melody.",
+   "sensitivity to rhythm, pitch, meter, tone, melody.",
    "distinguishing between specific pitches, tones and rhythms that others may miss.",
    "making connections based on prior knowledge and categorization, patterning and relationships between ideas."
   ],
@@ -338,7 +338,7 @@
   "qno": 14,
   "part": "I",
   "context": null,
-  "question": "_____ <. _____ 5\nIn a progressive classroom, learning :",
+  "question": "In a progressive classroom, learning :",
   "options": [
    "Is individualistic and passive",
    "Is active and social in character",
@@ -390,7 +390,7 @@
   "context": null,
   "question": "When children with special needs are admitted in an inclusive classroom, which of the\nfollowing is correct in such situation ?\n(i) It seems unrealistic for ‘special children’ to learn among ‘normal children’.\n(ii) Children without special needs are demotivated to learn.\n(iii) Teachers need to change approach of teaching.\n(iv) It strengthens the ability of all children to work together, understand and value\ndifferent points of view.",
   "options": [
-   "Gi), (ii) and (iv)",
+   "(ii), (iii) and (iv)",
    "(iii) and (iv)",
    "(i) and (iv)",
    "(ii) and (iii)"
@@ -415,7 +415,7 @@
   "context": null,
   "question": "When dealing with gifted learners, ‘out-of-the-box’ thinking is used to denote",
   "options": [
-   "_ low level thinking",
+   "low level thinking",
    "convergent thinking",
    "rigid thinking",
    "divergent thinking"
@@ -491,7 +491,7 @@
   "question": "Which of the following do NOT characterize inclusive classrooms ?",
   "options": [
    "Co-operative learning",
-   "| Universal design for learning",
+   "Universal design for learning",
    "Reasonable accommodation",
    "Standardised instruction"
   ],
@@ -595,7 +595,7 @@
    "By Generating fear",
    "By Generating stress",
    "By Encouraging passive and repeated memorisation of content",
-   "| By Encouraging brainstorming and use of strategies such as analogies and heuristics"
+   "By Encouraging brainstorming and use of strategies such as analogies and heuristics"
   ],
   "flags": [
    "ocr-noise"
@@ -619,10 +619,10 @@
   "context": null,
   "question": "When students experience the emotion of _____ their learning is likely to be influenced\npositively.",
   "options": [
-   "_ tension",
+   "tension",
    "shame",
    "humiliation",
-   "_ satisfaction"
+   "satisfaction"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -674,8 +674,8 @@
   "context": null,
   "question": "Processes of meaning making in students should be facilitated :",
   "options": [
-   "| by emphasising repeated practice",
-   "_ by passive imitation",
+   "by emphasising repeated practice",
+   "by passive imitation",
    "by giving material rewards",
    "by experimentation and discovery"
   ],
@@ -699,12 +699,12 @@
   "qno": 28,
   "part": "I",
   "context": null,
-  "question": "is NOT an effective problem solving strategy.",
+  "question": "_____ is NOT an effective problem solving strategy.",
   "options": [
    "Functional fixedness",
    "Working backwards",
    "Heuristics",
-   "Algorithms SS SAI SH WAT Tries aat S1"
+   "Algorithms"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -726,7 +726,7 @@
   "context": null,
   "question": "Tn socio - constructivist classrooms learning :",
   "options": [
-   "_ is passive in nature",
+   "is passive in nature",
    "has a social character",
    "is textbook centric",
    "is exam centered"
@@ -1030,12 +1030,12 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "A shopkeeper sells a toy by giving 20% discount on its marked price and gains 25%. What\nis the marked price of the toy, if its cost price is % 160 ?",
+  "question": "A shopkeeper sells a toy by giving 20% discount on its marked price and gains 25%. What is the marked price of the toy, if its cost price is ₹160 ?",
   "options": [
-   "% 300",
-   "& 280",
-   "= 250",
-   "% 240"
+   "₹300",
+   "₹280",
+   "₹250",
+   "₹240"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1109,12 +1109,12 @@
   "qno": 43,
   "part": "II",
   "context": null,
-  "question": "Points A and D are on the same side of line segment BC such that ZDBC=ZACB=40\"\nand ZABD= ZDCA=20. Which of the following is correct ?",
+  "question": "Points A and D are on the same side of line segment BC such that ∠DBC = ∠ACB = 40° and ∠ABD = ∠DCA = 20°. Which of the following is correct ?",
   "options": [
-   "AABC = ADBC",
-   "AABC = ABDC",
-   "AACB = ADBC",
-   "AACB = ABDC"
+   "ΔABC ≅ ΔDBC",
+   "ΔABC ≅ ΔBDC",
+   "ΔACB ≅ ΔDBC",
+   "ΔACB ≅ ΔBDC"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1268,7 +1268,7 @@
   "qno": 49,
   "part": "II",
   "context": null,
-  "question": "Let x be the median of the data : 5, 3, 2, 9, 13, 11, 17, 15, 21 and y be the median of the\ndata obtained by replacing 3 and 21 by 16 and 14, respectively in the above data. What is\nthe value of (2v − y) ?\nQ) 7\n2) 8\n(3) 9\n(4) 1\naM cifae fer aiterel : 5,3, 2,9, 13,11, 17,15, 21 Hr ea x & SN ale a Simei A 3 ste 21\nPI WE HAT: 16 SR 14 Uieeenfta ae feu STU, Tt ea VaR We siesta aa y 21\n(2x − y) FIA MS?\n(l) 7\n(2) 8\n(3) 9\n4) 1",
+  "question": "Let x be the median of the data : 5, 3, 2, 9, 13, 11, 17, 15, 21 and y be the median of the\ndata obtained by replacing 3 and 21 by 16 and 14, respectively in the above data. What is\nthe value of (2v − y) ?\nQ) 7\n2) 8\n(3) 9\n(4) 1\naM cifae fer aiterel : 5,3, 2,9, 13,11, 17,15, 21 Hr ea x & SN ale a Simei A 3 ste 21\nPI WE HAT: 16 SR 14 Uieeenfta ae feu STU, It ea VaR We siesta aa y 21\n(2x − y) FIA MS?\n(l) 7\n(2) 8\n(3) 9\n4) 1",
   "options": [
    "",
    "",
@@ -1504,7 +1504,7 @@
   "context": null,
   "question": "Madhav says in his mathematics class that 6 is two threes and a ten rupee is two 5 rupees. Madhav\nis indicating which type of reasoning ?",
   "options": [
-   "| Hierarchical Inclusion",
+   "Hierarchical Inclusion",
    "Proportional",
    "Place Value",
    "Counting"
@@ -1734,7 +1734,7 @@
   "qno": 67,
   "part": "II",
   "context": null,
-  "question": "A compound X reacts with zinc to produce ‘A’ and hydrogen gas but on reaction with\ndiehydrochloric acid it produces water. What is X ?",
+  "question": "A compound X reacts with zinc to produce ‘A’ and hydrogen gas but on reaction with\ndilute hydrochloric acid it produces water. What is X ?",
   "options": [
    "Sodium hydroxide",
    "Sulphuric acid",
@@ -2385,9 +2385,9 @@
   "context": null,
   "question": "Consider statements A, B and C and choose the correct option.\n(A) The palaeolithic period extends from 2 million years ago to about 12,000 years ago.\n(B) This long stretch of time is divided into the lower, middle and upper palaeolithic.\n(C) This long span of time covers 99% of human history.\nOptions :",
   "options": [
-   "| Only (A) and (B) are true",
+   "Only (A) and (B) are true",
    "Only (B) and (C) are true",
-   "| Only (A) and (C) are true",
+   "Only (A) and (C) are true",
    "(A), (B) and (C) all are true"
   ],
   "flags": [
@@ -2464,7 +2464,7 @@
   "options": [
    "Uyyakondan Udaiyar inscriptions",
    "Akbar Nama",
-   "| Historical work titled Buranjis",
+   "Historical work titled Buranjis",
    "Description of William Methwold, a factor of English East India Company"
   ],
   "flags": [
@@ -3090,10 +3090,10 @@
   "context": null,
   "question": "The President of India is elected by:",
   "options": [
-   "| the council of ministers and their head.",
+   "the council of ministers and their head.",
    "direct election by eligible citizens.",
    "indirect election by the electoral college.",
-   "_ indirect election by all the elected members including Panchs."
+   "indirect election by all the elected members including Panchs."
   ],
   "flags": [
    "ocr-noise"
@@ -3244,7 +3244,7 @@
   "options": [
    "India’s first general election",
    "India’s Independence",
-   "| Enforcement of the Constitution",
+   "Enforcement of the Constitution",
    "Completion of the writing of the Constitution"
   ],
   "flags": [
@@ -3473,7 +3473,7 @@
   "context": null,
   "question": "Documentaries to teach about ‘diversity’ is relevant, if the teacher uses it for",
   "options": [
-   "| Providing experience of life in an unfamiliar geographical space.",
+   "Providing experience of life in an unfamiliar geographical space.",
    "Keeping students entertained.",
    "Showing the ‘weird’ ways in which others live their lives.",
    "Breaking monotony of lecture method."
@@ -3650,10 +3650,10 @@
   "context": null,
   "question": "A discussion on National Movement in India, with elementary school students, could\nrefer to sources like",
   "options": [
-   "_ Letters and official records from cellular jail",
+   "Letters and official records from cellular jail",
    "Cave paintings (Rock paintings)",
    "Verses of Kabir",
-   "| Ashokan pillar"
+   "Ashokan pillar"
   ],
   "flags": [
    "ocr-noise"
@@ -3752,7 +3752,7 @@
   "context": null,
   "question": "Which of the following statement is not true about continuous and comprehensive\nevaluation (CCE) ?",
   "options": [
-   "_ It caters only to the cognitive aspects of students behaviour.",
+   "It caters only to the cognitive aspects of students behaviour.",
    "Evaluation strategies are integrated with the teaching - learning process.",
    "It ensures all round assessment of the students.",
    "It provides timely feed back to teachers."
@@ -3802,10 +3802,10 @@
   "context": null,
   "question": "A well designed portfolio should be\n(A) Purposeful and systematic.\n(B) Reflect assignment and activities of student.\n(C) Accumulation of a students work over a long period of time.\nChoose the correct option :",
   "options": [
-   "(A) and (B) only",
-   "(B) and (C) only",
-   "(A) and (C) only",
-   "(A), (8) and (C)"
+   "Only (A) and (B)",
+   "Only (B) and (C)",
+   "Only (A) and (C)",
+   "(A), (B) and (C)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3827,10 +3827,10 @@
   "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nDy Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n8. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
   "question": "According to the writer, becoming blind or deaf is a blessing for people because :",
   "options": [
-   "| they can learn about the people who truly appreciate them",
-   "_ they can appreciate the people who help them",
+   "they can learn about the people who truly appreciate them",
+   "they can appreciate the people who help them",
    "they can learn to be compassionate towards others",
-   "_ they can learn to appreciate the gift of sight and sound"
+   "they can learn to appreciate the gift of sight and sound"
   ],
   "flags": [
    "ocr-noise"
@@ -3854,7 +3854,7 @@
   "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nas Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n3. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
   "question": "In para 1 the phrase ‘seeing friends’ refer to :",
   "options": [
-   "_ all those people who are not blind",
+   "all those people who are not blind",
    "all those people who are blind",
    "all those friends of the writer who are not blind",
    "all those friends of the writer who are blind"
@@ -3879,9 +3879,9 @@
   "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nas Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n3. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
   "question": "The writer ‘hopefully’ searches for a bud because :",
   "options": [
-   "| itis a sign that spring is coming soon",
+   "it is a sign that spring is coming soon",
    "she wants to smell it",
-   "itis a sign of life",
+   "it is a sign of life",
    "she wants to touch it"
   ],
   "flags": [
@@ -3907,7 +3907,7 @@
   "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nDy Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n8. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
   "question": "The writer though blind finds beauty in the symmetry of a leaf by :",
   "options": [
-   "_ feeling it",
+   "feeling it",
    "smelling it",
    "tasting it",
    "passing her hands lovingly over it"
@@ -3932,7 +3932,7 @@
   "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nas Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n3. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
   "question": "Though the writer cannot hear yet she can feel the happiness in a bird’s song by placing\nher hands _____ ,",
   "options": [
-   "_ lovingly on the bird",
+   "lovingly on the bird",
    "gently ona tree",
    "gently ona leaf",
    "around her ears"
@@ -4063,7 +4063,7 @@
   "question": "The poet uses the word ‘endless’ to indicate the _____ of the soul.",
   "options": [
    "mortality",
-   "| immortality",
+   "immortality",
    "ever changing nature",
    "evergreen nature"
   ],
@@ -4118,7 +4118,7 @@
   "question": "The speaker feels that he can sing and express himself only when he is :",
   "options": [
    "walking around hills and valleys",
-   "_ playing on his flute",
+   "playing on his flute",
    "touched or inspired by God",
    "full of joy"
   ],
@@ -4142,8 +4142,8 @@
   "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillets it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
   "question": "The phrase ‘utterance ineffable’ means inability to express :",
   "options": [
-   "_ the joy in words.",
-   "_ oneself in words.",
+   "the joy in words.",
+   "oneself in words.",
    "oneself in any language.",
    "tragedy in words,"
   ],
@@ -4346,7 +4346,7 @@
   "context": null,
   "question": "Which among the following is NOT true about a textbook ?",
   "options": [
-   "_ It is the chief operational tool to implement the syllabus",
+   "It is the chief operational tool to implement the syllabus",
    "It is concrete in nature",
    "It helps achieve the objective of curriculum",
    "It is planning of educational activities"
@@ -4421,10 +4421,10 @@
   "context": null,
   "question": "Which among the following is NOT the feature of a learning plan ?",
   "options": [
-   "_ Related to learning",
+   "Related to learning",
    "Reciprocal and participatory",
    "One way method",
-   "| Pre-planning, post-planning and planning during the lesson"
+   "Pre-planning, post-planning and planning during the lesson"
   ],
   "flags": [
    "ocr-noise"
@@ -4448,7 +4448,7 @@
   "context": null,
   "question": "Which language is acquired unconsciously ?",
   "options": [
-   "_ First language",
+   "First language",
    "Second language",
    "Foreign language",
    "Other tongue"
@@ -4475,7 +4475,7 @@
   "options": [
    "Connecting knowledge to life outside the school",
    "Ensuring that the learning is shifted away from rote learning",
-   "| Enriching the curriculum to provide for overall development of the children rather than remaining textbook-centric.",
+   "Enriching the curriculum to provide for overall development of the children rather than remaining textbook-centric.",
    "Play the role of a professional teacher"
   ],
   "flags": [
@@ -4528,7 +4528,7 @@
    "phonology, and syntax",
    "phonology, and semantics",
    "phonology, morphology, syntax, and semantics",
-   "| syntax, morphology and semantics"
+   "syntax, morphology and semantics"
   ],
   "flags": [
    "ocr-noise"

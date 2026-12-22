@@ -838,7 +838,7 @@
   "qno": 34,
   "part": "II",
   "context": null,
-  "question": "The length of a diagonal of a square is 8 cm. If its area (in cm2) is y, then value of (3y – 15) is :",
+  "question": "The length of a diagonal of a square is 8 cm. If its area (in cm²) is y, then value of (3y – 15) is :",
   "options": [
    "75",
    "81",
@@ -888,12 +888,12 @@
   "qno": 36,
   "part": "II",
   "context": null,
-  "question": "The expression 9x2 – 12xy + 21x + 4y2 – 14y + 12 is factorised as :",
+  "question": "The expression 9x² – 12xy + 21x + 4y² – 14y + 12 is factorised as :",
   "options": [
    "(3x – 2y + 3) (3x – 2y + 4)",
    "(3x – 2y + 2) (3x – 2y + 6)",
    "(3x + 2y – 2) (3x + 2y – 6)",
-   "(3x + 2y – 3) (3x + 2y – 4) 2 2"
+   "(3x + 2y – 3) (3x + 2y – 4)"
   ],
   "flags": [],
   "source": "layout",
@@ -1098,7 +1098,7 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "The distance between two parallel sides of a trapezium is 8 cm. If the perimeter of the trapezium is 52 cm and\nits non‑parallel sides are of length 10 cm each, then area of the trapezium (in cm2) is :",
+  "question": "The distance between two parallel sides of a trapezium is 8 cm. If the perimeter of the trapezium is 52 cm and\nits non‑parallel sides are of length 10 cm each, then area of the trapezium (in cm²) is :",
   "options": [
    "192",
    "64",
@@ -1123,12 +1123,12 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "is equal to :",
+  "question": "[(x² + y² − z²)² − (x² − y² + z²)²] / [(y + z)(z − y)] is equal to :",
   "options": [
-   "4x2",
-   "– 2x2",
-   "– 4x2",
-   "2x2"
+   "4x²",
+   "−2x²",
+   "−4x²",
+   "2x²"
   ],
   "flags": [],
   "source": "layout",
@@ -1198,7 +1198,7 @@
   "qno": 48,
   "part": "II",
   "context": null,
-  "question": "Height of a right circular cylinder is 6 m. If three times the sum of the areas of its two circular bases is twice its\ncurved surface area, then volume of the cylinder (in m3) is :",
+  "question": "Height of a right circular cylinder is 6 m. If three times the sum of the areas of its two circular bases is twice its\ncurved surface area, then volume of the cylinder (in m³) is :",
   "options": [
    "96 π",
    "64 π",
@@ -1783,7 +1783,7 @@
   "qno": 71,
   "part": "II",
   "context": null,
-  "question": "Consider the following statements :\n(i) Density of Ball A = 13600 kg/m3.\n(ii) Density of Ball B = 7800 kg/m3.\n(iii) Ball A is heavier than Ball B.\n(iv) Volume of Ball A is identical to that of Ball B.\nIf Balls A and B are submerged into two identical containers containing water, which of the following\nwould hold true ?",
+  "question": "Consider the following statements :\n(i) Density of Ball A = 13600 kg/m³.\n(ii) Density of Ball B = 7800 kg/m³.\n(iii) Ball A is heavier than Ball B.\n(iv) Volume of Ball A is identical to that of Ball B.\nIf Balls A and B are submerged into two identical containers containing water, which of the following\nwould hold true ?",
   "options": [
    "Both Balls A and B will displace same amount of water",
    "Ball A will displace less water than Ball B",
@@ -3919,7 +3919,7 @@
    "Metaphor",
    "Alliteration",
    "Simile",
-   "Personification Directions : Answer the following questions by selecting the correct/most appropriate option."
+   "Personification"
   ],
   "flags": [
    "needs-visual"
@@ -3940,7 +3940,7 @@
   "set": "O",
   "qno": 97,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "context": null,
   "question": "Language classroom often focuses on group and pair work. This also helps in developing an important value\nassociated with an inclusive classroom, which is :",
   "options": [
    "Sympathy",
@@ -3965,7 +3965,7 @@
   "set": "O",
   "qno": 98,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "context": null,
   "question": "One day you bring some objects to the class and ask the children to name them. You write their responses on\nthe blackboard and tell them that all these names are used for some objects which are called ‘nouns’ and then\ngive its definition. The method you are using is called :",
   "options": [
    "Deductive method",
@@ -3990,7 +3990,7 @@
   "set": "O",
   "qno": 99,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "context": null,
   "question": "When monolingual speakers move from formal to informal modes of speech in the same spoken or gestured\nidea, it is called :",
   "options": [
    "Code‑mixing",
@@ -4015,7 +4015,7 @@
   "set": "O",
   "qno": 100,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "context": null,
   "question": "Some words can have more than one meaning. The meaning of words in a particular language relates to which\nof the following ?",
   "options": [
    "Syntax",
@@ -4040,7 +4040,7 @@
   "set": "O",
   "qno": 101,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "context": null,
   "question": "The purpose of remedial teaching is to :",
   "options": [
    "introduce new language items.",
@@ -4065,7 +4065,7 @@
   "set": "O",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "context": null,
   "question": "Skinner opined that children would repeat sounds if they were followed by a pleasurable response. This\nviewpoint has its foundation in :",
   "options": [
    "the nativist theory.",
@@ -4090,7 +4090,7 @@
   "set": "O",
   "qno": 103,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "context": null,
   "question": "Based on your observation to develop a particular skill, you decide to use the Direct method in your class. For\nwhich skill will you use this method ?",
   "options": [
    "Listening skills",
@@ -4115,7 +4115,7 @@
   "set": "O",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "context": null,
   "question": "Which among the following theorists hypothesized that children have a built‑in readiness to learn language ?",
   "options": [
    "Skinner",
@@ -4140,7 +4140,7 @@
   "set": "O",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow (Q. Nos. 91 to 96) by selecting the\ncorrect/most appropriate option.\nA silly young cricket, accustomed to sing\nThrough the warm, sunny months of gay summer and spring,\nBegan to complain when he found that, at home,\nHis cupboard was empty, and winter was come.\nNot a crumb to be found\nOn the snow‑covered ground;\nNot a flower could he see,\nNot a leaf on a tree.\n“Oh ! what will become,” says the cricket, “of me ?”\nAt last by starvation and famine made bold,\nAll dripping with wet, and all trembling with cold.\nAway he set off to a miserly ant,\nTo see if, to keep him alive, he would grant\nHim shelter from rain,\nAnd a mouthful of grain.\nHe wished only to borrow;\nHe’d repay it tomorrow;\nIf not, he must die of starvation and sorrow.",
+  "context": null,
   "question": "To learn about the system of rules that govern how words can be meaningfully arranged to form phrases and\nsentences, you need to study :",
   "options": [
    "Syntax",
@@ -4544,7 +4544,7 @@
   "set": "O",
   "qno": 121,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 127).\nDigital transformation as “the most remarkable change of our era” found its echo in many parts of the G20 Bali Leaders’ Declaration. From economy to sustainability, all were looped in the strings of digital innovation. 2 “The proper use of digital technologies can become a force multiplier in the decades‑long global fight against poverty. Digital solutions can also be helpful in the fight against climate change — as we all saw in the examples of remote‑working and paperless green offices during COVID.” Citing India’s experience of the past few years, our Prime Minister said, “If we make digital architecture inclusive, it can bring about socio‑economic transformation. Digital use can bring scale and speed. These solutions are based on open source, open APIs, open standards, which are interoperable and public. This is our approach based on the digital revolution that is going on in India today.” 3 The G20 Bali Leaders’ Declaration noted, “The COVID‑19 pandemic has accelerated the transformation of the digital ecosystem and digital economy. We acknowledge that affordable and high‑quality digital connectivity is essential for digital inclusion and digital transformation, while a resilient, safe and secure online environment is necessary to enhance confidence and trust in the digital economy. We recognise the importance of policies to create an enabling, inclusive, open, fair and non‑discriminatory digital economy that fosters the application of new technologies, allows businesses and entrepreneurs to thrive, and protects and empowers consumers, while addressing the challenges related to digital divides, privacy, data protection, intellectual property rights, and online safety.” 4 The G20 Indonesia Digital Economy Working Group (DEWG), thus, established the G20 Digital Innovation Network (DIN) to enhance engagement among global innovation builders and drivers such as start‑ups, venture capitalists and corporations. The main idea was to establish the G20 DIN as a launching pad for the Digital Economy, labelling it as post‑pandemic recovery and beyond.",
   "question": "Study the following statements carefully marked as Assertion (A) and Reason (R). Choose the correct option from the\nalternatives given below.\nAssertion (A) : We need to design clear policies to create an enabling, inclusive, and non‑discriminatory digital\neconomy.\nReason (R) : The pandemic has promoted the usage of digital ecosystem and digital economy.",
   "options": [
    "(A) is true, but (R) is false.",
@@ -4569,7 +4569,7 @@
   "set": "O",
   "qno": 122,
   "part": "V",
-  "context": "Directions : Read the passage given below and answer the questions (Q. Nos. 121 to 127) that follow by selecting\nthe correct/most appropriate option.\n1    Digital transformation as “the most remarkable change of our era” found its echo in many parts of the G20 Bali\nLeaders’ Declaration. From economy to sustainability, all were looped in the strings of digital innovation.\n2    “The proper use of digital technologies can become a force multiplier in the decades‑long global fight against\npoverty. Digital solutions can also be helpful in the fight against climate change — as we all saw in the examples\nof remote‑working and paperless green offices during COVID.” Citing India’s experience of the past few years,\nour Prime Minister said, “If we make digital architecture inclusive, it can bring about socio‑economic\ntransformation. Digital use can bring scale and speed. These solutions are based on open source, open APIs, open\nstandards, which are interoperable and public. This is our approach based on the digital revolution that is going on\nin India today.”\n3    The G20 Bali Leaders’ Declaration noted, “The COVID‑19 pandemic has accelerated the transformation of the\ndigital ecosystem and digital economy. We acknowledge that affordable and high‑quality digital connectivity is\nessential for digital inclusion and digital transformation, while a resilient, safe and secure online environment is\nnecessary to enhance confidence and trust in the digital economy. We recognise the importance of policies to\ncreate an enabling, inclusive, open, fair and non‑discriminatory digital economy that fosters the application of\nnew technologies, allows businesses and entrepreneurs to thrive, and protects and empowers consumers, while\naddressing the challenges related to digital divides, privacy, data protection, intellectual property rights, and\nonline safety.”\n4    The G20 Indonesia Digital Economy Working Group (DEWG), thus, established the G20 Digital Innovation\nNetwork (DIN) to enhance engagement among global innovation builders and drivers such as start‑ups, venture\ncapitalists and corporations. The main idea was to establish the G20 DIN as a launching pad for the Digital\nEconomy, labelling it as post‑pandemic recovery and beyond.",
+  "context": "Directions : Read the passage given below and answer the questions (Q. Nos. 121 to 127) that follow by selecting\nthe correct/most appropriate option.\n1 Digital transformation as “the most remarkable change of our era” found its echo in many parts of the G20 Bali\nLeaders’ Declaration. From economy to sustainability, all were looped in the strings of digital innovation.\n2 “The proper use of digital technologies can become a force multiplier in the decades‑long global fight against\npoverty. Digital solutions can also be helpful in the fight against climate change — as we all saw in the examples\nof remote‑working and paperless green offices during COVID.” Citing India’s experience of the past few years,\nour Prime Minister said, “If we make digital architecture inclusive, it can bring about socio‑economic\ntransformation. Digital use can bring scale and speed. These solutions are based on open source, open APIs, open\nstandards, which are interoperable and public. This is our approach based on the digital revolution that is going on\nin India today.”\n3 The G20 Bali Leaders’ Declaration noted, “The COVID‑19 pandemic has accelerated the transformation of the\ndigital ecosystem and digital economy. We acknowledge that affordable and high‑quality digital connectivity is\nessential for digital inclusion and digital transformation, while a resilient, safe and secure online environment is\nnecessary to enhance confidence and trust in the digital economy. We recognise the importance of policies to\ncreate an enabling, inclusive, open, fair and non‑discriminatory digital economy that fosters the application of\nnew technologies, allows businesses and entrepreneurs to thrive, and protects and empowers consumers, while\naddressing the challenges related to digital divides, privacy, data protection, intellectual property rights, and\nonline safety.”\n4 The G20 Indonesia Digital Economy Working Group (DEWG), thus, established the G20 Digital Innovation\nNetwork (DIN) to enhance engagement among global innovation builders and drivers such as start‑ups, venture\ncapitalists and corporations. The main idea was to establish the G20 DIN as a launching pad for the Digital\nEconomy, labelling it as post‑pandemic recovery and beyond.",
   "question": "Digital technologies can help in solving the major challenges of :\nA. Poverty\nB. Climate change\nC. Price surge\nD. Paperless green offices\nChoose the most appropriate combination of alternatives, as highlighted in the passage",
   "options": [
    "A, B, D",
@@ -4594,7 +4594,7 @@
   "set": "O",
   "qno": 123,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 127).\nDigital transformation as “the most remarkable change of our era” found its echo in many parts of the G20 Bali Leaders’ Declaration. From economy to sustainability, all were looped in the strings of digital innovation. 2 “The proper use of digital technologies can become a force multiplier in the decades‑long global fight against poverty. Digital solutions can also be helpful in the fight against climate change — as we all saw in the examples of remote‑working and paperless green offices during COVID.” Citing India’s experience of the past few years, our Prime Minister said, “If we make digital architecture inclusive, it can bring about socio‑economic transformation. Digital use can bring scale and speed. These solutions are based on open source, open APIs, open standards, which are interoperable and public. This is our approach based on the digital revolution that is going on in India today.” 3 The G20 Bali Leaders’ Declaration noted, “The COVID‑19 pandemic has accelerated the transformation of the digital ecosystem and digital economy. We acknowledge that affordable and high‑quality digital connectivity is essential for digital inclusion and digital transformation, while a resilient, safe and secure online environment is necessary to enhance confidence and trust in the digital economy. We recognise the importance of policies to create an enabling, inclusive, open, fair and non‑discriminatory digital economy that fosters the application of new technologies, allows businesses and entrepreneurs to thrive, and protects and empowers consumers, while addressing the challenges related to digital divides, privacy, data protection, intellectual property rights, and online safety.” 4 The G20 Indonesia Digital Economy Working Group (DEWG), thus, established the G20 Digital Innovation Network (DIN) to enhance engagement among global innovation builders and drivers such as start‑ups, venture capitalists and corporations. The main idea was to establish the G20 DIN as a launching pad for the Digital Economy, labelling it as post‑pandemic recovery and beyond.",
   "question": "Study the following statements :\nA. Success of digital technology depends on high quality digital connectivity.\nB. Online environment needs to be safe and secure.",
   "options": [
    "B is right and A is wrong.",
@@ -4619,7 +4619,7 @@
   "set": "O",
   "qno": 124,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 127).\nDigital transformation as “the most remarkable change of our era” found its echo in many parts of the G20 Bali Leaders’ Declaration. From economy to sustainability, all were looped in the strings of digital innovation. 2 “The proper use of digital technologies can become a force multiplier in the decades‑long global fight against poverty. Digital solutions can also be helpful in the fight against climate change — as we all saw in the examples of remote‑working and paperless green offices during COVID.” Citing India’s experience of the past few years, our Prime Minister said, “If we make digital architecture inclusive, it can bring about socio‑economic transformation. Digital use can bring scale and speed. These solutions are based on open source, open APIs, open standards, which are interoperable and public. This is our approach based on the digital revolution that is going on in India today.” 3 The G20 Bali Leaders’ Declaration noted, “The COVID‑19 pandemic has accelerated the transformation of the digital ecosystem and digital economy. We acknowledge that affordable and high‑quality digital connectivity is essential for digital inclusion and digital transformation, while a resilient, safe and secure online environment is necessary to enhance confidence and trust in the digital economy. We recognise the importance of policies to create an enabling, inclusive, open, fair and non‑discriminatory digital economy that fosters the application of new technologies, allows businesses and entrepreneurs to thrive, and protects and empowers consumers, while addressing the challenges related to digital divides, privacy, data protection, intellectual property rights, and online safety.” 4 The G20 Indonesia Digital Economy Working Group (DEWG), thus, established the G20 Digital Innovation Network (DIN) to enhance engagement among global innovation builders and drivers such as start‑ups, venture capitalists and corporations. The main idea was to establish the G20 DIN as a launching pad for the Digital Economy, labelling it as post‑pandemic recovery and beyond.",
   "question": "Which of the following words mean the same as ‘fosters’ (para 3) ?",
   "options": [
    "squelches",
@@ -4644,7 +4644,7 @@
   "set": "O",
   "qno": 125,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 127).\nDigital transformation as “the most remarkable change of our era” found its echo in many parts of the G20 Bali Leaders’ Declaration. From economy to sustainability, all were looped in the strings of digital innovation. 2 “The proper use of digital technologies can become a force multiplier in the decades‑long global fight against poverty. Digital solutions can also be helpful in the fight against climate change — as we all saw in the examples of remote‑working and paperless green offices during COVID.” Citing India’s experience of the past few years, our Prime Minister said, “If we make digital architecture inclusive, it can bring about socio‑economic transformation. Digital use can bring scale and speed. These solutions are based on open source, open APIs, open standards, which are interoperable and public. This is our approach based on the digital revolution that is going on in India today.” 3 The G20 Bali Leaders’ Declaration noted, “The COVID‑19 pandemic has accelerated the transformation of the digital ecosystem and digital economy. We acknowledge that affordable and high‑quality digital connectivity is essential for digital inclusion and digital transformation, while a resilient, safe and secure online environment is necessary to enhance confidence and trust in the digital economy. We recognise the importance of policies to create an enabling, inclusive, open, fair and non‑discriminatory digital economy that fosters the application of new technologies, allows businesses and entrepreneurs to thrive, and protects and empowers consumers, while addressing the challenges related to digital divides, privacy, data protection, intellectual property rights, and online safety.” 4 The G20 Indonesia Digital Economy Working Group (DEWG), thus, established the G20 Digital Innovation Network (DIN) to enhance engagement among global innovation builders and drivers such as start‑ups, venture capitalists and corporations. The main idea was to establish the G20 DIN as a launching pad for the Digital Economy, labelling it as post‑pandemic recovery and beyond.",
   "question": "Read the following statements carefully and choose the most appropriate alternative :\nA. G20 enhances engagement among Global Innovation builders as start‑ups\nB. G20 is a launching pad for digital economy.",
   "options": [
    "B is correct and A is wrong.",
@@ -4669,7 +4669,7 @@
   "set": "O",
   "qno": 126,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 127).\nDigital transformation as “the most remarkable change of our era” found its echo in many parts of the G20 Bali Leaders’ Declaration. From economy to sustainability, all were looped in the strings of digital innovation. 2 “The proper use of digital technologies can become a force multiplier in the decades‑long global fight against poverty. Digital solutions can also be helpful in the fight against climate change — as we all saw in the examples of remote‑working and paperless green offices during COVID.” Citing India’s experience of the past few years, our Prime Minister said, “If we make digital architecture inclusive, it can bring about socio‑economic transformation. Digital use can bring scale and speed. These solutions are based on open source, open APIs, open standards, which are interoperable and public. This is our approach based on the digital revolution that is going on in India today.” 3 The G20 Bali Leaders’ Declaration noted, “The COVID‑19 pandemic has accelerated the transformation of the digital ecosystem and digital economy. We acknowledge that affordable and high‑quality digital connectivity is essential for digital inclusion and digital transformation, while a resilient, safe and secure online environment is necessary to enhance confidence and trust in the digital economy. We recognise the importance of policies to create an enabling, inclusive, open, fair and non‑discriminatory digital economy that fosters the application of new technologies, allows businesses and entrepreneurs to thrive, and protects and empowers consumers, while addressing the challenges related to digital divides, privacy, data protection, intellectual property rights, and online safety.” 4 The G20 Indonesia Digital Economy Working Group (DEWG), thus, established the G20 Digital Innovation Network (DIN) to enhance engagement among global innovation builders and drivers such as start‑ups, venture capitalists and corporations. The main idea was to establish the G20 DIN as a launching pad for the Digital Economy, labelling it as post‑pandemic recovery and beyond.",
   "question": "Which part of speech is the underlined word in the following sentence ?\n“From economy to sustainability, all were looped in the strings of digital innovation.”",
   "options": [
    "Adjective",
@@ -4696,7 +4696,7 @@
   "set": "O",
   "qno": 127,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 127).\nDigital transformation as “the most remarkable change of our era” found its echo in many parts of the G20 Bali Leaders’ Declaration. From economy to sustainability, all were looped in the strings of digital innovation. 2 “The proper use of digital technologies can become a force multiplier in the decades‑long global fight against poverty. Digital solutions can also be helpful in the fight against climate change — as we all saw in the examples of remote‑working and paperless green offices during COVID.” Citing India’s experience of the past few years, our Prime Minister said, “If we make digital architecture inclusive, it can bring about socio‑economic transformation. Digital use can bring scale and speed. These solutions are based on open source, open APIs, open standards, which are interoperable and public. This is our approach based on the digital revolution that is going on in India today.” 3 The G20 Bali Leaders’ Declaration noted, “The COVID‑19 pandemic has accelerated the transformation of the digital ecosystem and digital economy. We acknowledge that affordable and high‑quality digital connectivity is essential for digital inclusion and digital transformation, while a resilient, safe and secure online environment is necessary to enhance confidence and trust in the digital economy. We recognise the importance of policies to create an enabling, inclusive, open, fair and non‑discriminatory digital economy that fosters the application of new technologies, allows businesses and entrepreneurs to thrive, and protects and empowers consumers, while addressing the challenges related to digital divides, privacy, data protection, intellectual property rights, and online safety.” 4 The G20 Indonesia Digital Economy Working Group (DEWG), thus, established the G20 Digital Innovation Network (DIN) to enhance engagement among global innovation builders and drivers such as start‑ups, venture capitalists and corporations. The main idea was to establish the G20 DIN as a launching pad for the Digital Economy, labelling it as post‑pandemic recovery and beyond.",
   "question": "Which of the following is the appropriate word from para 2 which means the same as ‘metamorphosis’ ?",
   "options": [
    "inclusion",
@@ -4746,7 +4746,7 @@
   "set": "O",
   "qno": 129,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 128 to 135).\nThe Japanese economy is being driven by small and medium‑sized enterprises offering new ways of doing things. Working hard to deliver quality products and services is hard‑wired into every good Japanese business. But those principles are especially important to the nation’s booming small and medium‑sized enterprises (SMEs) and niche companies. An incredible 3·58 million SMEs make up 99·7% of all Japanese businesses, and they play a massive role — by doing all the little things right. Utilizing an agile corporate structure, many such firms are thriving, whether supplying business contracts or selling direct to customers. With Asia‑Pacific neighbours leading the way in mass production and lower‑cost models, Japanese firms have been taking a more focused and customer‑centric approach. “A large number of manufacturers have shifted towards niche fields. Although Japanese products cannot remain competitive regarding cost and volume, they excel where high quality is needed,” said Yoshio Komuro, CEO and President of precision metal rollers firm, Rikazai Co. Ltd. Mamoru Iwata, President of manufacturing prototype specialists, Sanken Kogyo Co. Ltd. said that adaptability is a crucial factor in his firm’s success. “As we do not work with mass production, client needs change from time to time and as such, our focus of production changes often,” Iwata said. “Ensuring that clients are happy and satisfied is our number one priority.”",
   "question": "What are the bases of Japanese businesses ?",
   "options": [
    "Good service and quality products",
@@ -4771,7 +4771,7 @@
   "set": "O",
   "qno": 130,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 128 to 135).\nThe Japanese economy is being driven by small and medium‑sized enterprises offering new ways of doing things. Working hard to deliver quality products and services is hard‑wired into every good Japanese business. But those principles are especially important to the nation’s booming small and medium‑sized enterprises (SMEs) and niche companies. An incredible 3·58 million SMEs make up 99·7% of all Japanese businesses, and they play a massive role — by doing all the little things right. Utilizing an agile corporate structure, many such firms are thriving, whether supplying business contracts or selling direct to customers. With Asia‑Pacific neighbours leading the way in mass production and lower‑cost models, Japanese firms have been taking a more focused and customer‑centric approach. “A large number of manufacturers have shifted towards niche fields. Although Japanese products cannot remain competitive regarding cost and volume, they excel where high quality is needed,” said Yoshio Komuro, CEO and President of precision metal rollers firm, Rikazai Co. Ltd. Mamoru Iwata, President of manufacturing prototype specialists, Sanken Kogyo Co. Ltd. said that adaptability is a crucial factor in his firm’s success. “As we do not work with mass production, client needs change from time to time and as such, our focus of production changes often,” Iwata said. “Ensuring that clients are happy and satisfied is our number one priority.”",
   "question": "Japanese firms believe in the principle of :",
   "options": [
    "doing most of all little things right.",
@@ -4796,7 +4796,7 @@
   "set": "O",
   "qno": 131,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 128 to 135).\nThe Japanese economy is being driven by small and medium‑sized enterprises offering new ways of doing things. Working hard to deliver quality products and services is hard‑wired into every good Japanese business. But those principles are especially important to the nation’s booming small and medium‑sized enterprises (SMEs) and niche companies. An incredible 3·58 million SMEs make up 99·7% of all Japanese businesses, and they play a massive role — by doing all the little things right. Utilizing an agile corporate structure, many such firms are thriving, whether supplying business contracts or selling direct to customers. With Asia‑Pacific neighbours leading the way in mass production and lower‑cost models, Japanese firms have been taking a more focused and customer‑centric approach. “A large number of manufacturers have shifted towards niche fields. Although Japanese products cannot remain competitive regarding cost and volume, they excel where high quality is needed,” said Yoshio Komuro, CEO and President of precision metal rollers firm, Rikazai Co. Ltd. Mamoru Iwata, President of manufacturing prototype specialists, Sanken Kogyo Co. Ltd. said that adaptability is a crucial factor in his firm’s success. “As we do not work with mass production, client needs change from time to time and as such, our focus of production changes often,” Iwata said. “Ensuring that clients are happy and satisfied is our number one priority.”",
   "question": "Japanese products are not in competition with other countries in terms of :",
   "options": [
    "mass production, low‑cost models.",
@@ -4821,7 +4821,7 @@
   "set": "O",
   "qno": 132,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 128 to 135).\nThe Japanese economy is being driven by small and medium‑sized enterprises offering new ways of doing things. Working hard to deliver quality products and services is hard‑wired into every good Japanese business. But those principles are especially important to the nation’s booming small and medium‑sized enterprises (SMEs) and niche companies. An incredible 3·58 million SMEs make up 99·7% of all Japanese businesses, and they play a massive role — by doing all the little things right. Utilizing an agile corporate structure, many such firms are thriving, whether supplying business contracts or selling direct to customers. With Asia‑Pacific neighbours leading the way in mass production and lower‑cost models, Japanese firms have been taking a more focused and customer‑centric approach. “A large number of manufacturers have shifted towards niche fields. Although Japanese products cannot remain competitive regarding cost and volume, they excel where high quality is needed,” said Yoshio Komuro, CEO and President of precision metal rollers firm, Rikazai Co. Ltd. Mamoru Iwata, President of manufacturing prototype specialists, Sanken Kogyo Co. Ltd. said that adaptability is a crucial factor in his firm’s success. “As we do not work with mass production, client needs change from time to time and as such, our focus of production changes often,” Iwata said. “Ensuring that clients are happy and satisfied is our number one priority.”",
   "question": "Choose the word which most nearly means the same as the underlined one in the following expression\n‘... nation’s booming small and medium ...’",
   "options": [
    "loud",
@@ -4848,7 +4848,7 @@
   "set": "O",
   "qno": 133,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 128 to 135).\nThe Japanese economy is being driven by small and medium‑sized enterprises offering new ways of doing things. Working hard to deliver quality products and services is hard‑wired into every good Japanese business. But those principles are especially important to the nation’s booming small and medium‑sized enterprises (SMEs) and niche companies. An incredible 3·58 million SMEs make up 99·7% of all Japanese businesses, and they play a massive role — by doing all the little things right. Utilizing an agile corporate structure, many such firms are thriving, whether supplying business contracts or selling direct to customers. With Asia‑Pacific neighbours leading the way in mass production and lower‑cost models, Japanese firms have been taking a more focused and customer‑centric approach. “A large number of manufacturers have shifted towards niche fields. Although Japanese products cannot remain competitive regarding cost and volume, they excel where high quality is needed,” said Yoshio Komuro, CEO and President of precision metal rollers firm, Rikazai Co. Ltd. Mamoru Iwata, President of manufacturing prototype specialists, Sanken Kogyo Co. Ltd. said that adaptability is a crucial factor in his firm’s success. “As we do not work with mass production, client needs change from time to time and as such, our focus of production changes often,” Iwata said. “Ensuring that clients are happy and satisfied is our number one priority.”",
   "question": "Which part of speech is the underlined word in the following sentence ?\n‘... many such firms are thriving, whether supplying business contracts or selling direct to customers.’",
   "options": [
    "Adverb",
@@ -4875,7 +4875,7 @@
   "set": "O",
   "qno": 134,
   "part": "V",
-  "context": null,
+  "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 128 to 135).\nThe Japanese economy is being driven by small and medium‑sized enterprises offering new ways of doing things. Working hard to deliver quality products and services is hard‑wired into every good Japanese business. But those principles are especially important to the nation’s booming small and medium‑sized enterprises (SMEs) and niche companies. An incredible 3·58 million SMEs make up 99·7% of all Japanese businesses, and they play a massive role — by doing all the little things right. Utilizing an agile corporate structure, many such firms are thriving, whether supplying business contracts or selling direct to customers. With Asia‑Pacific neighbours leading the way in mass production and lower‑cost models, Japanese firms have been taking a more focused and customer‑centric approach. “A large number of manufacturers have shifted towards niche fields. Although Japanese products cannot remain competitive regarding cost and volume, they excel where high quality is needed,” said Yoshio Komuro, CEO and President of precision metal rollers firm, Rikazai Co. Ltd. Mamoru Iwata, President of manufacturing prototype specialists, Sanken Kogyo Co. Ltd. said that adaptability is a crucial factor in his firm’s success. “As we do not work with mass production, client needs change from time to time and as such, our focus of production changes often,” Iwata said. “Ensuring that clients are happy and satisfied is our number one priority.”",
   "question": "Read the following statements and choose the correct option :\nA. Firms are utilizing an agile corporate structure.\nB. A large number of manufacturers have shifted to niche fields.",
   "options": [
    "A is true, but B is false.",
@@ -4906,7 +4906,7 @@
    "A, B, E",
    "C, D, E",
    "A, C, D",
-   "A, D, E Directions : Answer the following questions by selecting the correct/most appropriate option."
+   "A, D, E"
   ],
   "flags": [],
   "source": "colsplit",

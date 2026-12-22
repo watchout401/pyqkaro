@@ -1167,12 +1167,12 @@
   "qno": 47,
   "part": "II",
   "context": null,
-  "question": "The number of degrees in 2 right angles is :\n3",
+  "question": "The number of degrees in 2 2/3 right angles is :",
   "options": [
    "210",
    "285",
    "240",
-   "330 2 2 3"
+   "330"
   ],
   "flags": [],
   "source": "layout",
@@ -2302,7 +2302,7 @@
    "shocked",
    "scared",
    "pleased",
-   "surprised P-I !"
+   "surprised"
   ],
   "flags": [],
   "source": "layout",
@@ -2485,7 +2485,7 @@
    "At home, Mrs. Higgins would have been enraged.",
    "Outside, her conduct was like that of a caring mother.",
    "When she introduced herself, Mr. Carr felt stupefied",
-   "He felt that he would have to forgive Alfred. P-I !"
+   "He felt that he would have to forgive Alfred."
   ],
   "flags": [],
   "source": "layout",
@@ -2639,7 +2639,7 @@
    "Simile",
    "Metaphor",
    "Personification",
-   "Hyperbole P-I !"
+   "Hyperbole"
   ],
   "flags": [
    "needs-visual"
@@ -2842,7 +2842,7 @@
    "Natural approach",
    "Communicative approach",
    "Direct method",
-   "Audio-lingual method P-I !"
+   "Audio-lingual method"
   ],
   "flags": [],
   "source": "layout",
@@ -3017,7 +3017,7 @@
    "Curriculum Principle",
    "Presentation Principle",
    "Concrete Principle",
-   "Technology Principle P-I !"
+   "Technology Principle"
   ],
   "flags": [],
   "source": "layout",
@@ -3146,7 +3146,7 @@
    "Scarecrow was afraid that the Lion might kill him.",
    "Lion could not eat the nuts gathered by the Scarecrow.",
    "He decided to hunt his prey.",
-   "Dorothy felt amused at the way Scarecrow gathered the nuts. P-I !"
+   "Dorothy felt amused at the way Scarecrow gathered the nuts."
   ],
   "flags": [],
   "source": "layout",
@@ -3300,7 +3300,7 @@
    "(a) and (b) are right but (c) is wrong.",
    "(b) and (c) are right but (a) is wrong.",
    "(a) and (c) are right but (b) is wrong.",
-   "(a) and (b) are wrong but (c) is right. P-I !"
+   "(a) and (b) are wrong but (c) is right."
   ],
   "flags": [],
   "source": "layout",
@@ -3556,7 +3556,7 @@
    "arrange the picture cards.",
    "give them practice to reading for the gist.",
    "give them practice in reading for specific information.",
-   "revise the new and difficult vocabulary of the story. P-I !"
+   "revise the new and difficult vocabulary of the story."
   ],
   "flags": [],
   "source": "layout",
@@ -3781,7 +3781,7 @@
    "Meaning based",
    "Skill based",
    "Blends sounds",
-   "Infers a sound-symbol relationship P-I !"
+   "Infers a sound-symbol relationship"
   ],
   "flags": [],
   "source": "layout",

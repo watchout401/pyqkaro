@@ -517,10 +517,10 @@
   "context": null,
   "question": "The early primary years of childhood should focus on the development of\n(i) physical skills\n(ii) social skills\n(iii) cognitive capabilities\n(iv) emotional skills\n(v) abstract reasoning",
   "options": [
-   "(i) Gi)",
-   "(i) (ill",
-   "(i) (ii) (ill) (iv)",
-   "(i) (ii) (ill) (iv) (v)"
+   "(i) (ii)",
+   "(i) (iii)",
+   "(i) (ii) (iii) (iv)",
+   "(i) (ii) (iii) (iv) (v)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -569,7 +569,7 @@
   "options": [
    "scaffolding",
    "teacher-centered pedagogy",
-   "maintainance rehearsal",
+   "maintenance rehearsal",
    "direct instruction"
   ],
   "flags": [],
@@ -665,7 +665,7 @@
   "qno": 27,
   "part": "I",
   "context": null,
-  "question": "Which of the following is notan emotion ?",
+  "question": "Which of the following is not an emotion ?",
   "options": [
    "Memory",
    "Anger",
@@ -842,7 +842,7 @@
   "qno": 34,
   "part": "II",
   "context": null,
-  "question": "What should be added to the product 201 x 105 to get 21171 ?",
+  "question": "What should be added to the product 201 × 105 to get 21171 ?",
   "options": [
    "65",
    "66",
@@ -892,7 +892,7 @@
   "qno": 36,
   "part": "II",
   "context": null,
-  "question": "How many 5 are there in a ?",
+  "question": "How many 3/8 are there in 9/4 ?",
   "options": [
    "3",
    "6",
@@ -997,7 +997,7 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "The number of cubes of side 30 cm which can be fitted in a cubical box with measurements 7-2\nmx 54m 18mis:",
+  "question": "The number of cubes of side 30 cm which can be fitted in a cubical box with measurements 7.2 m × 5.4 m × 1.8 m is :",
   "options": [
    "2592",
    "2594",
@@ -1307,7 +1307,7 @@
   "qno": 52,
   "part": "II",
   "context": null,
-  "question": "Which of the following is notan objective of formative assessment ?",
+  "question": "Which of the following is not an objective of formative assessment ?",
   "options": [
    "To know about child’s misconceptions",
    "To assess the child’s understanding in construction of knowledge",
@@ -2533,13 +2533,13 @@
   "set": "Morning",
   "qno": 100,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
-  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\n‘The wind lies asleep in the arms of the dawn’ suggests that",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea!\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?\nHe who holds the storm by the hair, will hide in his breast our lives.\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea.",
+  "question": "‘The wind lies asleep in the arms of the dawn’ suggests that",
   "options": [
-   "itis a sunny morning.",
-   "itis a windy morning.",
-   "itis a calm morning.",
-   "itis a stormy morning."
+   "it is a sunny morning.",
+   "it is a windy morning.",
+   "it is a calm morning.",
+   "it is a stormy morning."
   ],
   "flags": [
    "ocr-options"
@@ -2560,8 +2560,8 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
-  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\nThe ‘leaping wealth of the tide’ refers to",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea!\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?\nHe who holds the storm by the hair, will hide in his breast our lives.\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea.",
+  "question": "The ‘leaping wealth of the tide’ refers to",
   "options": [
    "the sea plants.",
    "the sea animals.",
@@ -2585,8 +2585,8 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
-  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\n‘The sea is our mother, the cloud is our brother, the waves are our comrades’, refers to",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea!\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?\nHe who holds the storm by the hair, will hide in his breast our lives.\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea.",
+  "question": "‘The sea is our mother, the cloud is our brother, the waves are our comrades’, refers to",
   "options": [
    "the close connect between all the elements of nature.",
    "the close connect between the fishermen and the forces of nature.",
@@ -2610,8 +2610,8 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
-  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\n‘He who holds the storm by hair’ is an example of",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea!\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?\nHe who holds the storm by the hair, will hide in his breast our lives.\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea.",
+  "question": "‘He who holds the storm by hair’ is an example of",
   "options": [
    "Simile",
    "Personification",
@@ -2635,8 +2635,8 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
-  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\nThe last stanza (lines 9-12) is a description of the seaside at",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea!\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?\nHe who holds the storm by the hair, will hide in his breast our lives.\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea.",
+  "question": "The last stanza (lines 9-12) is a description of the seaside at",
   "options": [
    "dawn.",
    "afternoon.",
@@ -2662,8 +2662,8 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea! _____ 4\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?",
-  "question": "He who holds the storm by the hair, will hide in his breast our lives. _____ 8\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea. _____ 12\n‘Edge of the verge where the low sky mates with the sea’, suggests",
+  "context": "Directions : Read the poem given below and answer the questions by selecting the correct /\nmost appropriate options.\nRise, brothers, rise; the wakening skies pray to the morning light,\nThe wind lies asleep in the arms of the dawn like a child that has cried all night.\nCome, let us gather our nets from the shore and set our catamarans free,\nTo capture the leaping wealth of the tide, for we are the kings of the sea!\nNo longer delay, let us hasten away in the track of the sea gull's call,\nThe sea is our mother, the cloud is our brother, the waves are our comrades all.\nWhat though we toss at the fall of the sun where the hand of the sea-god drives?\nHe who holds the storm by the hair, will hide in his breast our lives.\nSweet is the shade of the cocoanut glade, and the scent of the mango grove,\nAnd sweet are the sands at the full o’ the moon with the sound of the voices we love;\nBut sweeter, O brothers, the kiss of the spray and the dance of the wild foam’s glee;\nRow, brothers, row to the edge of the verge, where the low sky mates with the sea.",
+  "question": "‘Edge of the verge where the low sky mates with the sea’, suggests",
   "options": [
    "the horizon.",
    "the golden beach.",

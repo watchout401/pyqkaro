@@ -64,7 +64,7 @@
    "family; peers and media",
    "peers; family and school",
    "media; family and school",
-   "_ school; peers and media"
+   "school; peers and media"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -137,7 +137,7 @@
   "question": "According to Kohlberg’s theory of moral development, the level in which moral\nunderstanding is based on rewards, punishment and the power of authority figures is\ncalled :",
   "options": [
    "Post conventional Level",
-   "| Pre conventional Level",
+   "Pre conventional Level",
    "Conventional Level",
    "Formal conventional Level"
   ],
@@ -163,7 +163,7 @@
   "context": null,
   "question": "The importance of cultural tools such as language in cognitive development has been\nproposed by _____ in his",
   "options": [
-   "| Lev Vygotsky; socio-cultural theory",
+   "Lev Vygotsky; socio-cultural theory",
    "Lev Vygotsky; behavioristic",
    "Jean Piaget; behavioristic",
    "Jean Piaget; socio-cultural theory"
@@ -193,7 +193,7 @@
    "Learn passively through the processes of repetition and recall.",
    "Go through eight sequential stages of cognitive development.",
    "Have a lot of potential that includes things that they are able to do with support from others.",
-   "| Are born with fixed intellectual abilities at birth which cannot be changed."
+   "Are born with fixed intellectual abilities at birth which cannot be changed."
   ],
   "flags": [
    "ocr-noise"
@@ -220,7 +220,7 @@
    "follows ‘learning by doing’ approach based on the child’s interests.",
    "follows the pedagogy of repeated practice and rote memorization.",
    "ensures that all teaching is directed towards examinations.",
-   "| promotes competition rather than collaboration."
+   "promotes competition rather than collaboration."
   ],
   "flags": [
    "ocr-noise"
@@ -572,10 +572,10 @@
   "context": null,
   "question": "The process of construction of knowledge and making meaning in middle school students\nis facilitated through :\n(i) Active exploration\n(ii) Social interaction\n(iii) Experimentation\n(iv) Conditioning of behaviour",
   "options": [
-   "@), (ii)",
+   "(i), (iii)",
    "(iii), (iv)",
    "(i), (ii), (iii)",
-   "(i, (ii), (iii), (iv)"
+   "(i), (ii), (iii), (iv)"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -600,7 +600,7 @@
    "Asking students to copy answers from the backboard as it is",
    "Asking students to explain the concepts to a peer",
    "Asking students to think of examples and non-examples",
-   "| Asking students to make linkages with previous concepts"
+   "Asking students to make linkages with previous concepts"
   ],
   "flags": [
    "ocr-noise"
@@ -971,12 +971,12 @@
   "qno": 38,
   "part": "II",
   "context": null,
-  "question": "George deposited & 15,000 in a bank, where compound interest is 10% per annum,\ncompounded annually. How much interest will he get after two years ?",
+  "question": "George deposited ₹15,000 in a bank, where compound interest is 10% per annum, compounded annually. How much interest will he get after two years ?",
   "options": [
-   "% 1500.00",
-   "% 3000.00",
-   "% 3150.00",
-   "% 3500.00"
+   "₹1500.00",
+   "₹3000.00",
+   "₹3150.00",
+   "₹3500.00"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1422,8 +1422,8 @@
   "question": "Ravi uses the following step for solving an algebraic equation\n2x+14=26,\n2x=26-14.\nIt is an example of :",
   "options": [
    "Visualisation",
-   "| Transposition",
-   "| Estimation",
+   "Transposition",
+   "Estimation",
    "Trial and Error"
   ],
   "flags": [
@@ -1521,12 +1521,12 @@
   "qno": 59,
   "part": "II",
   "context": null,
-  "question": "Using the mathematical reasoning, what will be the converse of the following statement :\n“if x<y, then x +5<y +5’, where x and y are positive integers ?",
+  "question": "Using the mathematical reasoning, what will be the converse of the following statement : ‘If x < y, then x + 5 < y + 5’, where x and y are positive integers ?",
   "options": [
-   "If x>y, then x +5<y+5",
-   "Ifx+5<y+5, then x<y",
-   "IE x<y, then x − 5>y − 5",
-   "Ifx − 5>y − 5, then x>y"
+   "If x > y, then x + 5 < y + 5",
+   "If x + 5 < y + 5, then x < y",
+   "If x < y, then x − 5 > y − 5",
+   "If x − 5 > y − 5, then x > y"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1551,7 +1551,7 @@
    "Enactive",
    "Iconic",
    "Symbolic",
-   "| Object permanence"
+   "Object permanence"
   ],
   "flags": [
    "ocr-noise"
@@ -1575,7 +1575,7 @@
   "context": null,
   "question": "Identify the statements that are true :\n(A) Charge becomes used up as it flows through a circuit\n(B) Charge flows through circuits at very high speeds\n(C) A light bulb transforms the electrical energy of moving charge into other forms of energy\n(D) The charge carriers in wires are simply the electrons possessed by the atoms that make up\nthe wires",
   "options": [
-   "(A) and @)",
+   "(A) and (B)",
    "(B) and (C)",
    "(C) and (D)",
    "(A) and (D)"
@@ -1780,7 +1780,7 @@
   "question": "In an experiment, samples of two colourless solutions X and Y were taken. On adding turmeric\nsolution, X acquired yellow colour and Y became brick red. What can you conclude about the\nnature of X and Y ?",
   "options": [
    "Xand Y are salts",
-   "Y is abase and X can not be known with above information",
+   "Y is a base and X can not be known with above information",
    "Y is base and X is acid",
    "Xs base and Y is acid"
   ],
@@ -2211,7 +2211,7 @@
   "question": "Which of the following best describes a divergent question ?",
   "options": [
    "Do you think all things expand on heating ?",
-   "| What is the process of heat transfer in soilds, liquids and gases ?",
+   "What is the process of heat transfer in soilds, liquids and gases ?",
    "What materials can you use to wrap ice to prevent from melting in summers ?",
    "What is the difference between heat and temperature ?"
   ],
@@ -2287,9 +2287,9 @@
   "context": null,
   "question": "Tashi has been asked to conduct remedial classes every Saturday. Whom should she include in her\nremedial classes ?\n(A) Students with learning disabilities\n(B) Students who have fallen behind for some reason\n(C) All students so that group work can be done\n(D) All students for sharing the examination pattern",
   "options": [
-   "(A) and @)",
+   "(A) and (B)",
    "(B) and (C)",
-   "(A), (8) and (C)",
+   "(A), (B) and (C)",
    "Only (A)"
   ],
   "flags": [],
@@ -2335,7 +2335,7 @@
   "qno": 31,
   "part": "III",
   "context": null,
-  "question": "As people began domestication, domestic animals became gradually different from wild animals\nasin:\n(A) Their teeth became smaller.\n(B) Their horns became smaller.\nOptions :",
+  "question": "As people began domestication, domestic animals became gradually different from wild animals\nas in:\n(A) Their teeth became smaller.\n(B) Their horns became smaller.\nOptions :",
   "options": [
    "Only (A) is correct",
    "Only (B) is correct",
@@ -3365,7 +3365,7 @@
   "context": null,
   "question": "The constructivist approach in Social Science gives primacy to the",
   "options": [
-   "_ teacher centred approach of conventional teaching methods.",
+   "teacher centred approach of conventional teaching methods.",
    "general objectives of teaching social science.",
    "competency based teaching - learning process.",
    "child-centred pedagogy and the way construction of knowledge takes place."
@@ -3413,7 +3413,7 @@
   "qno": 74,
   "part": "III",
   "context": null,
-  "question": "A geography teacher wants to discuss about ‘changing land use’ in her class. Which of the following\nwould be suitable for this purpose ?\n(A) Showing photos of a town taken at a time interval of 10 years each for over a period of\n50 years.\n(B) Interpreting a table showing land uses in various countries in 2010.\n(C) Showing photos of different land uses and discussing “how industralisation impact land\nuse’.\nOptions :",
+  "question": "A geography teacher wants to discuss about ‘changing land use’ in her class. Which of the following\nwould be suitable for this purpose ?\n(A) Showing photos of a town taken at a time interval of 10 years each for over a period of\n50 years.\n(B) Interpreting a table showing land uses in various countries in 2010.\n(C) Showing photos of different land uses and discussing “how industrialisation impact land\nuse’.\nOptions :",
   "options": [
    "Only (A) and (B)",
    "Only (B) and (C)",
@@ -3620,7 +3620,7 @@
    "Both (A) and (B)",
    "Both (B) and (C)",
    "Both (A) and (C)",
-   "(A), @) and (C)"
+   "All (A), (B) and (C)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3744,8 +3744,8 @@
   "context": null,
   "question": "Which of the following questions assess the understanding aspect of cognitive process ?\n(A) What can be done to promote fair trade amongst the countries ?\n(B) Green Revolution has made India self-sufficient in food grains. Explain\n(C) What is a settlement ?\n(D) What were the effects of First World War ?\nOptions :",
   "options": [
-   "(A), @) and (C)",
-   "(B), (C) and",
+   "(A), (B) and (C)",
+   "(B), (C) and (D)",
    "(A), (C) and (D)",
    "(A), (B) and (D)"
   ],
@@ -4069,8 +4069,8 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide, _____ 8\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!",
-  "question": "Nought cared this body for wind or weather\nWhen youth and I lived isn’t together 12\nThe poet is reminiscing _____ about the past time.",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12",
+  "question": "The poet is reminiscing _____ about the past time.",
   "options": [
    "regretfully",
    "enthusiastically",
@@ -4096,8 +4096,8 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide, _____ 8\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!",
-  "question": "Nought cared this body for wind or weather\nWhen youth and I lived isn’t together 12\n“breathing house’ here refers to :",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12",
+  "question": "“breathing house’ here refers to :",
   "options": [
    "morality",
    "changing moods",
@@ -4121,13 +4121,13 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide, _____ 8\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!",
-  "question": "Nought cared this body for wind or weather\nWhen youth and I lived isn’t together 12\nThe poet's body reminds him of :",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12",
+  "question": "The poet's body reminds him of :",
   "options": [
    "youthful zest",
    "pleasures of life",
    "attractions of life",
-   "_ flying time"
+   "flying time"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4146,8 +4146,8 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide, _____ 8\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!",
-  "question": "Nought cared this body for wind or weather\nWhen youth and I lived isn’t together 12\nThe figure of speech used in lines 6 - 8 is :",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12",
+  "question": "The figure of speech used in lines 6 - 8 is :",
   "options": [
    "Anaphora",
    "Simile",
@@ -4173,12 +4173,12 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide, _____ 8\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12\n‘Ah, woeful when!’",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12\n‘Ah, woeful when!’",
   "question": "The underlined word means the same as :",
   "options": [
    "sullen",
    "sombre",
-   "_ blissful",
+   "blissful",
    "— glut"
   ],
   "flags": [
@@ -4201,8 +4201,8 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, —— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide, _____ 8\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!",
-  "question": "Nought cared this body for wind or weather\nWhen youth and I lived isn’t together 12\nThe figure of speech in the line ‘This breathing house is not built with hands’ is :",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, —— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12",
+  "question": "The figure of speech in the line ‘This breathing house is not built with hands’ is :",
   "options": [
    "metaphor",
    "simile",
@@ -4258,7 +4258,7 @@
   "options": [
    "Giving opportunities for meaningful interactions with others.",
    "Congenial environment that fosters children’s continuing interest in language.",
-   "| Plenty of support, drill and repetition from parents and teachers.",
+   "Plenty of support, drill and repetition from parents and teachers.",
    "Opportunities for learning language in context."
   ],
   "flags": [
@@ -4283,9 +4283,9 @@
   "context": null,
   "question": "While conducting activities and tasks in language classroom a careful thought must be\ngiven to the group size and composition so that :",
   "options": [
-   "_ only the good speakers are given chance to speak so that class is engaging.",
+   "only the good speakers are given chance to speak so that class is engaging.",
    "reserved children may work more effectively alongside children who enable them to take a more active role.",
-   "| group dynamics has no role to play with language development.",
+   "group dynamics has no role to play with language development.",
    "careful observation of children engaged in collaborative work will help teacher to grade them in their summative exams."
   ],
   "flags": [
@@ -4335,7 +4335,7 @@
   "context": null,
   "question": "Which one of the following is NOT an authentic material for language learning ?",
   "options": [
-   "| Newspaper article",
+   "Newspaper article",
    "Diary entries",
    "Advertisement",
    "Textbook"
@@ -4387,7 +4387,7 @@
   "context": null,
   "question": "On seeing a child’s paragraph the teacher says, ‘super work’. This way of giving feedback\nto the child is :",
   "options": [
-   "_ not clear about the process and product",
+   "not clear about the process and product",
    "product rather than the process",
    "only based on the process",
    "will help in remediation"
@@ -4437,10 +4437,10 @@
   "context": null,
   "question": "The stage in which children read independently and the teacher may listen to individuals\nreading or monitor the reading of the group, providing prompts for children who are\nstuck. This stage is :",
   "options": [
-   "| pre-reading",
+   "pre-reading",
    "while-reading",
    "post-reading",
-   "_ self-reading"
+   "self-reading"
   ],
   "flags": [
    "ocr-noise"
@@ -4592,7 +4592,7 @@
    "in context",
    "in isolation",
    "by cramming rules",
-   "_ by drill and practice"
+   "by drill and practice"
   ],
   "flags": [],
   "section": "English (Language I)",

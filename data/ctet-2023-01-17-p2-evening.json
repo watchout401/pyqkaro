@@ -286,7 +286,7 @@
   "qno": 12,
   "part": "I",
   "context": null,
-  "question": "Assertion (A) : Boys and Girls learn to behave in ‘Gender appropriate’ ways by observing and\nlimitating same-sex adults.\nReason (R): — Gender is a purely biological construct.\nChoose the correct option.",
+  "question": "Assertion (A) : Boys and Girls learn to behave in ‘Gender appropriate’ ways by observing and\nlimiting same-sex adults.\nReason (R): — Gender is a purely biological construct.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -341,7 +341,7 @@
    "Holistic and continous.",
    "Standardised and exam centric.",
    "Summative and norm-referenced.",
-   "Teacher-centered and discontinous"
+   "Teacher-centered and discontinuous"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -363,7 +363,7 @@
   "context": null,
   "question": "Which of the following is not a characteristic of students who are critical thinkers ?",
   "options": [
-   "Open-mindedness and inquisivness",
+   "Open-mindedness and inquisitiveness",
    "Following instructions blindly",
    "Asking clarifying questions",
    "Assessing the credibility of sources"
@@ -411,7 +411,7 @@
   "qno": 17,
   "part": "I",
   "context": null,
-  "question": "Ina group of diverse learners teachers should practise multicultural education :",
+  "question": "In a group of diverse learners teachers should practise multicultural education :",
   "options": [
    "Aimed at ensuring uniform and standardised curriculum.",
    "By using uniform and standardized assessment.",
@@ -461,7 +461,7 @@
   "qno": 19,
   "part": "I",
   "context": null,
-  "question": "Which of the following is an example of assitive technology to aid hearing ?",
+  "question": "Which of the following is an example of assistive technology to aid hearing ?",
   "options": [
    "Braille system",
    "Walking stick",
@@ -543,7 +543,7 @@
   "options": [
    "Reflect the egocentric and irrational thinking of children.",
    "Are found only in children with very high IQ levels.",
-   "Are an obstracle to learning and should be punished.",
+   "Are an obstacle to learning and should be punished.",
    "Are the ‘naive’theories that children construct about phenomenon around them."
   ],
   "flags": [],
@@ -771,10 +771,10 @@
   "context": null,
   "question": "When we add one to four digit greatest number, we get :",
   "options": [
-   "A four digit number with unit digit",
+   "A four digit number with unit digit 9.",
    "The five digit greatest number.",
    "The five digit least number.",
-   "A five digit number with unit digit"
+   "A five digit number with unit digit 1."
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -794,7 +794,7 @@
   "qno": 32,
   "part": "II",
   "context": null,
-  "question": "While teaching in Class VI students, teacher explains that :\n6+4=4+6\n6-4 44-6\n6x4=4x6\nWhich property He/She is trying to explain :",
+  "question": "While teaching in Class VI students, teacher explains that : 6 + 4 = 4 + 6; 6 − 4 ≠ 4 − 6; 6 × 4 = 4 × 6. Which property He/She is trying to explain :",
   "options": [
    "Closure property",
    "Associative property",
@@ -877,7 +877,7 @@
   "qno": 36,
   "part": "II",
   "context": null,
-  "question": "Foran algebraic operation (addition, subtraction or multiplication), which of the following\nstatements is NOT true ?",
+  "question": "For an algebraic operation (addition, subtraction or multiplication), which of the following statements is NOT true ?",
   "options": [
    "Like terms are added",
    "Like terms are subtracted",
@@ -956,7 +956,7 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "If xis the simple interest (in %) on % 30000 at 15% per annum for 3 years, then the value of\n2x+50 is:",
+  "question": "If x is the simple interest (in ₹) on ₹30000 at 15% per annum for 3 years, then the value of 2x + 50 is :",
   "options": [
    "27500",
    "27050",
@@ -1008,9 +1008,9 @@
   "qno": 41,
   "part": "II",
   "context": null,
-  "question": "Tex, yand z, respectively represents the number of faces, edges and vertices of a hexagonal\nzi\npyramid, then the value of (=e) is:",
+  "question": "If x, y and z, respectively represents the number of faces, edges and vertices of a hexagonal pyramid, then the value of ((x + y + z)/2)² is :",
   "options": [
-   "(121",
+   "121",
    "144",
    "169",
    "196"
@@ -1307,7 +1307,7 @@
   "qno": 53,
   "part": "II",
   "context": null,
-  "question": "‘Tt has been observed that people involved in occupations that require mathematical skills\nof computation and estimation like vendors, construction workers etc. are often not able\nto cope up with formal school mathematics. Which of the following offers the most\nappropriate explanation for this ?",
+  "question": "‘It has been observed that people involved in occupations that require mathematical skills\nof computation and estimation like vendors, construction workers etc. are often not able\nto cope up with formal school mathematics. Which of the following offers the most\nappropriate explanation for this ?",
   "options": [
    "School mathematics requires a different level of intelligence",
    "Many people are inherently incapable of learning school mathematics",
@@ -1384,7 +1384,7 @@
   "context": null,
   "question": "“Which of the following is the most appropriate way to teach the middle school students\nthat mathematical probability of any outcome in a random event lies between 0 to 1 ?",
   "options": [
-   "_ By writing the formula of probability as possible outcomes divided by total number of outcomes",
+   "By writing the formula of probability as possible outcomes divided by total number of outcomes",
    "By using videos based on solving problems on probability from internet",
    "By telling the students to do some experiments and verify",
    "By conducting a practical experiment of any random event like throwing a dice, flipping a coin etc. and asking students to note the outcomes"
@@ -1464,7 +1464,7 @@
   "options": [
    "Identify three objects which are in the shape of a cuboid",
    "If sum of two numbers is 13 and their difference is 3, what are the numbers ?",
-   "| Write as many as possible even prime numbers",
+   "Write as many as possible even prime numbers",
    "Write even numbers, between 10 and 20 which are multiples of 2 and 3"
   ],
   "flags": [
@@ -1672,7 +1672,7 @@
   "context": null,
   "question": "The sound travels from water into an iron rod and then into air and back into water. The speed\nof sound will successively :",
   "options": [
-   "_ increase, increase, decrease",
+   "increase, increase, decrease",
    "decrease, increase, increase",
    "increase, decrease, increase",
    "decrease, increase, decrease"
@@ -2005,7 +2005,7 @@
   "context": null,
   "question": "Seema takes four test tubes and labels them as (A), (B), (C), (D). She puts an iron nail in each of the\ntest tube and puts the following :\n(A) -oil\n(B) -soda lime\n(C) -hot water\n(D) -tap water\nShe closes all the test tubes and writes observations after few days.\nWhich of the following observations is correct ?",
   "options": [
-   "_ In test tube (A) and (C), the iron nail is rusted whereas in (B) and (D), it is not rusted",
+   "In test tube (A) and (C), the iron nail is rusted whereas in (B) and (D), it is not rusted",
    "In test tubes (A) and (B), the iron nail is rusted whereas in (C) and (D), it is not rusted",
    "In test tube (D), the iron nail is rusted whereas in (A), (B) and (C) it is not rusted",
    "In test tube (C), the iron nail is rusted whereas in (A), (B) and (D) it is not rusted"
@@ -2057,7 +2057,7 @@
   "context": null,
   "question": "‘Naive conceptions’ which children have about various science concepts and phenomenon ?",
   "options": [
-   "| should be ignored by teacher as they are irrelevant",
+   "should be ignored by teacher as they are irrelevant",
    "should be replaced by telling the correct ones",
    "should be challenged by counter evidence",
    "should be used for grading of correct understanding of concepts"
@@ -2162,7 +2162,7 @@
   "qno": 86,
   "part": "II",
   "context": null,
-  "question": "A student suspends a barmagnet by a thread and writes the following statements in her copy :\nS1 - The bar magnet comes to rest in such a position that one end points in the north and the other\nin the south direction\n$2 - A freely suspended magnet aligns in North - South direction\nWhich of the following statements is/are correct ?",
+  "question": "A student suspends a bar magnet by a thread and writes the following statements in her copy :\nS1 - The bar magnet comes to rest in such a position that one end points in the north and the other\nin the south direction\n$2 - A freely suspended magnet aligns in North - South direction\nWhich of the following statements is/are correct ?",
   "options": [
    "$1 is observation and S2 is inference",
    "$1 is inference and $2 is observation",
@@ -2267,7 +2267,7 @@
   "qno": 90,
   "part": "II",
   "context": null,
-  "question": "Which of the following strategies are desirable for assessing learners meaningfuly in Science ?",
+  "question": "Which of the following strategies are desirable for assessing learners meaningfully in Science ?",
   "options": [
    "Same tasks should be given to all learners for parity",
    "Learners’ wrong answers should be ignored",
@@ -2317,7 +2317,7 @@
   "qno": 33,
   "part": "III",
   "context": null,
-  "question": "Two places A and B are located at 20\ndifference between place A and B ?",
+  "question": "Two places A and B are located at 20° E and 95° E respectively. What will be the time difference between place A and B ?",
   "options": [
    "5 hours",
    "7 hours",
@@ -2344,7 +2344,7 @@
   "context": null,
   "question": "Which of the following statement is true ?",
   "options": [
-   "| Tropical evergreen forests are the monsoon forests.",
+   "Tropical evergreen forests are the monsoon forests.",
    "Tropical evergreen forests are found in the regions near the equator and close to the tropics.",
    "Trees in tropical evergreen forests shed their leaves in the dry season.",
    "Sal, Teak and Neem are examples of trees found in tropical evergreen forests."
@@ -2477,12 +2477,12 @@
   "qno": 42,
   "part": "III",
   "context": null,
-  "question": "Through population pyramid which of the following sub-topics could be best introduced\nig” popu py™ _____ g Pp\nin an elementary classroom ?\n(A) Birth and Death rates\n(B) Comparison of male and female population\n(C) Expanding labour force\n(D) Migration pattern (intra-country)\nChoose appropriate option :",
+  "question": "Through population pyramid which of the following sub-topics could be best introduced in an elementary classroom ? (A) Birth and Death rates (B) Comparison of male and female population (C) Expanding labour force (D) Migration pattern (intra-country) Choose appropriate option :",
   "options": [
    "(A), (B) and (C)",
-   "@), (C) and (D)",
+   "(B), (C) and (D)",
    "(A), (B) and (D)",
-   "All (A), (8), (C) and (D)"
+   "All (A), (B), (C) and (D)"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2792,7 +2792,7 @@
   "context": null,
   "question": "Gandhiji called off the Non-Cooperation Movement abruptly because :",
   "options": [
-   "_ British government was suppressing it.",
+   "British government was suppressing it.",
    "It was not successful as expected.",
    "It became violent.",
    "Big leaders were not cooperating."
@@ -2897,7 +2897,7 @@
    "Outgroup",
    "Prejudice",
    "Discrimination",
-   "Stereotype 9 faa fa Hint aI we ofa F ate GAT"
+   "Stereotype 9 faa fa Hint aI we of a F ate GAT"
   ],
   "flags": [
    "needs-visual",
@@ -3184,7 +3184,7 @@
   "options": [
    "(A) and (C)",
    "(A), (B) and (C)",
-   "(C), @) and (A)",
+   "(C), (D) and (A)",
    "(B) and (D)"
   ],
   "flags": [],
@@ -3513,7 +3513,7 @@
   "qno": 88,
   "part": "III",
   "context": null,
-  "question": "At the end of the unit on diversity and discrimination the learning outcomes of three\nstudents are as given below :\nStudent (A): _—_ Isable to explain how inter-dependence leads to social well being if biases\nare restrained.\nStudent (B) : Is able to define prejudice and stereotyping.\nStudent (C): _Is able to distinguish between diversity and inequality.\nArrange the students according to their competency level, starting from minimum.\n(C), (B), (A)\n(2) (B), (C), (A)\n(3) (A), (B), (C)\n(4) (C) (A), (8)\nfates wd Sera we sad & ofa 8 dm ferent & sferrs − ofea Ara feu mee :\nferent (A) : seent caren acl A wars @ fe He siahiica arises Hea aH si A ST S sR\nVesa al ter feat S|\nfaenei (B) : Jatue wa Sieanfen st caren ae A wer ZI\nfaeneif (C) : fafeera ua saara & ara 8 de we A ae 31\nSTs SB aks axa eu Perens a stat Bera eR & sqaR rahe at wel faenea aA",
+  "question": "At the end of the unit on diversity and discrimination the learning outcomes of three\nstudents are as given below :\nStudent (A): _—_ Isable to explain how inter-dependence leads to social well being if biases\nare restrained.\nStudent (B) : Is able to define prejudice and stereotyping.\nStudent (C): _Is able to distinguish between diversity and inequality.\nArrange the students according to their competency level, starting from minimum.\n(C), (B), (A)\n(2) (B), (C), (A)\n(3) (A), (B), (C)\n(4) (C) (A), (8)\nfates wd Sera we sad & of a 8 dm ferent & sferrs − ofea Ara feu mee :\nferent (A) : seent caren acl A wars @ fe He siahiica arises Hea aH si A ST S sR\nVesa al ter feat S|\nfaenei (B) : Jatue wa Sieanfen st caren ae A wer ZI\nfaeneif (C) : fafeera ua saara & ara 8 de we A ae 31\nSTs SB aks axa eu Perens a stat Bera eR & sqaR rahe at wel faenea aA",
   "options": [
    "(C), @), (A)",
    "(B), (C), (A)",
@@ -3590,7 +3590,7 @@
   "set": "Evening",
   "qno": 92,
   "part": "IV",
-  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, | visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich I attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.\nStudy the following statements :\n(a) The narrator was keen to know the cause of the fire.",
+  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich I attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.\nStudy the following statements :\n(a) The narrator was keen to know the cause of the fire.",
   "question": "(b) The fire reduced him to poverty.",
   "options": [
    "(a) is true and (b) is false.",
@@ -3615,7 +3615,7 @@
   "set": "Evening",
   "qno": 93,
   "part": "IV",
-  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich | attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.",
+  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich I attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.",
   "question": "Which of the following statements is TRUE ?",
   "options": [
    "Fear of being burnt made the narrator wake up.",
@@ -3640,13 +3640,13 @@
   "set": "Evening",
   "qno": 94,
   "part": "IV",
-  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich | attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.",
+  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich I attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.",
   "question": "Which of the following statements is NOT TRUE ?",
   "options": [
    "The narrator wants to describe all the facts in detail.",
    "Only one wall remained safe.",
    "The narrator used to sleep with his head towards the wall.",
-   "| This wall saved the narrator's life."
+   "This wall saved the narrator's life."
   ],
   "flags": [
    "ocr-noise"
@@ -3667,7 +3667,7 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, | visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich I attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.\nStudy the following statements :\n(a) A number of people came to console the narrator.",
+  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich I attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.\nStudy the following statements :\n(a) A number of people came to console the narrator.",
   "question": "(b) They wanted to know the cause of the fire.",
   "options": [
    "(a) is right and (b) is wrong.",
@@ -3692,7 +3692,7 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But Iam detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich | attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.\nStudy the following statements :\n(a) The people were shocked at the damage caused by the fire.\n(b) The narrator felt curious at the excitement of the people.",
+  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But Iam detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich I attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.\nStudy the following statements :\n(a) The people were shocked at the damage caused by the fire.\n(b) The narrator felt curious at the excitement of the people.",
   "question": "(c) From the wall a cat was glaring at the people.",
   "options": [
    "(a) is right and (b) is wrong.",
@@ -3717,7 +3717,7 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But Iam detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich | attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.\n*..With one exception’...",
+  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But Iam detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich I attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.\n*..With one exception’...",
   "question": "The word exception means the same as :",
   "options": [
    "oddity",
@@ -3744,7 +3744,7 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich | attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.\n“On the day succeeding. the fire .......”",
+  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in. This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich I attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal's neck.\n“On the day succeeding. the fire .......”",
   "question": "The word opposite in meaning to the underlined word is :",
   "options": [
    "following",
@@ -3771,7 +3771,7 @@
   "set": "Evening",
   "qno": 99,
   "part": "IV",
-  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in, This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich | attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal’s neck.\n‘The plastering had here ....’",
+  "context": "Read the passage given below and answer the question/complete the statements that follow\nby choosing the correct options out of the given ones.\nOn the night of the day on which this cruel deed was done, I was aroused from sleep by the\ncry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great\ndifficulty that my wife, a servant, and myself, made our escape from the conflagration. The\ndestruction was complete. My entire worldly wealth was swallowed up, and I resigned myself\nthenceforward to despair.\nIam above the weakness of seeking to establish a sequence of cause and effect between the\ndisaster and the atrocity. But I am detailing a chain of facts- and wish not to leave even a possible\nlink imperfect. On the day succeeding the fire, I visited the ruins.\nThe walls, with one exception, had fallen in, This exception was found in a compartment\nwall, not very thick, which stood about the middle of the house and against which had rested the\nhead of my bed. The plastering had here, in great measure, resisted the action of the fire-a fact\nwhich I attributed to its having been recently done.\nAbout this wall a dense crowd had collected, and many persons seemed to be examining a\nparticular portion of it with very minute and eager attention. The words, ‘strange’ ! ‘singular !’ and\nother similar expressions, excited my curiosity. I approached and saw, as if etched in bas relief\nupon the white surface, the figure of a gigantic cat. The impression was given with an accuracy\ntruly marvellous. There was a rope about the animal’s neck.\n‘The plastering had here ....’",
   "question": "The underlined word is a/an",
   "options": [
    "Verb",
@@ -3798,11 +3798,11 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the extract given below and answer the question/complete the statements that follow by\nchoosing the most appropriate options out of the given ones.\nIs this a holy thing to see\nIna rich and fruitful land,\nBabes reduced to misery,\nFed with cold and usurous hand ?\nIs that trembling cry a song ?\nCan it be a song of joy ?\nAnd so many children poor ?\nIt is a land of poverty !\nAnd their sun does never shine,\nAnd their fields are bleak and bare,\nAnd their ways are fill’d with thorns ;\nIt is eternal winter there.\nFor where-e’er the sun does shine,\nAnd where-e’er the rain does fall,\nBabe can never hunger there,\nNor poverty the mind appall.",
+  "context": "Read the extract given below and answer the question/complete the statements that follow by\nchoosing the most appropriate options out of the given ones.\nIs this a holy thing to see\nIn a rich and fruitful land,\nBabes reduced to misery,\nFed with cold and usurous hand ?\nIs that trembling cry a song ?\nCan it be a song of joy ?\nAnd so many children poor ?\nIt is a land of poverty !\nAnd their sun does never shine,\nAnd their fields are bleak and bare,\nAnd their ways are fill’d with thorns ;\nIt is eternal winter there.\nFor where-e’er the sun does shine,\nAnd where-e’er the rain does fall,\nBabe can never hunger there,\nNor poverty the mind appall.",
   "question": "The poem :",
   "options": [
    "isasong of joy.",
-   "isa voice of protest.",
+   "is a voice of protest.",
    "describes the glory of God.",
    "makes an appeal to God."
   ],
@@ -3825,13 +3825,13 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the extract given below and answer the question/complete the statements that follow by\nchoosing the most appropriate options out of the given ones.\nIs this a holy thing to see\nIna rich and fruitful land,\nBabes reduced to misery,\nFed with cold and usurous hand ?\nIs that trembling cry a song ?\nCan it be a song of joy ?\nAnd so many children poor ?\nIt is a land of poverty !\nAnd their sun does never shine,\nAnd their fields are bleak and bare,\nAnd their ways are fill’d with thorns ;\nIt is eternal winter there.\nFor where-e’er the sun does shine,\nAnd where-e’er the rain does fall,\nBabe can never hunger there,\nNor poverty the mind appall.",
+  "context": "Read the extract given below and answer the question/complete the statements that follow by\nchoosing the most appropriate options out of the given ones.\nIs this a holy thing to see\nIn a rich and fruitful land,\nBabes reduced to misery,\nFed with cold and usurous hand ?\nIs that trembling cry a song ?\nCan it be a song of joy ?\nAnd so many children poor ?\nIt is a land of poverty !\nAnd their sun does never shine,\nAnd their fields are bleak and bare,\nAnd their ways are fill’d with thorns ;\nIt is eternal winter there.\nFor where-e’er the sun does shine,\nAnd where-e’er the rain does fall,\nBabe can never hunger there,\nNor poverty the mind appall.",
   "question": "The irony prevalent throughout the poem is that :",
   "options": [
    "Children in a rich country are hungry.",
    "There is no love for children here.",
    "Children are singing in a trembling voice.",
-   "Ina poor country so many children are poor."
+   "In a poor country so many children are poor."
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -3877,7 +3877,7 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the extract given below and answer the question/complete the statements that follow by\nchoosing the most appropriate options out of the given ones.\nIs this a holy thing to see\nIna rich and fruitful land,\nBabes reduced to misery,\nFed with cold and usurous hand ?\nIs that trembling cry a song ?\nCan it be a song of joy ?\nAnd so many children poor ?\nIt is a land of poverty !\nAnd their sun does never shine,\nAnd their fields are bleak and bare,\nAnd their ways are fill’d with thorns ;\nIt is eternal winter there.\nFor where-e’er the sun does shine,\nAnd where-e’er the rain does fall,\nBabe can never hunger there,\nNor poverty the mind appall.",
+  "context": "Read the extract given below and answer the question/complete the statements that follow by\nchoosing the most appropriate options out of the given ones.\nIs this a holy thing to see\nIn a rich and fruitful land,\nBabes reduced to misery,\nFed with cold and usurous hand ?\nIs that trembling cry a song ?\nCan it be a song of joy ?\nAnd so many children poor ?\nIt is a land of poverty !\nAnd their sun does never shine,\nAnd their fields are bleak and bare,\nAnd their ways are fill’d with thorns ;\nIt is eternal winter there.\nFor where-e’er the sun does shine,\nAnd where-e’er the rain does fall,\nBabe can never hunger there,\nNor poverty the mind appall.",
   "question": "‘It is eternal winter here’ actually means :",
   "options": [
    "It is a very cold country.",
@@ -3904,7 +3904,7 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the extract given below and answer the question/complete the statements that follow by\nchoosing the most appropriate options out of the given ones.\nIs this a holy thing to see\nIna rich and fruitful land,\nBabes reduced to misery,\nFed with cold and usurous hand ?\nIs that trembling cry a song ?\nCan it be a song of joy ?\nAnd so many children poor ?\nIt is a land of poverty !\nAnd their sun does never shine,\nAnd their fields are bleak and bare,\nAnd their ways are fill’d with thorns ;\nIt is eternal winter there.\nFor where-e’er the sun does shine,\nAnd where-e’er the rain does fall,\nBabe can never hunger there,\nNor poverty the mind appall.",
+  "context": "Read the extract given below and answer the question/complete the statements that follow by\nchoosing the most appropriate options out of the given ones.\nIs this a holy thing to see\nIn a rich and fruitful land,\nBabes reduced to misery,\nFed with cold and usurous hand ?\nIs that trembling cry a song ?\nCan it be a song of joy ?\nAnd so many children poor ?\nIt is a land of poverty !\nAnd their sun does never shine,\nAnd their fields are bleak and bare,\nAnd their ways are fill’d with thorns ;\nIt is eternal winter there.\nFor where-e’er the sun does shine,\nAnd where-e’er the rain does fall,\nBabe can never hunger there,\nNor poverty the mind appall.",
   "question": "‘Usurous hand’ means :",
   "options": [
    "miserly nature",
@@ -3929,7 +3929,7 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the extract given below and answer the question/complete the statements that follow by\nchoosing the most appropriate options out of the given ones.\nIs this a holy thing to see\nIna rich and fruitful land,\nBabes reduced to misery,\nFed with cold and usurous hand ?\nIs that trembling cry a song ?\nCan it be a song of joy ?\nAnd so many children poor ?\nIt is a land of poverty !\nAnd their sun does never shine,\nAnd their fields are bleak and bare,\nAnd their ways are fill’d with thorns ;\nIt is eternal winter there.\nFor where-e’er the sun does shine,\nAnd where-e’er the rain does fall,\nBabe can never hunger there,\nNor poverty the mind appall.",
+  "context": "Read the extract given below and answer the question/complete the statements that follow by\nchoosing the most appropriate options out of the given ones.\nIs this a holy thing to see\nIn a rich and fruitful land,\nBabes reduced to misery,\nFed with cold and usurous hand ?\nIs that trembling cry a song ?\nCan it be a song of joy ?\nAnd so many children poor ?\nIt is a land of poverty !\nAnd their sun does never shine,\nAnd their fields are bleak and bare,\nAnd their ways are fill’d with thorns ;\nIt is eternal winter there.\nFor where-e’er the sun does shine,\nAnd where-e’er the rain does fall,\nBabe can never hunger there,\nNor poverty the mind appall.",
   "question": "The child in the poem is :",
   "options": [
    "singing a happy song.",
@@ -4005,7 +4005,7 @@
   "qno": 108,
   "part": "IV",
   "context": null,
-  "question": "talk is considered as a well organized talk.",
+  "question": "_____ talk is considered as a well organized talk.",
   "options": [
    "Structured",
    "Short",
@@ -4110,7 +4110,7 @@
    "to know whether they have learnt the answers of the questions related to the text.",
    "during the teaching learning process",
    "to know how efficient is the teacher to teach",
-   "_ only after the text is complete"
+   "only after the text is complete"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4209,10 +4209,10 @@
   "context": null,
   "question": "Steps of process writing approach are :",
   "options": [
-   "| Prewrite-Draft-Revise-Edit-Publish",
-   "| Prewrite-Revise-Edit-Write-Publish",
+   "Prewrite-Draft-Revise-Edit-Publish",
+   "Prewrite-Revise-Edit-Write-Publish",
    "Prewrite-Edit-Revise-Write-Publish",
-   "| Write-Revise-Prewrite-Edit-Publish"
+   "Write-Revise-Prewrite-Edit-Publish"
   ],
   "flags": [
    "ocr-noise"
@@ -4309,7 +4309,7 @@
   "qno": 120,
   "part": "IV",
   "context": null,
-  "question": "P _____ sali i _____ F _____ ‘\n) A class-6 teacher conducts various activities in her class to improve spellings and\npunctuations. This will help her students to :",
+  "question": "A class-6 teacher conducts various activities in her class to improve spellings and punctuations. This will help her students to :",
   "options": [
    "enhance their fluency",
    "enhance their listening skills",

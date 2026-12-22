@@ -259,7 +259,7 @@
   "qno": 11,
   "part": "I",
   "context": null,
-  "question": "As per Lev Vygotsky’s ideas, which of the following statement charactersizes the correct\nrelation between language and thought ?",
+  "question": "As per Lev Vygotsky’s ideas, which of the following statement characterises the correct\nrelation between language and thought ?",
   "options": [
    "Language has no role in self-regulation of thoughts.",
    "Self-directed talk of children represents their ego-centricism",
@@ -634,7 +634,7 @@
   "qno": 26,
   "part": "I",
   "context": null,
-  "question": "Classroom climate, pedagogies and assessment methods should be choosen in ways that\nensure promotionof_____—samong the students.",
+  "question": "Classroom climate, pedagogies and assessment methods should be chosen in ways that\nensure promotionof_____—samong the students.",
   "options": [
    "curiosity",
    "disinterest",
@@ -661,7 +661,7 @@
   "qno": 27,
   "part": "I",
   "context": null,
-  "question": "Which of the following is nota correct approach of a teacher to deal with errors made by\nstudents ?",
+  "question": "Which of the following is not a correct approach of a teacher to deal with errors made by\nstudents ?",
   "options": [
    "Searching for patterns in the errors.",
    "Exploring the learning gaps causing errors.",
@@ -761,7 +761,7 @@
   "qno": 31,
   "part": "II",
   "context": null,
-  "question": "Vishal has ten dozen candies. He gave i of these to Radha, 2 of these to Asif and + of\nthese to Sonu. The number of candies left with Vishal is",
+  "question": "Vishal has ten dozen candies. He gave 1/3 of these to Radha, 2/5 of these to Asif and 1/12 of these to Sonu. The number of candies left with Vishal is",
   "options": [
    "20",
    "18",
@@ -919,7 +919,7 @@
   "context": null,
   "question": "Look at the following units of measuring length :\nkm, mm, m, cm, dm\nIf we arrange them in ascending order, which unit will be at fourth place ?",
   "options": [
-   "em",
+   "cm",
    "dm",
    "mm",
    "m"
@@ -967,12 +967,12 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "9 Jayanti walks 3 km from a place P towards east and then from there IF km towards west.\nWhere will she be now from P ?\n4",
+  "question": "Jayanti walks 3/5 km from a place P towards east and then from there 1 5/7 km towards west. Where will she be now from P ?",
   "options": [
-   "135 km towards east of P",
-   "ane km towards west of P",
-   "1s km towards west of P",
-   "an km towards east of P"
+   "1 4/35 km towards east of P",
+   "4 1/35 km towards west of P",
+   "1 4/35 km towards west of P",
+   "4 1/35 km towards east of P"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1101,7 +1101,7 @@
    "The number of students who like Chess is more than the number of students who like Football.",
    "The number of students who like Badminton is less than the number of students who like Football.",
    "Number of students who like Chess are one-fourth of the total number of students.",
-   "Number of students who like Volleyball are ; of the total number of students."
+   "Number of students who like Volleyball are 1/5 of the total number of students."
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1121,7 +1121,7 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "Which of the following numbers are missing from the given pattern :\n0,.1)'t,2; 35,8). 21/34, 89",
+  "question": "Which of the following numbers are missing from the given pattern : 0, 1, 1, 2, 3, 5, 8, ____ , 21, 34, ____ , 89",
   "options": [
    "11, 43",
    "13, 55",
@@ -1221,7 +1221,7 @@
   "qno": 49,
   "part": "II",
   "context": null,
-  "question": "Ateacher asked a class | student to write 54. The student wrote 504. Which of the following is\nthe most appropriate strategy to rectify this mistake ?",
+  "question": "A teacher asked a class | student to write 54. The student wrote 504. Which of the following is\nthe most appropriate strategy to rectify this mistake ?",
   "options": [
    "Ask the child to erase zero from the middle place",
    "Mark the answer as wrong and ask the child to write 5 and 4",
@@ -1448,7 +1448,7 @@
   "qno": 58,
   "part": "II",
   "context": null,
-  "question": "Acchild gives examples of different shapes from his surrounding like ‘Samosa is a triangle’. The\nchild is at which level of geometric thinking according to Van-Hiele’s theory ?",
+  "question": "A child gives examples of different shapes from his surrounding like ‘Samosa is a triangle’. The\nchild is at which level of geometric thinking according to Van-Hiele’s theory ?",
   "options": [
    "Analysis",
    "Axiomatic",
@@ -1500,7 +1500,7 @@
   "qno": 60,
   "part": "II",
   "context": null,
-  "question": "In amathematics class a child responds that\n“7x0=7\"and“O0x7=7\".\nIn the light of above situation, the child",
+  "question": "In a mathematics class a child responds that\n“7x0=7\"and“O0x7=7\".\nIn the light of above situation, the child",
   "options": [
    "is being careless and inattentive in the class",
    "needs to be told that multiplication tables start from 7 x 1=7",
@@ -1728,7 +1728,7 @@
   "qno": 69,
   "part": "III",
   "context": null,
-  "question": "On the map ofa city, following scale is mentioned at its right bottom\nScale 1 cm = 950 metres\nIf on this map the measured distance between any two places is 19.2 cm, the actual distance\nbetween the two places is approximately",
+  "question": "On the map of a city, following scale is mentioned at its right bottom\nScale 1 cm = 950 metres\nIf on this map the measured distance between any two places is 19.2 cm, the actual distance\nbetween the two places is approximately",
   "options": [
    "20 kilometres",
    "19.5 kilometres",
@@ -1988,7 +1988,7 @@
    "the teacher conducts it to complete his/her lesson plan.",
    "the teacher conducts it in compliance with school orders.",
    "the teacher transacts lesson plan for activity-based learning upon peer’s directions.",
-   "the activities conducted by the teacher help children in constructing knowledge and undersanding the concepts."
+   "the activities conducted by the teacher help children in constructing knowledge and understanding the concepts."
   ],
   "flags": [],
   "section": "Environmental Studies",
@@ -2367,7 +2367,7 @@
   "context": "Read the passage given below and answer the questions by choosing the best/most\nappropriate options :\n1. We face a public health emergency − and it isn't COVID-19. WHO has termed climate\nchange as the single biggest health threat facing humanity. As our planet experiences global\nwarming, manifest in rising temperatures, extreme weather and the loss of biodiversity,\nmirroring symptoms in human health are growing. The number of extremely hot days\nworldwide - when the temperature breaches 50°C − has doubled since the 1980s. Extreme\nheatwaves are thrice as common now and their health impacts are tremendous — searing heat\nsweeping across Canada and North America in 2021 claimed over 500 lives. The World\nEconomic Forum estimates 2,50,000 annual losses of life worldwide from 2030, with\nintensifying exposure to heat, infectious diseases and malnutrition, climate change causing\ncrop failures.\n2. Importantly, climate change’s health impacts are both extreme and everyday. Already, ten\nmillion precious lives are lost annually to air pollution, caused by the combustion of fossil fuels\nlike coal and diesel, leading factors also of the global warming which ails Earth. As these fuels\ncause air quality decline, respiratory diseases, which impact 334 million people struggling with\nasthma worldwide, will grow, encompassing cardiovascular challenges too. Alongside, our\nplanet's precarious health is showing in increased floods and droughts — these changes in\nprecipitation drive a profusion of pathogen-carrying vectors of disease. As we humans plough\nthrough the forests and waterbodies these vectors would normally live in, we open more\nchannels for these germs to reach us. Such impacts aren't just physiological - in 2020, over 51\nmillion people, already struggling with the COVID-19 pandemic, were impacted by 84 weather\ndisasters. These climate shocks, which literally displace people from the Earth they stand on,\nare now driving mental health conditions worldwide.\n3. But there are prescriptions for this malaise. Experts emphasise, these range from pivotal\npolicy shifts — the sooner economies opt for renewable energy, the better for Earth and us —\nto personal changes like adopting a plant-based diet. We can mitigate climate impacts on\nhealth. There has never been a more pressing reminder that our bodies come from nature —\nby healing Earth, we heal ourselves.",
   "question": "Which of the following is not correct ?",
   "options": [
-   "The number of extermely hot days has trebled.",
+   "The number of extremely hot days has trebled.",
    "Vectors normally live in forests and water bodies.",
    "Poor air quality will aggravate incidence of asthma and heart diseases.",
    "Extreme weather conditions are one of the important causes of global warming."
@@ -2961,7 +2961,7 @@
   "qno": 117,
   "part": "IV",
   "context": null,
-  "question": "Which one of the following technique cannot be used to teach language pronounciation ?",
+  "question": "Which one of the following technique cannot be used to teach language pronunciation ?",
   "options": [
    "Singing songs",
    "Reciting poems",
