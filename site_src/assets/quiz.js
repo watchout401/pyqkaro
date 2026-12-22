@@ -8,7 +8,7 @@
   var layout = document.querySelector('.quizlayout');
   var HI = document.documentElement.lang === 'hi';
   // Answer stats server (Cloudflare Worker). Empty = feature off. Page works the same if it is down.
-  var STATS = 'https://pyqkaro-stats.abhishek-kvisha.workers.dev', MIN_VOTES = 20;
+  var STATS = 'https://pyqkaro-stats.pyqkaro.workers.dev', MIN_VOTES = 20;
 
   function mark(q, chosen, silent) {
     var ans = q.getAttribute('data-ans').split(',');
