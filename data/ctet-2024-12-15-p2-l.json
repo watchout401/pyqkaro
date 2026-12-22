@@ -1806,10 +1806,10 @@
   "context": null,
   "question": "Arrange the following steps of fixation of atmospheric nitrogen in the correct sequence :\n(A) Uptake of compounds of nitrogen by plants through the root system\n(B) Synthesis of plant proteins and other compounds\n(C) Conversion of nitrogenous wastes from dead plants and animals into nitrogenous\ncompounds\n(D) Fixation of nitrogen from atmosphere by certain bacteria and blue-green algae\nChoose the correct option.",
   "options": [
-   "(D) ® (C) ® (A) ® (B)",
-   "(A) ® (D) ® (C) ® (B)",
-   "(D) ® (A) ® (B) ® (C)",
-   "(D) ® (B) ® (A) ® (C)"
+   "(D) → (C) → (A) → (B)",
+   "(A) → (D) → (C) → (B)",
+   "(D) → (A) → (B) → (C)",
+   "(D) → (B) → (A) → (C)"
   ],
   "flags": [],
   "source": "layout",

@@ -4550,7 +4550,7 @@
   "qno": 119,
   "part": "IV",
   "context": null,
-  "question": "is an activity that involves understanding speaker’s accent or pronunciation,\nhis vocabulary, grammar and grasping his/her meaning.",
+  "question": "_____ is an activity that involves understanding speaker’s accent or pronunciation,\nhis vocabulary, grammar and grasping his/her meaning.",
   "options": [
    "Listening",
    "Speaking",
@@ -4575,7 +4575,7 @@
   "qno": 120,
   "part": "IV",
   "context": null,
-  "question": "provide learners with opportunities to use the target language in specific\ncontexts without the allocation of individual roles.",
+  "question": "_____ provide learners with opportunities to use the target language in specific\ncontexts without the allocation of individual roles.",
   "options": [
    "Expression",
    "Simulations",

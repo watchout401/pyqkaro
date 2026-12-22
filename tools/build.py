@@ -473,6 +473,9 @@ STOP = {"the", "a", "an", "of", "and", "or", "to", "in", "is", "are", "be", "by"
 def keyword_phrase(q, maxlen):
     """A short topic phrase from the question text for titles, e.g. 'Heredity and environment'."""
     t = re.sub(r"\s+", " ", q["question"]).strip()
+    m = re.match(r"(.*?)\s*(?:is|are) equal to\b", t)
+    if m and re.search(r"[+−×÷=²³√/]", m.group(1)):    # a maths expression: keep its symbols or use the subject
+        return m.group(1) if len(m.group(1)) <= maxlen else None
     t = re.sub(r"\(?[A-D]\)\s.*$", "", t)            # drop listed statements
     t = re.sub(r"_{2,}", " ", t)
     for _ in range(3):
@@ -763,8 +766,7 @@ def main():
                 f'<li><a href="{up}ctet/q/{x}/">{esc(clip(re.sub(chr(92) + "s+", " ", byid[x]["question"]), 90))}</a></li>' for x in rel) + "</ul></section>"
         crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{session} {pname}", ypath), (f"Q{q['qno']}", path)]
         mon = fdate(q["date"])
-        shift_ = {"Morning": " M", "Evening": " E"}.get(q["set"], "")
-        suffix = f" – CTET {mon}{shift_} Paper {paper[1]}{' SST' if subject_of(q) == 'sst' else ''} Q{q['qno']}"
+        suffix = f" – CTET {mon} Paper {paper[1]}{' SST' if subject_of(q) == 'sst' else ''} Q{q['qno']}"
         kw = keyword_phrase(q, 60 - len(suffix) - 7) or SUBJECTS[subject_of(q)][1]
         qtitle = kw + suffix + (" Answer" if len(kw + suffix) <= 53 else "")
         qdesc = f"{clip(plain, 105)} CTET {fdate(q['date'])} Paper {paper[1]} Q{q['qno']}, {SUBJECTS[subject_of(q)][1]}, with CBSE's official answer."
