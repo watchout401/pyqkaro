@@ -1,0 +1,8 @@
+name = "pyqkaro-stats"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pyqkaro-stats"
+database_id = "ae96ba50-7ee5-4a28-bd91-8b9c2c69ba47"
