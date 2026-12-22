@@ -134,7 +134,7 @@
   "qno": 6,
   "part": "I",
   "context": null,
-  "question": "According to ‘Lawrence Kohlberg the ‘Good boy-good girl’ stage of moral development is\ncharacterised by the individuals :",
+  "question": "According to Lawrence Kohlberg, the ‘Good boy-good girl’ stage of moral development is\ncharacterised by the individuals :",
   "options": [
    "Seeing rules as fixed and absolute",
    "Wanting to be respected by others and trying to do what will please others",
@@ -288,7 +288,7 @@
   "qno": 12,
   "part": "I",
   "context": null,
-  "question": "Assertion (A): Teachers should believe that all children irrespective of their gender have\nthe potential for logico-mathematical reasoning and possess linguistic skills.\nReason (R) $ Gender is a social construct.\nChoose the correct option :",
+  "question": "Assertion (A): Teachers should believe that all children irrespective of their gender have\nthe potential for logico-mathematical reasoning and possess linguistic skills.\nReason (R) : Gender is a social construct.\nChoose the correct option :",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -438,7 +438,7 @@
   "qno": 18,
   "part": "I",
   "context": null,
-  "question": "Assertion (A): Students with Attention deficit hyperactivity disorder (ADHD) benefit from\na well-designed approach that reduces visual and auditory distractions.\nReason (R) _____ d Students with ADHD have low concentration span and get distracted easily.\nChoose the correct option :",
+  "question": "Assertion (A): Students with Attention deficit hyperactivity disorder (ADHD) benefit from\na well-designed approach that reduces visual and auditory distractions.\nReason (R) : Students with ADHD have low concentration span and get distracted easily.\nChoose the correct option :",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -566,7 +566,7 @@
   "qno": 23,
   "part": "I",
   "context": null,
-  "question": "Assertion (A): Teachers should provide middle school students with a vocabulary of\nemotions and encourage students to write their own feeling in journals.\nReason (R) $ Helping students recognize and express their feelings encourages emotional\nself-regulation.\nChoose the correct option :",
+  "question": "Assertion (A): Teachers should provide middle school students with a vocabulary of\nemotions and encourage students to write their own feeling in journals.\nReason (R) : Helping students recognize and express their feelings encourages emotional\nself-regulation.\nChoose the correct option :",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -1593,7 +1593,7 @@
   "qno": 62,
   "part": "II",
   "context": null,
-  "question": "Read the following paragraph and select the option that would correctly fill the blanks in the given\norder,\nThe _____ is a reddish brown gland situated in the upper part of the abdomen on the right\nside. It is the largest gland in the body. It secretes _____ that is stored in _____ and plays an\nimportant role in the digestion of",
+  "question": "Read the following paragraph and select the option that would correctly fill the blanks in the given\norder,\nThe _____ is a reddish brown gland situated in the upper part of the abdomen on the right\nside. It is the largest gland in the body. It secretes _____ that is stored in _____ and plays an\nimportant role in the digestion of _____.",
   "options": [
    "Pancreas, pancreatic juice, liver, proteins",
    "Liver, bile, gall bladder, fats",
@@ -1617,8 +1617,8 @@
   "set": "Evening",
   "qno": 63,
   "part": "II",
-  "context": "Read the following paragraph and select the option which would correctly fill the blanks in the\ngiven order.",
-  "question": "Despite the diversity in crops in India, two broad cropping patterns can be identified. The crops\nwhich are sown around mid-November and harvested in April-May are called _____ . Two\nexamples of these crops are",
+  "context": null,
+  "question": "Read the following paragraph and select the option which would correctly fill the blanks in the\ngiven order.\nDespite the diversity in crops in India, two broad cropping patterns can be identified. The crops\nwhich are sown around mid-November and harvested in April-May are called _____ . Two\nexamples of these crops are _____.",
   "options": [
    "Rabi, wheat, mustard",
    "Kharif, wheat, rice",
@@ -1670,7 +1670,7 @@
   "qno": 65,
   "part": "II",
   "context": null,
-  "question": "Read the following statements and select the correct option.\nAssertion (A): Phosphorus is stored in Kerosene.\nReasoning (R)_: Phosphorus catches fire if exposed to air.",
+  "question": "Read the following statements and select the correct option.\nAssertion (A): Phosphorus is stored in Kerosene.\nReasoning (R) : Phosphorus catches fire if exposed to air.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -2007,7 +2007,7 @@
   "qno": 78,
   "part": "II",
   "context": null,
-  "question": "A 14 year old complains of constant fatigue and dizziness. A Blood test reveals her haemoglobin to\nbe 10.0 g/de. Enhancing/including the intake of which of the following food items will be helpful\nto her ?",
+  "question": "A 14 year old complains of constant fatigue and dizziness. A Blood test reveals her haemoglobin to\nbe 10.0 g/dL. Enhancing/including the intake of which of the following food items will be helpful\nto her ?",
   "options": [
    "Nuts",
    "Spinach",
@@ -2057,7 +2057,7 @@
   "qno": 80,
   "part": "II",
   "context": null,
-  "question": "Match the process in Column-I with its description in Column-II.\nColumn-I _____ Column-II\n(A) Pasteurisation _____ (i) Adding specific substances to food items to prevent its\nspoilage\n(B) Fermentation _____ (ii) Boiling and sudden cooling of milk to prevent the growth of\nbacteria\n(C) Vaccination _____ (iii) Conversion of sugar into alcohol by the action of yeast\n(D) Preservative _____ (iv) Introducing inactive or weakened disease causing\nmicro-organism into an animal’s body to trigger its\nimmunity response",
+  "question": "Match the process in Column-I with its description in Column-II.\nColumn-I :\n(A) Pasteurisation\n(B) Fermentation\n(C) Vaccination\n(D) Preservative\nColumn-II :\n(i) Adding specific substances to food items to prevent its spoilage\n(ii) Boiling and sudden cooling of milk to prevent the growth of bacteria\n(iii) Conversion of sugar into alcohol by the action of yeast\n(iv) Introducing inactive or weakened disease causing micro-organism into an animal’s body to trigger its immunity response",
   "options": [
    "(A)-(iii), (B)-(iv), (C)-(i), (D)-(ii)",
    "(A)-(ii), (B)-(iii), (C)-(iv), (D)-(i)",
@@ -2464,7 +2464,7 @@
   "context": null,
   "question": "Consider the following statements and choose the correct option :\nStatement (I) :\nCollective belief in religion is often closely connected with the social and economic\norganization of groups/local communities.\nStatement (II) :\nBetween 700 and 1750 major socio-political developments took place and it was in this\nperiod that important changes occurred in what we call Hinduism today.\nOptions :",
   "options": [
-   "Statement (I) is false but Statement (I) is true",
+   "Statement (I) is false but Statement (II) is true",
    "Both Statement (I) and (II) are true and (I) is the correct explanation of (II)",
    "Both Statement (I) and (II) are false",
    "Both Statement (I) and (II) are true but (I) is not the correct explanation of (II)"
@@ -2561,8 +2561,8 @@
   "set": "Evening",
   "qno": 41,
   "part": "III",
-  "context": "Read the following statements (A) and (R) :\n(A) People like Raja Rammohan Roy are described as reformers.\n(R) They felt, unjust practices to be done away with and changes are necessary.",
-  "question": "Choose the correct option.",
+  "context": null,
+  "question": "Read the following statements (A) and (R) :\n(A) People like Raja Rammohan Roy are described as reformers.\n(R) They felt, unjust practices to be done away with and changes are necessary.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -2714,12 +2714,12 @@
   "qno": 48,
   "part": "III",
   "context": null,
-  "question": "Ms. Seema has to attend an online seminar at 2:00 p.m. in London on 21% October, 2022.\nAt what time should she connect to attend this seminar if she is sitting in India ?",
+  "question": "Ms. Seema has to attend an online seminar at 2:00 p.m. in London on 21st October, 2022.\nAt what time should she connect to attend this seminar if she is sitting in India ?",
   "options": [
-   "2:00 p.m. on 215t October 2022",
-   "5:30 p.m. on 21% October 2022",
-   "7:30 a.m. on 224 October 2022",
-   "7:30 p.m. on 21% October 2022"
+   "2:00 p.m. on 21st October 2022",
+   "5:30 p.m. on 21st October 2022",
+   "7:30 a.m. on 22nd October 2022",
+   "7:30 p.m. on 21st October 2022"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2839,7 +2839,7 @@
   "qno": 53,
   "part": "III",
   "context": null,
-  "question": "‘Read the following sentences (A), (B) and (C) and choose the correct option :\n(A) Insolation is an important factor that influences the distribution of temperature.\n(B) The amount of insolation increases from equator towards the poles.\n(C) Temperature decreases from equator towards poles.",
+  "question": "Read the following sentences (A), (B) and (C) and choose the correct option :\n(A) Insolation is an important factor that influences the distribution of temperature.\n(B) The amount of insolation increases from equator towards the poles.\n(C) Temperature decreases from equator towards poles.",
   "options": [
    "Only (A) is true",
    "Only (A) and (B) are true",
@@ -3095,7 +3095,7 @@
   "qno": 64,
   "part": "III",
   "context": null,
-  "question": "In relation to the different form of mass media, who is an ‘action viewer’ ?",
+  "question": "In relation to the different form of mass media, who is an ‘active viewer’ ?",
   "options": [
    "One who forms a view point based on what media highlights.",
    "One who uses the various media platforms the most.",
@@ -3297,7 +3297,7 @@
   "qno": 72,
   "part": "III",
   "context": null,
-  "question": "Social Science’ includes :",
+  "question": "‘Social Science’ includes :",
   "options": [
    "History, Geography, Political Science and Economics",
    "History, Political Science, Anthropology and Business studies",
@@ -3533,7 +3533,7 @@
   "question": "The fundamental utility of Heuristic strategy in pedagogy of Social Science is :",
   "options": [
    "To enhance the job potential, skills and salary package of the learners.",
-   "Tochange the subject of their choice if required by the students.",
+   "To change the subject of their choice if required by the students.",
    "To prepare students to deal with mental health issues.",
    "To inculcate scientific method and interests among the students."
   ],
@@ -3608,7 +3608,7 @@
   "question": "To discuss ‘Education Practices in colonial India’, which primary source would you rely\non?",
   "options": [
    "Rabindranath Tagore’s Ghare Baire",
-   "James will’s A History of British India",
+   "James Mill’s A History of British India",
    "Jyotirao Phule’s Gulamgiri",
    "Tarabai Shinde’s Stripurushtulna"
   ],
@@ -3714,9 +3714,9 @@
   "context": null,
   "question": "Consider the following statements and choose the correct option.\nStatement (I) :\nReflective Thinking and Inquiry are based on the idea of active student involvement in\nproblems and questions.\nStatement (II) :\nInquiry deals with questions that cannot be answered solely by data whereas Reflective\nthinking presumes that sufficient data will help students solve a problem.\nOptions :",
   "options": [
-   "Statement (I) is false but (Il) is true",
+   "Statement (I) is false but (II) is true",
    "Both Statement (I) and (II) are true",
-   "Statement (I) is true but (Il) is false",
+   "Statement (I) is true but (II) is false",
    "Both Statement (I) and (II) are false"
   ],
   "flags": [],
@@ -3922,8 +3922,8 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. We are a privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose, Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.\nGiven below are two statements marked as Assertion (A) and Reason (R). Read both the\nstatements carefully and choose the correct alternative from the following.\nAssertion (A) : Sages were renowned for their wisdom.",
-  "question": "Reason (R): — Sages protected kings from taking rash, arrogant decisions.",
+  "context": "Read the passage given below and answer the question that follow.\n1. We are a privileged lot, gifted with choice of action. No other species has this ability.\nBut you have a wide range of choices before you. Do you choose jalebi or spinach?\nAre you patient or do you vent your anger ? Through these choices you sculpt your\nfuture. Most times you are lured by instant pleasure, setting yourself up for sorrow\nlater, that which is painful in the beginning gives everlasting happiness. This is the\nlaw of life.\n2. To help us make the right choice we are also gifted with the intellect. But most of us\nneither use our existing intellect nor develop it. We choose with a poorly developed\nintellect. And meet with disastrous consequences. We use impulse to make disastrous\nchoices whereas use intellect to make sane choices. In children, choice is denied to\nprotect them from the consequences of bad choices. But adults need to live with\ntheir bad choices.\n3. Why do you make wrong choices? It could spring from peer pressure or you could\nbe driven by herd mentality. It could be a strong desire which holds the intellect\nhostage and does not allow it to think beyond what the mind desires. You want to\nbuy a particular car even though you cannot afford it. The mind forces the intellect\nto justify the wrong decision.\n4. The way out is to pause, think, consult your intellect and choose, Initially, it may\nseem arduous, but becomes effortless with practice. In important decisions, take\ntime to decide. In ancient India, advice was taken from sages, this protected kings\nfrom taking rash, arrogant decisions. Take your emotion into consideration, give it\ndue consideration and fulfil the desire if the intellect approves of it.\n5. The best choice is based on values. Choose the higher against the lower, the permanent\nover ephemeral, worldly joys. Opt for Spirit over Matter. With a strong intellect you\nmake smart choices and become successful. Value-based decisions make you happy.\nAnd when you choose Spirit, you evolve spiritually.",
+  "question": "Given below are two statements marked as Assertion (A) and Reason (R). Read both the\nstatements carefully and choose the correct alternative from the following.\nAssertion (A) : Sages were renowned for their wisdom.\nReason (R) : Sages protected kings from taking rash, arrogant decisions.",
   "options": [
    "Both (A) and (R) are true and (R) follows (A).",
    "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
@@ -4026,7 +4026,7 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nIload my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting thee\nwhite bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nI load my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting their white bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.",
   "question": "Which of the following structures does the above poem follow ?",
   "options": [
    "Sonnet",
@@ -4051,7 +4051,7 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nIload my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting thee\nwhite bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nI load my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting their white bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.",
   "question": "The most suitable theme of the poem is",
   "options": [
    "Self-absorption",
@@ -4078,7 +4078,7 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nIload my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting thee\nwhite bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.\nIdentify the poetic device in the following lines.",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nI load my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting their white bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.\nIdentify the poetic device in the following lines.",
   "question": "“... the landing is their baskets full of dreams.”",
   "options": [
    "Hyperbole",
@@ -4105,7 +4105,7 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nIload my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting thee\nwhite bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nI load my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting their white bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.",
   "question": "Why is the poet burying his face in his arms ? The poet is",
   "options": [
    "sleeping",
@@ -4130,7 +4130,7 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nIload my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting thee\nwhite bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nI load my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting their white bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.",
   "question": "According to the poet the race is between",
   "options": [
    "Boats and playmate",
@@ -4155,7 +4155,7 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nIload my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting thee\nwhite bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.",
+  "context": "Read the poem given below and answer the question that follow :\nDay by day I float my paper boats one by one down the running stream.\nIn big black letters I write my name on them and the name of the village where I live.\nI hope that someone in some strange land will find them and know who I am.\nI load my little boats with shiuli flower from our garden, and hope that these blooms\nof the dawn will be carried safely to land in the night.\nI launch my paper boats and look up into the sky and see the little clouds setting their white bulging sails.\nI know not what playmate of mine in the sky sends them down the air to race with\nmy boats!\nWhen night comes I bury my face in my arms and dream that my paper boats float on and\non under the midnight stars.\nThe fairies of sleep are sailing in them, and the landing is their baskets full of dreams.",
   "question": "Which of the following is not there in the poet's boats ?",
   "options": [
    "Baskets full of dreams",
@@ -4211,7 +4211,7 @@
    "remedial",
    "situational",
    "deductive",
-   "— structural"
+   "structural"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4489,7 +4489,7 @@
   "options": [
    "brainstorming",
    "drafting",
-   "— editing",
+   "editing",
    "revising"
   ],
   "flags": [],

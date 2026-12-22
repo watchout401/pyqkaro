@@ -26,6 +26,7 @@ REPO = "https://github.com/watchout401/pyqkaro"
 NOINDEX = "--index" not in sys.argv
 PER_PAGE = 25
 EXPL = {}
+EXPL_HI = {}
 DOUBTS = set()
 OGIMG = {}
 HIQ = {}   # question slug -> {"question", "options"} in Hindi (data/hindi/*.json)
@@ -223,7 +224,7 @@ def short_title(title):
             break
         title = title.replace(ph, "", 1)
     if len(title) > 60:
-        title = title.replace("Child Development & Pedagogy –", "CDP –", 1)
+        title = title.replace("Child Development & Pedagogy –", "CDP –", 1).replace("बाल विकास एवं शिक्षाशास्त्र", "बाल विकास", 1)
     return title
 
 
@@ -334,8 +335,11 @@ def qblock_hi(q, n, up, show_link=True):
     h = HIQ[qslug(q)]
     opts = "".join(f'<li><button class="opt" data-n="{k + 1}"><b>{k + 1}</b><span>{esc(o)}</span></button></li>' for k, o in enumerate(h["options"]))
     ans = ",".join(str(a) for a in q["answer"])
-    ex = EXPL.get(qslug(q))
-    expl = f'<div class="expl"><b>व्याख्या (अंग्रेज़ी में)</b><p lang="en">{esc(ex)}</p></div>' if ex else ""
+    ex, ex_hi = EXPL.get(qslug(q)), EXPL_HI.get(qslug(q))
+    if ex_hi:
+        expl = f'<div class="expl"><b>व्याख्या</b><p>{esc(ex_hi)}</p></div>'
+    else:
+        expl = f'<div class="expl"><b>व्याख्या (अंग्रेज़ी में)</b><p lang="en">{esc(ex)}</p></div>' if ex else ""
     multi = '<p class="note">CBSE ने इस प्रश्न के लिए एक से अधिक विकल्प सही माने हैं।</p>' if len(q["answer"]) > 1 else ""
     if qslug(q) in DOUBTS:
         multi += '<p class="note">हमारी जाँच CBSE की उत्तर कुंजी से पूरी तरह सहमत नहीं है। यहाँ आधिकारिक उत्तर दिखाया गया है; यह प्रश्न समीक्षा में है।</p>'
@@ -468,6 +472,10 @@ def fix_text(t, vocab):
 KEYWORD_STRIP = re.compile(r"^(?:in (?:the )?(?:context|light) of [^,]*, )?(?:which (?:one )?of the following(?: (?:statements?|options?|pairs?|is|are|was|were|best|correctly|can|could|would|should|will|may|does|do|describes?|represents?|indicates?|explains?|refers? to|is an?|is the|are the|is not|are not|is/are)){0,4}\s*|consider the following(?: statements?)?\s*|read the following(?: statements?)?(?: and)?\s*|according to\s+|identify\s+(?:the\s+)?|choose the (?:correct|appropriate|most appropriate)(?: option| answer)?\s*|what is\s+(?:the\s+)?|what are\s+(?:the\s+)?|who\s+|how\s+|why\s+|which\s+|select\s+(?:the\s+)?|find\s+(?:the\s+)?)", re.I)
 STOP = {"the", "a", "an", "of", "and", "or", "to", "in", "is", "are", "be", "by", "for", "on", "with", "that", "this", "these", "those", "as", "at", "from",
         "it", "its", "their", "his", "her", "should", "would", "can", "could", "will", "may", "not", "true", "correct", "statement", "statements", "following", "option", "options"}
+LEAD = {"about", "most", "appropriate", "suitable", "example", "regarding", "related", "carefully", "concerning", "among", "did", "do", "does", "was", "were"}
+TAIL = {"which", "who", "whom", "what", "when", "where", "how", "why", "was", "were", "do", "does", "did", "has", "have", "had", "if", "but", "because",
+        "than", "so", "you", "she", "he", "they", "we", "refers", "proceeds", "consists", "while", "into", "most", "more", "very", "such", "called",
+        "between", "through", "about", "regarding", "after", "before", "during", "being", "been", "must", "said", "also", "like", "under", "no", "any"}
 
 
 def keyword_phrase(q, maxlen):
@@ -476,8 +484,15 @@ def keyword_phrase(q, maxlen):
     m = re.match(r"(.*?)\s*(?:is|are) equal to\b", t)
     if m and re.search(r"[+−×÷=²³√/]", m.group(1)):    # a maths expression: keep its symbols or use the subject
         return m.group(1) if len(m.group(1)) <= maxlen else None
-    t = re.sub(r"\(?[A-D]\)\s.*$", "", t)            # drop listed statements
-    t = re.sub(r"_{2,}", " ", t)
+    m = re.match(r"(?:read|consider|study|examine|given below)\b[^:]*?\b(?:about|regarding|on|related to)\s+([^:(]{4,70}?)\s*(?:and (?:choose|select|identify|mark)\b[^:]*)?[:.]", t, re.I)
+    if m:                                             # "Consider the following statements about rocks :"
+        t = m.group(1)
+    else:
+        m = re.search(r"(?:Assertion|Statement)?\s*\(A\)\s*[:.-]\s*(.{12,})", t)
+        if m and re.search(r"\(R\)", t):             # assertion and reason: use the assertion
+            t = m.group(1)
+    t = re.sub(r"\s*\(?[A-D]\)\s.*$", "", t) or t       # drop listed statements
+    t = re.sub(r"_{2,}.*$", "", t) if len(t.split("__")[0].split()) > 3 else re.sub(r"_{2,}", " ", t)
     for _ in range(3):
         t2 = KEYWORD_STRIP.sub("", t).strip(" ,:;?.-–")
         if t2 == t:
@@ -485,18 +500,20 @@ def keyword_phrase(q, maxlen):
         t = t2
     words = [w for w in re.findall(r"[A-Za-z0-9’'₹%.-]+", t)]
     # drop leading stop words
-    while words and words[0].lower() in STOP:
+    while words and words[0].lower() in STOP | LEAD:
         words.pop(0)
     out = []
     for w in words:
         if len(" ".join(out + [w])) > maxlen:
             break
         out.append(w)
-    while out and out[-1].lower() in STOP:
+    while out and out[-1].lower() in STOP | TAIL:
         out.pop()
     if len(out) < 2:
         return None
     ph = " ".join(out).strip(" .-")
+    if ph.count("’") and "‘" not in ph:                  # a closing quote whose opening one was dropped
+        ph = re.sub(r"’(?!\w)", "", ph)
     return ph[0].upper() + ph[1:]
 
 
@@ -566,6 +583,8 @@ def build_hindi(live, partorder):
               "hasPart": {"@type": "Question", "text": plain, "eduQuestionType": "Multiple choice",
                           "suggestedAnswer": [{"@type": "Answer", "text": o} for k, o in enumerate(h["options"]) if k + 1 not in q["answer"]],
                           "acceptedAnswer": [{"@type": "Answer", "text": h["options"][a - 1]} for a in q["answer"]]}}
+        if EXPL_HI.get(sid):
+            ld["hasPart"]["acceptedAnswer"][0]["answerExplanation"] = {"@type": "Comment", "text": EXPL_HI[sid]}
         body = f"""<h1 class="qh">CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्रश्न {q['qno']} ({esc(SUBJ_HI[subject_of(q)])})</h1>
 <div class="single">{qblock(q, q['qno'], up, show_link=False, lang="hi")}</div>
 <nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">पूरा पेपर</a><a class="pbtn pri" href="{up}{spath}">{esc(SUBJ_HI[subject_of(q)])} के और प्रश्न</a></nav>
@@ -574,7 +593,7 @@ def build_hindi(live, partorder):
         suffix = f" – CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्र.{q['qno']}"
         title = clip(plain, max(20, 60 - len(suffix))) + suffix
         desc = f"{clip(plain, 100)} CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्रश्न {q['qno']}, {SUBJ_HI[subject_of(q)]}, CBSE की आधिकारिक उत्तर कुंजी सहित।"
-        has_ex = bool(EXPL.get(sid))
+        has_ex = bool(EXPL_HI.get(sid) or EXPL.get(sid))
         write(path + "index.html", page(title, desc, body, path, crumbs, [ld], og_type="article",
                                         image=f"og-{PAPERS[q['paper']]['slug']}-{SUBJECTS[subject_of(q)][0]}.png",
                                         robots_override=None if has_ex else "noindex, follow", lang="hi",
@@ -632,12 +651,14 @@ def main():
         q["context"] = fix_text(q["context"], vocab)
         q["options"] = [fix_text(o, vocab) for o in q["options"]]
     # explanations: data/explanations/*.json  {question-slug: text}
-    EXPL.clear()
-    edir = os.path.join(ROOT, "data", "explanations")
-    if os.path.isdir(edir):
-        for f in sorted(os.listdir(edir)):
-            if f.endswith(".json"):
-                EXPL.update(json.load(open(os.path.join(edir, f), encoding="utf-8")))
+    # Hindi ones: data/explanations-hi/*.json, same keys
+    for store, folder in ((EXPL, "explanations"), (EXPL_HI, "explanations-hi")):
+        store.clear()
+        edir = os.path.join(ROOT, "data", folder)
+        if os.path.isdir(edir):
+            for f in sorted(os.listdir(edir)):
+                if f.endswith(".json"):
+                    store.update(json.load(open(os.path.join(edir, f), encoding="utf-8")))
     DOUBTS.clear()
     dpath = os.path.join(ROOT, "data", "review", "key-doubts.json")
     if os.path.exists(dpath):

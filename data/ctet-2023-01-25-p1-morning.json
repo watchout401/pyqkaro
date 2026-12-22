@@ -184,7 +184,7 @@
   "qno": 8,
   "part": "I",
   "context": null,
-  "question": "Lev Vygotsky advocated for. _____ 5",
+  "question": "Lev Vygotsky advocated for _____.",
   "options": [
    "extensive focus on rote memorisation",
    "collaborative learning",
@@ -484,7 +484,7 @@
   "qno": 20,
   "part": "I",
   "context": null,
-  "question": "Austim causes challenges in several domains. Yet students with autism often have strength for\nwhich can be utilised by the teacher.",
+  "question": "Autism causes challenges in several domains. Yet students with autism often have strength for _____ which can be utilised by the teacher.",
   "options": [
    "retaining extensive factual information",
    "interpreting social situations correctly",
@@ -1204,8 +1204,8 @@
   "options": [
    "Only A",
    "Only B",
-   "Bandc",
-   "Aandc"
+   "B and C",
+   "A and C"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1427,9 +1427,9 @@
   "context": null,
   "question": "Which of the following statement is/are correct for ‘tests in mathematics’ ?\nA. Formative achievement test does not have any characteristics of diagnostic test.\nB. Diagnostic test is followed by remedial teaching, if required.\nC. Summative tests are product oriented.\nChoose the correct option :",
   "options": [
-   "AandB",
+   "A and B",
    "A and C",
-   "B andC",
+   "B and C",
    "Only A"
   ],
   "flags": [
@@ -1452,7 +1452,7 @@
   "qno": 58,
   "part": "II",
   "context": null,
-  "question": "To show that Statement A > Statement B, Shudha starts proving by assuming “not B\", and\nargue to arrive at “not A”, Which method did Shudha employ ?",
+  "question": "To show that Statement A ⇒ Statement B, Shudha starts proving by assuming “not B”, and\nargue to arrive at “not A”, Which method did Shudha employ ?",
   "options": [
    "Proof by induction",
    "Proof by construction",
@@ -1506,7 +1506,7 @@
   "options": [
    "A, C and D",
    "A, B and C",
-   "AandD",
+   "A and D",
    "A and C"
   ],
   "flags": [],
@@ -1733,7 +1733,7 @@
   "options": [
    "a-(v), b-(i), c-(ii), d-(iii)",
    "a-(v), b-(i), c-(iii), d-(ii)",
-   "a-(v), b-(iv), e-(ii), d-(iii)",
+   "a-(v), b-(iv), c-(ii), d-(iii)",
    "a-(i), b-(ii), c-(v), d-(iv)"
   ],
   "flags": [],
@@ -2031,9 +2031,9 @@
   "context": null,
   "question": "Narratives have been included extensively in EVS textbooks in order to\nA. Follow the guidelines of NCF, 2005.\nB. Enhance understanding of fundamental concepts.\nC. Provide enjoyment in learning of fundamental concepts.\nD. Develop communication skills in students.",
   "options": [
-   "AandB",
-   "A, Band C",
-   "B, C andD",
+   "A and B",
+   "A, B and C",
+   "B, C and D",
    "Only C"
   ],
   "flags": [
@@ -2058,10 +2058,10 @@
   "context": null,
   "question": "Which of the following statements describes the characteristics of Formative Assessment ?\nA. it is a formal test given to all.\nB. Children are not aware that they are being assessed.\nC. This is an account to be recorded in progress report.\nD. This is an observation of student's progress during learning\n—. This is a process of reform in learning of children through observation of their\nactivities.",
   "options": [
-   "A, Band C",
-   "C, DandE",
-   "A, C andD",
-   "B, DandE"
+   "A, B and C",
+   "C, D and E",
+   "A, C and D",
+   "B, D and E"
   ],
   "flags": [
    "ocr-options"
@@ -2084,12 +2084,12 @@
   "qno": 83,
   "part": "III",
   "context": null,
-  "question": "Which of the following statements describe the characteristics of summative evaluation ?\nA. It is testing the quality of a child's work on the basis of definite criteria.\nB. It is testing the quality of achievement of child during learning.\nC._ It is a comparison of a child's achievement with that of other children.\nD. It is a comparison of a child's progress with his/her own past progress.",
+  "question": "Which of the following statements describe the characteristics of summative evaluation ?\nA. It is testing the quality of a child's work on the basis of definite criteria.\nB. It is testing the quality of achievement of child during learning.\nC. It is a comparison of a child's achievement with that of other children.\nD. It is a comparison of a child's progress with his/her own past progress.",
   "options": [
-   "AandB",
+   "A and B",
    "A and C",
    "A and D",
-   "B andD"
+   "B and D"
   ],
   "flags": [
    "ocr-options"
@@ -2188,10 +2188,10 @@
   "context": null,
   "question": "The syllabus of EVS is organised in which of the following manner ?\nA. Beginning from child’s immediate surroundings to the wider environment.\nB. Beginning from wider environment to the child's immediate surroundings.\nC. Beginning from child as “self” to “self’ in larger context.\nD. Beginning from ‘self’ in larger context to child as “self”.",
   "options": [
-   "A andB",
-   "B andC",
+   "A and B",
+   "B and C",
    "A and C",
-   "B andD"
+   "B and D"
   ],
   "flags": [
    "ocr-options"
@@ -2215,9 +2215,9 @@
   "context": null,
   "question": "Which of the following statements is most suitable regarding how children learn about\nenvironment ?\nA. Children learn alone through their own efforts.\nB. Children learn through interaction with environment.\nC. Children learn through discussion with friends.\nD. Children learn through explanation by teacher.",
   "options": [
-   "AandB",
+   "A and B",
    "B and C",
-   "C andD",
+   "C and D",
    "A and D"
   ],
   "flags": [
@@ -2289,7 +2289,7 @@
   "set": "Morning",
   "qno": 91,
   "part": "IV",
-  "context": "Directions ; Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that's just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
+  "context": "Directions : Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that's just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
   "question": "What is the writer trying to suggest in this autobiographical text ?",
   "options": [
    "That everyone should try making something",
@@ -2364,7 +2364,7 @@
   "set": "Morning",
   "qno": 94,
   "part": "IV",
-  "context": "Directions ; Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that’s just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
+  "context": "Directions : Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that’s just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
   "question": "Which word in para 2 means the opposite of the word ‘easy’ ?",
   "options": [
    "addition",
@@ -2389,7 +2389,7 @@
   "set": "Morning",
   "qno": 95,
   "part": "IV",
-  "context": "Directions ; Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that’s just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
+  "context": "Directions : Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that’s just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
   "question": "Which word in para 4 is the synonym for the word ‘completed’ ?",
   "options": [
    "connected",
@@ -2414,7 +2414,7 @@
   "set": "Morning",
   "qno": 96,
   "part": "IV",
-  "context": "Directions ; Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that’s just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
+  "context": "Directions : Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that’s just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
   "question": "The underlined word in the expression ‘six years ago’ is a/an",
   "options": [
    "Conjunction",
@@ -2441,7 +2441,7 @@
   "set": "Morning",
   "qno": 97,
   "part": "IV",
-  "context": "Directions ; Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that’s just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
+  "context": "Directions : Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that’s just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
   "question": "In the sentence ‘And that's just what | did’, the word ‘that's’ is used as a/an",
   "options": [
    "Verb",
@@ -2468,7 +2468,7 @@
   "set": "Morning",
   "qno": 98,
   "part": "IV",
-  "context": "Directions ; Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that’s just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
+  "context": "Directions : Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that’s just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
   "question": "How did the writer feel initially when he started making his car ?",
   "options": [
    "Sad that he was unable to find suitable things to make the car",
@@ -2496,9 +2496,9 @@
   "context": "Directions : Read the autobiographical story given below and answer the questions that follow\nby selecting the correct/most appropriate options.\n1. Let me tell you about a young boy who made a model car all on his own. The boy is me. Six\nyears ago when I was just 11 and the car was small and simple but in my imagination it was a\nhigh-speed, Formula-1 racing car, speeding along the race track.\n2. It was during the summer holidays and workmen were building a new driveway and garage\nbeside our house. While watching the workmen I had an idea. I'd build a car to drive into the\ngarage in celebration of the new addition to our home. I told my mother and drew up\ncomplicated plans but I couldn’t find the right material. So I gave up and spent a miserable\ncouple of days doing nothing. My mother noticed that I'd stopped working and asked me why.\nShe suggested that maybe I should change my plans to fit the material I had, rather than give\nup.\n3. And that’s just what I did. I found pieces of wood in my father’s workshop and made my car\nfrom anything that was lying around the house. I found a small engine from a toy plane of mine,\nI added that. The power came from a battery attached with some wire I found in a cupboard.\n4. By the time the garage was finished, so was my car. I called my family outside the house,\nconnected the wires, started the engine and placed the car on the driveway. It was fast and I\nhad to run to the garage to rescue it before it crashed into the new door. My family clapped and\nI smiled proudly. Thanks to my mother, I learnt the value of seeing a project through to its end.\nSoon I was making plans for my next project: a helicopter !",
   "question": "Read these statements carefully and arrange them in proper sequence as suggested in the\ntext :\n(A) Family was called outside the house\n(B) Car ran fast and was stopped before it crashed into the door\n(C) The garage and car were completed\n(D) Engine started after wires were connected",
   "options": [
-   "(B) (A) (P) (C)",
+   "(B) (A) (D) (C)",
    "(C) (A) (D) (B)",
-   "(A) (B) (C)",
+   "(A) (B) (C) (D)",
    "(D) (A) (C) (B)"
   ],
   "flags": [],
@@ -2545,7 +2545,7 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nLife is but a stopping place, a pause in what's to be,\nA resting place along the road, to sweet eternity.\nWe all have different journeys,\nDifferent paths along the way,\nWe all were meant to learn some things\nBut never meant to stay.\nOur destination is a place, far greater than we know,\nFor some the journey is quicker, for some it’s slow.\nAnd when the journey finally ends,\nWe claim a great reward\nAnd find an everlasting peace,\nTogether with the lord.",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nLife is but a stopping place, a pause in what's to be,\nA resting place along the road, to sweet eternity.\nWe all have different journeys,\nDifferent paths along the way,\nWe all were meant to learn some things\nBut never meant to stay.\nOur destination is a place, far greater than we know,\nFor some the journey is quicker, for some it’s slow.\nAnd when the journey finally ends,\nWe claim a great reward\nAnd find an everlasting peace,\nTogether with the lord.",
   "question": "In the expression ‘Life is but a stopping place’, the figure of speech used is a",
   "options": [
    "Metaphor",
@@ -2572,8 +2572,8 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nLife is but a stopping place, a pause in what's to be,\nA resting place along the road, to sweet eternity.\nWe all have different journeys,\nDifferent paths along the way,\nWe all were meant to learn some things\nBut never meant to stay.\nOur destination is a place, far greater than we know,\nFor some the journey is quicker, for some it’s slow.\nAnd when the journey finally ends,\nWe claim a great reward\nAnd find an everlasting peace,\nTogether with the lord.\nWhich of the following statements is incorrect ?\n(A) The pace of life’s journey is not the same for all.\n(B) We all follow the same path to eternity.\n(C) Life is a resting place along the road.",
-  "question": "(D) We all find everlasting peace and the Lord.",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nLife is but a stopping place, a pause in what's to be,\nA resting place along the road, to sweet eternity.\nWe all have different journeys,\nDifferent paths along the way,\nWe all were meant to learn some things\nBut never meant to stay.\nOur destination is a place, far greater than we know,\nFor some the journey is quicker, for some it’s slow.\nAnd when the journey finally ends,\nWe claim a great reward\nAnd find an everlasting peace,\nTogether with the lord.",
+  "question": "Which of the following statements is incorrect ?\n(A) The pace of life’s journey is not the same for all.\n(B) We all follow the same path to eternity.\n(C) Life is a resting place along the road.\n(D) We all find everlasting peace and the Lord.",
   "options": [
    "(C)",
    "(B)",
@@ -2597,8 +2597,8 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nLife is but a stopping place, a pause in what's to be,\nA resting place along the road, to sweet eternity.\nWe all have different journeys,\nDifferent paths along the way,\nWe all were meant to learn some things\nBut never meant to stay.\nOur destination is a place, far greater than we know,\nFor some the journey is quicker, for some it’s slow.\nAnd when the journey finally ends,\nWe claim a great reward\nAnd find an everlasting peace,\nTogether with the lord.\nRead the following statements :\n(A) Life in this world is for permanent stay.",
-  "question": "(B) Life is just a stopping place on the road to eternity.",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nLife is but a stopping place, a pause in what's to be,\nA resting place along the road, to sweet eternity.\nWe all have different journeys,\nDifferent paths along the way,\nWe all were meant to learn some things\nBut never meant to stay.\nOur destination is a place, far greater than we know,\nFor some the journey is quicker, for some it’s slow.\nAnd when the journey finally ends,\nWe claim a great reward\nAnd find an everlasting peace,\nTogether with the lord.",
+  "question": "Read the following statements :\n(A) Life in this world is for permanent stay.\n(B) Life is just a stopping place on the road to eternity.",
   "options": [
    "Both (A) and (B) are correct",
    "(A) is correct and (B) is incorrect",
@@ -2649,7 +2649,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nLife is but a stopping place, a pause in what's to be,\nA resting place along the road, to sweet eternity.\nWe all have different journeys,\nDifferent paths along the way,\nWe all were meant to learn some things\nBut never meant to stay.\nOur destination is a place, far greater than we know,\nFor some the journey is quicker, for some it’s slow.\nAnd when the journey finally ends,\nWe claim a great reward\nAnd find an everlasting peace,\nTogether with the lord.",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nLife is but a stopping place, a pause in what's to be,\nA resting place along the road, to sweet eternity.\nWe all have different journeys,\nDifferent paths along the way,\nWe all were meant to learn some things\nBut never meant to stay.\nOur destination is a place, far greater than we know,\nFor some the journey is quicker, for some it’s slow.\nAnd when the journey finally ends,\nWe claim a great reward\nAnd find an everlasting peace,\nTogether with the lord.",
   "question": "Which journey is the poet referring to in line 9 ?",
   "options": [
    "A quick journey",

@@ -114,7 +114,7 @@
    "constructed by the child rather than being passed passively from the environment.",
    "innate and given rather than acquired through interactions.",
    "co-constructed in interactions with more knowledgeable others.",
-   "a visible behavioural change that can be measured with reliability. ¡"
+   "a visible behavioural change that can be measured with reliability."
   ],
   "flags": [],
   "source": "layout",
@@ -489,7 +489,7 @@
    "concrete operational stage; algebra and calculus",
    "concrete operational stage; conservation and seriation",
    "formal operational stage; algebra and calculus",
-   "formal operational stage; conservation and seriation ¡"
+   "formal operational stage; conservation and seriation"
   ],
   "flags": [],
   "source": "layout",
@@ -948,7 +948,7 @@
    "Vygotsky",
    "Piaget",
    "Bruner",
-   "Van Hieles __________"
+   "Van Hieles"
   ],
   "flags": [],
   "source": "layout",
@@ -1096,7 +1096,7 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "A student was given the following problem on percentage to solve,\n“Find the percentage of decrease if the population of a city decreased from 28,000 to 26,500.”\nShe wrote the following solution,\nOriginal population = 28,000; New population = 26,500\n26,500\n% decrease = × 100% = 94.6%\n28,000\nWhich of the following is most appropriate with respect to the response of the student ?",
+  "question": "A student was given the following problem on percentage to solve,\n“Find the percentage of decrease if the population of a city decreased from 28,000 to 26,500.”\nShe wrote the following solution,\nOriginal population = 28,000; New population = 26,500\n% decrease = (26,500/28,000) × 100% = 94.6%\nWhich of the following is most appropriate with respect to the response of the student ?",
   "options": [
    "Student is able to understand the concept of percentage but is not able to understand percentage of which quantity is to be found.",
    "Student has solved the question correctly but has used wrong symbols in solution.",
@@ -1889,7 +1889,7 @@
   "qno": 75,
   "part": "II",
   "context": null,
-  "question": "Consider the test item given below and match the following :\nColumn - A Column - B\nUnit of force Joule\nSymbol of iron HCl\nFormula of hydrochloric acid Ag\nUnit of work\nSymbol of silver Calorie\nSymbol of battery Fe\nNewton\nWhich of the following is not a reason that can be given to justify that the item is poorly\nconstructed ?",
+  "question": "Consider the test item given below and match the following :\nColumn - A : Unit of force ; Symbol of iron ; Formula of hydrochloric acid ; Unit of work ; Symbol of silver ; Symbol of battery\nColumn - B : Joule ; HCl ; Ag ; Calorie ; Fe ; Newton ; (symbol of battery)\nWhich of the following is not a reason that can be given to justify that the item is poorly constructed ?",
   "options": [
    "For an entry in column A there are at the most two plausible entries in column B",
    "There are unequal entries in column A and B",
@@ -2139,7 +2139,7 @@
   "qno": 85,
   "part": "II",
   "context": null,
-  "question": "Which of the following plant disease(s) are caused by bacteria ?\n(a) Rust of wheat (b) Citrus tanker (c) Yellow vein mosaic of bhindi",
+  "question": "Which of the following plant disease(s) are caused by bacteria ?\n(a) Rust of wheat (b) Citrus canker (c) Yellow vein mosaic of bhindi",
   "options": [
    "(a) and (b)",
    "Only (b)",
@@ -2322,7 +2322,7 @@
    "(a), (b) and (c)",
    "(b), (c) and (d)",
    "(a), (b) and (d)",
-   "(a), (b), (c) and (d) __________"
+   "(a), (b), (c) and (d)"
   ],
   "flags": [],
   "source": "layout",
@@ -2547,7 +2547,7 @@
    "Pandita Ramabai",
    "Veerasalingam Pantulu",
    "Tarabai Shinde",
-   "E.V. Ramaswamy Naicker (Periyar) “Sò"
+   "E.V. Ramaswamy Naicker (Periyar)"
   ],
   "flags": [],
   "source": "layout",
@@ -2620,7 +2620,7 @@
   "question": "Which of following two gases make up the bulk of the Atmosphere ?",
   "options": [
    "Nitrogen and Hydrogen",
-   "Carbondioxide and Oxygen",
+   "Carbon dioxide and Oxygen",
    "Nitrogen and Oxygen",
    "Ozone and Helium"
   ],
@@ -2872,7 +2872,7 @@
    "Kings and queens",
    "Scholars and poets",
    "Ordinary men and women",
-   "Soldiers and military generals “"
+   "Soldiers and military generals"
   ],
   "flags": [],
   "source": "layout",

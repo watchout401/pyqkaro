@@ -1966,7 +1966,7 @@
   "qno": 80,
   "part": "II",
   "context": null,
-  "question": "There are two columns, Column—A\nand Column—B :\nColumn—A Column—B\n(a) (i) Dead plant and\nCanopy\nanimal tissues\n(b) Decomposers (ii) A wild animal\n(c) (iii) Microorganism\nHumus\n(d) (iv) Branches of tall\nPorcupine\ntree\nWhich one of the following is the\ncorrect sequence of Column—B for the\ngiven sequence of Column—A?",
+  "question": "There are two columns, Column—A and Column—B :\nColumn—A :\n(a) Canopy\n(b) Decomposers\n(c) Humus\n(d) Porcupine\nColumn—B :\n(i) Dead plant and animal tissues\n(ii) A wild animal\n(iii) Microorganism\n(iv) Branches of tall tree\nWhich one of the following is the correct sequence of Column—B for the given sequence of Column—A?",
   "options": [
    "(i), (ii), (iii), (iv)",
    "(i), (iii), (ii), (iv)",
@@ -2996,7 +2996,7 @@
   "question": "Who among the following elects the\nRajya Sabha Members?",
   "options": [
    "Voters in Assembly Constituencies",
-   "Voters in Parliamentary Constitu- encies",
+   "Voters in Parliamentary Constituencies",
    "Lok Sabha Members",
    "Members of Legislative Assemblies (MLAs)"
   ],
@@ -3043,7 +3043,7 @@
   "qno": 63,
   "part": "III",
   "context": null,
-  "question": "How many Parliamentary Constitu-\nencies are reserved for the Scheduled\nCastes?",
+  "question": "How many Parliamentary Constituencies are reserved for the Scheduled\nCastes?",
   "options": [
    "48",
    "84",
@@ -3068,7 +3068,7 @@
   "qno": 64,
   "part": "III",
   "context": null,
-  "question": "Which one of the following Funda-\nmental Rights is violated due to\npractice of untouchability in India?",
+  "question": "Which one of the following Fundamental Rights is violated due to\npractice of untouchability in India?",
   "options": [
    "Right to Equality",
    "Right to Freedom",
@@ -3093,7 +3093,7 @@
   "qno": 65,
   "part": "III",
   "context": null,
-  "question": "As per the Constitution of India, which\none of the following is not a Funda-\nmental Right?",
+  "question": "As per the Constitution of India, which\none of the following is not a Fundamental Right?",
   "options": [
    "Right to Education",
    "Right against Exploitation",
@@ -3718,7 +3718,7 @@
   "qno": 90,
   "part": "III",
   "context": null,
-  "question": "Which one of the following organiza-\ntions believes in Upanishads?",
+  "question": "Which one of the following organizations believes in Upanishads?",
   "options": [
    "Brahma Samaj",
    "Ramakrishna Mission",
@@ -4095,7 +4095,7 @@
   "qno": 114,
   "part": "IV",
   "context": null,
-  "question": "Grammar-translation 117.\nmethod is\nbasically used to teach—",
+  "question": "Grammar-translation\nmethod is\nbasically used to teach—",
   "options": [
    "grammar",
    "foreign language",
@@ -4251,10 +4251,10 @@
   "context": "Directions : Read the passage given\nbelow and answer the questions that\nfollow (Q. Nos. 121 to 129) by selecting the\ncorrect/most appropriate options.\nThe strength of Indian democracy lies in its\ntradition, in the fusion of the ideas of\ndemocracy and national independence which\nwas characteristic of the Indian national\nmovement long before independence.\nAlthough the British retained supreme\nauthority over India until 1947, the\nprovincial elections of 1937 provided real\nexercise in democratic practice before\nnational independence. During the Pacific\nWar, India was not overrun or seriously\ninvaded by the Japanese and after the War\nwas over, the transfer of power to a\ngovernment of the Indian Congress Party\nwas a peaceful one as far as Britain was\nconcerned. By 1947, ‘Indianization’ had\nalready gone far in the Indian Civil Service\nand army, so that the new government could\nstart with effective instruments of central\ncontrol.\nAfter independence, however, India was faced\nwith two vast problems, the first, that of\nethnic diversity and the aspirations of sub-\nnationalities. The Congress leadership was\nmore aware of the former problem than of the\nsecond; as a new political elite which had\nrebelled not only against the British Raj, but\nalso against India’s social order; they were\nconscious of the need to initiate economic\ndevelopment and undertake social reforms,\nbut as nationalists who had led a struggle\nagainst alien rule on behalf of all parts of\nIndia, they took the cohesion of the Indian\nnation too much for granted and\nunderestimated the centrifugal forces of\nethnic division, which were bound to be\naccentuated rather than diminished as the\npopular masses were more and more drawn\ninto politics. The Congress Party was\noriginally opposed to the idea of recognizing\nany division of India on a linguistic basis and\npreferred to retain the old provinces of British\nIndia which often cut across linguistic\nboundaries; it was only in response to strong\npressures from below that the principle of\nlinguistic States was conceded as the basis of\na federal ‘Indian Union’. The rights granted to\nthe States created new problems for the\nCentral Government. The idea of making\nHindi the national language of a united India\nwas thwarted by the recalcitrance of the\nspeakers of other important Indian\nlanguages, and the autonomy of the States\nrendered central economic planning\nextremely difficult.\nLand reforms remained under the control of\nthe States and many large-scale economic\nprojects required a degree of cooperation\nbetween the Central Government and one or\nmore of the States which it was found\nimpossible to achieve. Coordination of\npolicies was difficult even when the Congress\nParty was in power both in the States and at\nthe Centre; when a Congress government in\nDelhi was confronted with non-Congress\nparties in office in the States, it became much\nharder.",
   "question": "Which one of the following statements\nis not true in the context of the\npassage?",
   "options": [
-   "The Congress Party was originally opposed to the idea of division States on linguistic basis.",
+   "The Congress Party was originally opposed to the idea of division of States on linguistic basis.",
    "Economic development and social reforms were initiated soon after independence.",
    "The political elite in India rebelled against the British Raj.",
-   "The Congress leadership was fully aware of the problems of ethnic diversity in India at the time independence."
+   "The Congress leadership was fully aware of the problems of ethnic diversity in India at the time of independence."
   ],
   "flags": [],
   "source": "bbox",
@@ -4277,7 +4277,7 @@
   "question": "Why was the linguistic reorganization\nof the States accepted?",
   "options": [
    "The States were not cooperating with the Central Government.",
-   "Non-Congress governments the States demanded such reorganization of the States.",
+   "Non-Congress governments in the States demanded such a reorganization of the States.",
    "No common national language could be emerged.",
    "Strong pressures from the States were exerted on the Central Government to create such States."
   ],
@@ -4303,7 +4303,7 @@
   "options": [
    "Japan had friendly relations with Britain",
    "Japan was interested in India’s freedom",
-   "Japan was skeptical about success in War",
+   "Japan was skeptical about its success in War",
    "None of the above"
   ],
   "flags": [],
@@ -4476,7 +4476,7 @@
   "qno": 143,
   "part": "V",
   "context": null,
-  "question": "Students are not organisms. Which 147.\none of the following methods sees\nthem as a whole person?",
+  "question": "Students are not organisms. Which\none of the following methods sees\nthem as a whole person?",
   "options": [
    "CLT",
    "SLT",

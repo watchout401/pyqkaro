@@ -390,7 +390,7 @@
    "Hypothetical logical reasoning",
    "Object permanence",
    "Symbolic thinking",
-   "Conservation ¡"
+   "Conservation"
   ],
   "flags": [],
   "source": "layout",
@@ -1979,7 +1979,7 @@
   "qno": 78,
   "part": "III",
   "context": null,
-  "question": "Choose the correctly matched pair(s).\nLanguage Where it is spoken (State)\n(a) Malayalam (i) Goa\n(b) Konkani (ii) Kerala\n(c) Marathi (iii) Jharkhand\n(d) Gujarati (iv) Karnataka\n(e) Kannada (v) Maharashtra\n(f) Kuduk (vi) Gujarat",
+  "question": "Choose the correctly matched pair(s).\nLanguage :\n(a) Malayalam\n(b) Konkani\n(c) Marathi\n(d) Gujarati\n(e) Kannada\n(f) Kuduk\nWhere it is spoken (State) :\n(i) Goa\n(ii) Kerala\n(iii) Jharkhand\n(iv) Karnataka\n(v) Maharashtra\n(vi) Gujarat",
   "options": [
    "(a)-(ii), (b)-(i), (c)-(v), (d)-(vi), (e)-(iv), (f)-(iii)",
    "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv), (e)-(vi), (f)-(v)",
@@ -2004,7 +2004,7 @@
   "qno": 79,
   "part": "III",
   "context": null,
-  "question": "Consider the following Statements (A) and (B).\nStatement (A) : Animals whose ears you can see have hair on their body. These animals give\nbirth to young ones.\nStatement (B) : Animals, whose ears you cannot see and they donot have hair on their body, lay\neggs.\nSelect the correct code from the following.",
+  "question": "Consider the following Statements (A) and (B).\nStatement (A) : Animals whose ears you can see have hair on their body. These animals give\nbirth to young ones.\nStatement (B) : Animals, whose ears you cannot see and they do not have hair on their body, lay\neggs.\nSelect the correct code from the following.",
   "options": [
    "(A) and (B) both are wrong",
    "(A) is correct but (B) is wrong",
@@ -2229,7 +2229,7 @@
   "qno": 88,
   "part": "III",
   "context": null,
-  "question": "Read the following Assertion and its Reason and choose the correct answer.\nAssertion (A) : Without worker-bee, there would be neither beehieve nor any nectar collection.\nReason (R) : The male bees have very special role as workers.",
+  "question": "Read the following Assertion and its Reason and choose the correct answer.\nAssertion (A) : Without worker-bee, there would be neither beehive nor any nectar collection.\nReason (R) : The male bees have very special role as workers.",
   "options": [
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
    "(A) is true but (R) is false.",

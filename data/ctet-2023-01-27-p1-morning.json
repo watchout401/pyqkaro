@@ -9,7 +9,7 @@
   "qno": 1,
   "part": "I",
   "context": null,
-  "question": "Holding a pencil is an example of _____ skill while kicking a football is an example of\nskill.",
+  "question": "Holding a pencil is an example of _____ skill while kicking a football is an example of _____ skill.",
   "options": [
    "fine motor, gross motor",
    "social, emotional",
@@ -159,7 +159,7 @@
   "qno": 7,
   "part": "I",
   "context": null,
-  "question": "Rajesh, a 3\" grade student was struggling to find solution of a problem. Seeing this his teacher\nprovided him some cues following which he could find the solution. In Lev Vygotsky’s terms\nteacher's scaffolding helped Rajesh to achieve _____ .",
+  "question": "Rajesh, a 3rd grade student was struggling to find solution of a problem. Seeing this his teacher\nprovided him some cues following which he could find the solution. In Lev Vygotsky’s terms\nteacher's scaffolding helped Rajesh to achieve _____ .",
   "options": [
    "egocentrism",
    "irreversible thinking",
@@ -209,7 +209,7 @@
   "qno": 9,
   "part": "I",
   "context": null,
-  "question": "Learning by doing, discovery learning and collaborative learning are characteristics of a\nclassroom.",
+  "question": "Learning by doing, discovery learning and collaborative learning are characteristics of a _____ classroom.",
   "options": [
    "Behaviouristic",
    "Progressive",
@@ -234,7 +234,7 @@
   "qno": 10,
   "part": "I",
   "context": null,
-  "question": "Radhika is a sportsperson as well as a good dancer. According to Howard Gardner, she has\ntype of intelligence.",
+  "question": "Radhika is a sportsperson as well as a good dancer. According to Howard Gardner, she has _____ type of intelligence.",
   "options": [
    "intrapersonal",
    "linguistic",
@@ -434,7 +434,7 @@
   "qno": 18,
   "part": "I",
   "context": null,
-  "question": "Students having dyslexia face direct challenge in\ndirect challenge in",
+  "question": "Students having dyslexia face direct challenge in _____ while students having dyscalculia face direct challenge in _____ .",
   "options": [
    "reading and writing, manipulating numbers",
    "manipulating numbers, spelling words",
@@ -1196,7 +1196,7 @@
   "options": [
    "Learners would develop number facts by themselves",
    "Learners would learn the names of geometrical shapes",
-   "Learners would be able identify the unit of repeat in the pattern",
+   "Learners would be able to identify the unit of repeat in the pattern",
    "Learners would be able to appreciate the need of standard units of measurement"
   ],
   "flags": [],
@@ -1242,7 +1242,7 @@
   "qno": 50,
   "part": "II",
   "context": null,
-  "question": "A teacher gave the following word problem in her class :\n“For a school picnic 12 children can be accommodated in a car. How many cars are required if\n78 children are going on the school picnic ?’’ One of the students came up with 6-5 as the\nanswer.\nWhich of the following is most appropriate for the above situation ?",
+  "question": "A teacher gave the following word problem in her class :\n“For a school picnic 12 children can be accommodated in a car. How many cars are required if\n78 children are going on the school picnic ?’’ One of the students came up with 6.5 as the\nanswer.\nWhich of the following is most appropriate for the above situation ?",
   "options": [
    "The answer given by the student is correct",
    "The teacher can use this situation to introduce the concept of rounding off and its significance in daily life.",
@@ -1347,7 +1347,7 @@
   "question": "Ms. Harshdeep, a primary grade mathematics teacher wants to strengthen pre-number\nconcepts in her learners. She explains 1 is contained in 2, 1 and 2 are contained in 3, 1, 2 and\n3 are contained in 4 and so on so forth. Which pre-number concept is she focusing upon ?",
   "options": [
    "One-to-one correspondence",
-   "Hierachichal Inclusion",
+   "Hierarchical Inclusion",
    "Counting",
    "Conservation"
   ],
@@ -1524,7 +1524,7 @@
    "A and C",
    "B and C",
    "A and D",
-   "B andD"
+   "B and D"
   ],
   "flags": [],
   "section": "Environmental Studies",
@@ -1544,12 +1544,12 @@
   "qno": 62,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements regarding Baolis (Stepwells) :\nA. These are found mainly in rain parched areas.\nB. These are the traditional system of storing and conserving rainwater.\nC. These are used as a community resource.\nD. Instepwells the steps go down several storeys deep but nobody was allowed\nto go down the steps to reach the water.\nThe correct statements are :",
+  "question": "Consider the following statements regarding Baolis (Stepwells) :\nA. These are found mainly in rain parched areas.\nB. These are the traditional system of storing and conserving rainwater.\nC. These are used as a community resource.\nD. In stepwells the steps go down several storeys deep but nobody was allowed\nto go down the steps to reach the water.\nThe correct statements are :",
   "options": [
    "A and C only",
    "A and D only",
-   "B, C andD",
-   "A, Band C"
+   "B, C and D",
+   "A, B and C"
   ],
   "flags": [],
   "section": "Environmental Studies",
@@ -1624,7 +1624,7 @@
   "question": "Consider the following statements regarding beekeeping in Bihar :\nA. The best period to start beekeeping is April to June.\nB. Every beehive has one queen that lays eggs.\nC. There are only a few males in the hive. They perform special role as workers\nand also make the hives.\nD. Female bees fly around flowers in search of nectar. They collect nectar from\nflowers for honey.\nThe correct statements are :",
   "options": [
    "A, B and C",
-   "B, C andD",
+   "B, C and D",
    "B and D only",
    "A and C only"
   ],
@@ -1900,8 +1900,8 @@
   "context": null,
   "question": "An EVS teacher explains to his students “Snake has no ears so it cannot hear Sapera’s been.”\nWhich of the following statements explains the process skill involved in this ?\nA. Expressing natural curiosity about the environment.\nB. Establishing the cause and effect relationship.\nC. Exhibiting appreciation towards animal diversity.\nD. Making generalisation based on observation.",
   "options": [
-   "B andD",
-   "AandB",
+   "B and D",
+   "A and B",
    "B and C",
    "C and D"
   ],
@@ -2027,10 +2027,10 @@
   "context": null,
   "question": "In primary classes, for teaching EVS, which of the following is essential ?\nA. Well-equipped lab\nB. A resource room\nC. Local resources\nD. Experiments using easily available material",
   "options": [
-   "AandB",
-   "B andC",
-   "C andD",
-   "A andD"
+   "A and B",
+   "B and C",
+   "C and D",
+   "A and D"
   ],
   "flags": [
    "ocr-options"
@@ -2130,9 +2130,9 @@
   "question": "Indira is finding it difficult to understand that medicine for snake bite is made from snake's\npoison. Which of the following method should Indira’s teacher use to help her understand\nbetter ?\nA. Inviting a doctor for a talk on “How snake bite is cured ?”\nB. Inviting a Sapera (Snake charmer) for explaining ‘'How medicine is made from\nsnake's poison ?””\nC. Anexplanation of the process by the teacher.\nD. A video presentation of the process how medicine is prepared from snake’s\npoison.",
   "options": [
    "A and D",
-   "B andC",
-   "A andB",
-   "B andD"
+   "B and C",
+   "A and B",
+   "B and D"
   ],
   "flags": [
    "ocr-options"
@@ -2256,10 +2256,10 @@
   "context": null,
   "question": "The-content in EVS textbooks should\nA. give written information to students\nB. provide opportunities to question and explore\nC. discourage rote memorisation\nD. avoid definitions and detailed description",
   "options": [
-   "A, Band C",
-   "B andC",
-   "A, C andD",
-   "B, CandD"
+   "A, B and C",
+   "B and C",
+   "A, C and D",
+   "B, C and D"
   ],
   "flags": [
    "ocr-options"
@@ -2332,8 +2332,8 @@
   "set": "Morning",
   "qno": 93,
   "part": "IV",
-  "context": "Directions : Read the following passage and answer the questions that follow :\n1. In Spain, children and their families ride bikes to school in large groups. The programme is\ncalled ‘bicibus’. In Barcelona, the programme started recently with only five children and grew\nquickly to hundreds of riders. The path it follows is always posted ahead of time so everyone\nknows where to join.\n2. Instead of riding in bike lanes or on sidewalks, the ‘bicibus’ takes over the entire street. The\ncommuting time of bikers takes about twenty-five minutes. And with the ever-growing cycling\nand skating trend by kids taking part in this bike bus culture, the local police are helping them\nby stopping traffic. For this, the policemen ride in front of the bicibus as well as behind it.\n3. This further makes the parents satisfied that with the additional security, their children will\ncommute safely to school. With music playing and bike bells ringing, the bicibus feels like a\nparty. Parents are hoping that the bicibus will help change ideas about how people can get\naround in the city. They want the city to create wider, kid-friendly bike lanes that are separate\nfrom car traffic. They point out that bicibus also helps cut down on pollution.\n4. Recently, pictures and videos of the bicibus got a lot of attention on social media sites. Many\npeople pointed out what a simple idea it is and how easy it is to get started. Already some\nother areas in Barcelona are also organizing bike buses.\nRead the following statements :\n(A) Bicibus culture in Spain is very old and popular.",
-  "question": "(B) Bicibus is gaining much popularity day-by-day.",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. In Spain, children and their families ride bikes to school in large groups. The programme is\ncalled ‘bicibus’. In Barcelona, the programme started recently with only five children and grew\nquickly to hundreds of riders. The path it follows is always posted ahead of time so everyone\nknows where to join.\n2. Instead of riding in bike lanes or on sidewalks, the ‘bicibus’ takes over the entire street. The\ncommuting time of bikers takes about twenty-five minutes. And with the ever-growing cycling\nand skating trend by kids taking part in this bike bus culture, the local police are helping them\nby stopping traffic. For this, the policemen ride in front of the bicibus as well as behind it.\n3. This further makes the parents satisfied that with the additional security, their children will\ncommute safely to school. With music playing and bike bells ringing, the bicibus feels like a\nparty. Parents are hoping that the bicibus will help change ideas about how people can get\naround in the city. They want the city to create wider, kid-friendly bike lanes that are separate\nfrom car traffic. They point out that bicibus also helps cut down on pollution.\n4. Recently, pictures and videos of the bicibus got a lot of attention on social media sites. Many\npeople pointed out what a simple idea it is and how easy it is to get started. Already some\nother areas in Barcelona are also organizing bike buses.",
+  "question": "Read the following statements :\n(A) Bicibus culture in Spain is very old and popular.\n(B) Bicibus is gaining much popularity day-by-day.",
   "options": [
    "(A) is false and (B) is true",
    "(A) is true and (B) is false",
@@ -2974,7 +2974,7 @@
   "qno": 118,
   "part": "IV",
   "context": null,
-  "question": "Chomsky proposed that humans are equipped with\nproduce language.",
+  "question": "Chomsky proposed that humans are equipped with _____ that enables a child to acquire and produce language.",
   "options": [
    "Language Acquisition Device",
    "Universal Grammar",
@@ -3024,7 +3024,7 @@
   "qno": 120,
   "part": "IV",
   "context": null,
-  "question": "Atwelve-year-old child enjoys using puns. This enjoyment indicates that she has :",
+  "question": "A twelve-year-old child enjoys using puns. This enjoyment indicates that she has :",
   "options": [
    "Metalinguistic awareness",
    "Semantic slanting",

@@ -691,8 +691,8 @@
   "question": "When presented with Heinz’s dilemma, Arunima reasons : “The law wasn’t set up for these\ncircumstances. Taking the drug in this situation isn’t really right, but it’s justified.”\nWhich stage of moral development is Arunima according to the theory of Lawrence Kohlberg ?",
   "options": [
    "Social concern and conscience",
-   "Morality of contrast, of individual rights and of democratically",
-   "Orientation towards punishment and obedience accepted law",
+   "Morality of contract, of individual rights and of democratically accepted law",
+   "Orientation towards punishment and obedience",
    "Instrumental purpose and exchange"
   ],
   "flags": [],
@@ -1078,7 +1078,7 @@
    "(c) → (a) → (d) → (b)",
    "(b) → (c) → (a) → (d)",
    "(c) → (d) → (a) → (b)",
-   "(b) → (c) → (d) → (a) ’"
+   "(b) → (c) → (d) → (a)"
   ],
   "flags": [
    "needs-visual"
@@ -2117,7 +2117,7 @@
   "question": "Read the following Assertion (A) and Reason (R) and choose the correct option.\nAssertion (A) : People can easily float on the surface of water of Dead Sea even if they do not\nknow to swim.\nReason (R) : Dead Sea has 300 gm of salt in one litre of water making it, the sea having highest\nsalt concentration.",
   "options": [
    "Both (A) and (R) are true and (R) explains (A).",
-   "Both (A) and (R) are true but (R) dose not explain (A).",
+   "Both (A) and (R) are true but (R) does not explain (A).",
    "(A) is true but (R) is false.",
    "(A) is false but (R) is true."
   ],

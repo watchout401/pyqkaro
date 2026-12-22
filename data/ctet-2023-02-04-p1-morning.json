@@ -34,7 +34,7 @@
   "qno": 2,
   "part": "I",
   "context": null,
-  "question": "Human capabilities such as — intelligence, problem-solving and critical thinking come directly\nunder purview of _____ domain of development.",
+  "question": "Human capabilities such as intelligence, problem-solving and critical thinking come directly\nunder purview of _____ domain of development.",
   "options": [
    "Physical",
    "Emotional",
@@ -588,7 +588,7 @@
   "qno": 24,
   "part": "I",
   "context": null,
-  "question": "To become effective problem-solvers a teacher should discourage use of\namong\nlearners.",
+  "question": "To become effective problem-solvers a teacher should discourage use of _____ among\nlearners.",
   "options": [
    "response sets",
    "algorithms",
@@ -613,7 +613,7 @@
   "qno": 25,
   "part": "I",
   "context": null,
-  "question": "Which discussing the sources of water, Rani responds that ‘tap’ and ‘shower are the main\nsources of water. Her response represents",
+  "question": "While discussing the sources of water, Rani responds that ‘tap’ and ‘shower’ are the main\nsources of water. Her response represents",
   "options": [
    "her understanding formed on basis of her experience",
    "her low interpersonal and intrapersonal intelligence",
@@ -1043,7 +1043,7 @@
   "qno": 42,
   "part": "II",
   "context": null,
-  "question": "The number of square titles each of side 45 cm required to tile a floor 6.75 m long and 4.5 m\nwide is",
+  "question": "The number of square tiles each of side 45 cm required to tile a floor 6.75 m long and 4.5 m\nwide is",
   "options": [
    "120",
    "140",
@@ -1093,7 +1093,7 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "The following table shows the number of vehicles sold by a dealer in 5 months :\nMonth _____ No. of vehicles sold\nJanuary _____ 225\nFebruary _____ 318\nMarch _____ 272\nApril _____ 180\nMay _____ 178\nTotal number of vehicles sold by the dealer in January and March is less than the total number\nof vehicles sold in February, April and May by",
+  "question": "The following table shows the number of vehicles sold by a dealer in 5 months :\nMonth : No. of vehicles sold\nJanuary : 225\nFebruary : 318\nMarch : 272\nApril : 180\nMay : 178\nTotal number of vehicles sold by the dealer in January and March is less than the total number of vehicles sold in February, April and May by",
   "options": [
    "178",
    "179",
@@ -1118,7 +1118,7 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "Observe the following pattern :\n1+2=3\n3+3=6\n6+5=11\n114+7= 18\n18+11=29\n29+ 13=42\n42+x=y\nWhat is the value of (x + y) ?",
+  "question": "Observe the following pattern :\n1+2=3\n3+3=6\n6+5=11\n11+7= 18\n18+11=29\n29+ 13=42\n42+x=y\nWhat is the value of (x + y) ?",
   "options": [
    "72",
    "76",
@@ -1193,7 +1193,7 @@
   "qno": 48,
   "part": "II",
   "context": null,
-  "question": "A Class-lll student solves the problem of addition in the following way :\n5128 + 2707 = 78215\nWhich is the most appropriate strategy to help the student to identify his/her error ?",
+  "question": "A Class-III student solves the problem of addition in the following way :\n5128 + 2707 = 78215\nWhich is the most appropriate strategy to help the student to identify his/her error ?",
   "options": [
    "Ask the student to check the answer with his peers",
    "Ask the student to use approximation to find the sum and compare his answer",
@@ -1547,10 +1547,10 @@
   "context": null,
   "question": "Consider the following statements about the “Jhoom Farming” practised in the forests of\nMizoram.\nA. After cutting one crop the land is left as it is and nothing is grown there for\nsome years.\nB. The bamboo or weeds which grow on that land are cut and burnt.\nC. The land is then ploughed deeply before sowing the seeds.\nD. Chemical fertilizers and pesticides are used as per need.\nE. In one farm different types of crops like maize, rice, chillies and vegetables\nare grown.\nThe correct statements are",
   "options": [
-   "A, Bandc",
-   "B,C andD",
-   "C, DandE",
-   "A, BandE"
+   "A, B and C",
+   "B, C and D",
+   "C, D and E",
+   "A, B and E"
   ],
   "flags": [
    "ocr-options"
@@ -1701,7 +1701,7 @@
   "qno": 68,
   "part": "III",
   "context": null,
-  "question": "Select from the following a pair diseases spread/caused due to mosquitoes.",
+  "question": "Select from the following a pair of diseases spread/caused due to mosquitoes.",
   "options": [
    "Malaria and Typhoid",
    "Chikungunya and Dengue",
@@ -1801,7 +1801,7 @@
   "qno": 72,
   "part": "III",
   "context": null,
-  "question": "A train departed from Bhiwandi Raod Railway Station on 22nd November, 2022 at 20:30 hours\nand reached Nagercoil railway station on 24th November, 2022 at 03:00 hours. If the distance\ncovered by the train between these two railway stations is 1877 kilometres, the average speed\nof the train is (close to)",
+  "question": "A train departed from Bhiwandi Road Railway Station on 22nd November, 2022 at 20:30 hours\nand reached Nagercoil railway station on 24th November, 2022 at 03:00 hours. If the distance\ncovered by the train between these two railway stations is 1877 kilometres, the average speed\nof the train is (close to)",
   "options": [
    "58 km/h",
    "59 km/h",
@@ -1954,9 +1954,9 @@
   "question": "What can an EVS teacher do to make students aware about environment and develop a\nperspective for environment ?\nA. Teacher will tell about limited availability of biological and physical resources\nfor making objects of daily life.\nC. Teacher will tell about the effect of human behaviour on flora and fauna\naround them.\nC. Teacher will show national and international documentary films.\nD. Teacher will tell the importance of deforestation for industries.\nChoose the correct option :",
   "options": [
    "A, B and D",
-   "A, Band C",
-   "B, CandD",
-   "A,C andD"
+   "A, B and C",
+   "B, C and D",
+   "A, C and D"
   ],
   "flags": [
    "ocr-options"
@@ -2080,10 +2080,10 @@
   "context": null,
   "question": "Aditya, an EVS teacher sits with the students and they learn to make things from clay. One\nstudent who cannot sit down on the floor with other students, sits on a chair and learns from\nAditya and her classmates to make different things from clay. During this activity, Aditya talks\nto the children and encourages creativity. He asks students to use clay to create a scene of\ntheir choice. Each group comes with a different idea and a different scene. Through this he\nprovided opportunity\nA. to students to display their talent\nB. so that he can improve his competence\nC. to instill competitiveness in students",
   "options": [
-   "Bandc",
+   "B and C",
    "A, B and C",
    "A and C",
-   "A andB"
+   "A and B"
   ],
   "flags": [
    "ocr-options"
@@ -2279,7 +2279,7 @@
   "set": "Morning",
   "qno": 91,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19\" May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s lvy Cottage since 1980.",
+  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19th May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof’. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s Ivy Cottage since 1980.",
   "question": "The fact that Ruskin Bond was born in colonial India is evident from the",
   "options": [
    "month he was born in.",
@@ -2304,7 +2304,7 @@
   "set": "Morning",
   "qno": 92,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19\" May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s lvy Cottage since 1980.",
+  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19th May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof’. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s Ivy Cottage since 1980.",
   "question": "Ruskin’s father died in the year",
   "options": [
    "1934",
@@ -2329,7 +2329,7 @@
   "set": "Morning",
   "qno": 93,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19\" May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s lvy Cottage since 1980.",
+  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19th May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof’. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s Ivy Cottage since 1980.",
   "question": "Who is the odd one out from the list of writers that Ruskin loved ?",
   "options": [
    "Rudyard Kipling",
@@ -2354,7 +2354,7 @@
   "set": "Morning",
   "qno": 94,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19\" May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s lvy Cottage since 1980.",
+  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19th May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof’. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s Ivy Cottage since 1980.",
   "question": "Ruskin graduated from his school at the age of",
   "options": [
    "16",
@@ -2381,7 +2381,7 @@
   "set": "Morning",
   "qno": 95,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19\" May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s lvy Cottage since 1980.",
+  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19th May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof’. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s Ivy Cottage since 1980.",
   "question": "To ensure a better future, Ruskin",
   "options": [
    "went to study at Shimla.",
@@ -2406,7 +2406,7 @@
   "set": "Morning",
   "qno": 96,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19\" May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s lvy Cottage since 1980.",
+  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19th May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof’. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s Ivy Cottage since 1980.",
   "question": "His parents separated when he was young. The underlined word is a/an",
   "options": [
    "Adjective",
@@ -2433,7 +2433,7 @@
   "set": "Morning",
   "qno": 97,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19\" May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s lvy Cottage since 1980.",
+  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19th May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof’. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s Ivy Cottage since 1980.",
   "question": "‘There was no stopping him’ (para 6) means",
   "options": [
    "Ruskin became a voracious reader.",
@@ -2458,7 +2458,7 @@
   "set": "Morning",
   "qno": 98,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19\" May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s lvy Cottage since 1980.",
+  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19th May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof’. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s Ivy Cottage since 1980.",
   "question": "Find a word in the passage that means ‘inspired’ or ‘motivated’.",
   "options": [
    "Influenced",
@@ -2483,7 +2483,7 @@
   "set": "Morning",
   "qno": 99,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19\" May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s lvy Cottage since 1980.",
+  "context": "Directions : Read the passage given below and answer the questions that follow :\n1. Ruskin Bond is an award winning Indian author of British descent. He was born on 19th May,\n1934 in Kasauli, Punjab, British India, to a British couple, Edith Clarke and Aubrey Bond. His\nfather served with the Royal Air Force from 1939 to 1944.\n2. His parents separated when he was young and his mother soon remarried a Punjabi man\nnamed Hari. Ruskin was very close to his father who died of jaundice when Ruskin was 10\nyears old.\n3. He went to the Bishop Cotton School in Shimla, from where he graduated in 1950. He loved\nreading and was especially influenced by the works of T.E. Lawrence, Charles Dickens,\nCharlotte Bronte, and Rudyard Kipling.\n4. Soon he turned to writing as well and won several writing competitions in school including\nthe Irwin Divinity Prize and the Hailey Literature Prize. He wrote one of his first short stories\n‘Untouchable’ at the age of 16 in 1951.\n5. After graduating from high school he went to the UK in search of better prospects. While in\nLondon he began working on his first novel, ‘The Room on the Roof’. It won the John Llewellyn\nRhys Prize (1957), awarded to a British Commonwealth writer under 30.\n6. After that there was no stopping him, and by now he has to his credit over 500 short stories,\nessays and novels. His popular novel ‘The Blue Umbrella’ was made into a Hindi film of the\nsame name, which was awarded the National Film Award for Best Children’s Film in 2007. He\nis also the author of more than 50 books for children and a two-volume autobiography. He has\nbeen living with his adoptive family in Landour, Mussoorie’s Ivy Cottage since 1980.",
   "question": "‘Adoptive family’ in case of Ruskin means",
   "options": [
    "his parents had adopted a child.",

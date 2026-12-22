@@ -263,7 +263,7 @@
   "qno": 13,
   "part": "I",
   "context": null,
-  "question": "Assertion (A): It is important for middle school teachers to enable the students to look at the\nportrayal of gender stereotypes in the media critically.\nReason (R): = Media is an important socialising agency.\nChoose the correct option.",
+  "question": "Assertion (A): It is important for middle school teachers to enable the students to look at the\nportrayal of gender stereotypes in the media critically.\nReason (R) : Media is an important socialising agency.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -365,9 +365,9 @@
   "context": null,
   "question": "Teachers can encourage children to think creatively by -",
   "options": [
-   "asaking them to think of different ways to solve a problem.",
+   "asking them to think of different ways to solve a problem.",
    "asking them to memorize answers",
-   "asking recalls based questions",
+   "asking recall based questions",
    "asking them to focus on only one aspect of a problem"
   ],
   "flags": [],
@@ -390,7 +390,7 @@
   "context": null,
   "question": "To cater to diversity in a classroom the teachers should focus on -",
   "options": [
-   "Seggregation",
+   "Segregation",
    "Labelling",
    "Negative discrimination",
    "Equity"
@@ -438,7 +438,7 @@
   "qno": 20,
   "part": "I",
   "context": null,
-  "question": "Assertion (A) : It is important to provide appropriate materials such as manipulatives calculators\nand maths apps to students struggling with dyscalculia.\nReason (R): — Students having autism perform repetitive motor actions.\nChoose the correct option.",
+  "question": "Assertion (A) : It is important to provide appropriate materials such as manipulatives calculators\nand maths apps to students struggling with dyscalculia.\nReason (R) : Students having autism perform repetitive motor actions.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -563,12 +563,12 @@
   "qno": 26,
   "part": "I",
   "context": null,
-  "question": "Charu studies only to get passing marks in all the subjects and has no interest in any of the subjects.\nShe is -",
+  "question": "Which of the following is not an effective strategy for learning ?",
   "options": [
-   "Intrinsically motivated.",
-   "Failure accepting learner.",
-   "Mastery - oriented learner.",
-   "Failure avoiding learner."
+   "Meaningless recitation",
+   "Explaining to a peer",
+   "Self-questioning",
+   "Making concept maps"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -663,7 +663,7 @@
   "qno": 30,
   "part": "I",
   "context": null,
-  "question": "Meaningful learning of students at school is negatively influenced by _____ and positively\ninfluenced by",
+  "question": "Meaningful learning of students at school is negatively influenced by _____ and positively influenced by _____.",
   "options": [
    "Exclusionary practices; learner - centred pedagogy",
    "Exclusionary practices; exam - oriented pedagogy",
@@ -1256,7 +1256,7 @@
   "qno": 52,
   "part": "II",
   "context": null,
-  "question": "“Which of the following is NOT true for the axioms in mathematics ?",
+  "question": "Which of the following is NOT true for the axioms in mathematics ?",
   "options": [
    "They can be used to establish other mathematical truths",
    "They are accepted without proofs",
@@ -1281,7 +1281,7 @@
   "qno": 53,
   "part": "II",
   "context": null,
-  "question": "National Curriculum Framework 2005, position paper on mathematics education states\nthat “The identification of patterns is central to mathematics”. What could be the most\nappropriate reason this ?",
+  "question": "National Curriculum Framework 2005, position paper on mathematics education states\nthat “The identification of patterns is central to mathematics”. What could be the most\nappropriate reason for this ?",
   "options": [
    "It will create interest among students",
    "It will develop problem solving skills",
@@ -2043,7 +2043,7 @@
   "qno": 82,
   "part": "II",
   "context": null,
-  "question": "‘Read the statements given below :\nStatement A: It is an inferred explanation of observable events.\nStatement B: It is a statement about the relationships among observable events.\nWhich one of the following is correct ?",
+  "question": "Read the statements given below :\nStatement A: It is an inferred explanation of observable events.\nStatement B: It is a statement about the relationships among observable events.\nWhich one of the following is correct ?",
   "options": [
    "A is about law and B is about theory",
    "A is about theory and B is about law",
@@ -2092,8 +2092,8 @@
   "set": "Evening",
   "qno": 84,
   "part": "II",
-  "context": "Read the statements given below :\nStatement (A) : Technology is an application of science. It develops once science concepts\nare discovered.\nStatement (B) : Technology can advance on its own.",
-  "question": "Which one of the following is correct ?",
+  "context": null,
+  "question": "Read the statements given below :\nStatement (A) : Technology is an application of science. It develops once science concepts are discovered.\nStatement (B) : Technology can advance on its own.\nWhich one of the following is correct ?",
   "options": [
    "Both (A) and (B) are true",
    "Both (A) and (B) are false",
@@ -2372,8 +2372,8 @@
   "set": "Evening",
   "qno": 35,
   "part": "III",
-  "context": "Read the statements (A) and (R) and choose the appropriate option.\nAssertion (A) : Both Mahavira and Buddha laid emphasis on abandonment of homes in\norder to attain spiritual attainment.",
-  "question": "Reason (R) : They felt that only those who left their homes to stay at Sangha could\ngain true knowledge.",
+  "context": null,
+  "question": "Read the statements (A) and (R) and choose the appropriate option.\nAssertion (A) : Both Mahavira and Buddha laid emphasis on abandonment of homes in\norder to attain spiritual attainment.\nReason (R) : They felt that only those who left their homes to stay at Sangha could\ngain true knowledge.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true and (R) is not the correct explanation of (A).",
@@ -2721,7 +2721,7 @@
   "qno": 49,
   "part": "III",
   "context": null,
-  "question": "What forms an ecosystem ?\n(A) The relation between living organisms.\n(B) The relation between organisms and surroundings.\n(C)_ Relation between elements of nature.\nOptions :",
+  "question": "What forms an ecosystem ?\n(A) The relation between living organisms.\n(B) The relation between organisms and surroundings.\n(C) Relation between elements of nature.\nOptions :",
   "options": [
    "(A) and (B) only",
    "(B) and (C) only",
@@ -2746,7 +2746,7 @@
   "qno": 50,
   "part": "III",
   "context": null,
-  "question": "Consider the following pairs :\nRiver _____ Continents\nE Mississippi - North America\nI. Amazon _____ - _____ South America\nIll. Orange _____ - Asia\nIV. Darling _____ - Australia\nHow many of the above mentioned pairs are correctly matched ?",
+  "question": "Consider the following pairs :\nRiver – Continent\nI. Mississippi – North America\nII. Amazon – South America\nIII. Orange – Asia\nIV. Darling – Australia\nHow many of the above mentioned pairs are correctly matched ?",
   "options": [
    "Only one",
    "Only two",
@@ -2822,8 +2822,8 @@
   "set": "Evening",
   "qno": 53,
   "part": "III",
-  "context": "Read the given statements about high tides and identify which among the following is/\nare correct ?\n(A) High tides help in navigation.",
-  "question": "(B) High tides help in fishing.",
+  "context": null,
+  "question": "Read the given statements about high tides and identify which among the following is/\nare correct ?\n(A) High tides help in navigation.\n(B) High tides help in fishing.",
   "options": [
    "Both (A) and (B) are true.",
    "Both (A) and (B) are false.",
@@ -3056,7 +3056,7 @@
   "qno": 63,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements in reference to Bhopal Gas Tragedy and. choose the\ncorrect option.\n(A) In 1984, there were very no laws protecting the environment of India.\n(B) Supreme Court held that the Right to Life is a Fundamental Right under Article 21\nof the Constitution and it includes the right to the consumption of pollution-free\nwater and air.",
+  "question": "Consider the following statements in reference to Bhopal Gas Tragedy and choose the\ncorrect option.\n(A) In 1984, there were very no laws protecting the environment of India.\n(B) Supreme Court held that the Right to Life is a Fundamental Right under Article 21\nof the Constitution and it includes the right to the consumption of pollution-free\nwater and air.",
   "options": [
    "Both (A) and (B) are true.",
    "Both (A) and (B) are false.",
@@ -3492,7 +3492,7 @@
   "qno": 80,
   "part": "III",
   "context": null,
-  "question": "Given below are two sets of measurement system used in maps. Find the odd one out from\neach of these sets.\nColumn-I _____ Column-II\n(A) Feet _____ (i) Miles\n(B) Centimeter _____ (ii) Furlong\n(C) Meter _____ (iii) Inch\n(D) Kilometer _____ (iv) Centimeter\nOptions :",
+  "question": "Given below are two sets of measurement system used in maps. Find the odd one out from each of these sets.\nColumn-I : (A) Feet, (B) Centimeter, (C) Meter, (D) Kilometer\nColumn-II : (i) Miles, (ii) Furlong, (iii) Inch, (iv) Centimeter\nOptions :",
   "options": [
    "(A) and (i)",
    "(A) and (iv)",
@@ -3543,8 +3543,8 @@
   "set": "Evening",
   "qno": 82,
   "part": "III",
-  "context": "Read the statements (A) and (R) regarding social science and choose the appropriate\noption.\nAssertion (A) : The social science curriculum in India is broadly organized on the basis\nof themes.",
-  "question": "Reason (R) : Bringing together various social sciences under one discipline to teach\nfor school children is very difficult.",
+  "context": null,
+  "question": "Read the statements (A) and (R) regarding social science and choose the appropriate\noption.\nAssertion (A) : The social science curriculum in India is broadly organized on the basis\nof themes.\nReason (R) : Bringing together various social sciences under one discipline to teach\nfor school children is very difficult.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -3568,8 +3568,8 @@
   "set": "Evening",
   "qno": 83,
   "part": "III",
-  "context": "Read the statements (A) and (R) regarding social science and choose the appropriate\noption.\nAssertion (A): Social science receive less importance in the school curriculum when\ncompared with other subjects.\nReason (R) : There are no better qualified teachers to teach social sciences in India.",
-  "question": "Choose the correct option :",
+  "context": null,
+  "question": "Read the statements (A) and (R) regarding social science and choose the appropriate\noption.\nAssertion (A): Social science receive less importance in the school curriculum when\ncompared with other subjects.\nReason (R) : There are no better qualified teachers to teach social sciences in India.\nChoose the correct option :",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -3747,7 +3747,7 @@
   "set": "Evening",
   "qno": 91,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for witich I am\nprepared to die..,”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
+  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for which I am\nprepared to die..,”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
   "question": "Which word in para 1 is a close synonym of the word ‘dim’ ?",
   "options": [
    "banned",
@@ -3774,7 +3774,7 @@
   "set": "Evening",
   "qno": 92,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for witich I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
+  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for which I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
   "question": "Which word in para 1 has the opposite meaning of the word ‘traditional’ ?",
   "options": [
    "apartheid",
@@ -3801,7 +3801,7 @@
   "set": "Evening",
   "qno": 93,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. | When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for witich I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
+  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. | When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for which I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
   "question": "What had news blackout of Mandela created ?",
   "options": [
    "a total atmosphere of obscurity",
@@ -3882,7 +3882,7 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for witich I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
+  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for which I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
   "question": "The word ‘blackout’ in para 2 is a/an :",
   "options": [
    "noun",
@@ -3909,7 +3909,7 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for witich I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.\nRead the following statements carefully :\n(A) Mandela stood outside the City Hall to address his people.\n(B) His message was one of anger and revenge.",
+  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for which I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.\nRead the following statements carefully :\n(A) Mandela stood outside the City Hall to address his people.\n(B) His message was one of anger and revenge.",
   "question": "(C) He did not believe in reconciliation and peace.",
   "options": [
    "(A) is correct, but (B) and (C) are incorrect.",
@@ -3936,7 +3936,7 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for witich I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
+  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for which I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
   "question": "South Africans called Mandela ‘Madiba’ :",
   "options": [
    "respectfully",
@@ -3963,7 +3963,7 @@
   "set": "Evening",
   "qno": 99,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for witich I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
+  "context": "Read the passage given below and answer the question that follow by selecting the correct /\nmost appropriate option :\n1. When Nelson Mandela was sentenced to life imprisonment in 1964, the apartheid government\nbelieved he would disappear into obscurity. Everything possible was done to cut his contact\nwith the outside world. Newspapers, publications and radio stations were banned from\nusing his image or quoting him. He could write to his wife just once every six months. Denied\naccess, the authorities reasoned, his radical views would certainly fade away. Or so they\nthought.\n2. Yet, when he was released from prison 27 years later, the country exploded with joy. Rather\nthan destroy his image, the news blackout had created a myth, an icon who had willingly\npaid the price to ensure equal opportunity for all. For South Africans, his appearance at the\ngates of Victor Verster Prison near Cape Town on February 11, 1990 was an odd experience.\nMany had no idea what he looked like. The sight of a tall slim man, smiling as he walked out\nof prison, had an electrifying effect on the thousands waiting to see Mandela, a man who at\nhis trial had said that his fight against oppression of any kind was a cause “for which I am\nprepared to die...”.\n3. Later, when Mandela stood outside the Cape Town City Hall to address the thousands who\nhad come to see him, his message was not one of anger or revenge, but of reconciliation and\npeace. Madiba, as he was affectionately called, was free, but his task of universal voting and\nracial harmony had not yet begun.",
   "question": "What was the cause for which Nelson Mandela was prepared to die ?",
   "options": [
    "oppression of any kind",

@@ -9,7 +9,7 @@
   "qno": 1,
   "part": "I",
   "context": null,
-  "question": "Which debate is highlighted in the following question?\n“Does an individual’s biologically determined sex bring with it all the\nthat define one’s socially constructed gender?”",
+  "question": "Which debate is highlighted in the following question? “Does an individual’s biologically determined sex bring with it all the characteristics that define one’s socially constructed gender?”",
   "options": [
    "Nature-Nurture influences on development",
    "Continuous-Discontinuous view of development",
@@ -34,7 +34,7 @@
   "qno": 2,
   "part": "I",
   "context": null,
-  "question": "A major developmental task during _____ is the search for identity—personal,\noccupational.",
+  "question": "A major developmental task during _____ is the search for identity—personal, sexual and occupational.",
   "options": [
    "middle childhood",
    "early childhood",
@@ -189,7 +189,7 @@
    "children are born ‘unruly’ and society needs to teach them social behaviours.",
    "children’s thinking is ‘quantitatively’ different from adults.",
    "children’s thinking is ‘qualitatively’ different from adults.",
-   "children have a lot of potential which includes tasks they can do with the"
+   "children have a lot of potential which includes tasks they can do with the others' support."
   ],
   "flags": [],
   "source": "colsplit",
@@ -234,7 +234,7 @@
   "qno": 10,
   "part": "I",
   "context": null,
-  "question": "A teacher who consciously takes examples of scientists of all genders in her middle\nclassroom is trying to—",
+  "question": "A teacher who consciously takes examples of scientists of all genders in her middle school classroom is trying to—",
   "options": [
    "break gender stereotypes.",
    "reinforce gender discrimination.",
@@ -259,7 +259,7 @@
   "qno": 11,
   "part": "I",
   "context": null,
-  "question": "Read the following statements :\nAssertion (A) : All girls are hardworking and sincere while boys are intelligent\ndominating.\nReason (R) : Two distinctive biological brains produce all differences\ncognitive skills as well as personalities and temperament\nChoose the correct option.",
+  "question": "Read the following statements :\nAssertion (A) : All girls are hardworking and sincere while boys are intelligent and dominating.\nReason (R) : Two distinctive biological brains produce all differences in physical and cognitive skills as well as personalities and temperament in girls and boys.\nChoose the correct option.",
   "options": [
    "Both A and R are true and R is the correct explanation of A.",
    "Both A and R are true but R is not the correct explanation of A.",
@@ -384,7 +384,7 @@
   "qno": 16,
   "part": "I",
   "context": null,
-  "question": "Read the following statements :\nAssertion (A) : Students with poor writing abilities are often stereotyped by\n‘intellectually disabled’.\nReason (R) : Teachers tend to have implicit bias and hold assumptions\nlearning behaviours that can affect students’ growth.\nChoose the correct option.",
+  "question": "Read the following statements :\nAssertion (A) : Students with poor writing abilities are often stereotyped by their teachers as ‘intellectually disabled’.\nReason (R) : Teachers tend to have implicit bias and hold assumptions about students’ learning behaviours that can affect students’ growth.\nChoose the correct option.",
   "options": [
    "Both A and R are true and R is the correct explanation of A.",
    "Both A and R are true but R is not the correct explanation of A.",
@@ -413,7 +413,7 @@
   "options": [
    "Incorporating a variety of perspectives and experiences in the curriculum",
    "Encouraging students to express their unique identities and cultures",
-   "Adapting behaviour based on stereotyping students according to their backgrounds cultures",
+   "Adapting behaviour based on stereotyping students according to their backgrounds and cultures",
    "Providing opportunities for students to interact with individuals from different backgrounds and cultures"
   ],
   "flags": [],
@@ -684,7 +684,7 @@
   "qno": 28,
   "part": "I",
   "context": null,
-  "question": "Read the following statements :\nAssertion (A) : Empathy depends on the ability to understand that others have\ngauge their feelings.\nReason (R) : Emotions and cognition are not related to each other.\nChoose the correct option.",
+  "question": "Read the following statements :\nAssertion (A) : Empathy depends on the ability to understand that others have feelings and to gauge their feelings.\nReason (R) : Emotions and cognition are not related to each other.\nChoose the correct option.",
   "options": [
    "Both A and R are true and R is the correct explanation of A.",
    "Both A and R are true but R is not the correct explanation of A.",
@@ -867,7 +867,7 @@
   "qno": 35,
   "part": "II",
   "context": null,
-  "question": "If\n2 A\n×A\nB2A\nwhere A and B are digits, then",
+  "question": "If 2A × A = B2A, where A and B are digits, then",
   "options": [
    "A = 6, B = 1",
    "A = 1, B = 6",
@@ -947,7 +947,7 @@
   "qno": 38,
   "part": "II",
   "context": null,
-  "question": "One of the factors of 5 (2x - 4y ) + 6 (4x 2 + 16y 2 - 16xy ) - 6 is :",
+  "question": "One of the factors of 5(2x − 4y) + 6(4x² + 16y² − 16xy) − 6 is :",
   "options": [
    "2x - 4y - 3",
    "4x - 8y + 3",
@@ -973,7 +973,7 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "A shopkeeper buys a fan for ₹1,500 and marks it for ₹2,500. He sells it after giving a\ndiscount of 20% on its marked price and an additional discount of ₹250 on cash payment.\nIf a customer buys it on cash payment, then what is the profit (in T) earned by the\nshopkeeper?",
+  "question": "A shopkeeper buys a fan for ₹1,500 and marks it for ₹2,500. He sells it after giving a\ndiscount of 20% on its marked price and an additional discount of ₹250 on cash payment.\nIf a customer buys it on cash payment, then what is the profit (in ₹) earned by the\nshopkeeper?",
   "options": [
    "200",
    "225",
@@ -1079,9 +1079,9 @@
   "context": null,
   "question": "Which of the following measurements (in cm) cannot form the sides of a right triangle?",
   "options": [
-   "2 × 5, 6 × 5, 6",
+   "2·5, 6·5, 6",
    "12, 16, 20",
-   "4 × 5, 6, 7 × 5",
+   "4·5, 6, 7·5",
    "8, 16, 12"
   ],
   "flags": [],
@@ -1409,7 +1409,7 @@
   "qno": 56,
   "part": "II",
   "context": null,
-  "question": "A teacher asked the children to cut out six squares of ‘one’ unit each and then\nmany different shapes can you make using these squares? Which shape formed would\nthe maximum perimeter?” The least appropriate objective of this activity is",
+  "question": "A teacher asked the children to cut out six squares of ‘one’ unit each and then asked, “How many different shapes can you make using these squares? Which shape formed would have the maximum perimeter?” The least appropriate objective of this activity is",
   "options": [
    "to engage children in group work",
    "to provide opportunities for developing creativity and analytical skills",
@@ -1484,12 +1484,12 @@
   "qno": 59,
   "part": "II",
   "context": null,
-  "question": "After teaching ‘shapes’ in Class VIII, a teacher planned a trip to historical\nfollowing is the most appropriate reason for this?",
+  "question": "After teaching ‘shapes’ in Class VIII, a teacher planned a trip to historical places. Which of the following is the most appropriate reason for this?",
   "options": [
    "Field trips are the recommendations of CBSE",
-   "Teacher has completed most of the syllabus, so she planned the field trip",
+   "Teacher has completed most of the syllabus, so she planned the field trip just to have fun",
    "Shapes are an integral part of any architecture and such trips encourage connection across the disciplines",
-   "It would be a break from the routine teaching of mathematics class and an improve students’ communication skill"
+   "It would be a break from the routine teaching of mathematics class and an opportunity to improve students’ communication skill"
   ],
   "flags": [],
   "source": "colsplit",
@@ -1761,7 +1761,7 @@
   "qno": 70,
   "part": "II",
   "context": null,
-  "question": "You are provided with China rose indicator.\nIn the first test tube, you add two drops of solution A and observe no change\nthe solution.\nIn the second test tube, you add two drops of solution B and get green colour.\nIn the third test tube, you add two drops of solution C and get magenta (dark\nIdentify the nature of solutions A, B and C.",
+  "question": "You are provided with China rose indicator. In the first test tube, you add two drops of solution A and observe no change in colour of the solution. In the second test tube, you add two drops of solution B and get green colour. In the third test tube, you add two drops of solution C and get magenta (dark pink) colour. Identify the nature of solutions A, B and C.",
   "options": [
    "A—Basic; B—Neutral; C—Acidic",
    "A—Acidic; B—Basic; C—Neutral",
@@ -1786,7 +1786,7 @@
   "qno": 71,
   "part": "II",
   "context": null,
-  "question": "Read the following statements :\nStatement 1 : An object can have non-zero mechanical energy but zero momentum.\nStatement 2 : An object can do zero work even if the force acting on the object\nChoose the correct option.",
+  "question": "Read the following statements :\nStatement 1 : An object can have non-zero mechanical energy but zero momentum.\nStatement 2 : An object can do zero work even if the force acting on the object is non-zero.\nChoose the correct option.",
   "options": [
    "Statement 1 is true but Statement 2 is false",
    "Statement 1 is false but Statement 2 is true",
@@ -1986,7 +1986,7 @@
   "qno": 79,
   "part": "II",
   "context": null,
-  "question": "Read the following statements :\nA : Spiracles and stomata are pores through which insects and leaves exchange\nrespectively.\nB : Spiracles in an insect are more in number as compared to stomata in a leaf.\nC : Both stomata and spiracles are present on the lower surface of leaves and\nrespectively.\nChoose the correct option.",
+  "question": "Read the following statements :\nA : Spiracles and stomata are pores through which insects and leaves exchange gases respectively.\nB : Spiracles in an insect are more in number as compared to stomata in a leaf.\nC : Both stomata and spiracles are present on the lower surface of leaves and insect’s body respectively.\nChoose the correct option.",
   "options": [
    "A and B are true",
    "B and C are true",
@@ -2136,11 +2136,11 @@
   "qno": 85,
   "part": "II",
   "context": null,
-  "question": "Which of the following does not satisfy ‘process validity’ of science curriculum\nrecommended by the National Curriculum Framework, 2005?",
+  "question": "Which of the following does not satisfy ‘process validity’ of science curriculum as recommended by the National Curriculum Framework, 2005?",
   "options": [
    "Students investigating the acidity and basicity of different household items",
-   "Students discussing the possible outcomes of connecting a piece of rubber, and lead to two open ends of an electric circuit",
-   "Students involved in developing hypothesis for germination of seeds kept in cloth and moist cotton",
+   "Students discussing the possible outcomes of connecting a piece of rubber, hairpin and lead to two open ends of an electric circuit",
+   "Students involved in developing hypothesis for germination of seeds kept in a dry cotton cloth and moist cotton",
    "Students involved in making a list of elements given in the periodic table"
   ],
   "flags": [],
@@ -2161,7 +2161,7 @@
   "qno": 86,
   "part": "II",
   "context": null,
-  "question": "The science textbooks often include interesting anecdotes from the past. One such\nthat of accidental discovery of silk in China and the role of travellers and traders\nintroducing silk to the rest of the world through the ‘Silk Route’.\nWhat objectives of science teaching-learning are being fulfilled by including\nthe textbook?\nA. To develop an understanding of nature of science\nB. To develop a historical perspective\nC. To develop an appreciation of how science is socially and culturally embedded\nD. To reduce the burden of science content by including fun stories\nChoose the correct option.",
+  "question": "The science textbooks often include interesting anecdotes from the past. One such story is that of accidental discovery of silk in China and the role of travellers and traders in introducing silk to the rest of the world through the ‘Silk Route’. What objectives of science teaching-learning are being fulfilled by including the above in the textbook?\nA. To develop an understanding of nature of science\nB. To develop a historical perspective\nC. To develop an appreciation of how science is socially and culturally embedded\nD. To reduce the burden of science content by including fun stories\nChoose the correct option.",
   "options": [
    "A, C and D",
    "B, C and D",
@@ -2186,7 +2186,7 @@
   "qno": 87,
   "part": "II",
   "context": null,
-  "question": "Which of the following tasks would not contribute to developing scientific temper\nstudents?",
+  "question": "Which of the following tasks would not contribute to developing scientific temper among students?",
   "options": [
    "Providing hands-on experiences to students",
    "Emphasizing the historical aspects of the development of scientific concepts",
@@ -2211,12 +2211,12 @@
   "qno": 88,
   "part": "II",
   "context": null,
-  "question": "Which of the following is the most appropriate strategy to introduce physical\nmetals and non-metals to Grade VII learners as per the inquiry-based approach?",
+  "question": "Which of the following is the most appropriate strategy to introduce physical properties of metals and non-metals to Grade VII learners as per the inquiry-based approach?",
   "options": [
-   "List the differences between the physical properties of metals and non-metals blackboard",
-   "Initiate a discussion on students’ everyday experiences of using metallic substances",
+   "List the differences between the physical properties of metals and non-metals on the blackboard",
+   "Initiate a discussion on students’ everyday experiences of using metallic and non-metallic substances",
    "Define the terms ‘sonorous’, ‘boiling point’ and ‘melting point’",
-   "Give a set of materials to students and ask them to deduce the properties non-metals"
+   "Give a set of materials to students and ask them to deduce the properties of metals and non-metals"
   ],
   "flags": [],
   "source": "colsplit",
@@ -2286,7 +2286,7 @@
   "qno": 31,
   "part": "III",
   "context": null,
-  "question": "A place, where documents and manuscripts are stored and today all National and\nGovernments have them, to keep all their old official records and transactions,",
+  "question": "A place, where documents and manuscripts are stored and today all National and State Governments have them, to keep all their old official records and transactions, is called",
   "options": [
    "Secretariat",
    "Library",
@@ -2314,7 +2314,7 @@
   "question": "Which of the following statements related to Tamil region is wrong?",
   "options": [
    "Sangam poems mention the Muvendar.",
-   "Muvendar is a Tamil word meaning three chiefs used for heads of three ruling",
+   "Muvendar is a Tamil word meaning three chiefs used for heads of three ruling families.",
    "The three ruling families were the Cholas, Cheras and Pandyas.",
    "Each of the three chiefs had three centres of power."
   ],
@@ -2436,7 +2436,7 @@
   "qno": 37,
   "part": "III",
   "context": null,
-  "question": "State the validity of the following on peasant revolts :\nAssertion : Those who are oppressed do not always rise up in rebellion. They do\ntimes.\nReason : In 1859, the Indigo Ryots felt that they had the support of the local\nagainst the planters.\nConclusion : Women turned up to fight with pots, pans and kitchen implements.",
+  "question": "State the validity of the following on peasant revolts :\nAssertion : Those who are oppressed do not always rise up in rebellion. They do so only at times.\nReason : In 1859, the Indigo Ryots felt that they had the support of the local Zamindars against the planters.\nConclusion : Women turned up to fight with pots, pans and kitchen implements.",
   "options": [
    "Assertion, Reason and Conclusion all are valid",
    "Only Assertion and Reason are valid",
@@ -2461,7 +2461,7 @@
   "qno": 38,
   "part": "III",
   "context": null,
-  "question": "The following are some facts related to Company policies during the second half\n18th century :\nA. Artisans started deserting villages.\nB. The Company purchased goods in India by gold and silver.\nC. The revenue collected in Bengal could finance the purchase of goods.\nD. The Company became the Diwan.\nArrange them in sequence of their occurrence.",
+  "question": "The following are some facts related to Company policies during the second half of the 18th century :\nA. Artisans started deserting villages.\nB. The Company purchased goods in India by gold and silver.\nC. The revenue collected in Bengal could finance the purchase of goods.\nD. The Company became the Diwan. Arrange them in sequence of their occurrence.",
   "options": [
    "B, D, C, A",
    "B, A, C, D",
@@ -3242,7 +3242,7 @@
   "qno": 69,
   "part": "III",
   "context": null,
-  "question": "Which of the following could be an appropriate way to counter the marginalization\nAdivasis?",
+  "question": "Which of the following could be an appropriate way to counter the marginalization of Adivasis?",
   "options": [
    "Ask them to migrate to cities",
    "Showcase their culture as exotic in media",
@@ -3267,7 +3267,7 @@
   "qno": 70,
   "part": "III",
   "context": null,
-  "question": "Which of the following communities has/have been provided constitutional safeguards\nenacting the Prevention of Atrocities Act in 1989?\nA. Minorities B. Women\nC. Scheduled Castes D. Scheduled Tribes\nChoose the correct option.",
+  "question": "Which of the following communities has/have been provided constitutional safeguards by enacting the Prevention of Atrocities Act in 1989?\nA. Minorities B. Women\nC. Scheduled Castes D. Scheduled Tribes\nChoose the correct option.",
   "options": [
    "Only A",
    "Only B",
@@ -3469,7 +3469,7 @@
   "qno": 78,
   "part": "III",
   "context": null,
-  "question": "Which of the following pedagogical techniques should be used by teachers for making\nscience enjoyable for students?\nA. Organization of visits to museum\nB. Celebration of Social Science Week\nC. Encouraging watching of night sky\nD. Sharing large statistical data related to social facts\nChoose the correct option.",
+  "question": "Which of the following pedagogical techniques should be used by teachers for making social science enjoyable for students?\nA. Organization of visits to museum\nB. Celebration of Social Science Week\nC. Encouraging watching of night sky\nD. Sharing large statistical data related to social facts\nChoose the correct option.",
   "options": [
    "A, B and C",
    "B, C and D",
@@ -3494,7 +3494,7 @@
   "qno": 79,
   "part": "III",
   "context": null,
-  "question": "Below are two statements. Read them carefully and choose the correct answer with\nof given options :\nStatement I : Meaningful learning in social science is a generative process of\nretrieval of information.\nStatement II : Thinking, language (verbal or sign) and doing things are intimately\nintertwined.\nOptions :",
+  "question": "Below are two statements. Read them carefully and choose the correct answer with the help of given options :\nStatement I : Meaningful learning in social science is a generative process of storage and retrieval of information.\nStatement II : Thinking, language (verbal or sign) and doing things are intimately intertwined. Options :",
   "options": [
    "Both Statement I and Statement II are true",
    "Both Statement I and Statement II are false",
@@ -3569,7 +3569,7 @@
   "qno": 82,
   "part": "III",
   "context": null,
-  "question": "To ensure that social science teaching moves away from an excessive emphasis on\ndevelopmental issues to an understanding of issues related to justice and dignity,\nneeds to be a shift in focus from utilitarianism to ————.",
+  "question": "To ensure that social science teaching moves away from an excessive emphasis on developmental issues to an understanding of issues related to justice and dignity, there needs to be a shift in focus from utilitarianism to ————.",
   "options": [
    "altruism",
    "consequentialism",
@@ -3594,7 +3594,7 @@
   "qno": 83,
   "part": "III",
   "context": null,
-  "question": "Below are two statements, one of them is Assertion (A) and the other is Reason\ncarefully and choose the correct answer with the help of given options :\nAssertion (A) : An important aspect of social science is the possibility of having\nshades or at times even diametrically opposite answers.\nReason (R) : It is critical for a social science teacher to move away from\nof preaching to the pulpit.\nOptions :",
+  "question": "Below are two statements, one of them is Assertion (A) and the other is Reason (R). Read them carefully and choose the correct answer with the help of given options :\nAssertion (A) : An important aspect of social science is the possibility of having different shades or at times even diametrically opposite answers.\nReason (R) : It is critical for a social science teacher to move away from the age-old habit of preaching to the pulpit. Options :",
   "options": [
    "Both A and R are true and R is the correct explanation of A",
    "Both A and R are true but R is not the correct explanation of A",
@@ -3619,7 +3619,7 @@
   "qno": 84,
   "part": "III",
   "context": null,
-  "question": "The use of iron in the Indian subcontinent began about 3000 years ago. What task\ngive to your students to develop their understanding on such historical episodes?\nA. Reviewing the book ‘What Happened in History’ written by Gordon Childe\nB. Meeting someone from the traditional blacksmithing community of your area and\ngathering information\nC. Visiting a factory under the supervision of a teacher and noting down the process\nmaking iron\nD. Collecting information by visiting any Megalithic site located in the Deccan\nsupervision of a teacher\nChoose the correct option.",
+  "question": "The use of iron in the Indian subcontinent began about 3000 years ago. What task would you give to your students to develop their understanding on such historical episodes?\nA. Reviewing the book ‘What Happened in History’ written by Gordon Childe\nB. Meeting someone from the traditional blacksmithing community of your area and gathering information\nC. Visiting a factory under the supervision of a teacher and noting down the process of making iron\nD. Collecting information by visiting any Megalithic site located in the Deccan under the supervision of a teacher\nChoose the correct option.",
   "options": [
    "A, B and C",
    "A, C and D",
@@ -3744,7 +3744,7 @@
   "qno": 89,
   "part": "III",
   "context": null,
-  "question": "Below are two statements, one of them is Assertion (A) and the other is Reason\ncarefully and choose the correct answer with the help of given options :\nAssertion (A) : Testing has a diagnostic function to indicate the presence or\na characteristic.\nReason (R) : Testing is an event or a situation that comprises a set of questions\nproblems that analyze a person’s quality of learning or determine\nknowledge, abilities, etc.\nOptions :",
+  "question": "Below are two statements, one of them is Assertion (A) and the other is Reason (R). Read them carefully and choose the correct answer with the help of given options :\nAssertion (A) : Testing has a diagnostic function to indicate the presence or absence of a characteristic.\nReason (R) : Testing is an event or a situation that comprises a set of questions or problems that analyze a person’s quality of learning or determine his knowledge, abilities, etc. Options :",
   "options": [
    "Both A and R are true and R is the correct explanation of A",
    "Both A and R are true but R is not the correct explanation of A",
@@ -3769,7 +3769,7 @@
   "qno": 90,
   "part": "III",
   "context": null,
-  "question": "Below are two statements. Read them carefully and choose the correct answer with\nof given options :\nStatement I : In school education, paper-pencil tests are the only way of testing\nlearners.\nStatement II : During the testing in schools, values or numbers are assigned to\nthat the learner has performed.\nOptions :",
+  "question": "Below are two statements. Read them carefully and choose the correct answer with the help of given options :\nStatement I : In school education, paper-pencil tests are the only way of testing the learners.\nStatement II : During the testing in schools, values or numbers are assigned to represent that the learner has performed. Options :",
   "options": [
    "Both Statement I and Statement II are true",
    "Both Statement I and Statement II are false",
@@ -4749,7 +4749,7 @@
   "set": "W",
   "qno": 129,
   "part": "V",
-  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nCEF–26–II (W)/P2 71 [ P.T.O.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
+  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
   "question": "The flamingoes are not ordinary visitors to Kachchh as",
   "options": [
    "they come from Australia",
@@ -4774,7 +4774,7 @@
   "set": "W",
   "qno": 130,
   "part": "V",
-  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nCEF–26–II (W)/P2 71 [ P.T.O.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
+  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
   "question": "Flamingo City is known",
   "options": [
    "as a hunting ground of flamingoes",
@@ -4799,7 +4799,7 @@
   "set": "W",
   "qno": 131,
   "part": "V",
-  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nCEF–26–II (W)/P2 71 [ P.T.O.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
+  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
   "question": "What has caused increased salinity in the Rann of Kachchh?",
   "options": [
    "Arrival of flamingoes",
@@ -4824,7 +4824,7 @@
   "set": "W",
   "qno": 132,
   "part": "V",
-  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nCEF–26–II (W)/P2 71 [ P.T.O.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
+  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
   "question": "Which one of the following words, as used in the passage, is similar in meaning to the phrase\n‘unable to be reached’?",
   "options": [
    "Visitors",
@@ -4849,7 +4849,7 @@
   "set": "W",
   "qno": 133,
   "part": "V",
-  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nCEF–26–II (W)/P2 71 [ P.T.O.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
+  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
   "question": "Which one of the following words is opposite in meaning to the word ‘destruction’?",
   "options": [
    "Honoured",
@@ -4874,7 +4874,7 @@
   "set": "W",
   "qno": 134,
   "part": "V",
-  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nCEF–26–II (W)/P2 71 [ P.T.O.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
+  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
   "question": "Identify the clause in the underlined part of the sentence :\nWhen they were faced with starvation, flamingoes fled the island leaving their chicks to fend\nfor themselves.",
   "options": [
    "Adjective clause",
@@ -4901,8 +4901,8 @@
   "set": "W",
   "qno": 135,
   "part": "V",
-  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nCEF–26–II (W)/P2 71 [ P.T.O.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
-  "question": "Which part of the following sentence contains an error?\nThe right mix of / sweet and brackish / water in the Rann are crucial\nA B C\n/ for the proliferation of algae.\nD",
+  "context": "Read the passage given below and answer the questions that follow :\nLegends will tell you that flamingoes are no ordinary visitors to Kachchh. They were the honoured\nguests of King Lakho and he had forbidden the hunting of flamingoes, which came to Kachchh from\nvarious parts of the world every year to breed. For centuries, the region had been a haven for the\nmigratory bird. Today, Flamingo City, an island in the middle of the Rann of Kachchh, known the\nworld over as one of the biggest breeding grounds of the Greater Flamingo, is strewn with bodies of\nhundreds of flamingo chicks. The parents of these chicks have fled the island due to lack of food.\nZooplanktons, algae and the small fish that these birds survive on are dying due to a sudden\nincrease in the salinity of the Rann waters. One can even see dead fish floating. Flamingoes need\nsalt-encrusted, damp mud to build nests. The place where they build their nests has to be\ninaccessible to predatory cats and birds. It should also have sufficient food. The right mix of sweet\nand brackish water in the Rann is crucial for the proliferation of planktons and algae that the\nflamingoes feed on. Faced with starvation, flamingoes have fled the island leaving their chicks to\nfend for themselves. Till date, around a thousand flamingoes have died.\nMaharaj Kumarshi Himmatsinghji, a member of the royal family of Kachchh and an expert on the\nbirds of Kachchh, traces the problem of increased salinity in the Rann waters to the construction of\ndams on rivers that flow into the region. He emphasises that efforts should be made to ensure that\nat least some water flows into the Rann. In fact, over the years, the number of flamingoes coming to\nthe island has decreased because of the change in salinity of the Rann water. In 1945, Salim Ali,\nthe late ornithologist, had found 5 lakh birds on the island. Since then, the number has not gone\nabove 2.2 lakh. However, the studies carried out on the Flamingo City so far cannot be taken as\n100 percent accurate.",
+  "question": "Which part of the following sentence contains an error?\nThe right mix of (A) / sweet and brackish (B) / water in the Rann are crucial (C) / for the proliferation of algae. (D)",
   "options": [
    "B",
    "D",

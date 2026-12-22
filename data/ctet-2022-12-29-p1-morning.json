@@ -34,7 +34,7 @@
   "qno": 2,
   "part": "I",
   "context": null,
-  "question": "Development of children proceeds from _____ to",
+  "question": "Development of children proceeds from _____ to _____.",
   "options": [
    "centre , extremities",
    "toe , head",
@@ -1555,12 +1555,12 @@
   "qno": 62,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements about “Khejadi” tree :\nA. This tree is found mainly in desert areas.\nB. Itdoes not need much water to grow.\nC._ Its bark is used to make medicines and its wood is not affected by insects.\nD. Its trunk can store water and the people use thin pipe to drink it.\nE. It is not a shady tree.\nThe correct statements are",
+  "question": "Consider the following statements about “Khejadi” tree :\nA. This tree is found mainly in desert areas.\nB. Itdoes not need much water to grow.\nC. Its bark is used to make medicines and its wood is not affected by insects.\nD. Its trunk can store water and the people use thin pipe to drink it.\nE. It is not a shady tree.\nThe correct statements are",
   "options": [
-   "A, Band C",
-   "B, C andD",
-   "C, DandE",
-   "A, DandE"
+   "A, B and C",
+   "B, C and D",
+   "C, D and E",
+   "A, D and E"
   ],
   "flags": [
    "ocr-options"
@@ -1607,7 +1607,7 @@
   "qno": 64,
   "part": "III",
   "context": null,
-  "question": "An advocate is located at ‘X’ and the court is located at ‘Y’. There is no straight road from the\nadvocate’s house to the court. So the advocate first goes to A which is 100 m due East of X,\nthen to B which is 500 m due South of A, then to C which is 50 m due West of B and finally\nteaches the court at Y which is 60 m due North of C. With respect to the court the direction of\nthe advocate’s house is",
+  "question": "An advocate is located at ‘X’ and the court is located at ‘Y’. There is no straight road from the\nadvocate’s house to the court. So the advocate first goes to A which is 100 m due East of X,\nthen to B which is 500 m due South of A, then to C which is 50 m due West of B and finally\nreaches the court at Y which is 60 m due North of C. With respect to the court the direction of\nthe advocate’s house is",
   "options": [
    "North-East",
    "North-West",
@@ -1784,9 +1784,9 @@
   "context": null,
   "question": "Which of the following diseases are caused by mosquitoes ?\nA. Pneumonia\nB. Dengue\nC. Measles\nD. Malaria\nChoose the correct option :",
   "options": [
-   "AandB",
-   "B andC",
-   "B andD",
+   "A and B",
+   "B and C",
+   "B and D",
    "A and D"
   ],
   "flags": [
@@ -1909,12 +1909,12 @@
   "qno": 76,
   "part": "III",
   "context": null,
-  "question": "Diagnostic tests in EVS will help a teacher to\nA. _ know the intelligence quotient of learners.\nB. assess the problems faced by learners during teaching-learning of EVS.\nC. assess the pace of learning of students.\nD. know how well learner is likely to do in EVS.",
+  "question": "Diagnostic tests in EVS will help a teacher to\nA. know the intelligence quotient of learners.\nB. assess the problems faced by learners during teaching-learning of EVS.\nC. assess the pace of learning of students.\nD. know how well learner is likely to do in EVS.",
   "options": [
    "A and C",
-   "A andB",
-   "B andD",
-   "B andc"
+   "A and B",
+   "B and D",
+   "B and C"
   ],
   "flags": [
    "ocr-options"
@@ -1936,12 +1936,12 @@
   "qno": 77,
   "part": "III",
   "context": null,
-  "question": "Formative assessment in EVS at primary stage includes\nA. giving feedback to teachers regarding effectiveness of their teaching.\nB. _ identification of deficiencies in teaching.\nC. preparation of monthly report cards.\nD. identification of learning gaps of students.\nWhich of the above statements are correct ?",
+  "question": "Formative assessment in EVS at primary stage includes\nA. giving feedback to teachers regarding effectiveness of their teaching.\nB. identification of deficiencies in teaching.\nC. preparation of monthly report cards.\nD. identification of learning gaps of students.\nWhich of the above statements are correct ?",
   "options": [
    "A, B and C",
-   "A, B andD",
-   "B, C andD",
-   "A, C andD"
+   "A, B and D",
+   "B, C and D",
+   "A, C and D"
   ],
   "flags": [
    "ocr-options"
@@ -2545,7 +2545,7 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions ; Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
+  "context": "Directions : Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
   "question": "Nature in the first stanza is described as a mother",
   "options": [
    "doing her best to empower her young ones.",
@@ -2597,7 +2597,7 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions ; Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
+  "context": "Directions : Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
   "question": "What idea links the natural world and the human world ?",
   "options": [
    "Inevitability of sorrow",
@@ -2649,7 +2649,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions ; Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
+  "context": "Directions : Read the poem/extract given below and answer the questions by choosing the\nbest/most appropriate options :\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower,\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
   "question": "Which figure of speech has been used in the line, ‘Her hardest hue to hold’ ?",
   "options": [
    "Simile",
@@ -2902,7 +2902,7 @@
   "qno": 115,
   "part": "IV",
   "context": null,
-  "question": "Before reading the poem “Tiger Tiger’, Nida initiates a discussion on Tigers in the class. What\nis Nida trying to do ?",
+  "question": "Before reading the poem ‘Tiger Tiger’, Nida initiates a discussion on Tigers in the class. What\nis Nida trying to do ?",
   "options": [
    "Activate her students’ prior knowledge",
    "Tell her students the topic of the lesson",

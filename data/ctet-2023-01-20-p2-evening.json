@@ -234,7 +234,7 @@
   "qno": 10,
   "part": "I",
   "context": null,
-  "question": "Seeing the challenges faced by Sona to solve a complex problems her teacher gives her some prompts\nand cues. In Lev Vygotsky's theory the teacher is providing scaffolding to help Sona reach:",
+  "question": "Seeing the challenges faced by Sona to solve a complex problem, her teacher gives her some prompts\nand cues. In Lev Vygotsky's theory the teacher is providing scaffolding to help Sona reach:",
   "options": [
    "Biological Maturation",
    "Egocentricism",
@@ -586,7 +586,7 @@
   "qno": 24,
   "part": "I",
   "context": null,
-  "question": "Tn a middle school classroom teachers should focus on encouraging students to set :",
+  "question": "In a middle school classroom teachers should focus on encouraging students to set :",
   "options": [
    "mastery-oriented goals",
    "failure-accepting goals",
@@ -2121,7 +2121,7 @@
   "context": null,
   "question": "Which of the following is not true about a model ?",
   "options": [
-   "It is can be mental or physical",
+   "It can be mental or physical",
    "It is created for conceptual representation of phenomenon concepts",
    "It explains a set of observations, inferences, ideas or events",
    "It cannot represent a process"
@@ -2374,8 +2374,8 @@
   "set": "Evening",
   "qno": 33,
   "part": "III",
-  "context": "Read the statements (A) and (R) and choose the correct option.\n(A): Accountants were appointed by the State to check the amount of revenue collected\nby muqtis.",
-  "question": "(R) : This was done so that the muqti collected only the taxes prescribed by the State and\nthat he kept the required number of soldiers.",
+  "context": null,
+  "question": "Read the statements (A) and (R) and choose the correct option.\n(A): Accountants were appointed by the State to check the amount of revenue collected\nby muqtis.\n(R) : This was done so that the muqti collected only the taxes prescribed by the State and\nthat he kept the required number of soldiers.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -2424,8 +2424,8 @@
   "set": "Evening",
   "qno": 35,
   "part": "III",
-  "context": "Read the following statements (A) and (B) and choose the appropriate option :\n(A) : Ashoka’s ‘dhamma’ involve worship of a God and performance of sacrifice.",
-  "question": "(B) : Ashoka appointed officials, known as the ‘dhamma mahamatta’ who went\nfrom place to place teaching people about ‘dhamma’.",
+  "context": null,
+  "question": "Read the following statements (A) and (B) and choose the appropriate option :\n(A) : Ashoka’s ‘dhamma’ involve worship of a God and performance of sacrifice.\n(B) : Ashoka appointed officials, known as the ‘dhamma mahamatta’ who went\nfrom place to place teaching people about ‘dhamma’.",
   "options": [
    "Both (A) and (B) are true.",
    "Both (A) and (B) are false.",
@@ -2586,7 +2586,7 @@
   "question": "Who had coined the famous slogan of “One caste, One religion, one God for the\nhumankind” ?",
   "options": [
    "Jyotirao Phule",
-   "Dr, B.R. Ambedkar",
+   "Dr. B.R. Ambedkar",
    "Narayan Guru",
    "E.V. Ramaswamy Naicker"
   ],
@@ -2710,7 +2710,7 @@
   "qno": 46,
   "part": "III",
   "context": null,
-  "question": "TE we move away from the equator, the size of the",
+  "question": "If we move away from the equator, the size of the",
   "options": [
    "parallels of latitude decreases.",
    "parallels of latitude increases.",
@@ -3238,10 +3238,10 @@
   "context": null,
   "question": "Which of the following is the correct ascending order of appellate system in Indian\njudiciary ?",
   "options": [
-   "Supreme Court-+High Court—Sessions Court",
-   "Sessions Court>High Court—Supreme Court",
-   "Civil Court>High Court—Sessions Court",
-   "Metropolitan Court->High Court—Sessions Court"
+   "Supreme Court → High Court → Sessions Court",
+   "Sessions Court → High Court → Supreme Court",
+   "Civil Court → High Court → Sessions Court",
+   "Metropolitan Court → High Court → Sessions Court"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3285,8 +3285,8 @@
   "set": "Evening",
   "qno": 70,
   "part": "III",
-  "context": "Read the following statements :\n(A) Indian freedom fighters protested against the arbitrary British laws from time to\ntime.\n(B) Irom Sharmila went on an indefinite fast against a controversial law in Manipur.",
-  "question": "Above statements illustrate",
+  "context": null,
+  "question": "Read the following statements :\n(A) Indian freedom fighters protested against the arbitrary British laws from time to\ntime.\n(B) Irom Sharmila went on an indefinite fast against a controversial law in Manipur.\nAbove statements illustrate",
   "options": [
    "People’s role in law making",
    "People’s role in governance",
@@ -3594,8 +3594,8 @@
   "set": "Evening",
   "qno": 83,
   "part": "III",
-  "context": "Read the following statement/s and identify the correct one.\n(A) Archives is the place where documents and manuscripts are stored.\n(B) The manuscripts provide a lot of detailed information to historians.\n(C) Manuscripts were collected by wealthy people, rulers, monasteries and temples.\n(D) Manuscripts are easy to handle and use.",
-  "question": "Which of following is correct option ?",
+  "context": null,
+  "question": "Read the following statement/s and identify the correct one.\n(A) Archives is the place where documents and manuscripts are stored.\n(B) The manuscripts provide a lot of detailed information to historians.\n(C) Manuscripts were collected by wealthy people, rulers, monasteries and temples.\n(D) Manuscripts are easy to handle and use.\nWhich of following is correct option ?",
   "options": [
    "Only (A)",
    "(A) and (B)",
@@ -3903,8 +3903,8 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\n1. Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It’s\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let’s keep reading. It’s one of the most marvellous adventures that\nanyone can have.\nRead the following statements carefully :\n(A) Reading cannot provide solutions to everyday problems.",
-  "question": "(B) Reading ensures that knowledge you acquire remains with you.",
+  "context": "Read the passage given below and answer that follow by selecting the correct/most appropriate\noption :\n1. Before the electronic era, everyday reading was a ritual that almost everyone who wanted to\ngain knowledge adapted. Amongst other things, we have been so preoccupied with the\nsocial media and the internet that hardly anyone contemplates reading books. While some\nmaybe too busy to read, others merely don’t care to read.\n2. There are many benefits to reading, from making you smarter to improving your reading\nand writing skills. When you read every day, you stimulate your mental activity, which\nallows the brain to retain its power and capacity. Just as the body needs exercise to stay\nhealthy, the same goes for the brain. Reading gives it regular exercise and keeps it healthy\nand sound. Even playing games like chess or solving puzzles result in congnitive stimulation.\nWhen you read a great story, all your stress seems to slip away and relaxes you since you\ntend to travel mentally to a different realm. Sometimes, while reading you come across\nvaluable advice or solutions to your everyday problems.\n3. One of the great benefits of reading books is that the knowledge you gain from them can\nnever be taken away from you. Unlike worldly possessions, your knowledge stays with you\ntill the very end. Having great command over the languages known to help many in their\nacademic and professional lives. With better vocabulary, you get to fill yourself with self-\nconfidence when sitting in a group of knowledgeable people.\n4. Sometimes, don’t we feel like just getting away from the hustle bustle of everyday life ? It’s\nnot always possible to plan a trip to get solitude. But, reading a book allows us to gain\nsimilar tranquillity. So, let’s keep reading. It’s one of the most marvellous adventures that\nanyone can have.",
+  "question": "Read the following statements carefully :\n(A) Reading cannot provide solutions to everyday problems.\n(B) Reading ensures that knowledge you acquire remains with you.",
   "options": [
    "(A) is true, but (B) is false",
    "(B) is true, but (A) is false",

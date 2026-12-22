@@ -9,7 +9,7 @@
   "qno": 1,
   "part": "I",
   "context": null,
-  "question": "Development is a _____ process that begins",
+  "question": "Development is a _____ process that begins _____.",
   "options": [
    "continous life-long; at the time of conception",
    "continous life-long; at birth",
@@ -59,7 +59,7 @@
   "qno": 3,
   "part": "I",
   "context": null,
-  "question": "Socialization is a _____ process in which connections among various agencies of\nsocialization are",
+  "question": "Socialization is a _____ process in which connections among various agencies of socialization are _____.",
   "options": [
    "simple; important",
    "simple; not so important",
@@ -136,7 +136,7 @@
   "qno": 6,
   "part": "I",
   "context": null,
-  "question": "Which of the following statements in not correct about Piaget's proposal about sequence\nof stages ?",
+  "question": "Which of the following statements is not correct about Piaget's proposal about sequence\nof stages ?",
   "options": [
    "All aspects of cognitive change in an integrated fashion, following a similar course.",
    "Stages can be skipped.",
@@ -292,7 +292,7 @@
   "qno": 12,
   "part": "I",
   "context": null,
-  "question": "_____ ‘ _____ 5\n> In a progressive classroom, the curriculum :",
+  "question": "In a progressive classroom, the curriculum :",
   "options": [
    "is rigid and highly structured without giving any autonomy to the child.",
    "is organized into fragmented subjects with no correlation amongst them.",
@@ -702,7 +702,7 @@
   "qno": 28,
   "part": "I",
   "context": null,
-  "question": "Assertion (A) : Teachers should tell middle school students exactly in details what they\nhave to do including what, how and when to learn.\nReason (R): — Middle school children do not have the capacity to self-regulate their\nlearning.\nChoose the correct option.",
+  "question": "Assertion (A) : Teachers should tell middle school students exactly in details what they\nhave to do including what, how and when to learn.\nReason (R): Middle school children do not have the capacity to self-regulate their\nlearning.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -1160,10 +1160,10 @@
   "context": null,
   "question": "Which of the following triplets can form a polyhedron, if the numbers represent the number\nof faces, vertices and edges, respectively ?",
   "options": [
-   "4,4and5",
+   "4, 4 and 5",
    "6,8 and 12",
    "6,8 and 10",
-   "5,6and8"
+   "5, 6 and 8"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2575,7 +2575,7 @@
   "qno": 40,
   "part": "III",
   "context": null,
-  "question": "Read statements (A) and (R) and regarding Indian Society in the 19th century and choose\nthe correct option.\nAssertion (A) : Orthodox Hindu society reacted by the anti-caste system movements and.\nformed organisations like Sanatan Dharma Sabha and Brahman Sabha.\nReason (R) : The objective of these associations was to uphold caste distinctions as a\ncornerstone of Hinduism and show how this was sanctified by scriptures.\nOptions :",
+  "question": "Read statements (A) and (R) and regarding Indian Society in the 19th century and choose\nthe correct option.\nAssertion (A) : Orthodox Hindu society reacted by the anti-caste system movements and formed organisations like Sanatan Dharma Sabha and Brahman Sabha.\nReason (R) : The objective of these associations was to uphold caste distinctions as a\ncornerstone of Hinduism and show how this was sanctified by scriptures.\nOptions :",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -2600,7 +2600,7 @@
   "qno": 41,
   "part": "III",
   "context": null,
-  "question": "Which statements are true among the social reformers Haridas Thakur and\nE.V.Ramaswamy Naicker ?\n(A) Both worked for the caste groups which faced discrimination in the society\n(B) Both were against Bahmanical texts that supported the caste system\nOptions.",
+  "question": "Which statements are true among the social reformers Haridas Thakur and\nE.V.Ramaswamy Naicker ?\n(A) Both worked for the caste groups which faced discrimination in the society\n(B) Both were against Brahmanical texts that supported the caste system\nOptions.",
   "options": [
    "Both (A) and (B) are true",
    "Both (A) and (B) are false",
@@ -2625,7 +2625,7 @@
   "qno": 42,
   "part": "III",
   "context": null,
-  "question": "Read statements (A) and (R) considering the formation of Indian National Congress and\nchoose the correct option.\nAssertion (A): The Indian National Congress was established in 1885 when\ndelegates from all over the country met at Bombay.\nReason (R) _____ : A.O.Hume, a retired British official played a crucial role in bringing\nIndians from the various regions together to form the INC.\nChoose the correct option.",
+  "question": "Read statements (A) and (R) considering the formation of Indian National Congress and\nchoose the correct option.\nAssertion (A): The Indian National Congress was established in 1885 when\ndelegates from all over the country met at Bombay.\nReason (R) : A.O.Hume, a retired British official played a crucial role in bringing\nIndians from the various regions together to form the INC.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true but (R) does not explain (A)",
    "Both (A) and (R) are true and (R) explains (A)",
@@ -2802,7 +2802,7 @@
   "qno": 52,
   "part": "III",
   "context": null,
-  "question": "Read the statements (A) and (B) and choose the correct option.\nStatement (A) : Nitrogen is the most plentiful gas in the air\nStatement (B)_ : The increased volume of Nitrogen is affecting the Earth’s weather\nand climate\nChoose the correct option.",
+  "question": "Read the statements (A) and (B) and choose the correct option.\nStatement (A) : Nitrogen is the most plentiful gas in the air\nStatement (B) : The increased volume of Nitrogen is affecting the Earth’s weather\nand climate\nChoose the correct option.",
   "options": [
    "Both (A) and (B) are true",
    "Both (A) and (B) are false",
@@ -2827,7 +2827,7 @@
   "qno": 53,
   "part": "III",
   "context": null,
-  "question": "Too is an example of which type of winds ?",
+  "question": "Loo is an example of which type of winds ?",
   "options": [
    "Permanent winds",
    "Seasonal winds",
@@ -2852,7 +2852,7 @@
   "qno": 54,
   "part": "III",
   "context": null,
-  "question": "Read the statements (A) and (R). Choose the correct option given below.\nAssertion (A) : Very less number of people live in the mountainous areas\nReason (R): = The mountain areas with steep slopes have inhospitable terrain",
+  "question": "Read the statements (A) and (R). Choose the correct option given below.\nAssertion (A) : Very less number of people live in the mountainous areas\nReason (R) : The mountain areas with steep slopes have inhospitable terrain",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
@@ -2877,7 +2877,7 @@
   "qno": 55,
   "part": "III",
   "context": null,
-  "question": "“Which of the following minerals is called Black Gold ?",
+  "question": "Which of the following minerals is called Black Gold ?",
   "options": [
    "Petroleum",
    "Coal",
@@ -2931,7 +2931,7 @@
   "context": null,
   "question": "Which of the following type of farming is also known as Milpa, Roca and Ladang ?",
   "options": [
-   "— Shifting cultivation",
+   "Shifting cultivation",
    "Mixed farming",
    "Plantation farming",
    "Commercial farming"
@@ -3186,7 +3186,7 @@
   "options": [
    "Sovereign, Secular, Socialist, Democratic Republic",
    "Sovereign, Socialist, Secular, Republic Democratic",
-   "Socialist, Secular, Sovereign, Democrati Republic",
+   "Socialist, Secular, Sovereign, Democratic Republic",
    "Sovereign, Socialist, Secular, Democratic Republic"
   ],
   "flags": [],
@@ -3207,7 +3207,7 @@
   "qno": 68,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements about Public Interest Litigation (PIL) :\n(A) Individual or organizations can file a PIL in the High Court or Supreme Court\n(B) PIL can be filed on behalf of those whose rights are violated\n(C) PILcannot be filed through letter or email addressed to the High Court or the Supreme\nCourt\nWhich of the following option is correct ?",
+  "question": "Consider the following statements about Public Interest Litigation (PIL) :\n(A) Individual or organizations can file a PIL in the High Court or Supreme Court\n(B) PIL can be filed on behalf of those whose rights are violated\n(C) PIL cannot be filed through letter or email addressed to the High Court or the Supreme\nCourt\nWhich of the following option is correct ?",
   "options": [
    "(A) and (B) are true",
    "(A) and (C) are false",
@@ -3461,7 +3461,7 @@
   "context": null,
   "question": "While discussing the theme ‘Balanced Reporting’ as a teacher you will have to :",
   "options": [
-   "Discuss the importance if mass media and make it a mandatory practice for students to read the daily headlines",
+   "Discuss the importance of mass media and make it a mandatory practice for students to read the daily headlines",
    "Recognize the important contribution of big business in their investment in media houses and generating revenues",
    "Address the aspects of news selection and the inclusion or exclusion of certain perspectives",
    "Only present what is given in the textbook to avoid controversial discussions in class"
@@ -3511,8 +3511,8 @@
   "context": null,
   "question": "Social science textbooks themselves can act as a good teaching-learning resource for a\nclassroom discussion if the teacher",
   "options": [
-   "asks her students to read a loud from the textbook",
-   "asks students to engage with the in text questions and do develop answers for the- end-of the chapter questions",
+   "asks her students to read aloud from the textbook",
+   "asks students to engage with the in text questions and do develop answers for the end-of-the-chapter questions",
    "discourages students to read books and other materials outside of textbooks",
    "encourages students to have a look at the textbook"
   ],
@@ -3713,7 +3713,7 @@
   "qno": 89,
   "part": "III",
   "context": null,
-  "question": "Which of the following questions assess only the remembering aspect of cognitive process ?\n(A) What are two acts passed by the Government of India for the protection of children’s\nright ?\n(B) What is galaxy ? Which galaxy is nearest to our galaxy ?\n(C) Do you think right to freedom of religion in India works properly ?_ Does it make\nIndia a secular state ?\n(D) What problems may crop up when State government and the Union government\nare run by different political parties ?\nOptions :",
+  "question": "Which of the following questions assess only the remembering aspect of cognitive process ?\n(A) What are two acts passed by the Government of India for the protection of children’s\nright ?\n(B) What is galaxy ? Which galaxy is nearest to our galaxy ?\n(C) Do you think right to freedom of religion in India works properly ? Does it make\nIndia a secular state ?\n(D) What problems may crop up when State government and the Union government\nare run by different political parties ?\nOptions :",
   "options": [
    "(A) and (B)",
    "(A), (B) and (C)",
@@ -3762,7 +3762,7 @@
   "set": "Evening",
   "qno": 91,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\nLy One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shawl wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn’t looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3.  Twalked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn’t\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\nLy One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shawl wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn’t looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn’t\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
   "question": "When the author was wandering down the Tehri Road, it was a/an",
   "options": [
    "moonless night",
@@ -3789,13 +3789,13 @@
   "set": "Evening",
   "qno": 92,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shaw] wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn't looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3.  Twalked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn’t\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “Tf you can walk some way,” I offered, “T can give you a bed and blanket.”\nStudy the given statements carefully. On the basis of the passage, choose the correct\noption that correctly classifies the Facts(F) and Opinion/(s) (O).\nStatement (1) : The author was kind-hearted.\nStatement (2) : The author offered to help the poor boy.\nStatement (3) : The boy was very poor.",
-  "question": "Statement (4) : The boy was very scared.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shawl wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn't looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn’t\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
+  "question": "Study the given statements carefully. On the basis of the passage, choose the correct\noption that correctly classifies the Facts(F) and Opinion/(s) (O).\nStatement (1) : The author was kind-hearted.\nStatement (2) : The author offered to help the poor boy.\nStatement (3) : The boy was very poor.\nStatement (4) : The boy was very scared.",
   "options": [
-   "F1,3;0-2,4",
-   "F1,2;03,4",
-   "F3,4;O0-1,2",
-   "F2,4;041,3"
+   "F – 1, 3; O – 2, 4",
+   "F – 1, 2; O – 3, 4",
+   "F – 3, 4; O – 1, 2",
+   "F – 2, 4; O – 1, 3"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -3814,7 +3814,7 @@
   "set": "Evening",
   "qno": 93,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shaw] wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn’t looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn't\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shawl wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn’t looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn't\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
   "question": "Why does the author say that the boy would ‘beg forgiveness’ ?",
   "options": [
    "He had come here without permission.",
@@ -3841,7 +3841,7 @@
   "set": "Evening",
   "qno": 94,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shaw] wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn’t looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn't\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shawl wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn’t looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn't\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
   "question": "What does the phrase, “he was resigned to his abandonment” means ?",
   "options": [
    "He had accepted that nobody would help him.",
@@ -3868,7 +3868,7 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shaw] wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn’t looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn't\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shawl wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn’t looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn't\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
   "question": "How can one conclude that the author was walking in an evening of winter season ?",
   "options": [
    "The shop fronts were shuttered.",
@@ -3893,7 +3893,7 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shaw] wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn't looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn’t\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “Tf you can walk some way,” I offered, “I can give you a bed and blanket.”",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shawl wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn't looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn’t\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
   "question": "Which of the following is the correct meaning of the word, ‘recess’ as used in para 2 of the\npassage ?",
   "options": [
    "break time in school",
@@ -3920,7 +3920,7 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shaw] wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn't looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn’t\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shawl wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn't looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn’t\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
   "question": "Which of the following statements is NOT correct in light of the usage of idiom ‘glimmer\nof hope’ in the passage ?",
   "options": [
    "There is a glimmer of hope in the latest medical report.",
@@ -3945,7 +3945,7 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shaw] wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn’t looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. [walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn't\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shawl wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn’t looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. [walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn't\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
   "question": "Which of the following words is opposite in meaning to the word, ‘apprehensive’ as used\nin para 3 of the passage ?",
   "options": [
    "uneasy",
@@ -3972,8 +3972,8 @@
   "set": "Evening",
   "qno": 99,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shaw] wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn't looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn’t\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “Tf you can walk some way,” I offered, “I can give you a bed and blanket.”\nWhich part of speech is the underlined word in the sentence given below ?",
-  "question": "“ As I passed along the deserted street, under the shadow of clock tower, I saw a boy.”",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. One evening I wandered much further down the Tehri Road than I had intended to,\nand by the time I returned, it was very late. The shop fronts were shuttered. The\npeople living on either side of the narrow street could hear my footsteps, perhaps, or\nthey might have been asleep, for it was a cold night; doors and windows were shut.\nA three-quarter moon was up, and the tin roofs of the bazaar, drenched with dew,\nglistened in the moonlight.\n2. As I passed along the deserted street, under the shadow of the clock tower, I saw a\nboy huddled in a recess, a thin shawl wrapped around his shoulders. He was awake\nand shivering. He was aware of my presence, but he did not look up at me; he\ncontinued to shiver, and I passed by, my thoughts already on the warmth of the\nlittle cottage. Until something stopped me--it wasn’t anything I had seen in his face,\nthere wasn’t light enough for that. I think it was the fact that he hadn't looked up-\n- he was resigned to his abandonment; he expected nothing at all from the world.\n3. I walked back to the shadows where the boy was crouched. He didn’t say anything\nwhen I sat down next to him, but this time he did look up, puzzled and a little\napprehensive, ready to shrink away or even to beg forgiveness for a crime he hadn’t\ncommitted. I could tell from his features that he had come from the hills beyond\nTehri. He had come here looking for work and he was yet to find any.\n4. “Have you somewhere to stay?” I asked. He shook his head; but something about\nmy tone of voice gave him confidence, because now there was a glimmer of hope, a\nfriendly appeal in his eyes.\n5. “If you can walk some way,” I offered, “I can give you a bed and blanket.”",
+  "question": "Which part of speech is the underlined word in the sentence given below ?\n“As I passed along the deserted street, under the shadow of clock tower, I saw a boy.”",
   "options": [
    "Conjunction",
    "Preposition",

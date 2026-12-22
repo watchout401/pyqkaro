@@ -1114,10 +1114,10 @@
   "context": null,
   "question": "Subitizing plays an important role in\ndeveloping the number sense. Which of the\nfollowing is an example of a student\ndemonstrating the skill of subitizing ?",
   "options": [
-   "Student recognizes the number 6 as 1 added to",
+   "Student recognizes the number 6 as 1 added to 5.",
    "Student rolls a die and is able to say it is four without actually counting the dots.",
-   "Student recognizes the number 4 as the number with 1 taken away from",
-   "Student recognizes the number 5 as the successor of"
+   "Student recognizes the number 4 as the number with 1 taken away from 5.",
+   "Student recognizes the number 5 as the successor of 4."
   ],
   "flags": [],
   "source": "bbox",
@@ -1289,7 +1289,7 @@
   "qno": 52,
   "part": "II",
   "context": null,
-  "question": "Read the following table :\nBlood Group Number of Students\nA 9\nB 6\nO 12\nAB 3\nTotal 30\nWhat is the ratio of the most common and\nrarest blood groups ?",
+  "question": "Read the following table :\nBlood Group : Number of Students\nA : 9\nB : 6\nO : 12\nAB : 3\nTotal : 30\nWhat is the ratio of the most common and rarest blood groups ?",
   "options": [
    "1 : 4",
    "1 : 3",
@@ -2018,7 +2018,7 @@
   "qno": 81,
   "part": "III",
   "context": null,
-  "question": "Match Column A and Column B :\nColumn A Column B\nCumin Appears like a nail\nA. I.\nSaffron Originated in South\nB. II.\nAmerica\nChillies III. Yellow in colour\nC.\nClove IV. Small but fragrant\nD.",
+  "question": "Match Column A and Column B :\nColumn A :\nA. Cumin\nB. Saffron\nC. Chillies\nD. Clove\nColumn B :\nI. Appears like a nail\nII. Originated in South America\nIII. Yellow in colour\nIV. Small but fragrant",
   "options": [
    "A-I, B-III, C-II, D-IV",
    "A-IV, B-III, C-II, D-I",
@@ -2493,7 +2493,7 @@
   "qno": 100,
   "part": "IV",
   "context": null,
-  "question": "An approach to teaching reading that starts 104.\nwith basic elements like letters and phonemes\nand teaches children that phonemes can be\ncombined into words before moving on to\nreading as a whole is :",
+  "question": "An approach to teaching reading that starts with basic elements like letters and phonemes\nand teaches children that phonemes can be\ncombined into words before moving on to\nreading as a whole is :",
   "options": [
    "Structural approach",
    "Top-down approach",
@@ -3005,7 +3005,7 @@
   "qno": 122,
   "part": "V",
   "context": "Directions : Read the passage given below and\nanswer the questions that follow (Q. Nos. 121 to 127)\nby selecting the correct/most appropriate option.\nFather would dress himself for court in a\nbrightly coloured dhoti, a matching white shirt\nwith an equally bright white turban and a neat\nblack coat. The paraphernalia to court would\ninclude a cloth bundle containing court papers and\na basket containing hot coffee with tumblers\nand plates for tiffin given by my mother or\nsisters-in-law.\nThe younger advocates of his time were great\nadmirers of my father and used to listen to him\nwith rapt attention whenever he rose to address\nthe court. His arguments were forceful, coherent,\ncogent, compulsive and conclusive. The arguments\nwould go on till about lunchtime and even the\nEnglish judge used to take down notes of his\npoints.\nOne client was particular that my father alone\nshould argue his case. On the day my mother died,\nthis case happened to be on the cause list. My\nmother was alive when my father left for court at\n10 a.m. that morning and he had told my brother\nthat he would return as soon as the case was over.\nUnfortunately, she died within an hour of his\ndeparture.\nWith some difficulty, the news was conveyed\nthrough an advocate in court. My father, however,\ncontinued his arguments without showing any\nemotions. Only after concluding the case did he\nget back home to the room where my mother’s\nbody lay and stood in stoic silence.",
-  "question": "Which of the following statements are\ntrue/false ?\nA Father avoided eating in the court\ncanteen.\nB. He liked to drink hot tea during the day.\nC. He carried case files wrapped in a cloth.\nChoose the correct option :",
+  "question": "Which of the following statements are\ntrue/false ?\nA. Father avoided eating in the court\ncanteen.\nB. He liked to drink hot tea during the day.\nC. He carried case files wrapped in a cloth.\nChoose the correct option :",
   "options": [
    "A and B are false, but C is true.",
    "A and B are true, but C is false.",
@@ -3055,7 +3055,7 @@
   "qno": 124,
   "part": "V",
   "context": "Directions : Read the passage given below and\nanswer the questions that follow (Q. Nos. 121 to 127)\nby selecting the correct/most appropriate option.\nFather would dress himself for court in a\nbrightly coloured dhoti, a matching white shirt\nwith an equally bright white turban and a neat\nblack coat. The paraphernalia to court would\ninclude a cloth bundle containing court papers and\na basket containing hot coffee with tumblers\nand plates for tiffin given by my mother or\nsisters-in-law.\nThe younger advocates of his time were great\nadmirers of my father and used to listen to him\nwith rapt attention whenever he rose to address\nthe court. His arguments were forceful, coherent,\ncogent, compulsive and conclusive. The arguments\nwould go on till about lunchtime and even the\nEnglish judge used to take down notes of his\npoints.\nOne client was particular that my father alone\nshould argue his case. On the day my mother died,\nthis case happened to be on the cause list. My\nmother was alive when my father left for court at\n10 a.m. that morning and he had told my brother\nthat he would return as soon as the case was over.\nUnfortunately, she died within an hour of his\ndeparture.\nWith some difficulty, the news was conveyed\nthrough an advocate in court. My father, however,\ncontinued his arguments without showing any\nemotions. Only after concluding the case did he\nget back home to the room where my mother’s\nbody lay and stood in stoic silence.",
-  "question": "Which of the following statements are\ntrue/false ?\nA Even the judges recognised his legal\nacumen.\nB. He preferred his legal obligations to\nfamily obligations.\nChoose the correct option :",
+  "question": "Which of the following statements are\ntrue/false ?\nA. Even the judges recognised his legal\nacumen.\nB. He preferred his legal obligations to\nfamily obligations.\nChoose the correct option :",
   "options": [
    "Both A and B are false.",
    "A is true and B is false.",
@@ -3211,7 +3211,7 @@
   "qno": 130,
   "part": "V",
   "context": "Directions : Read the passage given below and\nanswer the questions that follow (Q. Nos. 128 to 135)\nby selecting the correct/most appropriate option.\nDorothy lived in the midst of the great Kansas\nprairies (grasslands) with Uncle Henry, who was a\nfarmer, and Aunt Em, who was the farmer’s wife.\nTheir house was small, for the lumber to build it\nhad to be carried by wagon from many miles afar.\nThere were four walls, a floor and a roof, which\nmade one room; and this room contained a rusty\nlooking cooking stove, a cupboard for the dishes, a\ntable, three or four chairs, and the beds.\nUncle Henry and Aunt Em had a big bed in\none corner, and Dorothy a little bed in another\ncorner. There was no garret at all, and no cellar —\nexcept a small hole dug in the ground, called a\ncyclone cellar, where the family could go in case\none of those great whirlwinds arose, mighty\nenough to crush any building in its path. It was\nreached by a trapdoor in the middle of the floor,\nfrom which a ladder led down into the small, dark\nhole.\nWhen Dorothy stood in the doorway and\nlooked around, she could see nothing but the great\ngray prairie on every side. Not a tree nor a house\nbroke the broad sweep of flat country that reached\nto the edge of the sky in all directions. The sun\nhad baked the ploughed land into a gray mass,\nwith little cracks running through it. Even the\ngrass was not green, for the sun had burned the\ntops of long blades until they were the same gray\ncolour to be seen everywhere. Once the house had\nbeen painted, but the sun blistered the paint and\nthe rains washed it away, and now the house was\nas dull and gray as everything else.",
-  "question": "Study the following statements :\nA In the vast grassland, Uncle Henry’s was\nthe only house.\nB. There was sun-baked gray grass all\naround.\nC. In the middle of the prairies was a green\nfield ploughed by Uncle Henry.\nChoose the correct option :",
+  "question": "Study the following statements :\nA. In the vast grassland, Uncle Henry’s was\nthe only house.\nB. There was sun-baked gray grass all\naround.\nC. In the middle of the prairies was a green\nfield ploughed by Uncle Henry.\nChoose the correct option :",
   "options": [
    "A and B are wrong, but C is right.",
    "A and B are right, but C is wrong.",

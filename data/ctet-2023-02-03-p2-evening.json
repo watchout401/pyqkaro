@@ -34,7 +34,7 @@
   "qno": 2,
   "part": "I",
   "context": null,
-  "question": "Proximo - distal’ principle of development suggests that development proceeds from :",
+  "question": "‘Proximo-distal’ principle of development suggests that development proceeds from :",
   "options": [
    "Complex to Simple",
    "Head to Toe",
@@ -236,7 +236,7 @@
   "qno": 10,
   "part": "I",
   "context": null,
-  "question": "Ahmad wants to become a Psycho - therapist or Counselor. As per Howard Gardner's\ntheory of multiple intelligences, his teachers should provide opportunities to enhance his\nintelligence.",
+  "question": "Ahmad wants to become a Psycho - therapist or Counselor. As per Howard Gardner's\ntheory of multiple intelligences, his teachers should provide opportunities to enhance his _____ intelligence.",
   "options": [
    "Spatial",
    "Naturalistic",
@@ -286,7 +286,7 @@
   "qno": 12,
   "part": "I",
   "context": null,
-  "question": "In a classroom discussion on cricket, a teacher is giving more chances to boys than girls.\nBy doing so he is _____ é",
+  "question": "In a classroom discussion on cricket, a teacher is giving more chances to boys than girls.\nBy doing so he is _____.",
   "options": [
    "Combating stereotype threat",
    "Practising gender bias",
@@ -311,7 +311,7 @@
   "qno": 13,
   "part": "I",
   "context": null,
-  "question": "Th a class of diverse learners, a teacher should :",
+  "question": "In a class of diverse learners, a teacher should :",
   "options": [
    "Group students based on their performance in exams",
    "Set and maintain expectations of success from all",
@@ -413,7 +413,7 @@
   "qno": 17,
   "part": "I",
   "context": null,
-  "question": "Dyslexia’ poses direct challenges in the domain of :",
+  "question": "‘Dyslexia’ poses direct challenges in the domain of :",
   "options": [
    "emotional regulation",
    "body coordination",
@@ -438,7 +438,7 @@
   "qno": 18,
   "part": "I",
   "context": null,
-  "question": "While students with Autism faces several challenges in certain domains, they have strength\nwhich can be utilised by the teacher in teaching - learning process.",
+  "question": "While students with Autism faces several challenges in certain domains, they have strength _____ which can be utilised by the teacher in teaching - learning process.",
   "options": [
    "to pay attention for minute details",
    "for social communication",
@@ -750,7 +750,7 @@
    "making connections among different aspects of the concept.",
    "highlighting cause-effect relations.",
    "giving non-exemplars related to concept.",
-   "presenting the content of concept disconnected chunks of information."
+   "presenting the content of concept in disconnected chunks of information."
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -1937,7 +1937,7 @@
   "qno": 75,
   "part": "II",
   "context": null,
-  "question": "Students are asked to plot distance-time graphs for data given in tables (A) and (B).\nTable-(A) _____ Table-(B)\nDistance] Time _____ Distance] Time\n0 _____ 0 _____ 0 _____ 0\n10 _____ 1 _____ 30 _____ 3\n20 _____ 2 _____ 60 _____ 6\n30 _____ 3 _____ 90 _____ 9\n40 _____ 4 _____ 120 _____ 12",
+  "question": "Students are asked to plot distance-time graphs for data given in tables (A) and (B).\nTable-(A) : Distance 0, 10, 20, 30, 40 ; Time 0, 1, 2, 3, 4\nTable-(B) : Distance 0, 30, 60, 90, 120 ; Time 0, 3, 6, 9, 12",
   "options": [
    "(A) will have a greater slope than (B)",
    "(B) will have a greater slope than (A)",
@@ -2014,12 +2014,12 @@
   "qno": 78,
   "part": "II",
   "context": null,
-  "question": "Two blocks of iron of masses M, and M, are lying on a cemented floor. If M, is greater that M,\nthen :",
+  "question": "Two blocks of iron of masses M₁ and M₂ are lying on a cemented floor. If M₁ is greater that M₂ then :",
   "options": [
-   "My, is experiencing greater force of friction than M,",
-   "M, is experiencing lesser force of friction than Mj",
-   "Both M, and M, are experiencing equal friction",
-   "Friction acting in M, and M,j is zero"
+   "M₁ is experiencing greater force of friction than M₂",
+   "M₁ is experiencing lesser force of friction than M₂",
+   "Both M₁ and M₂ are experiencing equal friction",
+   "Friction acting in M₁ and M₂ is zero"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2219,8 +2219,8 @@
   "set": "Evening",
   "qno": 86,
   "part": "II",
-  "context": "Read the statements below and choose the correct option :\nS,: Discussing controversial scientific issues promotes argumentation and learning.",
-  "question": "Read the statements below and choose the correct option : S1 : Discussing controversial scientific issues promotes argumentation and learning. S2 : Argumentation helps in building explanations, models and theories in science that promote learning.",
+  "context": null,
+  "question": "Read the statements below and choose the correct option :\nS,: Discussing controversial scientific issues promotes argumentation and learning.\nRead the statements below and choose the correct option : S1 : Discussing controversial scientific issues promotes argumentation and learning. S2 : Argumentation helps in building explanations, models and theories in science that promote learning.",
   "options": [
    "Both S1 and S2 are correct and S2 is the correct explanation for S1",
    "Both S1 and S2 are true but S2 is not the correct explanation for S1",
@@ -2296,8 +2296,8 @@
   "set": "Evening",
   "qno": 89,
   "part": "II",
-  "context": "Read the following excerpt from NCERT VIII Science textbook.\nChildren along with Prof. Ahmad and Madhavji enter the biosphere reserve area. Madhavji explains\nthat biosphere reserves are the areas meant for conservation of biodiversity. Anmad explains that\nthe destruction of habitat, increasing population and introduction of new species may affect natural\nhabitat of endemic species.\nWhich of the following objectives of science education does the above excerpt highlight ?\n(A) Appreciate issues at the interface of science, society & technology.\n(B) Understand methods of generation of scientific knowledge.\n(C) Raise environmental concerns.",
-  "question": "(D) Nurture the aesthetic sense and creativity in science and technology.",
+  "context": null,
+  "question": "Read the following excerpt from NCERT VIII Science textbook.\nChildren along with Prof. Ahmad and Madhavji enter the biosphere reserve area. Madhavji explains that biosphere reserves are the areas meant for conservation of biodiversity. Ahmad explains that the destruction of habitat, increasing population and introduction of new species may affect natural habitat of endemic species.\nWhich of the following objectives of science education does the above excerpt highlight ?\n(A) Appreciate issues at the interface of science, society & technology.\n(B) Understand methods of generation of scientific knowledge.\n(C) Raise environmental concerns.\n(D) Nurture the aesthetic sense and creativity in science and technology.",
   "options": [
    "(A) and (B)",
    "(B) and (C)",
@@ -2321,8 +2321,8 @@
   "set": "Evening",
   "qno": 90,
   "part": "II",
-  "context": "Read the following excerpt :\nReflection and refraction are the oldest phenomena to us. Much of the discussion on nature of light\nduring renaissance centered around these phenomena. In the 17th century, Huygens proposed\nthat light consists of waves. Later, Newton proposed that light is composed of\nparticles or corpuscles.\nWhich of the following aspects of nature of science does the above excerpt illustrate ?",
-  "question": "(A) Science is socially and culturally embedded\n(B) Science is advanced through creativity and imagination of scientists\n(C) Science is tentative in nature\n(D) Science progresses through a fixed scientific method",
+  "context": null,
+  "question": "Read the following excerpt :\nReflection and refraction are the oldest phenomena to us. Much of the discussion on nature of light\nduring renaissance centered around these phenomena. In the 17th century, Huygens proposed\nthat light consists of waves. Later, Newton proposed that light is composed of\nparticles or corpuscles.\nWhich of the following aspects of nature of science does the above excerpt illustrate ?\n(A) Science is socially and culturally embedded\n(B) Science is advanced through creativity and imagination of scientists\n(C) Science is tentative in nature\n(D) Science progresses through a fixed scientific method",
   "options": [
    "(A) and (B)",
    "(B) and (C)",
@@ -2347,7 +2347,7 @@
   "qno": 31,
   "part": "III",
   "context": null,
-  "question": "Consider the following Assertion (A) and Reasoning (R) and choose the correct option.\nAssertion (A): ‘Hunters and gatherers, moved from place to place’.\nReasoning (R) : ‘Depletion of plant and animal resources in an area is possible’.\nChoose the correct option.",
+  "question": "Consider the following Assertion (A) and Reasoning (R) and choose the correct option.\nAssertion (A): ‘Hunters and gatherers moved from place to place’.\nReasoning (R) : ‘Depletion of plant and animal resources in an area is possible’.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) explains (A).",
    "Both (A) and (R) are true but (R) does not explain (A).",
@@ -2399,10 +2399,10 @@
   "qno": 33,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements and choose the correct option.\nStatement I: 7\" century onwards rulers often tried to demonstrate their power and resources\nby building large temples.\nStatement II: During 10\" and 11\" century when rulers attacked one another's kingdoms, they\nchose to target temples.\nOption :",
+  "question": "Consider the following statements and choose the correct option.\nStatement I: 7th century onwards rulers often tried to demonstrate their power and resources\nby building large temples.\nStatement II: During 10\" and 11th century when rulers attacked one another's kingdoms, they\nchose to target temples.\nOption :",
   "options": [
    "Statement I is false but II is true",
-   "Both statement I and II are true but I is not correct explanation for IL.",
+   "Both statement I and II are true but I is not correct explanation for II.",
    "Statement I is true but II is false",
    "Both statement I and II are true and I is correct explanation for II"
   ],
@@ -2476,7 +2476,7 @@
   "qno": 36,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements on 18\" century India and choose the correct option.\nStatement (A) —: Crafts and commerce underwent major changes as merchants and artisans were\nmoved to ‘black towns’ by the European companies in the 18\" century.\nStatement (B) : The ‘black’ referred to native traders and craft persons, who lived in places like\nFort St. George and Fort St. William.\nOptions :",
+  "question": "Consider the following statements on 18th century India and choose the correct option.\nStatement (A) : Crafts and commerce underwent major changes as merchants and artisans were\nmoved to ‘black towns’ by the European companies in the 18th century.\nStatement (B) : The ‘black’ referred to native traders and craft persons, who lived in places like\nFort St. George and Fort St. William.\nOptions :",
   "options": [
    "(A) is true, (B) is false.",
    "(A) and (B) are both true and (B) is a correct elaboration of (A).",
@@ -2865,7 +2865,7 @@
   "qno": 51,
   "part": "III",
   "context": null,
-  "question": "Which of the following is/are true about Amazon basin ?\n(A) The river Nile flows through this region.\n(B) Both days and nights are almost equally hot and humid here.\n(C) Atnight the temperature goes down but the humidity remains high.\nChoose the correct option.",
+  "question": "Which of the following is/are true about Amazon basin ?\n(A) The river Nile flows through this region.\n(B) Both days and nights are almost equally hot and humid here.\n(C) At night the temperature goes down but the humidity remains high.\nChoose the correct option.",
   "options": [
    "Only (B) is true",
    "Only (C) is true",
@@ -3881,7 +3881,7 @@
   "set": "Evening",
   "qno": 92,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. If were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts.\n2. On the first day, I should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. I, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.",
+  "context": "Read the passage given below and answer the question that follow.\n1. If I were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts.\n2. On the first day, I should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. I, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.",
   "question": "The fact that the writer is blind is evident from the writer's comment that :",
   "options": [
    "She can look into the ‘heart’ of her friends through ‘the window of their souls.’",
@@ -3906,7 +3906,7 @@
   "set": "Evening",
   "qno": 93,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. If were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts,\n2. On the first day, I should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. I, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.\nThe fact that the writer wants to gaze at her teacher's face shows her__ and ___ for\nher teacher.",
+  "context": "Read the passage given below and answer the question that follow.\n1. If I were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts,\n2. On the first day, I should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. I, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.\nThe fact that the writer wants to gaze at her teacher's face shows her__ and ___ for\nher teacher.",
   "question": "(A) love\n(B) gratitude\n(C) loyalty\n(D) compassion\n(E) selflessness\n(F) patience",
   "options": [
    "(A)& 6)",
@@ -3960,7 +3960,7 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. If were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts.\n2. On the first day, I should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. Onmy second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. 1, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.",
+  "context": "Read the passage given below and answer the question that follow.\n1. If I were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts.\n2. On the first day, I should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. Onmy second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. 1, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.",
   "question": "By asking the readers to ‘use your eyes as if tomorrow you would be stricken blind’, the\nwriter is asking them to",
   "options": [
    "appreciate the beautiful work they do",
@@ -3985,8 +3985,8 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. If were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts,\n2. On the first day, I should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. I, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.\nWhich part of speech is the underlined word in the following sentence ?",
-  "question": "I should try to probe into the soul of man through his art.",
+  "context": "Read the passage given below and answer the question that follow.\n1. If I were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts,\n2. On the first day, I should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. I, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.",
+  "question": "Which part of speech is the underlined word in the following sentence ?\nI should try to probe into the soul of man through his art.",
   "options": [
    "adjective",
    "pronoun",
@@ -4010,7 +4010,7 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow.\n1. If I were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts.\n2. On the first day, 1 should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. I, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.\nWhich part of the following sentence contains an error ?",
+  "context": "Read the passage given below and answer the question that follow.\n1. If I were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts.\n2. On the first day, 1 should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. I, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.",
   "question": "Which part of the following sentence contains an error ? “Most of us take our health for granted till we fell sick.” (Parts in order : (A), (B), (C), (D).)",
   "options": [
    "option (A)",
@@ -4325,7 +4325,7 @@
   "qno": 109,
   "part": "IV",
   "context": null,
-  "question": "_____ is also known as ‘gist reading ‘.",
+  "question": "_____ is also known as ‘gist reading’.",
   "options": [
    "Skimming",
    "Scanning",

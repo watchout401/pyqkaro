@@ -311,7 +311,7 @@
   "qno": 13,
   "part": "I",
   "context": null,
-  "question": "Tn order to make teaching and learning effective for every child, the teachers should :",
+  "question": "In order to make teaching and learning effective for every child, the teachers should :",
   "options": [
    "use multiple strategies to engage children.",
    "ignore and disregard individual differences.",
@@ -386,9 +386,9 @@
   "qno": 16,
   "part": "I",
   "context": null,
-  "question": "Tn an elementary classroom, how should teacher view diversity ?",
+  "question": "In an elementary classroom, how should teacher view diversity ?",
   "options": [
-   "Asa barrier to learning",
+   "As a barrier to learning",
    "Ignore diversity",
    "Minimize diversity and promote standardised curriculum",
    "As an asset since it promotes heterogeneity"
@@ -613,7 +613,7 @@
   "qno": 25,
   "part": "I",
   "context": null,
-  "question": "Tn a socio-constructivist classroom, learning promotes :\n(i)  metacognitive abilities\n(ii) self-regulation\n(iii) critical thinking\n(iv) problem-solving\n(v) meaningless drill and rehearsal",
+  "question": "In a socio-constructivist classroom, learning promotes :\n(i)  metacognitive abilities\n(ii) self-regulation\n(iii) critical thinking\n(iv) problem-solving\n(v) meaningless drill and rehearsal",
   "options": [
    "(iii), (iv)",
    "(ii), (iii), (iv)",
@@ -1155,7 +1155,7 @@
   "qno": 46,
   "part": "II",
   "context": null,
-  "question": "The length of a hall is 60 m, breadth is 32 m and height is 8m. Area of one of its longer\nwall (in m2) is :",
+  "question": "The length of a hall is 60 m, breadth is 32 m and height is 8m. Area of one of its longer\nwall (in m²) is :",
   "options": [
    "240",
    "256",
@@ -1341,7 +1341,7 @@
   "qno": 53,
   "part": "II",
   "context": null,
-  "question": "A student solved the given quadratic equation in the following way :\nx? +6x=27\nx?-46x+9=27+9\n(x +3)? =36\nx+3=6\nx=6-3\nx=3\nWhich of the following represents the error committed by the student ?",
+  "question": "A student solved the given quadratic equation in the following way :\nx² + 6x = 27;\nx² + 6x + 9 = 27 + 9;\n(x + 3)² = 36; x + 3 = 6; x = 6 − 3; x = 3.\nWhich of the following represents the error committed by the student ?",
   "options": [
    "Adding 9 on both the sides",
    "Using the wrong algebraic identity",
@@ -1391,7 +1391,7 @@
   "qno": 55,
   "part": "II",
   "context": null,
-  "question": "A teacher asks the students in her mathematics class to give solution for the following two\nproblems :\n“The perimeter of an isosceles triangle is 30 cm. What will be the measurements of its all\nthe three sides ?”\n“The area of a triangle is 36 cm2, what will be the measure of its base and height ?”\nThe above problems are an example of :",
+  "question": "A teacher asks the students in her mathematics class to give solution for the following two\nproblems :\n“The perimeter of an isosceles triangle is 30 cm. What will be the measurements of its all\nthe three sides ?”\n“The area of a triangle is 36 cm², what will be the measure of its base and height ?”\nThe above problems are an example of :",
   "options": [
    "Using inductive method in mathematics",
    "Using open-ended questions in mathematics",
@@ -1520,9 +1520,9 @@
   "context": null,
   "question": "Which among the following is/are the most appropriate tool/tools for assessing open-\nended problems in mathematics ?\n(a) Portfolios\n(b) Discussion\n(c) Rubrics\n(d) Term-end examination\nChoose the correct option.",
   "options": [
-   "(@) and (d)",
+   "(a) and (d)",
    "Only (d)",
-   "(b) and (C)",
+   "(b) and (c)",
    "Only (a)"
   ],
   "flags": [],
@@ -1595,7 +1595,7 @@
   "qno": 63,
   "part": "II",
   "context": null,
-  "question": "A train starts from Guwahati on 315t August at 13:40 and reaches Banglore on and September at\n15:20. If the distance between Guwahati and Banglore is 2084 km, what is the average speed of\nthe train ?",
+  "question": "A train starts from Guwahati on 31st August at 13:40 and reaches Banglore on 2nd September at\n15:20. If the distance between Guwahati and Banglore is 2084 km, what is the average speed of\nthe train ?",
   "options": [
    "42 km/h",
    "81.2 km/h",
@@ -1872,7 +1872,7 @@
   "qno": 74,
   "part": "II",
   "context": null,
-  "question": "Read the following sentence and identify the set of words which would correctly fill the blanks in\nthe given order :\nIn humans the production of male hormone or __(i) _ and female hormone or __(ii)__ is under the\ncontrol of another hormone secreted from _ (iii) _ gland.",
+  "question": "Read the following sentence and identify the set of words which would correctly fill the blanks in the given order :\nIn humans the production of male hormone or __(i)__ and female hormone or __(ii)__ is under the control of another hormone secreted from __(iii)__ gland.",
   "options": [
    "(i) - testosterone, (ii) - estrogen, (iii) - thyroid",
    "(i) - estrogen, (ii) - testosterone, (iii) - pituitary",
@@ -2111,7 +2111,7 @@
    "The strategy is appropriate because conceptual framework was laid out right in the beginning",
    "The strategy is inappropriate because the teacher should have explained the chemical reaction of photosynthesis also in the beginning",
    "The strategy is appropriate but it should have been done as individual activity and not as a group project",
-   "The strategy is in appropriate because it is prescriptive and there is no scope for investigation"
+   "The strategy is inappropriate because it is prescriptive and there is no scope for investigation"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2205,8 +2205,8 @@
   "set": "Evening",
   "qno": 87,
   "part": "II",
-  "context": "Read the paragraph below;\n“Charles Robert Darwin (1809-1882) set out on a voyage when he was 22 years old. The studies\nthat he conducted during this voyage provide a deep understanding about the variety of life on\nearth. After he got back to England, he stayed there and conducted various experiments that led\nhim to hypothesise. That evolution took place due to natural selection. He would have been\nenlightened by Mendel’s experiments, but these two gentlemen did not know of each other’s work”",
-  "question": "Which of the following understandings about science and scientific activities is supported by the\nabove ?",
+  "context": null,
+  "question": "Read the paragraph below :\n“Charles Robert Darwin (1809-1882) set out on a voyage when he was 22 years old. The studies that he conducted during this voyage provide a deep understanding about the variety of life on earth. After he got back to England, he stayed there and conducted various experiments that led him to hypothesise. That evolution took place due to natural selection. He would have been enlightened by Mendel’s experiments, but these two gentlemen did not know of each other’s work”\nWhich of the following understandings about science and scientific activities is supported by the above ?",
   "options": [
    "Hypothesis are always formed prior to experiments",
    "Sharing of work among scientists can be beneficial",
@@ -2334,9 +2334,9 @@
   "question": "Consider the following statements :\nStatement - I:\nA new form of Buddhism developed during the rule of King Kanishka.\nStatement - II :\nMahayana Buddhism had two distinct features; Buddha’s presence was depicted through\nsigns and the belief in Bodhisattvas.\nOptions :",
   "options": [
    "Both (I) and (II) are true and (II) is linked to (I).",
-   "(0) is false but (II) is true.",
-   "Both (I) and (I) are true but (II) is not linked to (I).",
-   "(0) is true but (Il) is false."
+   "(I) is false but (II) is true.",
+   "Both (I) and (II) are true but (II) is not linked to (I).",
+   "(I) is true but (II) is false."
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2358,10 +2358,10 @@
   "context": null,
   "question": "Consider the following statements :\nStatement - I :\nThe best known of the rulers who controlled the silk route were the Kushanas.\nStatement - II :\nKushanas ruled over Central Asia and North West India and were earliest rulers to issue\ngold coins which were used by traders.\nOptions :",
   "options": [
-   "Both (1) and (II) are true but (II) is not correct explanation of (I).",
-   "(0) is true but (Il) is false.",
+   "Both (I) and (II) are true but (II) is not correct explanation of (I).",
+   "(I) is true but (II) is false.",
    "Both (I) and (II) are true and (II) is correct explanation of (I).",
-   "(0) is false but (II) is true."
+   "(I) is false but (II) is true."
   ],
   "flags": [
    "merged-columns"
@@ -2385,10 +2385,10 @@
   "context": null,
   "question": "Consider the following statements on kings.\nStatement - I:\nKings in every dynasty wanted to emphasise it their moral right to be rulers.\nStatement - II:\nKings constructed places of worship to proclaim their close relationship to God.\nOptions :",
   "options": [
-   "Statement (I) is true but (Il) is false.",
-   "Both statements (I) and (I) are true and (I) is an explanation for (II).",
-   "Statement (I) is false but (Il) is true.",
-   "Both statements (I) and (II) are true but (I) is not an explanation for (I)."
+   "Statement (I) is true but (II) is false.",
+   "Both statements (I) and (II) are true and (I) is an explanation for (II).",
+   "Statement (I) is false but (II) is true.",
+   "Both statements (I) and (II) are true but (I) is not an explanation for (II)."
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2439,8 +2439,8 @@
   "options": [
    "I is false and II is true.",
    "II is false and I is true.",
-   "Both I and I are true but IL is not a cause for I.",
-   "Both I and Il are true and II is a cause of I."
+   "Both I and II are true but II is not a cause for I.",
+   "Both I and II are true and II is a cause of I."
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2618,10 +2618,10 @@
   "context": null,
   "question": "Consider the following statements :\nStatement - I:\nSecond five year plan was formulated in 1954.\nStatement - II :\nSecond five year plan focused on development of heavy industries under the control of\nprivate players.\nOptions :",
   "options": [
-   "Both (I) and (I) are true.",
+   "Both (I) and (II) are true.",
    "Both (I) and (II) are false.",
-   "(0) is true but (Il) is false.",
-   "(0) is false but (II) is true."
+   "(I) is true but (II) is false.",
+   "(I) is false but (II) is true."
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2744,7 +2744,7 @@
   "qno": 49,
   "part": "III",
   "context": null,
-  "question": "Which type of vegetation occur in the Western Ghats ?\n19",
+  "question": "Which type of vegetation occur in the Western Ghats ?",
   "options": [
    "Tropical rain forest on the Western slopes and thorny bushes on the Eastern slopes.",
    "Thorny bushes on the Western slopes and tropical rain forest on the Eastern slopes.",
@@ -2868,8 +2868,8 @@
   "set": "Evening",
   "qno": 54,
   "part": "III",
-  "context": "Read the following statements (A) and (B) :\n(A) Due to varied climatic conditions, India has a wide range of natural vegetation.\n(B) Natural vegetation of any area is dependent only on rainfall in that area.",
-  "question": "Choose the correct option.",
+  "context": null,
+  "question": "Read the following statements (A) and (B) :\n(A) Due to varied climatic conditions, India has a wide range of natural vegetation.\n(B) Natural vegetation of any area is dependent only on rainfall in that area.\nChoose the correct option.",
   "options": [
    "Only (A) is true.",
    "Only (B) is true.",
@@ -2999,7 +2999,7 @@
   "question": "Which among the following is NOT a valid example of diversity ?",
   "options": [
    "A village has members of different communities who practice different religion.",
-   "Avvillage has people belonging to different castes who are seen in hierarchical manner.",
+   "A village has people belonging to different castes who are seen in hierarchical manner.",
    "A village has a public place where different festivals are celebrated.",
    "A village has many people who speak Hindi and some also speak English and they often engage in common conversation."
   ],
@@ -3304,7 +3304,7 @@
   "qno": 71,
   "part": "III",
   "context": null,
-  "question": "While teaching social history, teachers need to be sensitive because :\n(A) the past is context based.\n(B) there are multiple pasts.\n(C) the past is singular and monolithic.\n(D) the past is not contentions.\nChoose the correct option.",
+  "question": "While teaching social history, teachers need to be sensitive because :\n(A) the past is context based.\n(B) there are multiple pasts.\n(C) the past is singular and monolithic.\n(D) the past is not contentious.\nChoose the correct option.",
   "options": [
    "Only (A)",
    "Only (A) and (B)",
@@ -3537,7 +3537,7 @@
   "options": [
    "the views of government only.",
    "the opinion of the majority.",
-   "a golden past and avoid/contested topics.",
+   "a golden past and avoid contested topics.",
    "the views of all sections of the larger society."
   ],
   "flags": [],
@@ -3807,8 +3807,8 @@
   "set": "Evening",
   "qno": 91,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition\n2, In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.\nStudy the following statements :\n(A) Trekking in the contemporary world is nothing but a means to satisfy our intense\nexcitement and stimulation.",
-  "question": "(B) Trekking is treated unjustifiably as a modern form of adventure tourism and geo-\ntourism.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition. 2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
+  "question": "Study the following statements :\n(A) Trekking in the contemporary world is nothing but a means to satisfy our intense\nexcitement and stimulation.\n(B) Trekking is treated unjustifiably as a modern form of adventure tourism and geo-\ntourism.",
   "options": [
    "(A) is correct and (B) is incorrect.",
    "(B) is correct and (A) is incorrect.",
@@ -3832,7 +3832,7 @@
   "set": "Evening",
   "qno": 92,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition\n2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition. 2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
   "question": "‘he spent much time wandering jn the Himalayas’. Which word from the following can\nreplace the underlined word ?",
   "options": [
    "exploring",
@@ -3860,8 +3860,8 @@
   "set": "Evening",
   "qno": 93,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition\n2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
-  "question": "What is the misconception related to trekking that people have ? That it is only related\nto _____ ‘",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition. 2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
+  "question": "What is the misconception related to trekking that people have ? That it is only related to _____",
   "options": [
    "challenges",
    "geo-diversity",
@@ -3885,7 +3885,7 @@
   "set": "Evening",
   "qno": 94,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition\n2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition. 2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
   "question": "All of these allow a person to come true in very unusual circumstances. The expression\n‘allows a person to come true’ here refers to :",
   "options": [
    "come face to face with",
@@ -3910,8 +3910,8 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition\n2, In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
-  "question": "‘Trekking in today’s world has become an accepted vacation activity due to :",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition. 2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
+  "question": "Trekking in today’s world has become an accepted vacation activity due to :",
   "options": [
    "its affordability.",
    "the availability of advanced protective gears.",
@@ -3935,7 +3935,7 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition\n2, In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition. 2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
   "question": "It not only gives physical and mental stimulation but also helps in :",
   "options": [
    "psychological growth",
@@ -3960,7 +3960,7 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition\n2, In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition. 2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
   "question": "Find the synonym of the word ‘intuition’ (Para 4) from the list given below :",
   "options": [
    "reasoning",
@@ -3985,7 +3985,7 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition\n2, In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition. 2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
   "question": "Find the antonym of the word ‘condemned’ (Para 4) from the list given below :",
   "options": [
    "applauded",
@@ -4012,8 +4012,8 @@
   "set": "Evening",
   "qno": 99,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition\n2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
-  "question": "“he spent much time....’, Which part of speech does ‘much’ belong to ?",
+  "context": "Read the passage given below and answer the question that follow by choosing the\ncorrect options.\n1. Trekking is one of the latest trends in tourism in the world. It is treated primarily as\na modern form of adventure tourism and geo-tourism. On the one hand, due to the\nextreme terrain where it can be practiced and a certain dose of adrenaline, is treated\nas a form of adventure tourism. The desire to achieve, acquire and reach out to\nmany of the most difficult places decide on the characteristics of a sports competition. 2. In 1965 the colonial army of colonel Jimmy Roberts introduced the word trekking\ninto the world tourism vocabulary. As a former officer of the Gurkha force in Nepal\nand a representative of the British military government in Kathmandu, he spent\nmuch time wandering in the Himalayas. These were the beginnings of trekking\nexpeditions.\n3. Although, it seems that in today’s world all the places have already been discovered,\nstill there may appear new challenges. On the other hand, the beauty of trekking\nrelies on that it is implemented in an extraordinary and stunning natural and\ngeological environment. Despite many challenges, tourists are attracted by\ngeodiversity and fascinating landscapes, changing weather conditions or spiritual\nsurvival. It is often associated only with mountains, but it must be emphasized that\none may distinguish eight types of trekking, these are: mountain, desert, tropical,\nglacial, polar, river, swamps and volcanic trekking. All of these allow a person to\ncome true in very unusual circumstances.\n4. People also discover and learn about their own abilities, both mental and physical.\nModern trekker has many more opportunities of exploration of challenging\nenvironments. Comfortable clothing and equipment ensure a high level of safety.\nAdventurers and explorers functioned quite differently for ages, they were\ncondemned to intuition, and had only to wipe the migratory paths on which a larger\nand larger groups of tourists are wandering.",
+  "question": "“he spent much time....”, Which part of speech does ‘much’ belong to ?",
   "options": [
    "Pronoun",
    "Preposition",
@@ -4194,7 +4194,7 @@
   "qno": 106,
   "part": "IV",
   "context": null,
-  "question": "Asa post reading task of the poem “The Leaf” the teacher of class 7 asked the students to\nmake pictures of different animals using dry leaves. She is :",
+  "question": "As a post reading task of the poem “The Leaf” the teacher of class 7 asked the students to\nmake pictures of different animals using dry leaves. She is :",
   "options": [
    "engaging students in some activity to finish her task",
    "integrating language with art",
@@ -4399,7 +4399,7 @@
   "qno": 114,
   "part": "IV",
   "context": null,
-  "question": "_— is the ability to _____ and appropriately respond to the meaning of another\nperson’s spoken and non-verbal messages.",
+  "question": "_____ is the ability to _____ and appropriately respond to the meaning of another\nperson’s spoken and non-verbal messages.",
   "options": [
    "memorize and understand",
    "understand and analyze",

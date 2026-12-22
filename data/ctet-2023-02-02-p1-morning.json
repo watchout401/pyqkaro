@@ -511,7 +511,7 @@
   "qno": 21,
   "part": "I",
   "context": null,
-  "question": "Children learn from _____ to",
+  "question": "Children learn from _____ to _____.",
   "options": [
    "abstract, concrete",
    "symbolic, pictorial",
@@ -762,12 +762,12 @@
   "qno": 31,
   "part": "II",
   "context": null,
-  "question": "Which of the following is at third place when the following numbers are arranged in ascending\norder ?\n8-08, 8:80, 8-808, 8-008, 0-88",
+  "question": "Which of the following is at third place when the following numbers are arranged in ascending\norder ?\n8.08, 8.80, 8.808, 8.008, 0.88",
   "options": [
-   "8-08",
-   "8-808",
-   "8-80",
-   "8-008"
+   "8.08",
+   "8.808",
+   "8.80",
+   "8.008"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -939,7 +939,7 @@
   "qno": 38,
   "part": "II",
   "context": null,
-  "question": "A shopkeeper mixed 5-1 kg of almonds, 1900 g of raisin, 2-6 kg of cashewnuts and packed the\nmixture equally into four dozen packets. What is the weight (in g) of each packet ?",
+  "question": "A shopkeeper mixed 5.1 kg of almonds, 1900 g of raisin, 2.6 kg of cashewnuts and packed the\nmixture equally into four dozen packets. What is the weight (in g) of each packet ?",
   "options": [
    "200",
    "225",
@@ -989,7 +989,7 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "A120 cm long wire is bent to form an equilateral triangle. What is the length of the side of this\nequilateral triangle ?",
+  "question": "A 120 cm long wire is bent to form an equilateral triangle. What is the length of the side of this\nequilateral triangle ?",
   "options": [
    "30cm",
    "40cm",
@@ -1064,7 +1064,7 @@
   "qno": 43,
   "part": "II",
   "context": null,
-  "question": "Identify the missing entry in the following pattern :\n2,4,12,48, 240,",
+  "question": "Identify the missing entry in the following pattern :\n2,4,12,48, 240, _____",
   "options": [
    "960",
    "1200",
@@ -1748,7 +1748,7 @@
   "options": [
    "Peacock, Parrot, Pigeon",
    "Parrot, Crow, Owl",
-   "OW, Eagle, Kite",
+   "Owl, Eagle, Kite",
    "Woodpecker, Vulture, Koel"
   ],
   "flags": [],
@@ -2098,10 +2098,10 @@
   "context": null,
   "question": "Teaching-learning process in EVS should depend upon\nA. Prior learning experiences of children\nB. Availability of resources\nC. School's Philosophy\nD. Needs of children\nChoose the correct option -",
   "options": [
-   "A, B,D",
-   "A, B,C",
-   "B, C,D",
-   "A,B,C,D"
+   "A, B, D",
+   "A, B, C",
+   "B, C, D",
+   "A, B, C, D"
   ],
   "flags": [],
   "section": "Environmental Studies",
@@ -2374,9 +2374,9 @@
   "question": "A. Achievement of common goals\nB. Creating fond memories\nC. Making new friends\nD. Working in collaboration\nE. Respecting individual differences",
   "options": [
    "A, C and E",
-   "B,D andE",
+   "B, D and E",
    "A, D and E",
-   "A, Bandc"
+   "A, B and C"
   ],
   "flags": [
    "ocr-options"
@@ -2401,9 +2401,9 @@
   "question": "A. Cost effectiveness\nB. Making sound decisions\nC. Realisation of dreams\nD. Finding creative solutions\nE. Effective time-management",
   "options": [
    "A, B and D",
-   "A,D andE",
-   "B, CandE",
-   "A, Bandc"
+   "A, D and E",
+   "B, C and E",
+   "A, B and C"
   ],
   "flags": [
    "ocr-options"
@@ -2424,8 +2424,8 @@
   "set": "Morning",
   "qno": 97,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. Teamwork, a combined effort by people with a common purpose of achieving the same goal\nis known as teamwork. Teamwork calls for sacrifice from all members of the group so that they\ncan realize their dream in the most efficient manner.\n2. The concept of teamwork arises from the basic premise that no human being is perfect. All\nhuman beings are special and have some unique talent, skill or attribute. Successful\ncompletion of any activity requires a good combination of more than one skill and varied\ntalents.\n3. As well as being great for business contexts, teamwork can help families to pull together and\nresolve their issues — and it is a handy skill for groups of friends who are working together on\na school project as well.\n4. Teamwork is important in all areas of daily life. Every family is a team consisting of team\nmembers of different age groups and genders that are focused on common family goals. At\nschool, at work, in business, in every area of life, teamwork is mandatory for happiness and\nsuccess.\n5. Teamwork helps different players to learn how to coexist while making sound decisions that\nultimately lead to the realization of their common goals and aspirations. Teamwork is a great\nway to enhance your empathy, communication skills and ability to value and respect others.\nAnd, in addition, teamwork is a recipe for success, making projects more time effective and\ncost effective, and enabling you to find more creative solutions to problems. Finally, working in\na team is a very enjoyable experience. It is something that we can all look back on with\nfondness — whether because of the friendships that we established with other team members\nor because of the honour we shared along the way.\n6. Hence, it is important that talents and skills from different team members are pooled\ntogether, and through their collaboration, a successful outcome is achieved.\nWhich part of speech is the underlined word / phrase in the sentence given below?",
-  "question": "“As well as being great for business contexts, teamwork...”",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. Teamwork, a combined effort by people with a common purpose of achieving the same goal\nis known as teamwork. Teamwork calls for sacrifice from all members of the group so that they\ncan realize their dream in the most efficient manner.\n2. The concept of teamwork arises from the basic premise that no human being is perfect. All\nhuman beings are special and have some unique talent, skill or attribute. Successful\ncompletion of any activity requires a good combination of more than one skill and varied\ntalents.\n3. As well as being great for business contexts, teamwork can help families to pull together and\nresolve their issues — and it is a handy skill for groups of friends who are working together on\na school project as well.\n4. Teamwork is important in all areas of daily life. Every family is a team consisting of team\nmembers of different age groups and genders that are focused on common family goals. At\nschool, at work, in business, in every area of life, teamwork is mandatory for happiness and\nsuccess.\n5. Teamwork helps different players to learn how to coexist while making sound decisions that\nultimately lead to the realization of their common goals and aspirations. Teamwork is a great\nway to enhance your empathy, communication skills and ability to value and respect others.\nAnd, in addition, teamwork is a recipe for success, making projects more time effective and\ncost effective, and enabling you to find more creative solutions to problems. Finally, working in\na team is a very enjoyable experience. It is something that we can all look back on with\nfondness — whether because of the friendships that we established with other team members\nor because of the honour we shared along the way.\n6. Hence, it is important that talents and skills from different team members are pooled\ntogether, and through their collaboration, a successful outcome is achieved.",
+  "question": "Which part of speech is the underlined word / phrase in the sentence given below?\n“As well as being great for business contexts, teamwork...”",
   "options": [
    "Verb",
    "Modal",
@@ -2449,7 +2449,7 @@
   "set": "Morning",
   "qno": 98,
   "part": "IV",
-  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. Teamwork, a combined effort by people with a common purpose of achieving the same goal\nis known as teamwork. Teamwork calls for sacrifice from all members of the group so that they\ncan realize their dream in the most efficient manner.\n2. The concept of teamwork arises from the basic premise that no human being is perfect. All\nhuman beings are special and have some unique talent, skill or attribute. Successful\ncompletion of any activity requires a good combination of more than one skill and varied\ntalents.\n3. As well as being great for business contexts, teamwork can help families to pull together and\nresolve their issues — and it is a handy skill for groups of friends who are working together on\na school project as well.\n4. Teamwork is important in all areas of daily life. Every family is a team consisting of team\nmembers of different age groups and genders that are focused on common family goals. At\nschool, at work, in business, in every area of life, teamwork is mandatory for happiness and\nsuccess.\n5. Teamwork helps different players to learn how to coexist while making sound decisions that\nultimately lead to the realization of their common goals and aspirations. Teamwork is a great\nway to enhance your empathy, communication skills and ability to value and respect others.\nAnd, in addition, teamwork is a recipe for success, making projects more time effective and\ncost effective, and enabling you to find more creative solutions to problems. Finally, working in\na team is a very enjoyable experience. It is something that we can all look back on with\nfondness — whether because of the friendships that we established with other team members\nor because of the honour we shared along the way.\n6. Hence, it is important that talents and skills from different team members are pooled\ntogether, and through their collaboration, a successful outcome is achieved.\nReplace the underlined word in the given sentence with the most suitable option.",
+  "context": "Directions : Read the passage given below and answer the questions that follow by choosing\nthe most appropriate options from the given ones.\n1. Teamwork, a combined effort by people with a common purpose of achieving the same goal\nis known as teamwork. Teamwork calls for sacrifice from all members of the group so that they\ncan realize their dream in the most efficient manner.\n2. The concept of teamwork arises from the basic premise that no human being is perfect. All\nhuman beings are special and have some unique talent, skill or attribute. Successful\ncompletion of any activity requires a good combination of more than one skill and varied\ntalents.\n3. As well as being great for business contexts, teamwork can help families to pull together and\nresolve their issues — and it is a handy skill for groups of friends who are working together on\na school project as well.\n4. Teamwork is important in all areas of daily life. Every family is a team consisting of team\nmembers of different age groups and genders that are focused on common family goals. At\nschool, at work, in business, in every area of life, teamwork is mandatory for happiness and\nsuccess.\n5. Teamwork helps different players to learn how to coexist while making sound decisions that\nultimately lead to the realization of their common goals and aspirations. Teamwork is a great\nway to enhance your empathy, communication skills and ability to value and respect others.\nAnd, in addition, teamwork is a recipe for success, making projects more time effective and\ncost effective, and enabling you to find more creative solutions to problems. Finally, working in\na team is a very enjoyable experience. It is something that we can all look back on with\nfondness — whether because of the friendships that we established with other team members\nor because of the honour we shared along the way.\n6. Hence, it is important that talents and skills from different team members are pooled\ntogether, and through their collaboration, a successful outcome is achieved.",
   "question": "Replace the underlined word in the given sentence with the most suitable option. “... and it is a handy skill for groups of friends...” (underlined word : handy)",
   "options": [
    "available",
@@ -2576,8 +2576,8 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\nI listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\nI listen to the wind, and it says :\n“Breathe. Take care of yourself -\nBody, mind, and spirit.’”\nI listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\nI listen to the clouds and they say :\n“Be creative. Be expressive.”\nI listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”\nRead the following statements and choose the correct option.\n(A) The poet advocates a barrier-free environment, creating a feeling of oneness.",
-  "question": "(B) We should learn from the sun to set the world ablaze.",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\nI listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\nI listen to the wind, and it says :\n“Breathe. Take care of yourself -\nBody, mind, and spirit.’”\nI listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\nI listen to the clouds and they say :\n“Be creative. Be expressive.”\nI listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”",
+  "question": "Read the following statements and choose the correct option.\n(A) The poet advocates a barrier-free environment, creating a feeling of oneness.\n(B) We should learn from the sun to set the world ablaze.",
   "options": [
    "(A) is right and (B) is wrong",
    "(B) is right and (A) is wrong",
@@ -2601,8 +2601,8 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\nI listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\nI listen to the wind, and it says :\n“Breathe. Take care of yourself —\nBody, mind, and spirit.’”\nI listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\nI listen to the clouds and they say :\n“Be creative. Be expressive.”\nI listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”\nIdentify the poetic device in the following line of the poem.",
-  "question": "“stand alone and stand together”",
+  "context": "Directions : Read the poem given below and answer the questions that follow by choosing the\nmost appropriate options from the given ones.\nI listen to the trees, and they say :\n“Stand tall and yield and be flexible.\nStand alone, and stand together.”\nI listen to the wind, and it says :\n“Breathe. Take care of yourself —\nBody, mind, and spirit.’”\nI listen to the sun and it says :\n“Nurture others. Spread happiness.\nBe aglow. Retreat when it is time.”\nI listen to the clouds and they say :\n“Be creative. Be expressive.”\nI listen to the sky, and it says :\n“Open up. Let go off the boundaries and barriers.”",
+  "question": "Identify the poetic device in the following line of the poem.\n“stand alone and stand together”",
   "options": [
    "Metaphor",
    "Personification",

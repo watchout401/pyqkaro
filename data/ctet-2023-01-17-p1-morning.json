@@ -84,7 +84,7 @@
   "qno": 4,
   "part": "I",
   "context": null,
-  "question": "According to Jean Piaget's theory of cognitive development, most children become capable to\nthink logically about concrete problems at___—_stage.",
+  "question": "According to Jean Piaget's theory of cognitive development, most children become capable to\nthink logically about concrete problems at _____ stage.",
   "options": [
    "Sensorimotor",
    "Preoperational",
@@ -236,7 +236,7 @@
   "qno": 10,
   "part": "I",
   "context": null,
-  "question": "As per recent conceptualisation of intelligence, Intelligence Quotient (1Q) tests are not\nappropriate to assess an individual's intelligence because they are often",
+  "question": "As per recent conceptualisation of intelligence, Intelligence Quotient (IQ) tests are not\nappropriate to assess an individual's intelligence because they are often",
   "options": [
    "valid",
    "reliable",
@@ -1172,12 +1172,12 @@
   "qno": 47,
   "part": "II",
   "context": null,
-  "question": "Which of the following are mostly utilised to establish mathematical truths ?\nA. — Experimentation\nB. Verification\nC. Logical reasoning\nD. Postulates\nOptions :",
+  "question": "Which of the following are mostly utilised to establish mathematical truths ?\nA. Experimentation\nB. Verification\nC. Logical reasoning\nD. Postulates\nOptions :",
   "options": [
    "A, B and C",
    "Only B",
    "A, C and D",
-   "C andD"
+   "C and D"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1199,9 +1199,9 @@
   "context": null,
   "question": "Which among the following is/are helpful in developing aesthetic values while learning\nmathematics ?\nA. Providing students with opportunities to solve more problems.\nB. Exploring the use of mathematics in various arts, architecture and rangolis.\nC. Providing opportunities to students to formulate their own questions and\nInvestigate mathematical situations in their surroundings.\nChoose the correct options :",
   "options": [
-   "AandB",
+   "A and B",
    "A and C",
-   "B andC",
+   "B and C",
    "only B"
   ],
   "flags": [
@@ -1252,9 +1252,9 @@
   "question": "Which among the following is/are major aim/aims at introducing shapes in primary level\nmathematics ?\nA. To develop visualisation skill.\nB. To develop spatial reasoning skill.\nC. To memorize the names of the shapes.\nChoose the correct option :",
   "options": [
    "Only A",
-   "AandB",
+   "A and B",
    "Only B",
-   "B andC"
+   "B and C"
   ],
   "flags": [
    "ocr-options"
@@ -1279,9 +1279,9 @@
   "question": "Which of the following items are a necessary component(s) of a resource room for primary\nschool mathematics teaching and learning ?\nA. Charts, books and multiplication tables\nB. Stationery items like pen, pencil, ruler, etc.\nC. Concrete teaching-learning material like ganitmala, tangrams, 3D-shapes,\ngeoboards, blocks, tiles, etc.\nD. Catalogues, teacher journals, and other reading materials for teachers",
   "options": [
    "Only (C)",
-   "A andB",
+   "A and B",
    "A and C",
-   "A,C andD"
+   "A, C and D"
   ],
   "flags": [
    "ocr-options"
@@ -1332,8 +1332,8 @@
   "options": [
    "A and B",
    "Only C",
-   "C andD",
-   "B andD"
+   "C and D",
+   "B and D"
   ],
   "flags": [
    "ocr-options"
@@ -1355,12 +1355,12 @@
   "qno": 54,
   "part": "II",
   "context": null,
-  "question": "Which of the following(s) is/are negation of the statement ‘All triangles are equilateral triangles’\n2\nA. It is false that all triangles are equilateral triangles.\nB. There exists a triangle which is not an equilateral triangle.\nC. All equilateral triangles are triangles.",
+  "question": "Which of the following(s) is/are negation of the statement ‘All triangles are equilateral triangles’ ?\nA. It is false that all triangles are equilateral triangles.\nB. There exists a triangle which is not an equilateral triangle.\nC. All equilateral triangles are triangles.",
   "options": [
-   "AandB",
+   "A and B",
    "Only (C)",
    "Only B",
-   "Aandc"
+   "A and C"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1738,8 +1738,8 @@
   "context": null,
   "question": "Which of the following statements is/are true regarding ‘Watershed Management’ ?\nA. Conservation of groundwater and surface water\nB. Can be handled at an individual level\nC. Allocation of funds is needed to plan\nD. Framing of watershed policy for conserving water",
   "options": [
-   "AandB",
-   "A, C andD",
+   "A and B",
+   "A, C and D",
    "A, B and",
    "Only A"
   ],
@@ -1763,7 +1763,7 @@
   "qno": 70,
   "part": "III",
   "context": null,
-  "question": "Which of the following is the National Tree of india ?",
+  "question": "Which of the following is the National Tree of India ?",
   "options": [
    "Peepul Tree",
    "Neem Tree",
@@ -1917,8 +1917,8 @@
   "context": null,
   "question": "Which of the following terms describes the characteristics of an EVS teacher ?\nA. Content transmitter\nB. Learning facilitator\nC. Co-learner\nD. Behaviour transformer\nE. Content transactor",
   "options": [
-   "A andB",
-   "AandE",
+   "A and B",
+   "A and E",
    "B and C",
    "B and D"
   ],
@@ -1971,9 +1971,9 @@
   "question": "During a forest visit, Shima observed a brightly coloured flower plant. Shima requested her\nteacher to pluck the plant for her garden. Teacher replied “Every beautiful flower and plant\nshould not be plucked. This is a rare plant and the species may be lost if all the students start\nplucking the plant from the forest.” Teacher is trying to fulfil which of the following objectives of\nEVS teaching ?\nA. Developing an awareness about relationship between human beings and\nenvironment.\nB. Developing an awareness about environmental problems resulting due to\nhuman activities.\nC. Developing an awareness about conserving environment for human survival.\nD. Developing a sense of responsibility to ensure appropriate actions to solve\nenvironmental problems.",
   "options": [
    "A, B and C",
-   "B, C andD",
+   "B, C and D",
    "A, C and D",
-   "A, B andD"
+   "A, B and D"
   ],
   "flags": [
    "ocr-options"
@@ -2170,7 +2170,7 @@
   "qno": 86,
   "part": "III",
   "context": null,
-  "question": "Which of the following are the process skills of Environmental Studies ?\nA. Enlisting facts\nB. Questioning\nC. Hypothesizing\nD. Experimenting\n—E. Reaching final conclusion\nF. Dialogue\nG. Changing conclusion based on observation\nH. Analysis of data",
+  "question": "Which of the following are the process skills of Environmental Studies ?\nA. Enlisting facts\nB. Questioning\nC. Hypothesizing\nD. Experimenting\nE. Reaching final conclusion\nF. Dialogue\nG. Changing conclusion based on observation\nH. Analysis of data",
   "options": [
    "B, D, F, G and H",
    "A, B, C, D and E",
@@ -2560,7 +2560,7 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\nran swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\nran swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.",
   "question": "The priests decided :",
   "options": [
    "to go from place to place in search of the deserving person.",
@@ -2588,7 +2588,7 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\nran swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\nran swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.",
   "question": "Why did some ‘hermits’ ask for the gold plate ?",
   "options": [
    "Such hermits might have been fake hermits.",
@@ -2615,7 +2615,7 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\ntan swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.\n‘as swift as light’",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\ntan swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.\n‘as swift as light’",
   "question": "The figure of speech used here is :",
   "options": [
    "Simile",
@@ -2671,7 +2671,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\ntan swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.\n*... Who for virtue deem’",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nOne day there fell in great Benares’ temple-court.\nA wondrous plate of gold, whereon these words were writ;\n‘To him who loveth best, a gift from Heaven.’\nThere at\nThe priests made proclamation: ‘At the midday hour,\nEach day, let those assemble who for virtue deem\ntheir right to Heaven's gift the best; and we will hear\nthe deeds of mercy done, and so adjudge.’\nThe news\ntan swift as light, and soon from every quarter came\nnobles and munshis, hermits, scholars, holy men,\nand all renowned for gracious or for splendid deeds,\nmeanwhile the priests in solemn council sat and heard\nwhat each had done to merit best the gift of Heaven.\n*... Who for virtue deem’",
   "question": "The underlined word means the same as :",
   "options": [
    "believe",

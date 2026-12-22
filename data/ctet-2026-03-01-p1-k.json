@@ -1351,7 +1351,7 @@
   "qno": 54,
   "part": "II",
   "context": null,
-  "question": "“If the price of a shirt is ₹ 800 and the shopkeeper sells it at a discount of 16% , what will be the selling\nprice ?”\nTwo of the students of Class VI, answered it in the following ways :\nStudent I : Selling price = ₹ 800 – 16% of ₹ 800\n= ₹ 800 – ₹ (80 + 48)\n= ₹ 800 – ₹ 128 = ₹ 672\nStudent II : Selling price = ₹ 800 – 16% of ₹ 800\n= ₹ 800 – ₹\n= ₹ 800 – ₹ 8 × 16\n= ₹ 800 – ₹ 128 = ₹ 672\nWhich of the following is most appropriate for the above situation ?",
+  "question": "“If the price of a shirt is ₹ 800 and the shopkeeper sells it at a discount of 16% , what will be the selling\nprice ?”\nTwo of the students of Class VI, answered it in the following ways :\nStudent I : Selling price = ₹ 800 – 16% of ₹ 800\n= ₹ 800 – ₹ (80 + 48)\n= ₹ 800 – ₹ 128 = ₹ 672\nStudent II : Selling price = ₹ 800 – 16% of ₹ 800\n= ₹ 800 – ₹ (16/100 × 800) = ₹ 800 – ₹ 8 × 16\n= ₹ 800 – ₹ 128 = ₹ 672\nWhich of the following is most appropriate for the above situation ?",
   "options": [
    "Mathematical processes used by both student I and student II are correct, but process used by student I cannot be used in the examination.",
    "Mathematical process used by student I is incorrect.",
@@ -1455,7 +1455,7 @@
   "options": [
    "They should be introduced to multiplication symbol.",
    "They should be told to practice at least 10 multiplication problems every day.",
-   "Children should be told to memorize multiplication tables till",
+   "Children should be told to memorize multiplication tables till 20.",
    "Children need to be given ample day‑to‑day examples of multiplication as repetitive addition."
   ],
   "flags": [],
@@ -1626,7 +1626,7 @@
   "qno": 65,
   "part": "III",
   "context": null,
-  "question": "Match the Classical dances with the States associated :\nClassical Dance State\nA. Bharatanatyam i. Andhra Pradesh\nB. Kathak ii. Kerala\nC. Mohiniattam iii. Uttar Pradesh\nD. Kuchipudi iv. Tamil Nadu\nChoose the correct option from the following :",
+  "question": "Match the Classical dances with the States associated :\nClassical Dance :\nA. Bharatanatyam\nB. Kathak\nC. Mohiniattam\nD. Kuchipudi\nState :\ni. Andhra Pradesh\nii. Kerala\niii. Uttar Pradesh\niv. Tamil Nadu\nChoose the correct option from the following :",
   "options": [
    "A‑i, B‑iii, C‑ii, D‑iv",
    "A‑iii, B‑iv, C‑i, D‑ii",
@@ -1951,7 +1951,7 @@
   "qno": 78,
   "part": "III",
   "context": null,
-  "question": "Which of the following should not be the most appropriate while studying the world around as ?",
+  "question": "Which of the following should not be the most appropriate while studying the world around us ?",
   "options": [
    "Teacher centered approach",
    "Development of qualities like problem solving",

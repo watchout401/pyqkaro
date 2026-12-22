@@ -34,7 +34,7 @@
   "qno": 2,
   "part": "I",
   "context": null,
-  "question": "Assertion (A) : Coming of age or menarche is celebrated in certain cultures while it is\nkept a secret in other cultures\nReason (R): — Childhood experiences unfold differently for children depending upon\ntheir socio-cultural contexts\nChoose the correct option",
+  "question": "Assertion (A) : Coming of age or menarche is celebrated in certain cultures while it is\nkept a secret in other cultures\nReason (R): Childhood experiences unfold differently for children depending upon\ntheir socio-cultural contexts\nChoose the correct option",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -111,7 +111,7 @@
   "qno": 5,
   "part": "I",
   "context": null,
-  "question": "Assertion (A): Advertisements and films exert a major influence in determining the\nattitudes and values held by adolescents.\nReason (R): = Media is a powerful secondary agency of socialization\nChoose the correct option :",
+  "question": "Assertion (A): Advertisements and films exert a major influence in determining the\nattitudes and values held by adolescents.\nReason (R): Media is a powerful secondary agency of socialization\nChoose the correct option :",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -161,7 +161,7 @@
   "qno": 7,
   "part": "I",
   "context": null,
-  "question": "Assertion (A) : A major criticism of Jean Piaget's theory of cognitive development is his\nbelief that all children progress through the sequence of four stages in\nthe same manner.\nReason (R): — Socio-cultural factors play an important role cognitive development\nChoose the correct option",
+  "question": "Assertion (A) : A major criticism of Jean Piaget's theory of cognitive development is his\nbelief that all children progress through the sequence of four stages in\nthe same manner.\nReason (R): Socio-cultural factors play an important role cognitive development\nChoose the correct option",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -438,7 +438,7 @@
   "qno": 18,
   "part": "I",
   "context": null,
-  "question": "_____ A\n) Inclusive schools :",
+  "question": "Inclusive schools :",
   "options": [
    "Understand, accept and value diversity",
    "Identify, label and segregate children",
@@ -1363,7 +1363,7 @@
   "qno": 53,
   "part": "II",
   "context": null,
-  "question": "Ganita Sara Sangraha’ is the work of which Indian Mathematician ?",
+  "question": "‘Ganita Sara Sangraha’ is the work of which Indian Mathematician ?",
   "options": [
    "Aryabhatta",
    "Mahavira",
@@ -1443,7 +1443,7 @@
   "qno": 56,
   "part": "II",
   "context": null,
-  "question": "Which of the following statements are true for “Argumentation” in mathematics\nclassroom ?\n(A) It can be understood as a line of reasoning that intends to show or explain\nwhy a mathematical result is true\n(B) A mathematical argument might be a formal or informal proof\n(C)_ It can also be a part of the Heuristic approach in mathematics education\n(D) It cannot be used for teaching mathematics as argumentation is important only for\nsocial science\nChoose the correct option.",
+  "question": "Which of the following statements are true for “Argumentation” in mathematics\nclassroom ?\n(A) It can be understood as a line of reasoning that intends to show or explain\nwhy a mathematical result is true\n(B) A mathematical argument might be a formal or informal proof\n(C) It can also be a part of the Heuristic approach in mathematics education\n(D) It cannot be used for teaching mathematics as argumentation is important only for\nsocial science\nChoose the correct option.",
   "options": [
    "(A) and (D)",
    "(A), (B) and (C)",
@@ -1604,7 +1604,7 @@
    "Only C",
    "A&B",
    "Only A",
-   "AandC"
+   "A and C"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1856,7 +1856,7 @@
   "qno": 73,
   "part": "II",
   "context": null,
-  "question": "Study the two types of changes given below :\nA _____ B\nFlowering of bud Expansion of iron on heating\nCutting of grass _____ Boiling of water\nWhich of the following is true ?",
+  "question": "Study the two types of changes given below :\nA : Flowering of bud, Cutting of grass\nB : Expansion of iron on heating, Boiling of water\nWhich of the following is true ?",
   "options": [
    "A - Physical changes; B - Chemical changes",
    "A- Chemical changes; B - Physical changes",
@@ -1980,8 +1980,8 @@
   "set": "Evening",
   "qno": 79,
   "part": "II",
-  "context": "Read the statements given below.\nWhich of the following is the correct option ?\nAssertion (A) : Petroleum is called black gold.",
-  "question": "Reason (R) : Deposits of Petroleum are found in black soil.",
+  "context": null,
+  "question": "Read the statements given below.\nWhich of the following is the correct option ?\nAssertion (A) : Petroleum is called black gold.\nReason (R) : Deposits of Petroleum are found in black soil.",
   "options": [
    "Both (A) & (R) are true and (R) is the correct explanation of (A)",
    "Both (A) & (R) are true but (R) is not the correct explanation of (A)",
@@ -2082,7 +2082,7 @@
   "qno": 83,
   "part": "II",
   "context": null,
-  "question": "Consider the following excerpt taken from NCERT Science textbook (Class VII) :\nYou might have heard the name of famous Scientist Galileo Galilie. (AD 1564 - 1642). It is said that\nonce Galileo was sitting in a church. He noticed that a lamp suspended from the ceiling with a\nchain was moving slowly from one side to the other. He was surprised to find that his pulse beat\nthe same number of times during the interval in which the lamp completed one oscillation. Galileo\nexperimented with various pendulums to verify his observation. His observation led to development\nof pendulum clocks. Winding clocks and wrist watches were refinements of the pendulum clocks.\nWhich of the following aspects of Nature of Science does the above excerpt illustrate ?\n(A) Science is tentative\n(B) Science is based on empirical evidence\n(C) Science is advanced through creativity and imagination of scientists\n(D) Science is objective and value neutral",
+  "question": "Consider the following excerpt taken from NCERT Science textbook (Class VII) :\nYou might have heard the name of famous Scientist Galileo Galilei. (AD 1564 - 1642). It is said that\nonce Galileo was sitting in a church. He noticed that a lamp suspended from the ceiling with a\nchain was moving slowly from one side to the other. He was surprised to find that his pulse beat\nthe same number of times during the interval in which the lamp completed one oscillation. Galileo\nexperimented with various pendulums to verify his observation. His observation led to development\nof pendulum clocks. Winding clocks and wrist watches were refinements of the pendulum clocks.\nWhich of the following aspects of Nature of Science does the above excerpt illustrate ?\n(A) Science is tentative\n(B) Science is based on empirical evidence\n(C) Science is advanced through creativity and imagination of scientists\n(D) Science is objective and value neutral",
   "options": [
    "(A), (B) and (C)",
    "(A), (C) and (D)",

@@ -86,7 +86,7 @@
   "qno": 4,
   "part": "I",
   "context": null,
-  "question": "Direction of development of children is _____ and each child",
+  "question": "Direction of development of children is _____ and each child _____.",
   "options": [
    "Similar; develops at her own pace",
    "Different; develops at her own pace",
@@ -215,7 +215,7 @@
   "qno": 9,
   "part": "I",
   "context": null,
-  "question": "Ability to engage in deferred imitation and make belief play in Piaget's theory marks the\ntransition from a sensorimotor approach to the world to a cognitive based approach based\non",
+  "question": "Ability to engage in deferred imitation and make belief play in Piaget's theory marks the\ntransition from a sensorimotor approach to the world to a cognitive based approach based on _____.",
   "options": [
    "Mental representation",
    "Reflexive schemes",
@@ -702,7 +702,7 @@
   "options": [
    "Should be strongly discouraged by the teachers.",
    "Should be ignored by the teachers.",
-   "Area natural occurrence not only among the children but also by adults.",
+   "Are a natural occurrence not only among the children but also by adults.",
    "Are a definitive indicative of the children’s low mental comprehension."
   ],
   "flags": [],
@@ -1046,7 +1046,7 @@
   "options": [
    "is exactly 3 cm.",
    "would be any length greater than 4 cm and less than 14 cm.",
-   "could be any length greater than 2 cm and less than 10 em.",
+   "could be any length greater than 2 cm and less than 10 cm.",
    "is exactly 15 cm."
   ],
   "flags": [],
@@ -2314,8 +2314,8 @@
   "set": "Evening",
   "qno": 90,
   "part": "II",
-  "context": "Read the following statements and choose the correct option.\nS,: Science is always beneficial for society.",
-  "question": "Read the following statements and choose the correct option. S1 : Science is always beneficial for society. S2 : The application of science has led to invention of optical and electronic devices as well as computer and telecommunication technologies.",
+  "context": null,
+  "question": "Read the following statements and choose the correct option.\nS,: Science is always beneficial for society.\nRead the following statements and choose the correct option. S1 : Science is always beneficial for society. S2 : The application of science has led to invention of optical and electronic devices as well as computer and telecommunication technologies.",
   "options": [
    "Both S1 and S2 are true and S2 is the correct explanation of S1",
    "Both S1 and S2 are true and S2 is not the correct explanation of S1",
@@ -2746,8 +2746,8 @@
   "set": "Evening",
   "qno": 48,
   "part": "III",
-  "context": "Read the following statements (A) and (R) and choose the appropriate option given below.\n(A) : The areas lying between the Antarctic Circle and the South Pole are very cold.\n(R) : The sun rays are always slanting and provide less heat.",
-  "question": "Choose the correct option.",
+  "context": null,
+  "question": "Read the following statements (A) and (R) and choose the appropriate option given below.\n(A) : The areas lying between the Antarctic Circle and the South Pole are very cold.\n(R) : The sun rays are always slanting and provide less heat.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
@@ -2901,7 +2901,7 @@
   "qno": 56,
   "part": "III",
   "context": null,
-  "question": "Consider the following pairs :\nResource _____ Type of resource\n(A) Minerals - Natural resources\n(B) Roads = Humanmade resources\n(C) Coal _____ - Renewable resources\nWhich of the following pairs are correctly matched ?",
+  "question": "Consider the following pairs :\nResource _____ Type of resource\n(A) Minerals - Natural resources\n(B) Roads = Humanmade resources\n(C) Coal – Renewable resources\nWhich of the following pairs are correctly matched ?",
   "options": [
    "Only (A) and (B)",
    "Only (B) and (C)",
@@ -3054,8 +3054,8 @@
   "set": "Evening",
   "qno": 63,
   "part": "III",
-  "context": "Read the following statements (A) and (R) and choose the appropriate option :\nAssertion (A): By forming a cooperative, self-employed can get good earning.\nReason (R): — Self-employed cannot get fair price in the market for their produce.",
-  "question": "Choose the correct option.",
+  "context": null,
+  "question": "Read the following statements (A) and (R) and choose the appropriate option :\nAssertion (A): By forming a cooperative, self-employed can get good earning.\nReason (R): Self-employed cannot get fair price in the market for their produce.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
@@ -3620,7 +3620,7 @@
   "question": "Which of the following questions assess the procedural understanding of students ?\n(A) How we file a case in a Consumer Forum ?\n(B) Mention three ways in which Koya tribe are dependent upon the forests around\nthem.\n(C) Name four districts of Rajasthan which are sharing boundary with Pakistan.\n(D) Think about and describe the ways to restore groundwater in your area.\nOptions :",
   "options": [
    "(A), (B) and (C)",
-   "(A), (B) and D",
+   "(A), (B) and (D)",
    "(C) and (D)",
    "(A) and (D)"
   ],
@@ -4163,7 +4163,7 @@
    "If children are taught through their mother tongues, they will not be able to learn other languages.",
    "Learning how to read and write must begin in children’s home languages.",
    "Young children learn the best through their mother tongues.",
-   "Children should be taught in their mother tongues till at least grade"
+   "Children should be taught in their mother tongues till at least grade 5."
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4333,7 +4333,7 @@
   "qno": 114,
   "part": "IV",
   "context": null,
-  "question": "Learners are asked to tell the story taking place in the sequential pictures by paying attention\nto the criteria provided by the teacher as a rubric. This activity will promote\nskill among the learners.",
+  "question": "Learners are asked to tell the story taking place in the sequential pictures by paying attention to the criteria provided by the teacher as a rubric. This activity will promote _____ skill among the learners.",
   "options": [
    "Listening",
    "Speaking",

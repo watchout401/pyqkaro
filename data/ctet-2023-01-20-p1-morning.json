@@ -159,7 +159,7 @@
   "qno": 7,
   "part": "I",
   "context": null,
-  "question": "According to Lev Vygotsky,\nand thinking processes.",
+  "question": "According to Lev Vygotsky, _____ play an important role in the formation of our cognitive structures and thinking processes.",
   "options": [
    "Schemas",
    "Social interactions",
@@ -184,7 +184,7 @@
   "qno": 8,
   "part": "I",
   "context": null,
-  "question": "Thecorrect sequence of levels of moral development according to Lawrence Kohlberg is :",
+  "question": "The correct sequence of levels of moral development according to Lawrence Kohlberg is :",
   "options": [
    "Pre-conventional, Conventional, Post-conventional",
    "Pre-conventional, Non-conventional, Post-conventional",
@@ -209,7 +209,7 @@
   "qno": 9,
   "part": "I",
   "context": null,
-  "question": "Progressive education suggests that______—_—_— should be the centre of educational planning.",
+  "question": "Progressive education suggests that _____ should be the centre of educational planning.",
   "options": [
    "Exams",
    "Teachers",
@@ -609,7 +609,7 @@
   "qno": 25,
   "part": "I",
   "context": null,
-  "question": "To develop problem-solving skills among students, it is important to foster\namong them.",
+  "question": "To develop problem-solving skills among students, it is important to foster _____ among them.",
   "options": [
    "functional fixedness",
    "convergent thinking",
@@ -634,7 +634,7 @@
   "qno": 26,
   "part": "I",
   "context": null,
-  "question": "Alternative conceptions held by students should be _____ by the teacher because they are",
+  "question": "Alternative conceptions held by students should be _____ by the teacher because they are _____.",
   "options": [
    "ignored, extremely erroneous",
    "attended properly, significant in the process of learning",
@@ -834,12 +834,12 @@
   "qno": 34,
   "part": "II",
   "context": null,
-  "question": "Latheef wrote numbers 2 to 50 on a sheet of paper. He encircled 2 and struck of all multiples of\n2. Then, he encircled the least number which was not encircled or struck off. Then, he struck of\nall multiples of that least number, He repeats this process until all the numbers are over. Then,\n|. 17 is encircled.\nll. 17 is a prime number.\nNow, which of the following options is correct ?",
+  "question": "Latheef wrote numbers 2 to 50 on a sheet of paper. He encircled 2 and struck of all multiples of\n2. Then, he encircled the least number which was not encircled or struck off. Then, he struck of\nall multiples of that least number, He repeats this process until all the numbers are over. Then,\nI. 17 is encircled.\nII. 17 is a prime number.\nNow, which of the following options is correct ?",
   "options": [
-   "Lis true and II is a correct explanation for it.",
-   "is not true, but Il is true.",
-   "is true, but II is not a correct explanation for it.",
-   "is not true and Il is not a correct explanation for it."
+   "I is true and II is a correct explanation for it.",
+   "I is not true, but II is true.",
+   "I is true, but II is not a correct explanation for it.",
+   "I is not true and II is not a correct explanation for it."
   ],
   "flags": [
    "ocr-noise"
@@ -1071,9 +1071,9 @@
   "question": "The number of students in different sections A, B, C, D and E, of a class are given in the\nfollowing table :\nSection _____ A B Cc D E\nNumber of, 40 43 42 32 36\nStudents\nIn which pairs of sections is the difference between number of students the same ?",
   "options": [
    "A, C and D, E",
-   "A, B andC, D",
-   "A, EandD,E",
-   "A, C andB, E"
+   "A, B and C, D",
+   "A, E and D, E",
+   "A, C and B, E"
   ],
   "flags": [
    "ocr-options"
@@ -1247,9 +1247,9 @@
   "context": null,
   "question": "Which among the following is/are way(s) to enhance the skill of mathematical communication\namong primary school children ?\nA. Provide opportunities to solve problems based on a model problem solved by\nthe teacher.\nB. Ask the children to represent the given information in a clear and an organised\nway.\nC. Provide opportunities to children to draw simple conclusions on their own and\nexplain their reasoning.\nChoose the correct option :",
   "options": [
-   "AandB",
+   "A and B",
    "B and Cc",
-   "A andc",
+   "A and C",
    "Only B"
   ],
   "flags": [
@@ -1322,9 +1322,9 @@
   "qno": 53,
   "part": "II",
   "context": null,
-  "question": "As a primary class Mathematics teacher, which of the following examples would you consider\nmost appropriate to assess students’ ability for mathematical representation ?\nA. Ability to use numerals to represent numbers\nB. Ability to draw a histrogram to represent frequency distribution\nC. Ability to draw pictographs to represent data\nChoose the correct option :",
+  "question": "As a primary class Mathematics teacher, which of the following examples would you consider\nmost appropriate to assess students’ ability for mathematical representation ?\nA. Ability to use numerals to represent numbers\nB. Ability to draw a histogram to represent frequency distribution\nC. Ability to draw pictographs to represent data\nChoose the correct option :",
   "options": [
-   "AandB",
+   "A and B",
    "B and C",
    "A and C",
    "Only A"
@@ -1424,10 +1424,10 @@
   "context": null,
   "question": "Arrange the following in the most appropriate sequence to teach the concept of place value of\ntwo-digit numbers to Class-l learners :\nA. Use picture chart to pictorially represent a number in terms of tens and ones\nB. Write the number in the expanded form\nC. Use base 10 blocks, beads, tokens, etc. for bundling activities to represent\ntwo-digit numbers\nD. Represent tens and ones in each number as T and O\nChoose the correct option :",
   "options": [
-   "D,A,C,B",
-   "C,B,D,A",
-   "A, D, B,C",
-   "C,A,D,B"
+   "D, A, C, B",
+   "C, B, D, A",
+   "A, D, B, C",
+   "C, A, D, B"
   ],
   "flags": [
    "needs-visual"
@@ -1501,10 +1501,10 @@
   "context": null,
   "question": "Mr. Jafar, a Class-| teacher prefers to use oral questioning over paper-pencil test to assess\nchildren’s learning in Mathematics. Which among the following is/are most appropriate in the\ngiven context ?\nA. He can gather information about the children’s learning and can use it for\nmodifying his pedagogy\nB. He can save a lot of time checking the notebooks and test papers of the\nchildren\nC. It will help in enhancing children’s mathematical communication skills\nChoose the correct option :",
   "options": [
-   "AandB",
+   "A and B",
    "Only (C)",
-   "B andC",
-   "A andC"
+   "B and C",
+   "A and C"
   ],
   "flags": [
    "ocr-options",
@@ -1758,9 +1758,9 @@
   "context": null,
   "question": "Which of the following is ‘Gender parity’ ?\nA. Absence of discrimination on the basis of a person’s sex\nB. Understanding socially determined differences between men and women\nC. Ability to perceive existing gender differences and issues\nD. Same educational sources received by persons of any gender",
   "options": [
-   "AandB",
-   "C andD",
-   "B andC",
+   "A and B",
+   "C and D",
+   "B and C",
    "A and D"
   ],
   "flags": [
@@ -1914,12 +1914,12 @@
   "qno": 76,
   "part": "III",
   "context": null,
-  "question": "EVS curriculum at the primary level follows an environmental approach. This means that EVS\ncurriculum is\nA. forthe environment\nB. through the environment\nC. about the environment\nD._ by the environment",
+  "question": "EVS curriculum at the primary level follows an environmental approach. This means that EVS\ncurriculum is\nA. forthe environment\nB. through the environment\nC. about the environment\nD. by the environment",
   "options": [
-   "B, C andD",
-   "A, B andD",
+   "B, C and D",
+   "A, B and D",
    "A, B and C",
-   "A, C andD"
+   "A, C and D"
   ],
   "flags": [
    "ocr-options"
@@ -1944,9 +1944,9 @@
   "question": "Which of the following terms describe EVS ?\nA. Exploration of environment\nB. Interaction with environment\nC. Information about environment",
   "options": [
    "A, B and C",
-   "AandB",
+   "A and B",
    "A and C",
-   "B andC"
+   "B and C"
   ],
   "flags": [
    "ocr-options"
@@ -1970,10 +1970,10 @@
   "context": null,
   "question": "The purpose of conducting ‘Observation’ activities in EVS is to\nA. Collect random similarities and differences\nB. Create awareness about objects around us\nC. Seek information from children about their previous knowledge\nD. Seek information from the object to extend children’s ideas and understanding",
   "options": [
-   "AandD",
-   "A andB",
-   "B andC",
-   "A andc"
+   "A and D",
+   "A and B",
+   "B and C",
+   "A and C"
   ],
   "flags": [
    "ocr-options"
@@ -2095,12 +2095,12 @@
   "qno": 83,
   "part": "III",
   "context": null,
-  "question": "Binu, an EVS teacher of class V asks students to conduct survey in their neighbourhood about\nwater consumption and family size. What process skills is being promoted by this activity ?\nA. Questioning\nB. Measuring\nC. Communicating\nD._ Inferring\nE. Making and using models",
+  "question": "Binu, an EVS teacher of class V asks students to conduct survey in their neighbourhood about\nwater consumption and family size. What process skills is being promoted by this activity ?\nA. Questioning\nB. Measuring\nC. Communicating\nD. Inferring\nE. Making and using models",
   "options": [
-   "A, Band Cc",
-   "B, C andD",
-   "C, DandE",
-   "A, C andD"
+   "A, B and C",
+   "B, C and D",
+   "C, D and E",
+   "A, C and D"
   ],
   "flags": [
    "ocr-options"
@@ -2124,9 +2124,9 @@
   "context": null,
   "question": "Gopaba asks students to bring rose flowers to teach the process of making Gulkand. Hetal\ncomplains to Gopaba that Rashi has stolen rose from the neighbouring house. What should\nGopaba do ?\nA. He should teach the students the process of making Gulkand.\nB. He should make a plan to develop a school garden with the help of gardener\nto plant flowering plants.\nC. He should make a plan to develop a school garden with the help of students\nto plant flowering plants.\nD. He should ask Hetal to plant a rose plant in school garden and take its care\nuntil it flowers.",
   "options": [
-   "AandB",
+   "A and B",
    "A and C",
-   "AandD",
+   "A and D",
    "C and D"
   ],
   "flags": [],
@@ -2306,7 +2306,7 @@
   "set": "Morning",
   "qno": 91,
   "part": "IV",
-  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie’s amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie’s amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born in 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
   "question": "Marie was a bright child and had a/an _____ personality.",
   "options": [
    "reserved",
@@ -2331,7 +2331,7 @@
   "set": "Morning",
   "qno": 92,
   "part": "IV",
-  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born in 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
   "question": "Marie was _____ when she could not study at the University in Warsaw.",
   "options": [
    "dejected",
@@ -2356,7 +2356,7 @@
   "set": "Morning",
   "qno": 93,
   "part": "IV",
-  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born in 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
   "question": "Marie _____ when she left Poland and travelled to France to enter the Sorbonne, a\nFrench University.",
   "options": [
    "respected the authorities",
@@ -2381,7 +2381,7 @@
   "set": "Morning",
   "qno": 94,
   "part": "IV",
-  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born in 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
   "question": "The Curies’ _____ collaboration helped unlock the secrets of the atom.",
   "options": [
    "competitive",
@@ -2406,7 +2406,7 @@
   "set": "Morning",
   "qno": 95,
   "part": "IV",
-  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born in 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
   "question": "Pierre was Marie's",
   "options": [
    "friend",
@@ -2431,7 +2431,7 @@
   "set": "Morning",
   "qno": 96,
   "part": "IV",
-  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born in 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
   "question": "Pierre died due to",
   "options": [
    "a fatal illness",
@@ -2456,8 +2456,8 @@
   "set": "Morning",
   "qno": 97,
   "part": "IV",
-  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.\nRead the following statements :\n(A) Marie was disappointed when she was not admitted to the University in Warsaw\nbecause of her poor grades.",
-  "question": "(B) Radium is the only radioactive substance and is thus in high demand.",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born in 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "question": "Read the following statements :\n(A) Marie was disappointed when she was not admitted to the University in Warsaw\nbecause of her poor grades.\n(B) Radium is the only radioactive substance and is thus in high demand.",
   "options": [
    "(A) is true and (B) is false",
    "(A) is false and (B) is true",
@@ -2481,7 +2481,7 @@
   "set": "Morning",
   "qno": 98,
   "part": "IV",
-  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born in 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
   "question": "‘Exuberance’ in para 2 is used as a/an",
   "options": [
    "Noun",
@@ -2506,7 +2506,7 @@
   "set": "Morning",
   "qno": 99,
   "part": "IV",
-  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born is 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\ntelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
+  "context": "Directions : Read the following passage and answer the questions that follow :\n1. Marie Curie was one of the most accomplished scientists in history. Together with her\nhusband, Pierre, she discovered radium, an element widely used for treating cancer. She also\nstudied uranium and other radioactive substances. Pierre and Marie's amicable collaboration\nlater helped unlock the secrets of the atom.\n2. Marie was born in 1867 in Warsaw, Poland, where her father was a professor of Physics. At\nan early age, she displayed a brilliant mind and a blithe personality. Her great exuberance for\nlearning prompted her to continue with her studies even after high school. She became\ndisgruntled, however, when she learned that the University in Warsaw was closed to women.\nDetermined to receive a higher education, she defiantly left Poland and in 1891 entered the\nSorbonne, a French University, where she earned her master’s degree and doctorate in\nPhysics.\nMarie was fortunate to have studied at the Sorbonne with some of the greatest scientists of her\nday, one of whom was Pierre Curie. Marie and Pierre spent many productive years working\ntogether in the Physics laboratory. A short time after they discovered radium, Pierre was killed\nby a horse-drawn wagon in 1906. Marie was heartbroken. Despondently she recalled their\nrelationship and the joy that they had shared in scientific research.\n3. Marie Curie herself suffered from a fatal illness from her long exposure to radium. However,\nher feeling of desolation began to fade when she was asked to work as a Physics professor at\nthe Sorbonne. She was the first woman to be given a professorship at the world famous\nUniversity. In 1911, she received the Nobel Prize in Chemistry.",
   "question": "Marie is remembered to this day because she _____ radium, a radioactive substance.",
   "options": [
    "designed",
@@ -2583,7 +2583,7 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation.\nThe gift of knowledge, they say\nIt is the loveliest gift of all.\nLet us offer this gift\nTo those whose needs are small.\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. 13",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation.\nThe gift of knowledge, they say\nIt is the loveliest gift of all.\nLet us offer this gift\nTo those whose needs are small.\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed.",
   "question": "The inability to read or write is known as",
   "options": [
    "famine",
@@ -2658,7 +2658,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation.\nThe gift of knowledge, they say\nIt is the loveliest gift of all.\nLet us offer this gift\nTo those whose needs are small.\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed. 13",
+  "context": "Directions : Read the following poem and answer the questions that follow :\nEach One, Teach One\nEach one, Teach one,\nLet this be our slogan\nLet us spread the light\nOf learning, across the nation.\nThe gift of knowledge, they say\nIt is the loveliest gift of all.\nLet us offer this gift\nTo those whose needs are small.\nTo those who never learnt\nHow to write or read\nInstead of making noises\nLet's get on with the deed.",
   "question": "The rhyme pattern in the second stanza is",
   "options": [
    "abeb",
@@ -3011,7 +3011,7 @@
   "qno": 119,
   "part": "IV",
   "context": null,
-  "question": "A‘Sight word’ is a vocabulary item that",
+  "question": "A ‘Sight word’ is a vocabulary item that",
   "options": [
    "is to be learnt by heart.",
    "the reader recognises and finds meaningful when seen, without a complicated analysis.",

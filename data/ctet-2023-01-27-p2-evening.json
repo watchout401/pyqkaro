@@ -395,7 +395,7 @@
   "qno": 16,
   "part": "I",
   "context": null,
-  "question": "_____ A _____ 5.\n) Inclusive education stresses on :",
+  "question": "Inclusive education stresses on :",
   "options": [
    "enhancing the potential of each student.",
    "viewing gaps in learning as deficiencies.",
@@ -445,7 +445,7 @@
   "qno": 18,
   "part": "I",
   "context": null,
-  "question": "Presentation of content in _____ facilitates",
+  "question": "Presentation of content in _____ facilitates _____.",
   "options": [
    "Multiple ways; learning of all children",
    "Multiple ways; learning of special children only",
@@ -917,7 +917,7 @@
   "qno": 36,
   "part": "II",
   "context": null,
-  "question": "In an examination, 120 questions were asked. As there was negative marking, Reena\ndecided not to attempt 15 questions. Each question carries 2 marks. 80% of her answers\nwere correct. For a wrong answer 1 mark is deducted. How many marks were obtianed\nby Reena in the examination ?",
+  "question": "In an examination, 120 questions were asked. As there was negative marking, Reena\ndecided not to attempt 15 questions. Each question carries 2 marks. 80% of her answers\nwere correct. For a wrong answer 1 mark is deducted. How many marks were obtained\nby Reena in the examination ?",
   "options": [
    "140",
    "147",
@@ -1446,7 +1446,7 @@
   "qno": 56,
   "part": "II",
   "context": null,
-  "question": "Wich of the following statement is NOT true in mathematics ?",
+  "question": "Which of the following statement is NOT true in mathematics ?",
   "options": [
    "An axiom is a mathematical statement that is accepted without proof",
    "A conjecture is a statement that we think is true, but we have not yet developed a proof that it is true",
@@ -1500,7 +1500,7 @@
   "options": [
    "Rubrics",
    "Project work",
-   "Annul examinations",
+   "Annual examinations",
    "Class work"
   ],
   "flags": [],
@@ -1782,7 +1782,7 @@
    "X and Y are salts",
    "Y is a base and X can not be known with above information",
    "Y is base and X is acid",
-   "Xs base and Y is acid"
+   "X is base and Y is acid"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1831,10 +1831,10 @@
   "context": null,
   "question": "When magnesium ribbon is burnt in air, it forms a powdery substance A. A is dissolved in water\nand it forms substance B which turns red litmus blue. Identify the substances A and B.",
   "options": [
-   "MgO, and Mg(O)",
-   "MgO, and Mg(OH),",
-   "Mg(OH)2 and MgO",
-   "MgO and Mg(OH),"
+   "MgO₂ and Mg(OH)",
+   "MgO₂ and Mg(OH)₂",
+   "Mg(OH)₂ and MgO",
+   "MgO and Mg(OH)₂"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1879,7 +1879,7 @@
   "qno": 73,
   "part": "II",
   "context": null,
-  "question": "Assertion : If an iron nail is put in a blue copper sulphate solution, its colour changes to\ngreen.\nReason : _____ The reactivity of copper is greater than that of iron and hence the change in\ncolour",
+  "question": "Assertion : If an iron nail is put in a blue copper sulphate solution, its colour changes to\ngreen.\nReason : The reactivity of copper is greater than that of iron and hence the change in\ncolour",
   "options": [
    "Both assertion and reason are correct and reason is the correct explanation of the assertion",
    "Both assertion and reason are correct but reason is not the correct explanation of the assertion",
@@ -1979,7 +1979,7 @@
   "qno": 77,
   "part": "II",
   "context": null,
-  "question": "Read the following statements and choose the correct option :\nAssertion : _____ Presence of starch in leaves indicates the occurrence of photosynthesis\nReason : _____ Carbohydrate formed during photosynthesis ultimately gets converted to starch",
+  "question": "Read the following statements and choose the correct option :\nAssertion : Presence of starch in leaves indicates the occurrence of photosynthesis\nReason : Carbohydrate formed during photosynthesis ultimately gets converted to starch",
   "options": [
    "Both assertion and reason are correct and reason is the correct explanation of the assertion",
    "Both assertion and reason are correct but reason is not the correct explanation of the assertion",
@@ -2183,7 +2183,7 @@
   "qno": 85,
   "part": "II",
   "context": null,
-  "question": "What kind of strategies will you use in order to help girls feel confident in your science classes ?\n(A) Using gender sensitive language\n(B) Invite women scientists to visit your classroom\n(C) Help girls to always dominate discussion in the science classroom\n(D) Help students in examining myths and sterotypes about science.",
+  "question": "What kind of strategies will you use in order to help girls feel confident in your science classes ?\n(A) Using gender sensitive language\n(B) Invite women scientists to visit your classroom\n(C) Help girls to always dominate discussion in the science classroom\n(D) Help students in examining myths and stereotypes about science.",
   "options": [
    "(A) and (B)",
    "(B) and (C)",
@@ -2310,7 +2310,7 @@
   "qno": 90,
   "part": "II",
   "context": null,
-  "question": "Read the statements given below and choose the correct option :\nAssertion : Concept Mapping promotes meaning making through active learning\nReason : _____ Concept mapping helps students make connections between new ideas that they\nare attempting to visually represent and those that already exist in their minds.",
+  "question": "Read the statements given below and choose the correct option :\nAssertion : Concept Mapping promotes meaning making through active learning\nReason : Concept mapping helps students make connections between new ideas that they\nare attempting to visually represent and those that already exist in their minds.",
   "options": [
    "Both assertion and reason are correct and reason is the correct explanation of the assertion",
    "Both assertion and reason are correct but reason is not the correct explanation of the assertion",
@@ -2418,7 +2418,7 @@
   "question": "With reference to medieval Indian history, what does ‘Pietra Dura’ refer to ?",
   "options": [
    "It was a type of an intricate textile design quite popular in the Deccan and nearby areas under Mughals.",
-   "Coloured hard stones placed in depressions carried into marble on sand stone creating beautiful patterns,",
+   "Coloured hard stones placed in depressions carried into marble on sand stone creating beautiful patterns.",
    "A variety of musical instruments played during Mughal wedding rituals.",
    "A kind of coloured photograph brought from Iran to the Mughal Court."
   ],
@@ -2833,8 +2833,8 @@
   "set": "Evening",
   "qno": 51,
   "part": "III",
-  "context": "Read the following statements (A) and (R) and choose the appropriate option in the context of\ntides.\nAssertion (A): During the full moon and new moon days the tides are highest.",
-  "question": "Reason (R) _____ i The Sun, the Moon and the Earth are in the same line and the strong\ngravitational pull exerted by the Sun and the Moon causes the highest tide.",
+  "context": null,
+  "question": "Read the following statements (A) and (R) and choose the appropriate option in the context of\ntides.\nAssertion (A): During the full moon and new moon days the tides are highest.\nReason (R) : The Sun, the Moon and the Earth are in the same line and the strong\ngravitational pull exerted by the Sun and the Moon causes the highest tide.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -2909,7 +2909,7 @@
   "qno": 54,
   "part": "III",
   "context": null,
-  "question": "Tn which type of rural settlement dwellings are built in close vicinity ?",
+  "question": "In which type of rural settlement dwellings are built in close vicinity ?",
   "options": [
    "Linear",
    "Circular",
@@ -3008,8 +3008,8 @@
   "set": "Evening",
   "qno": 58,
   "part": "III",
-  "context": "Read the following statements (A) and (B) and choose the appropriate option.\nStatement (A) : The terms ‘State’ and ‘Government’ cannot be used interchangeably.",
-  "question": "Statement (B) : Government is responsible for administrating and enforcing laws where as the\nstate refers to a political institution that represents a sovereign people who occupy\na definite territory.",
+  "context": null,
+  "question": "Read the following statements (A) and (B) and choose the appropriate option.\nStatement (A) : The terms ‘State’ and ‘Government’ cannot be used interchangeably.\nStatement (B) : Government is responsible for administrating and enforcing laws where as the\nstate refers to a political institution that represents a sovereign people who occupy\na definite territory.",
   "options": [
    "Both (A) and (B) are true",
    "Both (A) and (B) are false",
@@ -3033,8 +3033,8 @@
   "set": "Evening",
   "qno": 59,
   "part": "III",
-  "context": "Read the statements (A) and (R) and choose the appropriate option.\nStatement (A) : Kerala and Ladakh have different geographical features but their history has\nwitnessed similar cultural influences.",
-  "question": "Statement (R) : History and Geography are often tied in the cultural life of a region",
+  "context": null,
+  "question": "Read the statements (A) and (R) and choose the appropriate option.\nStatement (A) : Kerala and Ladakh have different geographical features but their history has\nwitnessed similar cultural influences.\nStatement (R) : History and Geography are often tied in the cultural life of a region",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true and (R) is not the correct explanation of (A).",
@@ -3111,7 +3111,7 @@
   "qno": 62,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements (A) and (R) and choose the correct option :\nAssertion (A): Agricultural labourers are forced to accept low wages.\nReason (R) _____ 4 The labourers earn their incomes throughout the year",
+  "question": "Consider the following statements (A) and (R) and choose the correct option :\nAssertion (A): Agricultural labourers are forced to accept low wages.\nReason (R) : The labourers earn their incomes throughout the year",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -3413,7 +3413,7 @@
   "qno": 74,
   "part": "III",
   "context": null,
-  "question": "A geography teacher wants to discuss about ‘changing land use’ in her class. Which of the following\nwould be suitable for this purpose ?\n(A) Showing photos of a town taken at a time interval of 10 years each for over a period of\n50 years.\n(B) Interpreting a table showing land uses in various countries in 2010.\n(C) Showing photos of different land uses and discussing “how industrialisation impact land\nuse’.\nOptions :",
+  "question": "A geography teacher wants to discuss about ‘changing land use’ in her class. Which of the following\nwould be suitable for this purpose ?\n(A) Showing photos of a town taken at a time interval of 10 years each for over a period of\n50 years.\n(B) Interpreting a table showing land uses in various countries in 2010.\n(C) Showing photos of different land uses and discussing ‘how industrialisation impact land\nuse’.\nOptions :",
   "options": [
    "Only (A) and (B)",
    "Only (B) and (C)",
@@ -3465,8 +3465,8 @@
   "context": null,
   "question": "Through which of the following activities students will be able to critically evaluate ‘the role of\nmedia in setting agenda ?",
   "options": [
-   "Making a college of various kinds of media",
-   "Collecting various news from different media and classifying news content into different categories,",
+   "Making a collage of various kinds of media",
+   "Collecting various news from different media and classifying news content into different categories.",
    "Collecting one news from 3-4 different newspapers and comparing its content, page of its coverage, space given to news article etc. Later on discussing possible reasons of variations and its impact.",
    "Making a list of various advertisements shown during prime time in the television."
   ],
@@ -3639,8 +3639,8 @@
   "set": "Evening",
   "qno": 83,
   "part": "III",
-  "context": "Read the following statements (A) and (R) and choose the appropriate option.\n(A) Some social scientists try to imitate the methods of physical and natural sciences to study\nsocial phenomena.",
-  "question": "(R) There is a presumption that the scientific inquiry is possible only in physical and natural\nsciences,",
+  "context": null,
+  "question": "Read the following statements (A) and (R) and choose the appropriate option.\n(A) Some social scientists try to imitate the methods of physical and natural sciences to study\nsocial phenomena.\n(R) There is a presumption that the scientific inquiry is possible only in physical and natural\nsciences,",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -4069,7 +4069,7 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived in’t together 12",
   "question": "The poet is reminiscing _____ about the past time.",
   "options": [
    "regretfully",
@@ -4096,8 +4096,8 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12",
-  "question": "“breathing house’ here refers to :",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived in’t together 12",
+  "question": "‘breathing house’ here refers to :",
   "options": [
    "morality",
    "changing moods",
@@ -4121,7 +4121,7 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived in’t together 12",
   "question": "The poet's body reminds him of :",
   "options": [
    "youthful zest",
@@ -4146,7 +4146,7 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived in’t together 12",
   "question": "The figure of speech used in lines 6 - 8 is :",
   "options": [
    "Anaphora",
@@ -4173,7 +4173,7 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12\n‘Ah, woeful when!’",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, ——— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived in’t together 12\n‘Ah, woeful when!’",
   "question": "The underlined word means the same as :",
   "options": [
    "sullen",
@@ -4201,7 +4201,7 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, —— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived isn’t together 12",
+  "context": "Read the poem given below and answer the question that follow :\nWhen I was young ? - Ah, woeful when!\nAh! for the change ‘twixt Now and Then!\nThis breathing house not built with hands,\nThis body that does me grievous wrong, —— 4\nOver airy cliffs and glittering sands,\nHow lightly then it flashed along :\nLike those trim skiffs, unknown of yore,\nOn winding lakes and rivers wide,\nThat ask no aid of sail or oar,\nThat fear no spite of wind or tide!\nNought cared this body for wind or weather\nWhen youth and I lived in’t together 12",
   "question": "The figure of speech in the line ‘This breathing house is not built with hands’ is :",
   "options": [
    "metaphor",
@@ -4487,7 +4487,7 @@
   "qno": 116,
   "part": "IV",
   "context": null,
-  "question": "Taking information from a text and creating their interpretations beyond the literal level\nis _____ 4",
+  "question": "Taking information from a text and creating their interpretations beyond the literal level\nis _____",
   "options": [
    "predicting",
    "comparing",

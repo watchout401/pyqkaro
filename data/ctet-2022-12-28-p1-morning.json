@@ -1432,12 +1432,12 @@
   "qno": 57,
   "part": "II",
   "context": null,
-  "question": "On the basis of the information given in the statement, which of the following teaching strategy\ngives first-hand experience to the learner to construct mathematical knowledge ?\nStatement : A teacher wants to teach the concept that sum of the angles in a quadrilateral is\n360°.\nTeaching strategies :\n|. Teacher draws a quadrilateral on blackboard and measures its angles using\nprotractor and shows that sum of the angles is equal to 360°.\nll. Teacher draws a quadrilateral on a piece of paper and draws its diagonal to\ndivide it in to two triangles. He uses angle sum property of triangles to show that\nsum of the angles of a quadrilateral is 360°.\nlll. Teacher asks students to construct various types of quadrilaterals on a piece of\npaper and measure their interior angles and find out the sum of the angles in\neach type of quadrilateral.\nChoose the correct option :",
+  "question": "On the basis of the information given in the statement, which of the following teaching strategy\ngives first-hand experience to the learner to construct mathematical knowledge ?\nStatement : A teacher wants to teach the concept that sum of the angles in a quadrilateral is\n360°.\nTeaching strategies :\nI. Teacher draws a quadrilateral on blackboard and measures its angles using\nprotractor and shows that sum of the angles is equal to 360°.\nII. Teacher draws a quadrilateral on a piece of paper and draws its diagonal to\ndivide it in to two triangles. He uses angle sum property of triangles to show that\nsum of the angles of a quadrilateral is 360°.\nIII. Teacher asks students to construct various types of quadrilaterals on a piece of\npaper and measure their interior angles and find out the sum of the angles in\neach type of quadrilateral.\nChoose the correct option :",
   "options": [
-   "Only |",
+   "Only I",
    "Only III",
-   "! and Il",
-   "land III"
+   "I and II",
+   "I and III"
   ],
   "flags": [
    "hindi-residue",
@@ -1970,10 +1970,10 @@
   "context": null,
   "question": "In environmental studies, which of the following are characteristics of problem solving ?\nA. Construction\nB. Selection\nC. Declamation\nD. Writing\nChoose the correct option -",
   "options": [
-   "AandB",
-   "C andD",
-   "A andD",
-   "B andD"
+   "A and B",
+   "C and D",
+   "A and D",
+   "B and D"
   ],
   "flags": [
    "ocr-options"
@@ -2097,7 +2097,7 @@
   "context": null,
   "question": "Questioning by students is important in teaching-learning of Environmental Studies because it\nreflects\nA. students’ curiosity\nB. gap in students’ understanding\nC. capability of teacher",
   "options": [
-   "AandB",
+   "A and B",
    "B and C",
    "C only",
    "A, B and C"
@@ -2125,7 +2125,7 @@
    "EVS is an interdisciplinary subject.",
    "EVS should be learnt through local resources.",
    "EVS primarily deals with the study of biodiversity.",
-   "EVS should be learnt through language and mathematics in class | and Il."
+   "EVS should be learnt through language and mathematics in class I and II."
   ],
   "flags": [
    "ocr-noise"
@@ -2224,8 +2224,8 @@
   "context": null,
   "question": "An anecdotal record should not\nA. focus on problems\nB. make judgments\nC. identify children’s strengths and weaknesses\nD.._ identify children’s interest and curiosity\nChoose the correct pair",
   "options": [
-   "AandB",
-   "C andD",
+   "A and B",
+   "C and D",
    "B and C",
    "B and D"
   ],
@@ -2353,7 +2353,7 @@
   "qno": 93,
   "part": "IV",
   "context": "Directions : Read the passage given below and answer the questions by selecting the correct /\nmost appropriate options.\n1. Ruskin Bond, the famous Anglo-Indian writer worked for a while in a photo studio in England\nwhile trying to find a publisher for his works. Once he started earning money from his writing,\nhe moved back to India and settled in Dehradun.\n2. He spent the next few years earning his living as a freelance writer, penning short stories\nand poems for newspapers and magazines. In 1963, he went to live in Mussoorie where he\nfurthered his writing career.\n3. By this time he was a popular writer and his essays and articles were published in numerous\nmagazines and newspapers, such as ‘The Pioneer’, ‘The Leader’, ‘TheTribune’, and ‘The\nTelegraph’. He also edited a magazine for four years.\n4. In 1980, one of his most popular novels, ‘The Blue Umbrella’ was published. His increasing\nfame as a writer caught the attention of Penguin Books. The publishers approached Bond in\nthe 1980s and asked him to write a few books. Two of his previous novels, ‘The Room on the\nRoof’ and its sequel ‘Vagrants in the Valley’ were published in one volume by Penguin India in\n1993.\n5. Over the ensuing years several of his works including a collection of his non-fiction writings,\n‘The Best of Ruskin Bond’, and collections of short stories ‘The Night Train at Deoli’, ‘Time\nStops At Shamil’, ‘Our Trees Still Grow In Dehra’ were published. Some of his popular titles in\nthe supernatural genre are ‘Ghost Stories from the Raj’, ‘A Season of Ghosts’, and ‘A Face in\nthe Dark and Other Hauntings’.\n6. Ruskin Bond has experimented with different genres including fiction, essays,\nautobiographical, non-fiction, romance, and books for children. He has authored over 500 short\nstories, essays and novels, more than 50 books for children, and two volumes of\nautobiography, ‘Scenes from a Writer's Life’ and ‘The Lamp is Lit’.",
-  "question": "The phrase ‘caught the attention of in this context, means",
+  "question": "The phrase ‘caught the attention of’ in this context, means",
   "options": [
    "the publishers were impressed by Ruskin’s popularity as a writer and his writing style.",
    "the publishers were happy with the popularity that Ruskin enjoyed.",

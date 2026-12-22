@@ -9,7 +9,7 @@
   "qno": 1,
   "part": "I",
   "context": null,
-  "question": "Children learn language with much ease upto a specific period of time because they are\nespecially responsive to environmental influences in that period. This period is known as\nperiod of development.",
+  "question": "Children learn language with much ease upto a specific period of time because they are\nespecially responsive to environmental influences in that period. This period is known as _____ period of development.",
   "options": [
    "Sensitive",
    "Zonal",
@@ -111,7 +111,7 @@
   "qno": 5,
   "part": "I",
   "context": null,
-  "question": "As per Jean Piaget's theory, individuals strive to achieve the state of\nassimilation and accomodation.",
+  "question": "As per Jean Piaget's theory, individuals strive to achieve the state of _____ through assimilation and accomodation.",
   "options": [
    "Equilibration",
    "Disequilibration",
@@ -561,7 +561,7 @@
   "qno": 23,
   "part": "I",
   "context": null,
-  "question": "A progressive classroom views teachers as _____ and learners as",
+  "question": "A progressive classroom views teachers as _____ and learners as _____.",
   "options": [
    "Knowledge deliverers, passive recipient of knowledge",
    "Dominant source of information, subordinate participants",
@@ -1097,7 +1097,7 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "Study the following table and select the correct statement :\nGame liked by students _____ Number of students\nCricket _____ 90\nVolleyball _____ 75\nFootball _____ 55\nBadminton _____ 60\n(one student likes only one game)",
+  "question": "Study the following table and select the correct statement :\nGame liked by students : Number of students\nCricket : 90\nVolleyball : 75\nFootball : 55\nBadminton : 60\n(one student likes only one game)",
   "options": [
    "The number of students who like Volleyball is less than the number of students who like Badminton.",
    "The number of students who like Cricket is 25 more than the number of students who like Football.",
@@ -1277,7 +1277,7 @@
    "only A",
    "only B",
    "A and C",
-   "B andc"
+   "B and C"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1297,7 +1297,7 @@
   "qno": 52,
   "part": "II",
   "context": null,
-  "question": "A child writes number names against each number as\n1: One\n2:To\n3: Three\n4: For\n5: Five\nWhich of the following is correct for the given context ?",
+  "question": "A child writes number names against each number as\n1: One\n2: To\n3: Three\n4: For\n5: Five\nWhich of the following is correct for the given context ?",
   "options": [
    "The child is unable to understand symbolic representation of numbers",
    "The child is using homophones incorrectly",
@@ -1400,9 +1400,9 @@
   "question": "Which of the following statements is true for Hindu-Arabic system of numeration ?\nA. It is based on the concept of place value.\nB. Allnumbers can be represented using a finite set of digits from 0 to 9.\nC. It is a hieroglyphic system.\nD. The order of digits in a number is independent of whether the digits are\nwritten from right to left or left to right.\nChoose the correct option :",
   "options": [
    "A and C",
-   "C andD",
-   "B andD",
-   "AandB"
+   "C and D",
+   "B and D",
+   "A and B"
   ],
   "flags": [
    "ocr-options"
@@ -1524,7 +1524,7 @@
   "qno": 61,
   "part": "III",
   "context": null,
-  "question": "The New Delhi-Howrah Rajdhani Express leaves New Delhi at 16:50 hours on 25th November\n2022 and reaches Howrah at 12:05 hours on 26'\" November 2022. If the average speed of the\ntrain is 80 km per hour, what is the distance between New Delhi and Howrah ?",
+  "question": "The New Delhi-Howrah Rajdhani Express leaves New Delhi at 16:50 hours on 25th November\n2022 and reaches Howrah at 12:05 hours on 26th November 2022. If the average speed of the\ntrain is 80 km per hour, what is the distance between New Delhi and Howrah ?",
   "options": [
    "1529 km",
    "1532 km",
@@ -1782,10 +1782,10 @@
   "context": null,
   "question": "Manures are advisable to be used in agricultural fields than fertilisers because\nA. Manures are bio-degradable\nB. Manures do not cause strong chemical reactions\nC. Manures make the soil porous\nD. Manures are required in large quantities",
   "options": [
-   "AandB",
+   "A and B",
    "A, B and C",
    "B and C",
-   "C andD"
+   "C and D"
   ],
   "flags": [
    "ocr-options"
@@ -1913,10 +1913,10 @@
   "context": null,
   "question": "“Walls Tell Stories” is a narrative about Golconda Fort. The chapter introduces students to\napart from the details of the monuments.\nA. Techniques, designs, uses of water, arrangements of earlier times\nB. Food eaten by residents of Golconda Fort\nC. Social and political life of forts during war and peace\nD. Reading a map to identify places",
   "options": [
-   "A,C,D",
-   "A, B,D",
-   "B, C,D",
-   "A, B,C"
+   "A, C, D",
+   "A, B, D",
+   "B, C, D",
+   "A, B, C"
   ],
   "flags": [
    "needs-visual"
@@ -1938,7 +1938,7 @@
   "qno": 77,
   "part": "III",
   "context": null,
-  "question": "An EVS lesson “What if it Finishes” presents the theme “Travel”, but the theme is not limited\nto Transport” but in a wider and more interesting perspective. Which of the following is an\nexample of this perspective ?",
+  "question": "An EVS lesson “What if it Finishes” presents the theme “Travel”, but the theme is not limited to “Transport” but in a wider and more interesting perspective. Which of the following is an\nexample of this perspective ?",
   "options": [
    "People use different kinds of vehicles to go to different distances",
    "Different kind of fuels are used in different vehicles",
@@ -1963,7 +1963,7 @@
   "qno": 78,
   "part": "III",
   "context": null,
-  "question": "According to modified Bloom's Taxonomy, the highest category of Cognitive Process in",
+  "question": "According to modified Bloom's Taxonomy, the highest category of Cognitive Process is",
   "options": [
    "Understand",
    "Apply",
@@ -2140,10 +2140,10 @@
   "qno": 85,
   "part": "III",
   "context": null,
-  "question": "Milli, a 6-year-old, does not part with or share her things like clay dough, books, worksheets,\ncolours with anyone. Her teacher faces problem with planning any cooperative group activity\nincluding Milli. What will you do as Millis teacher ?",
+  "question": "Milli, a 6-year-old, does not part with or share her things like clay dough, books, worksheets,\ncolours with anyone. Her teacher faces problem with planning any cooperative group activity\nincluding Milli. What will you do as Milli’s teacher ?",
   "options": [
    "Counsel Milli to share her things with others",
-   "Counsel all other students to adjust to Millis possessive behaviour",
+   "Counsel all other students to adjust to Milli’s possessive behaviour",
    "Call her parents to school to discuss about her behaviour",
    "Organise different strategies of group work to develop Milli’s socialising behaviour"
   ],
@@ -2167,10 +2167,10 @@
   "context": null,
   "question": "Which of the teaching of EVS at primary level follows the social constructivist approach ?\nA. Stories, poems and real life narratives are incorporated in textbooks to cater\nto diverse classrooms\nB. Lessons are given in simple and standard language\nC. Local language and terms are used to facilitate understanding of context\nD. State-level standardised assessments are held to ensure quality EVS\neducation to students",
   "options": [
-   "AandC",
-   "A andB",
-   "B andD",
-   "A, Band"
+   "A and C",
+   "A and B",
+   "B and D",
+   "A, B and"
   ],
   "flags": [
    "ocr-options"
@@ -2221,7 +2221,7 @@
   "context": null,
   "question": "Sheena is visually impaired and takes a lot of interest in EVS classes. You are taking a field\ntrip to hilly areas and Sheena is interested to go on the trip. What will you do ?\nA. Talk to her parents to dissuade her because hilly areas can be risky for her\nB. Counsel her parents to allow her to go\nC. Give responsibility to her best friend to take care of her safety in the trip\nD. Make groups of 4-6 students and give defined responsibilities of the trip to\neach group",
   "options": [
-   "C andD",
+   "C and D",
    "A and C",
    "B",
    "A"
@@ -2377,7 +2377,7 @@
   "options": [
    "the infinite variety of animals and birds.",
    "efforts made by environmentalists to save the world.",
-   "4:5 billion years of evolution.",
+   "4-5 billion years of evolution.",
    "each organism contributing something to another."
   ],
   "flags": [],
@@ -2689,7 +2689,7 @@
   "qno": 106,
   "part": "IV",
   "context": null,
-  "question": "During a classroom presentation, students are presenting their views one by one. Being a\nlanguage teacher, what will be your parameters for their assessment ?\n|. Fluent language\nIl. Command over content\nIII, Quotes of different writers\nIV. Presentation style\n(4) 1, 0,\n(2) 11, IH, IV\n(3)1, Il, IV\n(4)1, 1, IV",
+  "question": "During a classroom presentation, students are presenting their views one by one. Being a\nlanguage teacher, what will be your parameters for their assessment ?\nI. Fluent language\nIl. Command over content\nIII, Quotes of different writers\nIV. Presentation style\n(4) 1, 0,\n(2) 11, IH, IV\n(3)1, Il, IV\n(4)1, 1, IV",
   "options": [
    "",
    "",
@@ -2793,7 +2793,7 @@
   "qno": 110,
   "part": "IV",
   "context": null,
-  "question": "|. Teaching explicitly about the structures and grammatical features of spoken and\nwritten text.\nll. Linking spoken and written texts to the social and cultural contexts of their use.\nII. Designing units of work which focus on developing skills in relation to whole texts.\nWhich of the following is based on the above mentioned principles ?",
+  "question": "I. Teaching explicitly about the structures and grammatical features of spoken and\nwritten text.\nII. Linking spoken and written texts to the social and cultural contexts of their use.\nII. Designing units of work which focus on developing skills in relation to whole texts.\nWhich of the following is based on the above mentioned principles ?",
   "options": [
    "Text-based Instruction",
    "Natural Approach",
@@ -2845,7 +2845,7 @@
   "qno": 112,
   "part": "IV",
   "context": null,
-  "question": "Inaclassroom, a teacher is asking to analyze the public announcements and speeches made\nlast month. Here the teacher is focusing on",
+  "question": "In a classroom, a teacher is asking to analyze the public announcements and speeches made\nlast month. Here the teacher is focusing on",
   "options": [
    "written discourse",
    "spoken discourse",
@@ -2899,7 +2899,7 @@
   "options": [
    "Acquisition is the natural way paralleling first language development in children.",
    "Acquisition refers to an unconscious process.",
-   "Aquisition involves naturalistic development of language proficiency.",
+   "Acquisition involves naturalistic development of language proficiency.",
    "Acquisition emphasizes the conscious knowledge of language rules."
   ],
   "flags": [],
@@ -3049,7 +3049,7 @@
   "qno": 120,
   "part": "IV",
   "context": null,
-  "question": "If some students of a class hesitate to communicate with others, what will be the best ways to\nremove their hesitation ?\n|. Motivate those students\nll. Organize informal activities in the class and involve them\nIll. Reinforce them for their performance\nIV. Assign some other task to them\n(4)1, Hand It\n(2) I, Ill and Iv\n(3)1, Ill and IV\n(4)1, 1, and IV",
+  "question": "If some students of a class hesitate to communicate with others, what will be the best ways to\nremove their hesitation ?\nI. Motivate those students\nII. Organize informal activities in the class and involve them\nIll. Reinforce them for their performance\nIV. Assign some other task to them\n(4)1, Hand It\n(2) I, Ill and Iv\n(3)1, Ill and IV\n(4)1, 1, and IV",
   "options": [
    "",
    "",

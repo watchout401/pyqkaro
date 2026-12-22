@@ -114,7 +114,7 @@
    "Previous knowledge doesn’t play any role in the process of learning.",
    "Biological factors such as maturation don’t play any role in cognitive development.",
    "Learning experiences depend on children’s current level of cognitive functioning.",
-   "Memorization should be prioritized over learning through experience. ¡"
+   "Memorization should be prioritized over learning through experience."
   ],
   "flags": [],
   "source": "layout",
@@ -1568,10 +1568,10 @@
   "context": null,
   "question": "A solid cube of side 12 cm is cut into small solid cubes of side 4 cm each. What will be the relation\nbetween the total surface area of the original cube and the new total surface area of the small\ncubes so formed ?",
   "options": [
-   "New total surface area will be thrice the original total surface area. 1",
-   "New total surface area will be of the original total surface area. 2",
-   "New total surface area will be twice the original total surface area. 1",
-   "New total surface area will be of the original total surface area. 3"
+   "New total surface area will be thrice the original total surface area.",
+   "New total surface area will be 1/2 of the original total surface area.",
+   "New total surface area will be twice the original total surface area.",
+   "New total surface area will be 1/3 of the original total surface area."
   ],
   "flags": [],
   "source": "layout",
@@ -2195,7 +2195,7 @@
   "qno": 85,
   "part": "II",
   "context": null,
-  "question": "Which of the following statements is correct ?\nS1 : The normal temperature of the human body is 378C.\nS2 : Heat flows from a body at a higher temperature to a body at lower temperature.",
+  "question": "Which of the following statements is correct ?\nS1 : The normal temperature of the human body is 37°C.\nS2 : Heat flows from a body at a higher temperature to a body at lower temperature.",
   "options": [
    "S1 is inference and S2 is observation",
    "Both S1 and S2 are observation",
@@ -2270,7 +2270,7 @@
   "qno": 88,
   "part": "II",
   "context": null,
-  "question": "While ice melts at 0EC, its temperature :",
+  "question": "While ice melts at 0°C, its temperature :",
   "options": [
    "first decreases and then remains same",
    "increases",
@@ -3072,7 +3072,7 @@
   "qno": 60,
   "part": "III",
   "context": null,
-  "question": "When it is 1:00 p.m. at Greenwich, what time will it be at 60U8 West and 60U8 East respectively ?",
+  "question": "When it is 1:00 p.m. at Greenwich, what time will it be at 60° West and 60° East respectively ?",
   "options": [
    "9:00 p.m. and 5:00 a.m.",
    "5:00 p.m. and 9:00 a.m.",

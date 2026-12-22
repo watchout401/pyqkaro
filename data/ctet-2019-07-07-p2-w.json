@@ -1096,7 +1096,7 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "If x is added to each of 14, 12, 34 and\n30, the numbers so obtained, in this\norder, are in proportion. What is the\nvalue of 12x + 9 ?",
+  "question": "If x is added to each of 14, 12, 34 and\n30, the numbers so obtained, in this\norder, are in proportion. What is the\nvalue of √(12x + 9) ?",
   "options": [
    "8",
    "9",
@@ -1802,7 +1802,7 @@
   "qno": 72,
   "part": "II",
   "context": null,
-  "question": "Which of the following represents\ncorrect matching of the organs of\ndigestive system in Column A with the\nfunction in Column B ?\nColumn A Column B\na. Liver i. where protein\ndigestion starts\nb. Stomach ii. where bile juice\nis stored\nc. Gall iii. releases\nbladder digestive juice\ninto small\nintestine\nd. Pancreas iv. largest gland\na b c d",
+  "question": "Which of the following represents correct matching of the organs of digestive system in Column A with the function in Column B ?\nColumn A :\na. Liver\nb. Stomach\nc. Gall bladder\nd. Pancreas\nColumn B :\ni. where protein digestion starts\nii. where bile juice is stored\niii. releases digestive juice into small intestine\niv. largest gland\n(Options are in the order a, b, c, d)",
   "options": [
    "i ii iv iii",
    "iv i ii iii",
@@ -1852,7 +1852,7 @@
   "qno": 74,
   "part": "II",
   "context": null,
-  "question": "Which of the following are correctly\nmatched with their mode of\nreproduction ?\nA B\na. Yeast i. vegetative\npropagation\nb. Potato ii. spore formation\nc. Algae iii. fragmentation\nd. Fungi iv. budding\na b c d",
+  "question": "Which of the following are correctly matched with their mode of reproduction ?\nA :\na. Yeast\nb. Potato\nc. Algae\nd. Fungi\nB :\ni. vegetative propagation\nii. spore formation\niii. fragmentation\niv. budding\n(Options are in the order a, b, c, d)",
   "options": [
    "iv i iii ii",
    "i iii ii iv",
@@ -2329,7 +2329,7 @@
   "qno": 33,
   "part": "III",
   "context": null,
-  "question": "Match the following :\n(Art form) (Nomenclature)\na. Art technique that i. Picturesque\nenabled making of\nimages that looked\nreal.\nb. Painting showing ii. Portraiture\nIndian landscape as\nquaint, unexplored\nland\nc. Paintings displaying iii. History\nlavish lifestyles, Painting\nwealth & status of\nEuropeans in India.\nd. Paintings depicting iv. Oil Painting\nscenes from British\nimperial history &\nvictories.\na b c d",
+  "question": "Match the following :\n(Art form)\na. Art technique that enabled making of images that looked real.\nb. Painting showing Indian landscape as quaint, unexplored land\nc. Paintings displaying lavish lifestyles, wealth & status of Europeans in India.\nd. Paintings depicting scenes from British imperial history & victories.\n(Nomenclature)\ni. Picturesque\nii. Portraiture\niii. History Painting\niv. Oil Painting\n(Options give the matches for a, b, c, d in order.)",
   "options": [
    "iv i ii iii",
    "iii iv i ii",
@@ -3037,7 +3037,7 @@
   "qno": 61,
   "part": "III",
   "context": null,
-  "question": "Consider List – A and List – B.\nList – A has different types of rural\nemployment.\nList – B has different kinds of loans\ntaken.\nList – A List – B\na. Agricultural i. Health and off-\nworker season consumption\nb. Large ii. Fertiliser, Pesticide,\nfarmer Seeds\nc. Middle iii. Government loan for\nfarmer agro-processing\nplant\nMatch items of List – A with List – B,\nbased on most likely reason for loans :\na b c",
+  "question": "Consider List – A and List – B. List – A has different types of rural employment. List – B has different kinds of loans taken.\nList – A\na. Agricultural worker\nb. Large farmer\nc. Middle farmer\nList – B\ni. Health and off-season consumption\nii. Fertiliser, Pesticide, Seeds\niii. Government loan for agro-processing plant\nMatch items of List – A with List – B, based on most likely reason for loans (options give the matches for a, b, c in order) :",
   "options": [
    "i ii iii",
    "ii i iii",
@@ -3839,10 +3839,10 @@
   "context": "Directions : Read the passage given below\nand answer the questions (91 – 99)\nthat follow by selecting the\ncorrect/most appropriate options :\nThere’s an air of excitement on the\nplatform as the train’s departure time\ndraws close. You’ve found your name on the\npassenger’s list, together with the names of\nthose in the compartment with you; so you\nalready know your ‘fellow passengers’\nnames, ages, sex and destination. People are\npushing past you to get on, as you show your\ncoupon to the conductor and he tells you to\nboard.\nYour fellow passengers are settling in,\nstaking out their claims to territory with too\nmuch luggage. A bell clangs but there is no\nslamming of carriage doors, no blowing of\nwhistles and no shout of “All aboard !’’ as in\nthe states. The train simply draws out of the\nstation while people stroll alongside and\nwith studied nonchalance, clamber on, one\nafter the other through the still-open doors.\nYou claim your own seat, pleased to\nbe on the move. Since you have a long\njourney ahead in the company of strangers,\nwhat happens next will govern your\nenjoyment of the trip. You can start up a\nconversation and make friends, allies\nquickly, or be anti-social and lonely for the\nwhole of the journey. Of course, it depends\non your personality but if you are travelling\nalone you’ll need an ally, someone you feel\nyou can trust to watch your luggage when\nyou go to the washroom. You can’t isolate\nyourself completely on a train so if that’s\nyour style, train travel isn’t for you.\nI get a thrill out of the start of every train\njourney. It’s not just the excitement of moving\non to a new place, there’s the anticipation of\nwhat’s going to happen during the journey;\nthe pleasure at the new acquaintances I’m\ngoing to make; the dissolving of city skyline\ninto lush, rural landscape beyond the\nwindows; and the heightened emotions of\neveryone on board. Indians love to travel by\ntrain; they are used to it and prepare properly\nso it becomes a picnic on wheels. I get excited\nwhen I am part of it, you will too.",
   "question": "Which of the following statements is NOT TRUE ?",
   "options": [
-   "The narrator enjoys going to a “Once you have made this decision new place. (a)",
-   "He/she loves to make friends. there would be",
-   "He/she does not enjoy a picnic in (b) the train. no going back” ,",
-   "He/she is thrilled at the scene (c) outside. Ram warned me . (d)"
+   "The narrator enjoys going to a new place.",
+   "He/she loves to make friends.",
+   "He/she does not enjoy a picnic in the train.",
+   "He/she is thrilled at the scene outside."
   ],
   "flags": [],
   "source": "colsplit",
@@ -4409,12 +4409,12 @@
   "qno": 115,
   "part": "IV",
   "context": null,
-  "question": "Extensive reading is stage does not lend much to",
+  "question": "Extensive reading is",
   "options": [
-   "reading in detail every word and language learning. idea for deep understanding. B. Rules of grammar are essential",
-   "reading for facts. during the formative years of",
-   "reading to write. language learning.",
-   "reading for pleasure and overall C. Grammar teaching should move understanding of the text. from meaning to form."
+   "reading in detail every word and idea for deep understanding.",
+   "reading for facts.",
+   "reading to write.",
+   "reading for pleasure and overall understanding of the text."
   ],
   "flags": [],
   "source": "colsplit",
@@ -4541,12 +4541,12 @@
   "qno": 127,
   "part": "V",
   "context": "Directions : Read the passage given below and answer the questions that follow (Q. Nos. 121 to 128).\nThe other day I received an unusual and very gratifying gift : I was given a tree. Or rather, I was given half-a-dozen trees, which would be planted on my behalf. I had been invited to give a talk to an organisation. After such events, the speaker is usually given a token gift. Sometimes the gift is that of a pen, or something useful. Often, the gift is in the form of a plaque or similar commemorative token. However well-meant, such gifts are destined to gather dust in forgotten corners. Which is why I was agreeably surprised to be given a scroll which attested that, in a designated plantation established for the purpose, six tress would be added in my name, as part of ‘greenֹ’ movement being sponsored by the organization. In an increasingly environmentally-conscious world, the gift of a living tree or plant makes for a perfect present. The tradition of giving and receiving gifts has increasingly become a highly evolved marketing exercise. Apart from festivals like Diwali, Holi, Christmas, Eid and others, a whole new calendar of celebratory events has been created to promote the giving of gifts : Mother’s Day, Father’s Day, Teacher’s Day, Valentine’s Day and so on and on. What do you give to people – friends, relatives, spouses, children, parents, employees, clients, well-wishers who have more or less everything, or at least everything that you could afford to give them as a gift ? Another shirt or kurta ? Another bottle of scent or after-shave ? Another box of chocolates ? Another any other ?",
-  "question": "Identify the part of the following example is of Spanish origin. ‘Sputnik’ as\nsentence which has an error in it. you must be aware of, has a Russian origin.\nYour claim ought ‘Restaurant’ is from France and ‘Super’\n(a) from Germany. Even before the birth of the\n‘genius’ of ‘drama’, William Shakespeare,\nto succeed in that case\n(b) the words ‘genius’ and ‘drama’ were\nadapted from Greek. Now, you must be\nthe damages wondering if English has anything original\n(c)\nabout it. Well, find it out ! Did you ever try\nwill be substantial . to find out how many different words of\n(d) English we use in our daily life ? Try to",
+  "question": "Identify the part of the following sentence which has an error in it.\n(a) Your claim ought / (b) to succeed in that case / (c) the damages / (d) will be substantial.",
   "options": [
-   "(a) guess and then read on. A modern novelist has a vocabulary of anywhere between ten",
-   "(b) to fifteen thousand words.",
-   "(c) William Shakespeare used thirty",
-   "(d) thousand words and the only writer to come close to him was James Joyce in ‘Ulysses’. We normally have a vocabulary of about ten"
+   "(a)",
+   "(b)",
+   "(c)",
+   "(d)"
   ],
   "flags": [],
   "source": "colsplit",
@@ -5072,12 +5072,12 @@
   "qno": 148,
   "part": "V",
   "context": null,
-  "question": "Match the types of writing with their\ncorresponding category :\na. Personal i. Letter of\nwriting complaint\nb. Study writing ii. Diary writing\nc. Creative iii. Synopsis\nwriting writing\nd. Public iv. Travelogue\nwriting\na b c d",
+  "question": "Match the types of writing with their corresponding category :\na. Personal writing\nb. Study writing\nc. Creative writing\nd. Public writing\ni. Letter of complaint\nii. Diary writing\niii. Synopsis writing\niv. Travelogue",
   "options": [
-   "i ii iii iv",
-   "ii iii iv i",
-   "iii ii i iv",
-   "iv iii ii i"
+   "a – i, b – ii, c – iii, d – iv",
+   "a – ii, b – iii, c – iv, d – i",
+   "a – iii, b – ii, c – i, d – iv",
+   "a – iv, b – iii, c – ii, d – i"
   ],
   "flags": [],
   "source": "bbox",

@@ -112,7 +112,7 @@
   "question": "Socialisation of children is :",
   "options": [
    "A simple and linear process.",
-   "Anorderly and well laid out process",
+   "An orderly and well laid out process",
    "Is a complex and multidimensional process.",
    "A fixed and static process"
   ],
@@ -261,7 +261,7 @@
   "qno": 11,
   "part": "I",
   "context": null,
-  "question": "How many stages of moral development does Lawhrence Kohlberg propose in his\ntheory ?",
+  "question": "How many stages of moral development does Lawrence Kohlberg propose in his\ntheory ?",
   "options": [
    "6",
    "7",
@@ -413,7 +413,7 @@
   "qno": 17,
   "part": "I",
   "context": null,
-  "question": "In a class with students having students from disadvantaged backgrounds whose\nexperiences should a teacher allow to be shared ?",
+  "question": "In a class having students from disadvantaged backgrounds whose\nexperiences should a teacher allow to be shared ?",
   "options": [
    "Discourage everyone from bringing their experiences to the class.",
    "Encourage only children from dominant groups to share their experiences.",
@@ -593,7 +593,7 @@
   "context": null,
   "question": "One’s beliefs have an important influence on one’s learning. Which belief would have a\npositive influence on learning ?",
   "options": [
-   "Iam not born with any abilities",
+   "I am not born with any abilities",
    "Teachers always make difficult question papers",
    "Getting good or bad marks depends on your efforts",
    "I have never got good marks in geography and I never will even if I try."
@@ -1060,7 +1060,7 @@
   "qno": 42,
   "part": "II",
   "context": null,
-  "question": "A tall tree got broken due to strong winds in such a way that it got broken at a height of\n12 m from the ground. Asa result of this, the broken tree top started touching the ground\nat a distance of 5 m from the base of the tree. Then, the original height of the tree was :",
+  "question": "A tall tree got broken due to strong winds in such a way that it got broken at a height of\n12 m from the ground. As a result of this, the broken tree top started touching the ground\nat a distance of 5 m from the base of the tree. Then, the original height of the tree was :",
   "options": [
    "2m",
    "15m",
@@ -1308,7 +1308,7 @@
    "(a) and (c)",
    "(b) and (d)",
    "(a) and (b)",
-   "(a), (C) and (d)"
+   "(a), (c) and (d)"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1328,7 +1328,7 @@
   "qno": 52,
   "part": "II",
   "context": null,
-  "question": "6,234234234 .... is an example of :",
+  "question": "6.234234234 .... is an example of :",
   "options": [
    "Non terminating recurring decimal number",
    "Non terminating decimal number",
@@ -1353,7 +1353,7 @@
   "qno": 53,
   "part": "II",
   "context": null,
-  "question": "Which of these generalizations is/are true ?\n(a) Any number lesser than 5 is also lesser than 10\n(b) Ifa number is not a multiple of 3 then it is not a multiple of 6\n(c) Any quadrilateral with all sides equal is a square\nChoose the correct option :",
+  "question": "Which of these generalizations is/are true ?\n(a) Any number lesser than 5 is also lesser than 10\n(b) If a number is not a multiple of 3 then it is not a multiple of 6\n(c) Any quadrilateral with all sides equal is a square\nChoose the correct option :",
   "options": [
    "Only (a)",
    "(a) and (b)",
@@ -1895,7 +1895,7 @@
    "X and Y are salt",
    "Y is a base and X can not be known with limited information",
    "Y is base and X is acid",
-   "Xs base and Y is acid"
+   "X is base and Y is acid"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2093,12 +2093,12 @@
   "qno": 83,
   "part": "II",
   "context": null,
-  "question": "The science textbooks often have coloured boxes with interesting stories of past. One such story is\nabout the working of the stomach was discovered by Dr. William Beaumount when his patient\nAlexis St. Martin was badly hit by a shot gun.\nWhat are the objectives of science teaching-learning that are fulfilled by including the above in the\ntextbook ?\n(A) To develop a historical perspective.\n(B) To develop an understanding of the nature of science.\n(C) To develop an appreciation of how an incident gives rise to discoveries.\n(D) To reduce the burden of content by including fun stories.",
+  "question": "If a teacher begins with a discussion on physical properties of metals and non-metals followed by chemical properties and arranges lab activities to demonstrate the reaction of few metals with dilute acid. The approach to sequencing of teaching-learning activity will be termed as :",
   "options": [
-   "Only (A) and (C)",
-   "Only (C) and (D)",
-   "Only (A) and (D)",
-   "(A), (B) and (C)"
+   "Deductive",
+   "Inductive",
+   "Demonstration",
+   "Inquiry based"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2247,11 +2247,11 @@
   "qno": 89,
   "part": "II",
   "context": null,
-  "question": "Tn an inquiry centered classroom, a teacher would:\n(A) Assess prior knowledge and using it as a basis for introducing new concepts.\n(B) Ask questions that require critical thinking skills.\n(C) Give minimum wait time when a question comes up.\n(D) Listen and becoming aware of student's misconceptions.",
+  "question": "In an inquiry centered classroom, a teacher would:\n(A) Assess prior knowledge and using it as a basis for introducing new concepts.\n(B) Ask questions that require critical thinking skills.\n(C) Give minimum wait time when a question comes up.\n(D) Listen and becoming aware of student's misconceptions.",
   "options": [
-   "(A), 8). (C)",
-   "(B), (C), (C)",
-   "(A), (C), (C)",
+   "(A), (B), (C)",
+   "(B), (C), (D)",
+   "(A), (C), (D)",
    "(A), (B), (D)"
   ],
   "flags": [],
@@ -2405,7 +2405,7 @@
   "options": [
    "Both (I) and (II)",
    "Both (II) and (II)",
-   "Both (1) and (III)",
+   "Both (I) and (III)",
    "Only @)"
   ],
   "flags": [
@@ -2453,7 +2453,7 @@
   "qno": 37,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements (A) and (R) and choose the correct answer.\nAssertion (A): Through the 18\" century, the Mughal empire gradually fragmented into\na number of independent regional states.\nReason (R): — With the decline of the Mughal emperors, the governors of large provinces,\nsubadars and the great zamindars consolidated their authority in\ndifferent parts of the Indian sub continent.\nChoose the correct option :",
+  "question": "Consider the following statements (A) and (R) and choose the correct answer.\nAssertion (A): Through the 18th century, the Mughal empire gradually fragmented into\na number of independent regional states.\nReason (R) : With the decline of the Mughal emperors, the governors of large provinces,\nsubadars and the great zamindars consolidated their authority in\ndifferent parts of the Indian sub continent.\nChoose the correct option :",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -2502,8 +2502,8 @@
   "set": "Evening",
   "qno": 39,
   "part": "III",
-  "context": "Read the statements (A) and (B) and choose the correct answer :\n(A) People such as Raja Ram Mohun Roy are described as reformers because they felt\nthat changes were necessary in society.",
-  "question": "(B) The reformers thought that the best way to ensure such changes was by persuading\n8 _____ y _____ 8 _____ y Pp _____ cf\npeople to give up old practices and adopt a new way of life.",
+  "context": null,
+  "question": "Read the statements (A) and (B) and choose the correct answer :\n(A) People such as Raja Ram Mohun Roy are described as reformers because they felt\nthat changes were necessary in society.\n(B) The reformers thought that the best way to ensure such changes was by persuading\n8 _____ y _____ 8 _____ y Pp _____ cf\npeople to give up old practices and adopt a new way of life.",
   "options": [
    "(A) is true but (B) is false",
    "(A) is false but (B) is true",
@@ -2653,12 +2653,12 @@
   "qno": 45,
   "part": "III",
   "context": null,
-  "question": "Which of the following is not matched correctly?\nPlanet _____ No. of moons",
+  "question": "Which of the following is not matched correctly?\nPlanet – No. of moons",
   "options": [
-   "Mars _____ 02",
-   "Jupiter _____ 53",
-   "Uranus _____ 52",
-   "Neptune _____ 13"
+   "Mars – 02",
+   "Jupiter – 53",
+   "Uranus – 52",
+   "Neptune – 13"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2679,8 +2679,8 @@
   "set": "Evening",
   "qno": 46,
   "part": "III",
-  "context": "Read the following statements (A) and (R) and choose the appropriate option given\nbelow :\nAssertion (A): The areas lying between the Arctic Circle and the North Pole are very\ncold.\nReason (R) : The sun rays are always slanting and provide less heat.",
-  "question": "Choose the correct option.",
+  "context": null,
+  "question": "Read the following statements (A) and (R) and choose the appropriate option given\nbelow :\nAssertion (A): The areas lying between the Arctic Circle and the North Pole are very\ncold.\nReason (R) : The sun rays are always slanting and provide less heat.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not correct explanation of (A)",
@@ -2784,7 +2784,7 @@
   "qno": 51,
   "part": "III",
   "context": null,
-  "question": "Consider the following pairs :\nLand Forms _____ Agents\n(a) Levees _____ - Wind\n(b) Stacks _____ - Sea waves\n(c) Mushroom Rocks _____ - River\n(d) Moraines _____ - Glaciars\nWhich of the following options is correct ?",
+  "question": "Consider the following pairs :\nLand Forms _____ Agents\n(a) Levees – Wind\n(b) Stacks – Sea waves\n(c) Mushroom Rocks – River\n(d) Moraines – Glaciars\nWhich of the following options is correct ?",
   "options": [
    "Only (a) and (b)",
    "Only (b) and",
@@ -3095,7 +3095,7 @@
   "qno": 64,
   "part": "III",
   "context": null,
-  "question": "Read the statements (A) and (R) and choose the appropriate option.\nAssertion (A) : No country can be said to be completely democratic.\nReason (R): —_ Individuals and communities always try to expand the idea of democracy.",
+  "question": "Read the statements (A) and (R) and choose the appropriate option.\nAssertion (A) : No country can be said to be completely democratic.\nReason (R) : Individuals and communities always try to expand the idea of democracy.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -3732,7 +3732,7 @@
   "set": "Evening",
   "qno": 91,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see, The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4, The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. I had a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4. The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
   "question": "What were the farmers busy doing ?",
   "options": [
    "storing and managing the fodder.",
@@ -3757,7 +3757,7 @@
   "set": "Evening",
   "qno": 92,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4, The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.\nThe warm rays of the winter sun are a great tonic. Why ? Choose the correct option.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. I had a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4. The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.\nThe warm rays of the winter sun are a great tonic. Why ? Choose the correct option.",
   "question": "(A) infuse energy in human beings\n(B) create cozy and comforting atmosphere\n(C) spread love\n(D) repair body cells and tissues",
   "options": [
    "(A), (B)",
@@ -3784,7 +3784,7 @@
   "set": "Evening",
   "qno": 93,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see, The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4, The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. I had a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4. The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
   "question": "When one is with nature, one forgets the",
   "options": [
    "drudgery and banality of life.",
@@ -3811,7 +3811,7 @@
   "set": "Evening",
   "qno": 94,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\na Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4, The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.\n“It was a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.”",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\na Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4. The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.\n“It was a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.”",
   "question": "According to the passage, the author talks about the following kinds of pollution in the\ncity.",
   "options": [
    "Soil Pollution, Noise Pollution",
@@ -3836,7 +3836,7 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see, The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4, The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. I had a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4. The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
   "question": "What made the evening walk a delightful experience ?",
   "options": [
    "deer frisking in green fields",
@@ -3861,7 +3861,7 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see, The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4, The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. I had a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4. The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
   "question": "“The cool, fresh air was bracing and invigorating.” What does this imply ?",
   "options": [
    "The air gave pleasure to the author.",
@@ -3889,7 +3889,7 @@
   "set": "Evening",
   "qno": 97,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see, The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4, The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. I had a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4. The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
   "question": "Which of the following words is opposite in meaning to the word ‘sturdy’ as used in\npara 3 of the passage ?",
   "options": [
    "frail",
@@ -3916,7 +3916,7 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see, The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4, The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. I had a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4. The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.",
   "question": "According to the passage, Nature offers",
   "options": [
    "splendour, beauty, dreariness, relaxation",
@@ -3943,7 +3943,7 @@
   "set": "Evening",
   "qno": 99,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. Thad a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4, The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.\nWhich part of speech is the underlined word in the sentence given below.",
+  "context": "Read the passage given below and answer the question that follow by choosing the\nmost appropriate option from the given one.\n1. I had a chance to spend a fortnight in a neat little place, in the beginning of February.\nThe place was situated by the side of a canal. The weather was delightfully cool.\nThe road was neat and clean. There was no dust. It was lined with green trees. It\nwas a great relief to breathe the pure fresh air and be away from the din and noise of\nthe city, with all its smoke and dust.\n2. It was the advent of spring. The trees and bushes with their new tender leaves and\nflowers looked charming and beautiful. Yellow mustard flowers bloomed as far as\nthe eye could see. The air was rich with their sweet fragrance. Butterflies flitted in\nthe air and tiny birds flew from bush to bush. They seemed to be mad with joy. The\ncool fresh air was bracing and invigorating. It was pleasure-giving, rejuvenating\nand life-giving.\n3. The farmers were seen busy, ploughing, hoeing, weeding or cutting the fodder. They\nsang rustic songs as they worked-very sweet, charming and elevating. The green\nfields and bumper crops spoke of the toil of the farmers. Sturdy village maidens and\nwomen in their colourful dresses, working and singing side by side with their men\nfolk, presented a refreshing sight. Herds of cattle grazing in the grassy pasture\nlands, deer frisking about in the green fields, the warming sun make an evening\nwalk a delightful experience.\n4. The open air and warm rays of the winter sun is a great tonic. They pour life and\nenergy into our bodies. They refresh us out of the wear and tear of life. Nature is\ngorgeous and resplendent. In the lap of mother-nature, one forgets the monotony\nand dullness of life. The tired nerves feel soothed.\nWhich part of speech is the underlined word in the sentence given below.",
   "question": "“Nature is gorgeous and resplendent.”",
   "options": [
    "Verb",
@@ -3970,7 +3970,7 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nT opened a book and in I strode.\nNow nobody can find me.\nT’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I’ve slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.\nSelect the most appropriate combination that shows the sequence of events in the poem.",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nI opened a book and in I strode.\nNow nobody can find me.\nI’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I’ve slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.",
   "question": "Select the most appropriate combination that shows the sequence of events in the poem. (A) the poet lives the character’s life (B) the poet leaves her home to read a book (C) even after finishing reading, the world of the book stays with the poet (D) the poet enters another world by wearing a cloak and a ring.",
   "options": [
    "(B), (C), (D), (A)",
@@ -3995,7 +3995,7 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nT opened a book and in I strode.\nNow nobody can find me.\nT’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I've slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nI opened a book and in I strode.\nNow nobody can find me.\nI’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I've slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.",
   "question": "What does the poet experience when she starts reading the book ?",
   "options": [
    "She loses her senses and starts behaving absurdly.",
@@ -4020,8 +4020,8 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nI opened a book and in I strode.\nNow nobody can find me.\nT’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I've slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.\nThe poem encompasses the following elements _____ ’, Choose the most appropriate\noption.",
-  "question": "(A) Magic\n(B) Adventure\n(C) Horror",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nI opened a book and in I strode.\nNow nobody can find me.\nI’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I've slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.",
+  "question": "The poem encompasses the following elements. Choose the most appropriate option.\n(A) Magic\n(B) Adventure\n(C) Horror",
   "options": [
    "Only (A)",
    "Only (B)",
@@ -4045,7 +4045,7 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nT opened a book and in I strode.\nNow nobody can find me.\nT’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I've slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nI opened a book and in I strode.\nNow nobody can find me.\nI’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I've slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.",
   "question": "Which of the following the poet did NOT feel when she came back to reality ?",
   "options": [
    "She felt strong and serene.",
@@ -4072,7 +4072,7 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nI opened a book and in I strode.\nNow nobody can find me.\nT’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I’ve slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.\nIdentify the poetic devices in the following lines.\n“Tve fought with a dragon, dined with a king.",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nI opened a book and in I strode.\nNow nobody can find me.\nI’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I’ve slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.\nIdentify the poetic devices in the following lines.\n“Tve fought with a dragon, dined with a king.",
   "question": "And dived in a bottomless sea”.",
   "options": [
    "Symbolism",
@@ -4099,7 +4099,7 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nI opened a book and in I strode.\nNow nobody can find me.\nT’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I’ve slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.",
+  "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option.\nI opened a book and in I strode.\nNow nobody can find me.\nI’ve left my chair, my house, my road,\nMy town and my world behind me.\nI am wearing the cloak, I’ve slipped on the ring,\nI’ve swallowed the magic potion.\nI've fought with a dragon, dined with a king\nAnd dived in a bottomless ocean.\nI opened a book and made some friends.\nI shared their tears and laughter.\nAnd followed their road with its bumps and bends.\nI finished my book and out I came.\nThe cloak can no longer hide me.\nMy chair and my house are just the same,\nBut I have a book inside me.",
   "question": "Which of the following words is similar in meaning to the word, ‘strode’ as used in the\npoem ?",
   "options": [
    "parade",
@@ -4125,7 +4125,7 @@
   "qno": 106,
   "part": "IV",
   "context": null,
-  "question": "A teacher of class VIII during language teaching highlights the inter-relatedness of grammar\nand vocabulary before the learners, Here She/he is following-",
+  "question": "A teacher of class VIII during language teaching highlights the inter-relatedness of grammar\nand vocabulary before the learners. Here She/he is following-",
   "options": [
    "Lexical Model",
    "Socio-cultural Model",
@@ -4150,7 +4150,7 @@
   "qno": 107,
   "part": "IV",
   "context": null,
-  "question": "Human brain is pre-wired with language device which helps to acquire language from\nenvironment. This statement refers to the theory of.",
+  "question": "Human brain is pre-wired with language device which helps to acquire language from\nenvironment. This statement refers to the theory of",
   "options": [
    "Lev Vygotsky",
    "Jean Piaget",
@@ -4253,7 +4253,7 @@
   "qno": 111,
   "part": "IV",
   "context": null,
-  "question": "Positive Interdependence, Group Formation, Individual Accountability & Social skills are\nthe founding elements of _____ r",
+  "question": "Positive Interdependence, Group Formation, Individual Accountability & Social skills are\nthe founding elements of _____",
   "options": [
    "Community Based language Teaching",
    "Task Based language Teaching",
@@ -4434,7 +4434,7 @@
   "qno": 118,
   "part": "IV",
   "context": null,
-  "question": "In a classroom, a teacher for introducing verbs gives the commands to learners to follow\nphysically—\nWash your hand.\nWash your face.\nWash your hair.\nHere She/he is following. _____ 5",
+  "question": "In a classroom, a teacher for introducing verbs gives the commands to learners to follow\nphysically—\nWash your hand.\nWash your face.\nWash your hair.\nHere She/he is following _____",
   "options": [
    "Suggestopedia",
    "Task Based Language Teaching",
@@ -4459,7 +4459,7 @@
   "qno": 119,
   "part": "IV",
   "context": null,
-  "question": "A teacher shares a type of rubrics at the beginning of an assignment to help the students\nto plan and monitor their own work. Identify that type of rubrics _____ ‘",
+  "question": "A teacher shares a type of rubrics at the beginning of an assignment to help the students\nto plan and monitor their own work. Identify that type of rubrics _____",
   "options": [
    "General Rubrics",
    "Holistic Rubrics",

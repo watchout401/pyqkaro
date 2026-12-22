@@ -515,7 +515,7 @@
   "qno": 21,
   "part": "I",
   "context": null,
-  "question": "Children learn effectively by _____ 5",
+  "question": "Children learn effectively by _____.",
   "options": [
    "rote memorisation of content",
    "interacting with objects and people around them",
@@ -590,7 +590,7 @@
   "qno": 24,
   "part": "I",
   "context": null,
-  "question": "Assertion (A) :\nIn a constructivist classroom, it is important to create opportunities which help students to\ndevelop critical thinking and problem solving skills.\nReson (R):\nMeaningful learning is primarily reproduction of knowledge.\nChoose the correct option :",
+  "question": "Assertion (A) :\nIn a constructivist classroom, it is important to create opportunities which help students to\ndevelop critical thinking and problem solving skills.\nReason (R):\nMeaningful learning is primarily reproduction of knowledge.\nChoose the correct option :",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -1002,7 +1002,7 @@
   "qno": 40,
   "part": "II",
   "context": null,
-  "question": "In the table given below, there are two columns X and Y. Match the type of angle given in\ncolumn X with the measures of the angle given in column Y :\nx _____ ¥F\nType of angle _____ Measure of angle\nA. Acute angle a. _____ 180°\nB. Obtuse angle b. _____ 90°\nc. Straight angle _____ (4 _____ 120°\nD. _____ Right angle _____ d. _____ 45°",
+  "question": "In the table given below, there are two columns X and Y. Match the type of angle given in\ncolumn X with the measures of the angle given in column Y :\nx _____ ¥F\nType of angle _____ Measure of angle\nA. Acute angle a. _____ 180°\nB. Obtuse angle b. _____ 90°\nc. Straight angle _____ (4 _____ 120°\nD. ____ Right angle _____ d. _____ 45°",
   "options": [
    "A-d, Bea, C-c, D-b",
    "Ab, B-c, C-a, D-d",
@@ -1207,7 +1207,7 @@
   "qno": 48,
   "part": "II",
   "context": null,
-  "question": "In his class 5\" mathematics test Saroj writes down that 3-24 is greater than 4-1, and argues\nthat ‘A number with three-digits is always bigger than one or two-digit number.’ It is an example\nof",
+  "question": "In his class 5 mathematics test Saroj writes down that 3.24 is greater than 4.1, and argues\nthat ‘A number with three-digits is always bigger than one or two-digit number.’ It is an example\nof",
   "options": [
    "careless error",
    "comprehension error",
@@ -1232,10 +1232,10 @@
   "qno": 49,
   "part": "II",
   "context": null,
-  "question": "According to National Curriculum Framework, 2005, Mathematisation refers to\nA. _ interpreting or expressing mathematical ideas\nB. _ solving all textbook questions\nC. acquiring good grades in mathematics\nD. _ the skill of seeing things in a mathematical way\nChoose the correct option :",
+  "question": "According to National Curriculum Framework, 2005, Mathematisation refers to\nA. interpreting or expressing mathematical ideas\nB. solving all textbook questions\nC. acquiring good grades in mathematics\nD. the skill of seeing things in a mathematical way\nChoose the correct option :",
   "options": [
-   "AandD",
-   "A, C andD",
+   "A and D",
+   "A, C and D",
    "B and C",
    "Only C"
   ],
@@ -1261,10 +1261,10 @@
   "context": null,
   "question": "Which of the following assessment techniques would help to enhance interdisciplinarity in\nmathematics ?\nA. Portfolio\nB. Project\nC. Field trips\nD. Observation\nChoose the correct option :",
   "options": [
-   "AandD",
+   "A and D",
    "Only D",
    "Only C",
-   "B andC"
+   "B and C"
   ],
   "flags": [
    "ocr-options"
@@ -1590,10 +1590,10 @@
   "context": null,
   "question": "Which of the following options is true about manure ?\nA. It enhances the water-holding capacity of soil.\nB. It makes the soil non-porous to stop exchange of gasses.\nC.  Itincreases the number of friendly microbes.\nD. It improves the texture of the soil.",
   "options": [
-   "A, Band C",
-   "B, C andD",
-   "A,C andD",
-   "A, B andD"
+   "A, B and C",
+   "B, C and D",
+   "A, C and D",
+   "A, B and D"
   ],
   "flags": [
    "ocr-options"
@@ -1694,10 +1694,10 @@
   "context": null,
   "question": "Which of the following options is true about smog ?\nA. Generally formed in winter\nB. Made up of smoke and fog\nC. Causes ozone depletion\nD. Causes asthma and cough",
   "options": [
-   "A, C andD",
+   "A, C and D",
    "A, B and",
-   "A, B andD",
-   "B, C andD"
+   "A, B and D",
+   "B, C and D"
   ],
   "flags": [
    "ocr-options"
@@ -1746,10 +1746,10 @@
   "context": null,
   "question": "Which of the following activities of separation is feasible in primary classroom ?\nA. Evaporation\nB. Winnowing\nC. Magnetic separation\nD. Fractional Distillation",
   "options": [
-   "AandD",
-   "B andD",
-   "B, C andD",
-   "A, Band C"
+   "A and D",
+   "B and D",
+   "B, C and D",
+   "A, B and C"
   ],
   "flags": [
    "ocr-options"
@@ -1846,7 +1846,7 @@
   "qno": 73,
   "part": "III",
   "context": null,
-  "question": "High, dry and flat area called “Cold Desert’ is a part of our country known as",
+  "question": "High, dry and flat area called ‘Cold Desert’ is a part of our country known as",
   "options": [
    "Shimla (Himachal Pradesh)",
    "Shillong (Meghalaya)",
@@ -1926,9 +1926,9 @@
   "question": "Mendel’s experiments have been included in EVS textbooks. The reason for this is\nA. to draw students’ attention to steps of scientific inquiry\nB. to teach students that traits are transmitted from one generation to another\nC. to draw students’ attention towards how traits are inherited by successive\ngenerations\nD. to help students find resemblances between themselves and their parents or\nrelatives",
   "options": [
    "A and C",
-   "A andB",
-   "B andC",
-   "C andD"
+   "A and B",
+   "B and C",
+   "C and D"
   ],
   "flags": [
    "ocr-options"
@@ -1952,10 +1952,10 @@
   "context": null,
   "question": "Nazli likes to eat jaggery. In the afternoon, when her mother was sleeping, she went to the\nkitchen and located the jaggery jar hidden by her mother.\nThis is an example of which of the following types of learning ?\nA. Classical conditioning\nB. Operant conditioning\nC. Cognitive learning\nD. Instrumental learning",
   "options": [
-   "AandB",
-   "B andC",
-   "B andD",
-   "C andD"
+   "A and B",
+   "B and C",
+   "B and D",
+   "C and D"
   ],
   "flags": [
    "ocr-options"
@@ -2029,9 +2029,9 @@
   "context": null,
   "question": "Which of the following statements is the most accurate explanation for including lots of pictures\nin EVS books for classes 3 to 5?\nA. Pictures attract children\nB. Children are in the concrete operational stage of development\nC. Children understand the concept faster through pictures\nD. Pictures make the book attractive",
   "options": [
-   "AandB",
+   "A and B",
    "B and C",
-   "C andD",
+   "C and D",
    "A and D"
   ],
   "flags": [
@@ -2104,7 +2104,7 @@
   "qno": 84,
   "part": "III",
   "context": null,
-  "question": "Fillin the blank with the most appropriate option.\nshould become a medium for engaging young minds in first-hand observation of\nnature and understanding the pattern and processes in the natural and social worlds.",
+  "question": "Fill in the blank with the most appropriate option. _____ should become a medium for engaging young minds in first-hand observation of\nnature and understanding the pattern and processes in the natural and social worlds.",
   "options": [
    "Parents",
    "Peers",
@@ -2131,10 +2131,10 @@
   "context": null,
   "question": "This year lots of mangoes were collected from the school’s garden. Julie thought to utilize\nmangoes for teaching the chapter ‘Mangoes around the year’ of class V environmental\nstudies,\nWhat will be the most appropriate approach to teach this chapter ?\nA. Visit to a food processing unit in which students are briefed about processing\nprocess by an expert\nB. Organising a “mango eatables fest,” where students put stalls of various dishes of\nmangoes prepared by them\nC. Inviting an expert from food processing unit for an expert lecture in your class\nD. Organise an exhibition in which various food items prepared from mango are\ndisplayed",
   "options": [
-   "A andB",
-   "A, C andD",
-   "B andC",
-   "C andD"
+   "A and B",
+   "A, C and D",
+   "B and C",
+   "C and D"
   ],
   "flags": [
    "ocr-options"
@@ -2181,7 +2181,7 @@
   "qno": 87,
   "part": "III",
   "context": null,
-  "question": "The key concepts/issues addressed in the theme ‘Water in class III EVS are",
+  "question": "The key concepts/issues addressed in the theme ‘Water’ in class III EVS are",
   "options": [
    "Local sources of water, uses of water, gender roles, distance estimates",
    "Local sources of water, uses of water, gender roles, distance estimates, social discrimination, clean water for drinking",
@@ -2208,10 +2208,10 @@
   "context": null,
   "question": "Which of the following process describes the nature of assessment ?\nA. Interactive\nB. Constructive\nC. Summative\nD. Evaluation",
   "options": [
-   "A, Band C",
-   "B,C andD",
-   "A, C andD",
-   "A, B andD"
+   "A, B and C",
+   "B, C and D",
+   "A, C and D",
+   "A, B and D"
   ],
   "flags": [
    "ocr-options"
@@ -2233,7 +2233,7 @@
   "qno": 89,
   "part": "III",
   "context": null,
-  "question": "Heredity is an abstract concept for students of class - V. Heena, an EVS teacher will organise\nfor creating an understanding of heredity for her students.",
+  "question": "Heredity is an abstract concept for students of class - V. Heena, an EVS teacher will organise _____ for creating an understanding of heredity for her students.",
   "options": [
    "hands on activities",
    "role play",
@@ -2260,9 +2260,9 @@
   "context": null,
   "question": "Identify the features of EVS curriculum at the primary level from the following :\nA. Inclusive\nB. Contextual\nC. Experiential\nD. Global to local/subject-centred",
   "options": [
-   "AandB",
+   "A and B",
    "B and C",
-   "A, C andD",
+   "A, C and D",
    "A, B and"
   ],
   "flags": [
@@ -2544,7 +2544,7 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nI've always admired roses, but not for their colour,\nThere's something about them that I haven't yet discovered.\nYet everyone tells me\nThat I’m looking into deep,\nThat it is just a flower\nJust a little prize you can keep\nBut yet there is something special about the roses you see,\nAnd it's not about the petals, it's about thorns to me.\nIt puzzles me how something\nSo beautiful and rare,\nCan cut you so deep\nAnd you wouldn't even care.",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nI've always admired roses, but not for their colour,\nThere's something about them that I haven't yet discovered.\nYet everyone tells me\nThat I’m looking into deep,\nThat it is just a flower\nJust a little prize you can keep\nBut yet there is something special about the roses you see,\nAnd it's not about the petals, it's about thorns to me.\nIt puzzles me how something\nSo beautiful and rare,\nCan cut you so deep\nAnd you wouldn't even care.",
   "question": "The expression ‘something special’ in line 7 is an example of",
   "options": [
    "Alliteration",
@@ -2594,7 +2594,7 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions ; Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nI've always admired roses, but not for their colour,\nThere's something about them that I haven't yet discovered.\nYet everyone tells me\nThat I’m looking into deep,\nThat it is just a flower\nJust a little prize you can keep\nBut yet there is something special about the roses you see,\nAnd it's not about the petals, it's about thorns to me.\nIt puzzles me how something\nSo beautiful and rare,\nCan cut you so deep\nAnd you wouldn't even care.",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nI've always admired roses, but not for their colour,\nThere's something about them that I haven't yet discovered.\nYet everyone tells me\nThat I’m looking into deep,\nThat it is just a flower\nJust a little prize you can keep\nBut yet there is something special about the roses you see,\nAnd it's not about the petals, it's about thorns to me.\nIt puzzles me how something\nSo beautiful and rare,\nCan cut you so deep\nAnd you wouldn't even care.",
   "question": "Why has the poet always admired roses?",
   "options": [
    "For their colour, beauty and rarity",
@@ -2644,8 +2644,8 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nI've always admired roses, but not for their colour,\nThere's something about them that I haven't yet discovered.\nYet everyone tells me\nThat I'm looking into deep,\nThat it is just a flower\nJust a little prize you can keep\nBut yet there is something special about the roses you see,\nAnd it’s not about the petals, it's about thorns to me.\nIt puzzles me how something\nSo beautiful and rare,\nCan cut you so deep\nAnd you wouldn't even care.\nRead the following statements:\n(a) People tell the poet that he is being over analytical and observant while\nadmiring roses.",
-  "question": "(b) The poet admires roses only for their beauty and colour.",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect/most appropriate options.\nI've always admired roses, but not for their colour,\nThere's something about them that I haven't yet discovered.\nYet everyone tells me\nThat I'm looking into deep,\nThat it is just a flower\nJust a little prize you can keep\nBut yet there is something special about the roses you see,\nAnd it’s not about the petals, it's about thorns to me.\nIt puzzles me how something\nSo beautiful and rare,\nCan cut you so deep\nAnd you wouldn't even care.",
+  "question": "Read the following statements:\n(a) People tell the poet that he is being over analytical and observant while\nadmiring roses.\n(b) The poet admires roses only for their beauty and colour.",
   "options": [
    "Both (a) and (b) are correct",
    "(a) is correct , but (b) is incorrect",
@@ -2795,7 +2795,7 @@
   "qno": 111,
   "part": "IV",
   "context": null,
-  "question": "Which of the following is of a concept from language education?",
+  "question": "Which of the following is not a concept from language education?",
   "options": [
    "Translanguaging",
    "Intelligence",

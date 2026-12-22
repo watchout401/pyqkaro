@@ -363,7 +363,7 @@
   "qno": 15,
   "part": "I",
   "context": null,
-  "question": "Assertion (A): Teachers should follow standardized curriculum and procedures for\nassessment of children.\nReason (R): — The aim of inclusive education is to work towards making everyone the\nsame by dismissing differences.\nChoose the correct option.",
+  "question": "Assertion (A): Teachers should follow standardized curriculum and procedures for\nassessment of children.\nReason (R): The aim of inclusive education is to work towards making everyone the\nsame by dismissing differences.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -515,7 +515,7 @@
   "qno": 21,
   "part": "I",
   "context": null,
-  "question": "Tn Middle Schools teachers should :",
+  "question": "In Middle Schools teachers should :",
   "options": [
    "follow uniform and fixed curriculum",
    "follow standardized assessment",
@@ -724,7 +724,7 @@
   "qno": 29,
   "part": "I",
   "context": null,
-  "question": "Tn socio - constructivist classrooms learning :",
+  "question": "In socio - constructivist classrooms learning :",
   "options": [
    "is passive in nature",
    "has a social character",
@@ -1760,7 +1760,7 @@
   "qno": 68,
   "part": "II",
   "context": null,
-  "question": "A container ‘A’ contains 10 L of water whereas container ‘B’ contains 10 L of mustard oil. The\nwater in both the containers is initially at 40\nWhich of the following statements is true ?",
+  "question": "A container ‘A’ contains 10 L of water whereas container ‘B’ contains 10 L of mustard oil. The water in both the containers is initially at 40°C and both the containers are now heated to 70°C.\nWhich of the following statements is true ?",
   "options": [
    "More heat will be transferred in A",
    "More heat will be transferred in B",
@@ -1866,10 +1866,10 @@
   "context": null,
   "question": "Which of the following correctly describes the process of nutrition in ruminants ?",
   "options": [
-   "Swallowing — chewing and mixing — partial digestion —-> complete digestion",
-   "Chewing > swallowing > mixing with digestive juices + complete digestion",
-   "Swallowing — partial digestion > chewing > complete digestion",
-   "Chewing > swallowing — partial digestion — complete digestion"
+   "Swallowing → chewing and mixing → partial digestion → complete digestion",
+   "Chewing → swallowing → mixing with digestive juices → complete digestion",
+   "Swallowing → partial digestion → chewing → complete digestion",
+   "Chewing → swallowing → partial digestion → complete digestion"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2227,8 +2227,8 @@
   "set": "Evening",
   "qno": 86,
   "part": "II",
-  "context": "Read the following excerpt from class VIII Science NCERT textbook.\nIn ancient times, people did not understand the cause of these sparks. They were, therefore, afraid\nof lightning and thought that the wrath of gods was visiting them. Now, of course, we understand\nthat lightning is called by the accumulation of charges in the clouds. In 1752 Benjamin Franklin\nshowed that lightning and the spark from clothes are essentially the same phenomena.",
-  "question": "What aspects about science are highlighted in the above excerpt ?",
+  "context": null,
+  "question": "Read the following excerpt from class VIII Science NCERT textbook.\nIn ancient times, people did not understand the cause of these sparks. They were, therefore, afraid\nof lightning and thought that the wrath of gods was visiting them. Now, of course, we understand\nthat lightning is called by the accumulation of charges in the clouds. In 1752 Benjamin Franklin\nshowed that lightning and the spark from clothes are essentially the same phenomena.\nWhat aspects about science are highlighted in the above excerpt ?",
   "options": [
    "A universal scientific method exists",
    "Science is tentative in nature",
@@ -2564,7 +2564,7 @@
   "qno": 40,
   "part": "III",
   "context": null,
-  "question": "“The practice of widow burning has no sanction in ancient texts !’\nThis statement is associated with which Social reformer ?",
+  "question": "“The practice of widow burning has no sanction in ancient texts.”\nThis statement is associated with which Social reformer ?",
   "options": [
    "Sri Narayana Guru",
    "Swami Dayananda Saraswati",
@@ -2826,8 +2826,8 @@
   "set": "Evening",
   "qno": 50,
   "part": "III",
-  "context": "Read the statements (A) and (R).\nAssertion (A) : Granite are solid rocks and desirable for buildings, ornamental purpose\nand as grinding stone.\nReason (R): They have large grains due to a very slow cooling process deep down\ninside the earth’s crust.",
-  "question": "Choose the appropriate option :",
+  "context": null,
+  "question": "Read the statements (A) and (R).\nAssertion (A) : Granite are solid rocks and desirable for buildings, ornamental purpose\nand as grinding stone.\nReason (R): They have large grains due to a very slow cooling process deep down\ninside the earth’s crust.\nChoose the appropriate option :",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -3318,7 +3318,7 @@
   "qno": 70,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements about Tribal languages.\n(A) Santhali has significant body of publication including magazines an the internet.\n(B) Tribal languages are radically different from and possibly as old as Sanskrit.\nChoose the correct option :",
+  "question": "Consider the following statements about Tribal languages.\n(A) Santhali has significant body of publication including magazines on the internet.\n(B) Tribal languages are radically different from and possibly as old as Sanskrit.\nChoose the correct option :",
   "options": [
    "Only (A) is true",
    "Only (B) is true",
@@ -3775,7 +3775,7 @@
   "qno": 89,
   "part": "III",
   "context": null,
-  "question": "Before introducing the topic ‘Democracy’, a teachers asks questions related to it. What\nkind of assessment is she making ?",
+  "question": "Before introducing the topic ‘Democracy’, a teacher asks questions related to it. What\nkind of assessment is she making ?",
   "options": [
    "Assessment of pre-concept",
    "Summative assessment",
@@ -3824,7 +3824,7 @@
   "set": "Evening",
   "qno": 91,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nDy Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n8. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
+  "context": "Read the passage given below and answer the question that follow :\n1. I have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nDy Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n8. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
   "question": "According to the writer, becoming blind or deaf is a blessing for people because :",
   "options": [
    "they can learn about the people who truly appreciate them",
@@ -3851,7 +3851,7 @@
   "set": "Evening",
   "qno": 92,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nas Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n3. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
+  "context": "Read the passage given below and answer the question that follow :\n1. I have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see. 2. Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n3. I, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
   "question": "In para 1 the phrase ‘seeing friends’ refer to :",
   "options": [
    "all those people who are not blind",
@@ -3876,7 +3876,7 @@
   "set": "Evening",
   "qno": 93,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nas Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n3. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
+  "context": "Read the passage given below and answer the question that follow :\n1. I have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see. 2. Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n3. I, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
   "question": "The writer ‘hopefully’ searches for a bud because :",
   "options": [
    "it is a sign that spring is coming soon",
@@ -3904,7 +3904,7 @@
   "set": "Evening",
   "qno": 94,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nDy Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n8. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
+  "context": "Read the passage given below and answer the question that follow :\n1. I have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nDy Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n8. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
   "question": "The writer though blind finds beauty in the symmetry of a leaf by :",
   "options": [
    "feeling it",
@@ -3929,12 +3929,12 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nas Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n3. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
-  "question": "Though the writer cannot hear yet she can feel the happiness in a bird’s song by placing\nher hands _____ ,",
+  "context": "Read the passage given below and answer the question that follow :\n1. I have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see. 2. Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n3. I, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
+  "question": "Though the writer cannot hear yet she can feel the happiness in a bird’s song by placing her hands _____.",
   "options": [
    "lovingly on the bird",
-   "gently ona tree",
-   "gently ona leaf",
+   "gently on a tree",
+   "gently on a leaf",
    "around her ears"
   ],
   "flags": [],
@@ -3954,7 +3954,7 @@
   "set": "Evening",
   "qno": 96,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nBy Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n8. I, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. Tf I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
+  "context": "Read the passage given below and answer the question that follow :\n1. I have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nBy Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n8. I, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. Tf I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
   "question": "In the phrase ‘ happy quiver of a bird song’, the underlined word is :",
   "options": [
    "an adjective",
@@ -4007,7 +4007,7 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": "Read the passage given below and answer the question that follow :\n1. [have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nDy Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n8. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
+  "context": "Read the passage given below and answer the question that follow :\n1. I have often thought it would be a blessing if each human being was stricken blind\nand deaf for a few days at some time during his adult life. Darkness would make\nhim more appreciative of sight, silence would teach him the joy of sound. Now and\nthen I have tested my seeing friends to discover what they see.\nDy Recently I asked a friend, who had just returned from a long walk in the woods,\nwhat she has observed. “Nothing in particular,” she replied. How was it possible\nI asked myself to walk for an hour through the woods and see nothing worthy of\nnote.\n8. 1, who cannot see, find hundreds of things to interest me through mere touch. I feel\nthe delicate symmetry of leaf. I pass my hands lovingly about the smooth skin of a\nsilver birch or the rough, shaggy bark of a pine. In spring I touch the branches of\ntrees hopefully in search of a bud, the first sign of awakening nature after her winter's\nsleep.\n4. Occasionally if I am fortunate I place my hand gently on a small tree and feel the\nhappy quiver of a bird in full song. At times my heart cries out with longing to see\nall these things. If I can get so much pleasure from mere touch, how much more\nbeauty must be revealed by sight. And I have imagined what I should like to see if\nI were given the use of my eyes, say, just for three days.",
   "question": "Which of the following sentences does not have a similar meaning of the word ‘quiver’ as\nused in the passage ?",
   "options": [
    "He quivered with excitement when he saw his old friend after a long time",
@@ -4059,7 +4059,7 @@
   "set": "Evening",
   "qno": 100,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillets it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
+  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillest it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
   "question": "The poet uses the word ‘endless’ to indicate the _____ of the soul.",
   "options": [
    "mortality",
@@ -4087,7 +4087,7 @@
   "set": "Evening",
   "qno": 101,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillets it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
+  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillest it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
   "question": "This ‘frail vessel’ and ‘flute’ refers to :",
   "options": [
    "the human body",
@@ -4114,7 +4114,7 @@
   "set": "Evening",
   "qno": 102,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillets it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
+  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillest it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
   "question": "The speaker feels that he can sing and express himself only when he is :",
   "options": [
    "walking around hills and valleys",
@@ -4139,7 +4139,7 @@
   "set": "Evening",
   "qno": 103,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillets it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
+  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillest it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
   "question": "The phrase ‘utterance ineffable’ means inability to express :",
   "options": [
    "the joy in words.",
@@ -4166,7 +4166,7 @@
   "set": "Evening",
   "qno": 104,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillets it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
+  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillest it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
   "question": "‘Ages pass, and still thou pourest, and still, there is room to fill’ expresses the fact that :",
   "options": [
    "God's gifts are not enough for a man’s need or to sustain his life on earth",
@@ -4191,7 +4191,7 @@
   "set": "Evening",
   "qno": 105,
   "part": "IV",
-  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillets it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
+  "context": "Read the poem given below and answer the question that follow :\nThou hast made me endless, such is thy pleasure,\nthis frail vessel thou emptiest again and again,\nand fillest it ever with fresh life.\nThis little flute of a reed thou hast carried over hills and dales,\nand hast breathed through it melodies eternally new.\nAt the immortal touch of thy hands,\nmy little heart loses its limits in joy and gives birth to utterance ineffable.\nThy infinite gifts come to me only on these very small hands of mine.\nAges pass, and still thou pourest, and still, there is room to fill.",
   "question": "The phrase ‘frail vessel’ is an example of :",
   "options": [
    "simile",

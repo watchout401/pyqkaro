@@ -1728,7 +1728,7 @@
   "qno": 67,
   "part": "II",
   "context": null,
-  "question": "__(X)___ twins in human beings are formed when __(Y) _ egg/eggs is/are fertilized by\n(Z)__ sperm/ sperms.\nX, Y, Z respectively are :",
+  "question": "__(X)__ twins in human beings are formed when __(Y)__ egg/eggs is/are fertilized by __(Z)__ sperm/sperms. X, Y, Z respectively are :",
   "options": [
    "Identical, one, one",
    "Identical, two, one",
@@ -1886,7 +1886,7 @@
   "qno": 73,
   "part": "II",
   "context": null,
-  "question": "Match the following.\n(A) Rotates on a highly tilted axis _____ (i) Venus\n(B) Cold and windy _____ (ii) Uranus\n(C)_ Shows phases like moon _____ (iii) Saturn\n(D) Has low density _____ (iv) Neptune",
+  "question": "Match the following.\n(A) Rotates on a highly tilted axis _____ (i) Venus\n(B) Cold and windy _____ (ii) Uranus\n(C) Shows phases like moon _____ (iii) Saturn\n(D) Has low density _____ (iv) Neptune",
   "options": [
    "(A)-(iv), (B)-(iii), (C)-(i), (D)-(i)",
    "(A)-(ii), (B)-(iv), (C)-(@), (D)-(ii)",
@@ -2020,7 +2020,7 @@
   "qno": 78,
   "part": "II",
   "context": null,
-  "question": "__(X)__ is a vitamin which is needed for absorption of __(Y) _.\nX and Y are :",
+  "question": "__(X)__ is a vitamin which is needed for absorption of __(Y)__.\nX and Y are :",
   "options": [
    "Vitamin B, Calcium",
    "Vitamin C, Iron",
@@ -2147,7 +2147,7 @@
   "qno": 83,
   "part": "II",
   "context": null,
-  "question": "Which of the following statements is correct ?\nAssertion (A): The alternate conceptions of learners tend to persist even after formal\ninstruction.\nReason (R): —_ The accepted scientific explanation are often counter intuitive",
+  "question": "Which of the following statements is correct ?\nAssertion (A): The alternate conceptions of learners tend to persist even after formal\ninstruction.\nReason (R): The accepted scientific explanation are often counter intuitive",
   "options": [
    "Both (A) and (R) are true and (R) is correct explanation for (A)",
    "Both (A) and (R) are true and (R) is not correct explanation for (A)",
@@ -2478,7 +2478,7 @@
   "qno": 36,
   "part": "III",
   "context": null,
-  "question": "Which of the following statements are true about Surat from the sixteenth-seventeenth centuries ?\n(A) It was the gateway of trade with West Asia.\n(B) It was called the gate to Mecca as pilgrim ships sailed from here.\n(C) Onan average five thousand ships of different countries could be found at any given time\naccording to the English chronicler Ovington.\nOptions :",
+  "question": "Which of the following statements are true about Surat from the sixteenth-seventeenth centuries ?\n(A) It was the gateway of trade with West Asia.\n(B) It was called the gate to Mecca as pilgrim ships sailed from here.\n(C) On an average five thousand ships of different countries could be found at any given time\naccording to the English chronicler Ovington.\nOptions :",
   "options": [
    "(A) and (B) are correct",
    "(A) and (C) are correct",
@@ -2606,8 +2606,8 @@
   "set": "Evening",
   "qno": 41,
   "part": "III",
-  "context": "Read the statements (A) and (B) considering the vision of national art :\n(A): In Bengal, a new group of nationalist artists gathered around Abanindranath Tagore.\n(B) : They rejected the art of Ravi Varma as imitative and westernised, and declared that\nsuch a style was unsuitable for depicting the nation’s ancient myth and legends.",
-  "question": "Choose the correct answer of the following :",
+  "context": null,
+  "question": "Read the statements (A) and (B) considering the vision of national art :\n(A): In Bengal, a new group of nationalist artists gathered around Abanindranath Tagore.\n(B) : They rejected the art of Ravi Varma as imitative and westernised, and declared that\nsuch a style was unsuitable for depicting the nation’s ancient myth and legends.\nChoose the correct answer of the following :",
   "options": [
    "(A) is true but (B) is false",
    "(A) is false but (B) is true",
@@ -2865,7 +2865,7 @@
   "qno": 51,
   "part": "III",
   "context": null,
-  "question": "Which of the following is/are correctly matched ?\nLayer of Earth _____ Content\n(A) Continental Mass - Silica and Magnesium\n(B) Oceanic Crust _____ - Silica and alumina\n(C) Core _____ - Nickel and Iron\nChoose the correct option.",
+  "question": "Which of the following is/are correctly matched ?\nLayer of Earth – Content\n(A) Continental Mass – Silica and Magnesium\n(B) Oceanic Crust – Silica and alumina\n(C) Core – Nickel and Iron\nChoose the correct option.",
   "options": [
    "Only (A)",
    "Only (B)",
@@ -3120,8 +3120,8 @@
   "set": "Evening",
   "qno": 61,
   "part": "III",
-  "context": "Read the following statements :\n(A) Dispute with respect to allocation of GST to a state is matter of dispute between two states.\n(B) Dispute regarding sharing of river water is a matter of dispute between two states.",
-  "question": "Select the correct answer :",
+  "context": null,
+  "question": "Read the following statements :\n(A) Dispute with respect to allocation of GST to a state is matter of dispute between two states.\n(B) Dispute regarding sharing of river water is a matter of dispute between two states.\nSelect the correct answer :",
   "options": [
    "Only (A) is correct",
    "Only (B) is correct",
@@ -3177,7 +3177,7 @@
   "options": [
    "An arrangement between the slave and the master",
    "An arrangement between the merchant and the weavers",
-   "An arrangement between the government and. the weavers",
+   "An arrangement between the government and the weavers",
    "An arrangement between the farmers and the moneylender"
   ],
   "flags": [],
@@ -3197,8 +3197,8 @@
   "set": "Evening",
   "qno": 64,
   "part": "III",
-  "context": "Read the following statements on democracy in India.\n(A) A democracy must be based on a free and fair election.\n(B) In a democracy the final decision making power must rest with those elected by the people.",
-  "question": "Choose the correct option :",
+  "context": null,
+  "question": "Read the following statements on democracy in India.\n(A) A democracy must be based on a free and fair election.\n(B) In a democracy the final decision making power must rest with those elected by the people.\nChoose the correct option :",
   "options": [
    "(A) is correct, (B) is incorrect",
    "(A) is incorrect, (B) is correct",
@@ -3330,7 +3330,7 @@
    "Andhra Pradesh",
    "Kerala",
    "Tamil Nadu",
-   "Maharshtra"
+   "Maharashtra"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3449,8 +3449,8 @@
   "set": "Evening",
   "qno": 74,
   "part": "III",
-  "context": "Read the following statements about rubrics :\n(A) They add reliability to assessment.\n(B) They increase transparency in assessment.\n(C) They decrease subjectivity in assessment.",
-  "question": "Choose the correct option :",
+  "context": null,
+  "question": "Read the following statements about rubrics :\n(A) They add reliability to assessment.\n(B) They increase transparency in assessment.\n(C) They decrease subjectivity in assessment.\nChoose the correct option :",
   "options": [
    "(A) and (B) are correct",
    "(B) and (C) are correct",
@@ -3475,12 +3475,12 @@
   "qno": 76,
   "part": "III",
   "context": null,
-  "question": "In a project work the assessments can be done through :\n(A) Oral presentation\n(B) Written report\nChoose the correct option.",
+  "question": "Which of the following is considered as a ‘secondary source’ ?",
   "options": [
-   "Only (A)",
-   "Only (B)",
-   "Both (A) and (B)",
-   "Neither (A) nor (B)"
+   "A book review published in a newspaper.",
+   "A testimony of a partition survivor.",
+   "Photographs of bombings in the Ukraine war.",
+   "Girnar Rock inscription of king Rudradaman."
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3659,7 +3659,7 @@
   "question": "While ‘introducing’ the theme Panchayati Raj and Rural administration in a village school, what\ncould be the most appropriate contextualised learning activity for students ?",
   "options": [
    "A sarpanch sharing her experiences in the class.",
-   "Reading an article on the 73\" Amendment Act.",
+   "Reading an article on the 73rd Amendment Act.",
    "Watching a documentary on Panchayati Raj.",
    "Asking students their opinions on the Gram Panchayat."
   ],
@@ -3833,12 +3833,12 @@
   "qno": 90,
   "part": "III",
   "context": null,
-  "question": "Consider the two statements given below and choose the correct option :\nStatement I é Social science carry a normative responsibility of creating a strong sense of\nhuman values.\nStatement II: Social science teaching needs to aim at generating in students a critical moral\nand mental energy, making them alert to existing social realities.\nOptions :",
+  "question": "Consider the two statements given below and choose the correct option :\nStatement I : Social science carry a normative responsibility of creating a strong sense of\nhuman values.\nStatement II: Social science teaching needs to aim at generating in students a critical moral\nand mental energy, making them alert to existing social realities.\nOptions :",
   "options": [
    "Statement I is true but II is false",
    "Both I and II are false",
    "Statement II is true but I is false",
-   "Both I and Il are true"
+   "Both I and II are true"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3961,8 +3961,8 @@
   "set": "Evening",
   "qno": 95,
   "part": "IV",
-  "context": "Read the passage given below and answer that follow by selecting the correct / most appropriate\noption :\n1. ‘The art of academic writing is not easy to master. It is a formal skill, which requires\nprecision and accuracy, and is perfected by continuous and dedicated practice. Academic\nwriting is the skillful exposition and explanation of an argument, which the writer has\ncarefully researched and developed over a sustained period of time. It is a time -\nconsuming activity and demands patience and perseverance. But the joy of reading\nand sharing with others, one’s succinctly composed piece of argument, is incomparable.\n2. Before beginning to write, the writer must ask himself a few questions - Why am I\nwriting ? What is it that I intend to share with others ? What purpose will my writing\nserve ? Have I read enough about the topic or theme about which I am going to write ?\nIf one is hesitant to answer even one of the aforementioned questions, one better not\nwrite at all! Because academic writing is a serious activity - it makes one part of a\nshared community of readers and writers who wish to disseminate and learn from\nwell - argued pieces of writing.\n3. The Structure of an argumentative essay should take the form of - Introduction (Which\nshould be around ten percent of the entire essay), Body (it should constitute eighty\npercent of the piece) and the Conclusion (again, ten percent of the essay). The\nintroduction should function as the hook which draws the reader in and holds his\nattention, the body should include cogent and coherently linked paragraphs and the\nconclusion should re - state the argument and offer a substantial ending to the piece.\nRead the following statements carefully :\n(A) - Academic writing is a skill that can be easily mastered.",
-  "question": "(B) - It requires careful research over short periods of time.",
+  "context": "Read the passage given below and answer that follow by selecting the correct / most appropriate\noption :\n1. ‘The art of academic writing is not easy to master. It is a formal skill, which requires\nprecision and accuracy, and is perfected by continuous and dedicated practice. Academic\nwriting is the skillful exposition and explanation of an argument, which the writer has\ncarefully researched and developed over a sustained period of time. It is a time -\nconsuming activity and demands patience and perseverance. But the joy of reading\nand sharing with others, one’s succinctly composed piece of argument, is incomparable.\n2. Before beginning to write, the writer must ask himself a few questions - Why am I\nwriting ? What is it that I intend to share with others ? What purpose will my writing\nserve ? Have I read enough about the topic or theme about which I am going to write ?\nIf one is hesitant to answer even one of the aforementioned questions, one better not\nwrite at all! Because academic writing is a serious activity - it makes one part of a\nshared community of readers and writers who wish to disseminate and learn from\nwell - argued pieces of writing.\n3. The Structure of an argumentative essay should take the form of - Introduction (Which\nshould be around ten percent of the entire essay), Body (it should constitute eighty\npercent of the piece) and the Conclusion (again, ten percent of the essay). The\nintroduction should function as the hook which draws the reader in and holds his\nattention, the body should include cogent and coherently linked paragraphs and the\nconclusion should re - state the argument and offer a substantial ending to the piece.",
+  "question": "Read the following statements carefully :\n(A) - Academic writing is a skill that can be easily mastered.\n(B) - It requires careful research over short periods of time.",
   "options": [
    "Statement (A) is correct and Statement (B) is incorrect.",
    "Both statements (A) and (B) are incorrect.",
@@ -4040,8 +4040,8 @@
   "set": "Evening",
   "qno": 98,
   "part": "IV",
-  "context": "Read the passage given below and answer that follow by selecting the correct / most appropriate\noption :\n1. The art of academic writing is not easy to master. It is a formal skill, which requires\nprecision and accuracy, and is perfected by continuous and dedicated practice. Academic\nwriting is the skillful exposition and explanation of an argument, which the writer has\ncarefully researched and developed over a sustained period of time. It is a time -\nconsuming activity and demands patience and perseverance. But the joy of reading\nand sharing with others, one’s succinctly composed piece of argument, is incomparable.\n2. Before beginning to write, the writer must ask himself a few questions - Why am I\nwriting ? What is it that I intend to share with others ? What purpose will my writing\nserve ? Have I read enough about the topic or theme about which I am going to write ?\nIf one is hesitant to answer even one of the aforementioned questions, one better not\nwrite at all! Because academic writing is a serious activity - it makes one part of a\nshared community of readers and writers who wish to disseminate and learn from\nwell - argued pieces of writing.\n3. The Structure of an argumentative essay should take the form of - Introduction (Which\nshould be around ten percent of the entire essay), Body (it should constitute eighty\npercent of the piece) and the Conclusion (again, ten percent of the essay). The\nintroduction should function as the hook which draws the reader in and holds his\nattention, the body should include cogent and coherently linked paragraphs and the\nconclusion should re - state the argument and offer a substantial ending to the piece.\nRead the following sentences carefully about the structure of an argumentative essay :\n(A) - Introduction should be eye catching and attractive.\n(B) - Body should be convincing and coherent.",
-  "question": "(C) - Conclusion should introduce new topics / themes.",
+  "context": "Read the passage given below and answer that follow by selecting the correct / most appropriate\noption :\n1. The art of academic writing is not easy to master. It is a formal skill, which requires\nprecision and accuracy, and is perfected by continuous and dedicated practice. Academic\nwriting is the skillful exposition and explanation of an argument, which the writer has\ncarefully researched and developed over a sustained period of time. It is a time -\nconsuming activity and demands patience and perseverance. But the joy of reading\nand sharing with others, one’s succinctly composed piece of argument, is incomparable.\n2. Before beginning to write, the writer must ask himself a few questions - Why am I\nwriting ? What is it that I intend to share with others ? What purpose will my writing\nserve ? Have I read enough about the topic or theme about which I am going to write ?\nIf one is hesitant to answer even one of the aforementioned questions, one better not\nwrite at all! Because academic writing is a serious activity - it makes one part of a\nshared community of readers and writers who wish to disseminate and learn from\nwell - argued pieces of writing.\n3. The Structure of an argumentative essay should take the form of - Introduction (Which\nshould be around ten percent of the entire essay), Body (it should constitute eighty\npercent of the piece) and the Conclusion (again, ten percent of the essay). The\nintroduction should function as the hook which draws the reader in and holds his\nattention, the body should include cogent and coherently linked paragraphs and the\nconclusion should re - state the argument and offer a substantial ending to the piece.",
+  "question": "Read the following sentences carefully about the structure of an argumentative essay :\n(A) - Introduction should be eye catching and attractive.\n(B) - Body should be convincing and coherent.\n(C) - Conclusion should introduce new topics / themes.",
   "options": [
    "(B) is correct but (A) is incorrect",
    "Both (A) and (B) are Correct",
@@ -4478,7 +4478,7 @@
   "qno": 115,
   "part": "IV",
   "context": null,
-  "question": "Lines 1-3 express two contrasting ideas of an argument in one sentence. Look for a\nsecond sentence in the first paragraph which contains a contrast.’ This question is",
+  "question": "‘Lines 1-3 express two contrasting ideas of an argument in one sentence. Look for a\nsecond sentence in the first paragraph which contains a contrast.’ This question is",
   "options": [
    "checking factual reading.",
    "checking inferential reading.",
@@ -4503,7 +4503,7 @@
   "qno": 116,
   "part": "IV",
   "context": null,
-  "question": "Concept maps’",
+  "question": "‘Concept maps’",
   "options": [
    "are a way of mapping out the understanding of students.",
    "are a way of getting students to write on a particular topic and find references.",
