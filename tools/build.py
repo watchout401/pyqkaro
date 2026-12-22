@@ -609,6 +609,11 @@ def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(ROOT, "site_src", "assets"), os.path.join(OUT, "assets"))
+    # files that must stay at the site root (e.g. Google Search Console verification)
+    rootdir = os.path.join(ROOT, "site_src", "root")
+    if os.path.isdir(rootdir):
+        for f in os.listdir(rootdir):
+            shutil.copy2(os.path.join(rootdir, f), os.path.join(OUT, f))
     data = []
     for f in sorted(os.listdir(os.path.join(ROOT, "data"))):
         if f.endswith(".json"):

@@ -7,6 +7,8 @@
   var bm = load('pk_bm', {});     // question id -> {t, u, s}
   var layout = document.querySelector('.quizlayout');
   var HI = document.documentElement.lang === 'hi';
+  // Answer stats server (Cloudflare Worker). Empty = feature off. Page works the same if it is down.
+  var STATS = 'https://pyqkaro-stats.abhishek-kvisha.workers.dev', MIN_VOTES = 20;
 
   function mark(q, chosen, silent) {
     var ans = q.getAttribute('data-ans').split(',');
@@ -22,7 +24,7 @@
     res.textContent = HI ? (ok ? 'सही उत्तर!' : 'गलत। सही उत्तर विकल्प ' + ans.join(' या ') + ' है।')
       : (ok ? 'Correct!' : 'Not quite. The correct answer is option ' + ans.join(' or ') + '.');
     q.querySelector('.reveal').hidden = true;
-       var a = q.querySelector('.answer'); if (a) a.hidden = false; // show correct answer + explanation after any attempt
+    var a = q.querySelector('.answer'); if (a) a.hidden = false; // show correct answer + explanation after any attempt
     var p = document.querySelector('.pgrid a[data-p="' + q.getAttribute('data-n') + '"]');
     if (p) p.className = ok ? 'r' : 'w';
     return ok;
@@ -51,6 +53,7 @@
         var n = b.getAttribute('data-n');
         var ok = mark(q, n);
         att[id] = n; save('pk_att', att);
+        vote(q, id, n);
         if (layout) {
           var key = 'pk_set_' + layout.getAttribute('data-set'), s = load(key, {});
           s[id] = ok ? 1 : 0; save(key, s); score();
@@ -75,6 +78,7 @@
     });
   });
   score();
+  loadStats();
 
   // remember the page even before the first answer
   if (layout) {
@@ -135,6 +139,62 @@
     }
   }
 
+
+  // ---------- "X% of visitors chose this" ----------
+  function api(path, opts) {
+    if (!STATS || !window.fetch) return Promise.reject();
+    var ctl = window.AbortController ? new AbortController() : null;
+    if (ctl) setTimeout(function () { ctl.abort(); }, 5000);
+    opts = opts || {}; if (ctl) opts.signal = ctl.signal;
+    return fetch(STATS + path, opts).then(function (r) { if (!r.ok) throw 0; return r.json(); });
+  }
+  function fmt(n) { return n.toLocaleString('en-IN'); }
+  function showStats(q, c, chosen) {
+    if (!c || c.length !== 4) return;
+    var total = c[0] + c[1] + c[2] + c[3];
+    var box = q.querySelector('.vstat');
+    if (!box) {
+      box = document.createElement('p'); box.className = 'vstat';
+      var res = q.querySelector('.result'); res.parentNode.insertBefore(box, res.nextSibling);
+    }
+    if (total < MIN_VOTES) {
+      box.textContent = HI ? 'अब तक ' + fmt(total) + (total === 1 ? ' व्यक्ति ने' : ' लोगों ने') + ' यह प्रश्न हल किया। ' + MIN_VOTES + ' उत्तर होने पर प्रतिशत दिखेगा।'
+        : fmt(total) + (total === 1 ? ' person has' : ' people have') + ' answered this so far. Percentages appear after ' + MIN_VOTES + ' answers.';
+      return;
+    }
+    var ans = q.getAttribute('data-ans').split(','), right = 0;
+    function pct(n) { return Math.round(n * 100 / total); }
+    q.querySelectorAll('.opt').forEach(function (o) {
+      var n = parseInt(o.getAttribute('data-n'), 10), v = c[n - 1] || 0;
+      if (ans.indexOf(String(n)) > -1) right += v;
+      var t = o.querySelector('.pct');
+      if (!t) { t = document.createElement('i'); t.className = 'pct'; o.appendChild(t); }
+      t.textContent = pct(v) + '%';
+      o.style.setProperty('--p', pct(v) + '%'); o.classList.add('hasp');
+    });
+    var ok = ans.indexOf(String(chosen)) > -1, mine = pct(c[chosen - 1] || 0), r = pct(right);
+    var txt;
+    if (HI) txt = ok ? r + '% लोगों ने सही उत्तर चुना।'
+      : mine + '% लोगों ने भी यही गलत विकल्प चुना। ' + r + '% ने सही उत्तर चुना।';
+    else txt = ok ? r + '% of people chose the correct answer.'
+      : mine + '% of people also chose this wrong option. ' + r + '% got it right.';
+    box.textContent = txt + (HI ? ' (' + fmt(total) + ' उत्तर)' : ' (' + fmt(total) + ' answers)');
+    box.className = 'vstat ' + (ok ? 'r' : 'w');
+  }
+  function vote(q, id, n) {
+    api('/vote', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: id, o: parseInt(n, 10) }) })
+      .then(function (d) { showStats(q, d.c, parseInt(n, 10)); }).catch(function () {});
+  }
+  function loadStats() {
+    var qs = [];
+    document.querySelectorAll('.q.done').forEach(function (q) { var id = q.getAttribute('data-id'); if (att[id]) qs.push(q); });
+    for (var i = 0; i < qs.length; i += 30) (function (part) {
+      api('/stats?ids=' + part.map(function (q) { return encodeURIComponent(q.getAttribute('data-id')); }).join(','))
+        .then(function (d) {
+          part.forEach(function (q) { var id = q.getAttribute('data-id'); showStats(q, d[id], parseInt(att[id], 10)); });
+        }).catch(function () {});
+    })(qs.slice(i, i + 30));
+  }
 
   // ---------- site search (index loaded on first use) ----------
   var BASE = document.body.getAttribute('data-base') || '/';
