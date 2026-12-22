@@ -209,9 +209,9 @@
   "qno": 9,
   "part": "I",
   "context": null,
-  "question": "Learning by doing, discovery learning and collaborative learning are characterstics of a\nclassroom.",
+  "question": "Learning by doing, discovery learning and collaborative learning are characteristics of a\nclassroom.",
   "options": [
-   "Behaviourstic",
+   "Behaviouristic",
    "Progressive",
    "Teacher-centered",
    "Passive"
@@ -1142,7 +1142,7 @@
   "qno": 46,
   "part": "II",
   "context": null,
-  "question": "Which of the following is least appropriate as an effective pedagogical strategy in mathematics\n2",
+  "question": "Which of the following is least appropriate as an effective pedagogical strategy in mathematics ?",
   "options": [
    "Developing tasks that elicit more than one response",
    "Analysing the errors being made by the children",
@@ -1701,7 +1701,7 @@
    "Vitamin D",
    "Vitamin A",
    "Vitamin C",
-   "Vitamin B:"
+   "Vitamin B₁"
   ],
   "flags": [],
   "section": "Environmental Studies",
@@ -1902,7 +1902,7 @@
   "options": [
    "B andD",
    "AandB",
-   "BandC",
+   "B and C",
    "C and D"
   ],
   "flags": [
@@ -2025,7 +2025,7 @@
   "qno": 81,
   "part": "III",
   "context": null,
-  "question": "In primary classes, for teaching EVS, which of the following is essential ?\nA. Well-equipped lab\nB. Aresource room\nC. Local resources\nD. Experiments using easily available material",
+  "question": "In primary classes, for teaching EVS, which of the following is essential ?\nA. Well-equipped lab\nB. A resource room\nC. Local resources\nD. Experiments using easily available material",
   "options": [
    "AandB",
    "B andC",

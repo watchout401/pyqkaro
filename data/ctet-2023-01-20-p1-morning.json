@@ -964,7 +964,7 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "Identify the shape with the following properties :\nA. It has 4 sides.\nB. Itisa closed figure.\nC. Opposite sides are parallel.\nD. Allangles are equal.",
+  "question": "Identify the shape with the following properties :\nA. It has 4 sides.\nB. It is a closed figure.\nC. Opposite sides are parallel.\nD. Allangles are equal.",
   "options": [
    "Only rectangle",
    "Only square",
@@ -1016,7 +1016,7 @@
   "qno": 41,
   "part": "II",
   "context": null,
-  "question": "Arectangular sheet of paper of sides 4 cm and 6 cm is divided into 4 equal small rectangles.\nThen, area of each small rectangle will be",
+  "question": "A rectangular sheet of paper of sides 4 cm and 6 cm is divided into 4 equal small rectangles.\nThen, area of each small rectangle will be",
   "options": [
    "4 cm?",
    "6 cm*",
@@ -1297,7 +1297,7 @@
   "qno": 52,
   "part": "II",
   "context": null,
-  "question": "A child solved the problem on addition of fractions in the following way :\n1.1.2\nogee\n2\nWhich of the following is least appropriate in the given context ?",
+  "question": "A child solved the problem on addition of fractions in the following way : 1/2 + 1/3 = 2/5. Which of the following is least appropriate in the given context ?",
   "options": [
    "The child does not know the algorithm of addition of two fractions.",
    "The child does not know how to find L.C.M.",
@@ -1322,7 +1322,7 @@
   "qno": 53,
   "part": "II",
   "context": null,
-  "question": "As aprimary class Mathematics teacher, which of the following examples would you consider\nmost appropriate to assess students’ ability for mathematical representation ?\nA. Ability to use numerals to represent numbers\nB. Ability to draw a histrogram to represent frequency distribution\nC. Ability to draw pictographs to represent data\nChoose the correct option :",
+  "question": "As a primary class Mathematics teacher, which of the following examples would you consider\nmost appropriate to assess students’ ability for mathematical representation ?\nA. Ability to use numerals to represent numbers\nB. Ability to draw a histrogram to represent frequency distribution\nC. Ability to draw pictographs to represent data\nChoose the correct option :",
   "options": [
    "AandB",
    "B and C",
@@ -1478,7 +1478,7 @@
   "options": [
    "Giving a meter scale to children to measure the length of their mathematics textbook.",
    "Asking the children to use a wooden duster as a weight on a balance to find out which objects are heavier or lighter than the duster.",
-   "Asking children to approximate the sum of two numbers, 38 and",
+   "Asking children to approximate the sum of two numbers, 38 and 42.",
    "Asking children to estimate the weight of their peers."
   ],
   "flags": [],
@@ -1581,7 +1581,7 @@
   "qno": 63,
   "part": "III",
   "context": null,
-  "question": "aA boy boarded a train on 3\" September, 2022 at Surat for Nagercoil. The train started at 16:15\nhours from Surat and reached Nagercoil on 5\" September, 2022 at 04:45 hours. If the distance\ncovered by the train is 2119 km during this time-interval, the average speed of the train is",
+  "question": "aA boy boarded a train on 3rd September, 2022 at Surat for Nagercoil. The train started at 16:15\nhours from Surat and reached Nagercoil on 5th September, 2022 at 04:45 hours. If the distance\ncovered by the train is 2119 km during this time-interval, the average speed of the train is",
   "options": [
    "56.1 km/h",
    "58.3 km/h",
@@ -1862,7 +1862,7 @@
   "qno": 74,
   "part": "III",
   "context": null,
-  "question": "A cook is making biryani and he wants to separate the rice and water. What method will he use\n2",
+  "question": "A cook is making biryani and he wants to separate the rice and water. What method will he use ?",
   "options": [
    "Evaporation",
    "Winnowing",

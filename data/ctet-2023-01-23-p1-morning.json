@@ -209,7 +209,7 @@
   "qno": 9,
   "part": "I",
   "context": null,
-  "question": "In aconstructivist classroom, students are encouraged to learn",
+  "question": "In a constructivist classroom, students are encouraged to learn",
   "options": [
    "through discovery",
    "for gaining external rewards",
@@ -463,7 +463,7 @@
   "qno": 19,
   "part": "I",
   "context": null,
-  "question": "Impulsivity, inattention and disorganisation are direct identifying characterstics of :",
+  "question": "Impulsivity, inattention and disorganisation are direct identifying characteristics of :",
   "options": [
    "Attention Deficit Hyperactivity Disorder",
    "Autism",
@@ -692,7 +692,7 @@
   "qno": 28,
   "part": "I",
   "context": null,
-  "question": "Which of the following pair of characterstics positively contribute to problem-solving abilities of\nstudents ?",
+  "question": "Which of the following pair of characteristics positively contribute to problem-solving abilities of\nstudents ?",
   "options": [
    "Response set, metacognition",
    "Analogical thinking, functional fixedness",
@@ -1236,7 +1236,7 @@
   "options": [
    "AandD",
    "A, C andD",
-   "BandC",
+   "B and C",
    "Only C"
   ],
   "flags": [
@@ -1874,9 +1874,9 @@
   "question": "The date on which Bachendri Pal stepped onto the peak of Mount Everest and pitched the\nIndian National Flag (Tiranga/Tricolour) is",
   "options": [
    "23 May, 1984",
-   "23\" May, 1989",
-   "25\" May, 1984",
-   "25\" May, 1989"
+   "23rd May, 1989",
+   "25th May, 1984",
+   "25th May, 1989"
   ],
   "flags": [
    "ocr-stem"
@@ -2030,7 +2030,7 @@
   "question": "Which of the following statements is the most accurate explanation for including lots of pictures\nin EVS books for classes 3 to 5?\nA. Pictures attract children\nB. Children are in the concrete operational stage of development\nC. Children understand the concept faster through pictures\nD. Pictures make the book attractive",
   "options": [
    "AandB",
-   "BandC",
+   "B and C",
    "C andD",
    "A and D"
   ],
@@ -2181,7 +2181,7 @@
   "qno": 87,
   "part": "III",
   "context": null,
-  "question": "The key concepts/issues addressed in the theme ‘Water in class Ill EVS are",
+  "question": "The key concepts/issues addressed in the theme ‘Water in class III EVS are",
   "options": [
    "Local sources of water, uses of water, gender roles, distance estimates",
    "Local sources of water, uses of water, gender roles, distance estimates, social discrimination, clean water for drinking",
@@ -2670,7 +2670,7 @@
   "qno": 106,
   "part": "IV",
   "context": null,
-  "question": "Asignificant feature of Indian multilingualism is the dissociation of the language from the script.\nFor instance,",
+  "question": "A significant feature of Indian multilingualism is the dissociation of the language from the script.\nFor instance,",
   "options": [
    "one may be able to write in two languages.",
    "one may be able to write in a language but not speak that language.",
@@ -2795,7 +2795,7 @@
   "qno": 111,
   "part": "IV",
   "context": null,
-  "question": "Which of the following is nofa concept from language education?",
+  "question": "Which of the following is of a concept from language education?",
   "options": [
    "Translanguaging",
    "Intelligence",
@@ -2845,7 +2845,7 @@
   "qno": 113,
   "part": "IV",
   "context": null,
-  "question": "Adictionary has many features. Which of the following is not given in a common student's\ndictionary?",
+  "question": "A dictionary has many features. Which of the following is not given in a common student's\ndictionary?",
   "options": [
    "Pronunciation",
    "Word meaning",

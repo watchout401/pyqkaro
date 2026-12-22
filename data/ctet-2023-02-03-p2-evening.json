@@ -64,7 +64,7 @@
    "@, (iv)",
    "@, Gi), (iv)",
    "@), (i), (iv)",
-   "(i), (ii), (ili)"
+   "(i), (ii), (iii)"
   ],
   "flags": [
    "ocr-options"
@@ -1287,7 +1287,7 @@
   "qno": 50,
   "part": "II",
   "context": null,
-  "question": "Numbers 35, 36, 37, . . ., 64 are written on cards (one number on one card) and put in a\nbox. A card is drawn at random from the box. What is the probability that the number on\nthe card drawn is divisible by 3 or 5 ?\n1\nQM 5\n7\nQ) 45\n1\nGB) 3\n13\n(4) a9\nHEMT 35, 36, 37,..., 64 fart aref ue ferat ait S (wee aS HUH GET) ak fie SE UH\naaa 8 cre fear aren $1 aaa FS un rs ages SOS Praren Se Sse Pape Te ars fore\nPen 3 a5 a fas &, saat en wise Ss ?\n1\nsf —\na 5\n2) 45\npy\n1\n6) 5\n3 _____ Rab\n@) 39\n4 _____ 13",
+  "question": "Numbers 35, 36, 37, . . ., 64 are written on cards (one number on one card) and put in a\nbox. A card is drawn at random from the box. What is the probability that the number on\nthe card drawn is divisible by 3 or 5 ?\n1\nQM 5\n7\nQ) 45\n1\nGB) 3\n13\n(4) a9\nHEMT 35, 36, 37,..., 64 fart aref ue ferat ait S (wee aS HUH GET) ak fie SE UH\naaa 8 cre fear aren S1 aaa FS un rs ages SOS Praren Se Sse Pape Te ars fore\nPen 3 a5 a fas &, saat en wise Ss ?\n1\nsf —\na 5\n2) 45\npy\n1\n6) 5\n3 _____ Rab\n@) 39\n4 _____ 13",
   "options": [
    "",
    "",
@@ -1600,12 +1600,12 @@
   "qno": 62,
   "part": "II",
   "context": null,
-  "question": "(Ry) Reaction 1 : Barium chloride reacts with Sodium Sulphate.\n(R,) Reaction 2 : Magnesium oxide reacts with carbon dioxide.\nWhich of the following is true ?\nR, _____ R,",
+  "question": "(R1) Reaction 1 : Barium chloride reacts with Sodium Sulphate. (R2) Reaction 2 : Magnesium oxide reacts with carbon dioxide. Which of the following is true ?",
   "options": [
-   "Combination reaction _____ Decomposition reaction",
-   "Double displacement reaction Combination reaction",
-   "Displacement reaction _____ Double Displacement reaction",
-   "Combination reaction _____ Displacement reaction"
+   "R1 : Combination reaction; R2 : Decomposition reaction",
+   "R1 : Double displacement reaction; R2 : Combination reaction",
+   "R1 : Displacement reaction; R2 : Double Displacement reaction",
+   "R1 : Combination reaction; R2 : Displacement reaction"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1705,12 +1705,12 @@
   "qno": 66,
   "part": "II",
   "context": null,
-  "question": "Read the statements below and choose the correct option :\n$,: Growth and branching of roots in A and B horizons is advantageous for absorption of water\nand minerals\nS,: A and B horizons are rich in water, minerals & humus.",
+  "question": "Read the statements below and choose the correct option : S1 : Growth and branching of roots in A and B horizons is advantageous for absorption of water and minerals. S2 : A and B horizons are rich in water, minerals & humus.",
   "options": [
-   "Both S, and Sy, are true and S, is the correct explanation for S,",
-   "Both S, and S, are true but S, is not the correct explanation for S;",
-   "S, is true but S, is false",
-   "Both S, and S, are false"
+   "Both S1 and S2 are true and S2 is the correct explanation for S1",
+   "Both S1 and S2 are true but S2 is not the correct explanation for S1",
+   "S1 is true but S2 is false",
+   "Both S1 and S2 are false"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1734,7 +1734,7 @@
   "options": [
    "(B) and (C)",
    "(A) and (B)",
-   "Only",
+   "Only (B)",
    "Only (D)"
   ],
   "flags": [],
@@ -1807,7 +1807,7 @@
   "context": null,
   "question": "Arrange the following statements in the correct order :\n(A) Urine stored in urinary bladder is passed out through the urinary opening at the end of\nurethra.\n(B) Ureters carry urine to the urinary bladder.\n(C) Useful Substances are absorbed back into blood.\n(D) Blood containing useful & harmful substances reaches kidney for filtration.\n(E) Wastes dissolved in water is filtered out as urine in the kidneys.",
   "options": [
-   "O20 3-0 38 >) 2 (D)38)+O7()-® 3) D7O7® +8) () 4) B2O20 34) -(C) frofatad seri al wel a A erattad afer : (A) Farr a steiite qa qaart & faves we safera gala a orex Prema feat arate 1 (8) Waenferat qa ares aa oot FI (QC svar veel ee A ara staghfea ae fee sd J (D) were we citar vert afer ee ort & fare gan TH WeAAT SI (E) wad yersia safe veel gen a oa oe ya wa A one frome few Taz Q O70 -®>6)>)",
+   "O20 3-0 38 >) 2 (D)38)+O7()-® 3) D7O7® +8) () 4) B2O20 34) -(C) frofatad seri al wel a A erattad afer : (A) Farr a steiite qa qaart & faves we safera gala a orex Prema feat a rate 1 (8) Waenferat qa ares aa oot FI (QC svar veel ee A ara staghfea ae fee sd J (D) were we citar vert afer ee ort & fare gan TH WeAAT SI (E) wad yersia safe veel gen a oa oe ya wa A one frome few Taz Q O70 -®>6)>)",
    "()>8)>(C)->(A)> (C)",
    "O)>-O-®-68)>)",
    "@)-(C)Q>M)>-()>-@®"
@@ -1860,12 +1860,12 @@
   "qno": 72,
   "part": "II",
   "context": null,
-  "question": "Read the following statements and choose the correct option :\nS,: Blood flows in only one direction in arteries.\nS,: Arteries have valves.",
+  "question": "Read the following statements and choose the correct option : S1 : Blood flows in only one direction in arteries. S2 : Arteries have valves.",
   "options": [
-   "Both S, and S, are true and S, is the correct explanation for S,",
-   "Both S, and S, are true but S, is not the correct explanation for S;",
-   "S, is true but S, is false",
-   "Sy, is false but S, is true"
+   "Both S1 and S2 are true and S2 is the correct explanation for S1",
+   "Both S1 and S2 are true but S2 is not the correct explanation for S1",
+   "S1 is true but S2 is false",
+   "S1 is false but S2 is true"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2220,12 +2220,12 @@
   "qno": 86,
   "part": "II",
   "context": "Read the statements below and choose the correct option :\nS,: Discussing controversial scientific issues promotes argumentation and learning.",
-  "question": "S,: Argumentation helps in building explanations, models and theories in science that promote\nlearning.",
+  "question": "Read the statements below and choose the correct option : S1 : Discussing controversial scientific issues promotes argumentation and learning. S2 : Argumentation helps in building explanations, models and theories in science that promote learning.",
   "options": [
-   "Both S, and S, are correct and S, is the correct explanation for S;",
-   "Both S, and S, are true but S, is not the correct explanation for S;",
-   "S, is true but S, is false",
-   "Sy, is false but S, is true"
+   "Both S1 and S2 are correct and S2 is the correct explanation for S1",
+   "Both S1 and S2 are true but S2 is not the correct explanation for S1",
+   "S1 is true but S2 is false",
+   "S1 is false but S2 is true"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2401,9 +2401,9 @@
   "context": null,
   "question": "Consider the following statements and choose the correct option.\nStatement I: 7\" century onwards rulers often tried to demonstrate their power and resources\nby building large temples.\nStatement II: During 10\" and 11\" century when rulers attacked one another's kingdoms, they\nchose to target temples.\nOption :",
   "options": [
-   "Statement Lis false but II is true",
+   "Statement I is false but II is true",
    "Both statement I and II are true but I is not correct explanation for IL.",
-   "Statement Tis true but II is false",
+   "Statement I is true but II is false",
    "Both statement I and II are true and I is correct explanation for II"
   ],
   "flags": [],
@@ -2555,7 +2555,7 @@
   "context": null,
   "question": "Match the Column (A) with Column (B) :\nColumn (A) _____ Column (B)\n(a) Raja Ram Mohan Roy _____ (i) | Widow’s Home\n(b) Swami Dayanand Saraswati (ii) Set up schools for girls\n(c) Pandita Ramabai _____ (ii) Arya Samaj\n(d) Ishwarchand Vidyasagar _____ (iv) Brahmo Sabha\nChoose the correct answer.",
   "options": [
-   "(a) -@), (C) - Gi), (C) - (ili), (A) - (ev)",
+   "(a) -@), (C) - Gi), (C) - (iii), (A) - (ev)",
    "(a) - Gi), (B) - @, (C) - (iv), (A) - (iti)",
    "(a) - (iv), (C) - (iii), (C) - @), @) - Gi)",
    "(a) - iii), (b) - Gi), (C) - Gv), (A) - @"
@@ -2890,7 +2890,7 @@
   "qno": 52,
   "part": "III",
   "context": null,
-  "question": "Which of the following is/are factors that cause variation in amount of insolation on earth ?\n(A) _ the rotation of the earth on its axis.\n(B) the angle of inclination of the Sun’s rays.\n(C) the length of the day.\nChoose the correct option.",
+  "question": "Which of the following is/are factors that cause variation in amount of insolation on earth ?\n(A) the rotation of the earth on its axis.\n(B) the angle of inclination of the Sun’s rays.\n(C) the length of the day.\nChoose the correct option.",
   "options": [
    "Only (A) is true",
    "Only (A) and (B) are true",
@@ -3147,7 +3147,7 @@
   "options": [
    "(a) - @), () - Gi), (C) - Gi), (d) - Gv)",
    "(a) - Gili), (b) - Gv), (C)() - @, @) - @",
-   "(a) - Gv), (C) - (ili), (C) - Gi), (A) - @)",
+   "(a) - Gv), (C) - (iii), (C) - Gi), (A) - @)",
    "(a) - @), () - @, (C) - Gv), () - (ti)"
   ],
   "flags": [
@@ -3907,7 +3907,7 @@
   "qno": 93,
   "part": "IV",
   "context": "Read the passage given below and answer the question that follow.\n1. If were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts,\n2. On the first day, I should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. I, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.\nThe fact that the writer wants to gaze at her teacher's face shows her__ and ___ for\nher teacher.",
-  "question": "(A) love\n(B) gratitude\n(C) _ loyalty\n(D) compassion\n(E) _ selflessness\n(F) patience",
+  "question": "(A) love\n(B) gratitude\n(C) loyalty\n(D) compassion\n(E) selflessness\n(F) patience",
   "options": [
    "(A)& 6)",
    "(&()",
@@ -4011,7 +4011,7 @@
   "qno": 97,
   "part": "IV",
   "context": "Read the passage given below and answer the question that follow.\n1. If I were given the use of my eyes, say, just for three days, I should divide the period\ninto three parts.\n2. On the first day, 1 should want to see the people whose kindness and gentleness and\ncompanionship have made my life worth living. I do not know what it is to see into\nthe heart of a friend through that “window of the soul,” the eye. I can only “see”\nthrough my fingertips the outline of a face. I can detect laughter, sorrow, and many\nother obvious emotions. I know my friends from the feel of their faces.\n3. First I should like to gaze upon the face of my dear teacher, Ms. Anne Sullivan\nMacy. She came to see me when I was a child. She opened the other world for me.\n4. On my second day, I should like to see the pageant of man’s progress, and I should\ngo to the museums. I should try to probe into the soul of man through his art. The\nthings I knew through touch I should now see. The evening of my second day I\nshould spend at a theatre or at the movies.\n5. The following morning, I should again greet the dawn, anxious to discover new\ndelights, new revelations of beauty. Today this third day, I shall spend in the workaday\nworld, amid the haunts of men going about the business of life.\n6. I, who am blind can give one hint to those who see: Use your eyes as if tomorrow\nyou would be stricken blind.\nWhich part of the following sentence contains an error ?",
-  "question": "Most of us take our health for granted till we fell sick\n(A) _____ (B) _____ (9) _____ (D)",
+  "question": "Which part of the following sentence contains an error ? “Most of us take our health for granted till we fell sick.” (Parts in order : (A), (B), (C), (D).)",
   "options": [
    "option (A)",
    "option (B)",
@@ -4142,7 +4142,7 @@
   "qno": 102,
   "part": "IV",
   "context": "Read the poem given below and answer the question that follow\nFreedom from fear is the freedom\nI claim for you my motherland!\nFreedom from the burden of the ages, bending your head,\nbreaking your back, blinding your eyes to the beckoning\ncall of the future;\nFreedom from the shackles of slumber wherewith\nyou fasten yourself in night's stillness,\nmistrusting the star that speaks of truth’s adventurous paths;\nfreedom from the anarchy of destiny\nwhole sails are weakly yielded to the blind uncertain winds,\nand the helm to a hand ever rigid and cold as death.\nFreedom from the insult of dwelling in a puppet’s world,\nwhere movements are started through brainless wires,\nrepeated through mindless habits,\nwhere figures wait with patience and obedience for the\nmaster of show,",
-  "question": "The phrase ‘burden of ages’ refers to :\n(A) old customs\n(B) sleepless nights\n(C) _ social evils\n(D) _ religious beliefs\n(E) _ scientific inventions\n(F) superstitious beliefs",
+  "question": "The phrase ‘burden of ages’ refers to :\n(A) old customs\n(B) sleepless nights\n(C) social evils\n(D) religious beliefs\n(E) scientific inventions\n(F) superstitious beliefs",
   "options": [
    "(A), 8), (C)",
    "(A), (C), (C)",
@@ -4481,7 +4481,7 @@
   "qno": 116,
   "part": "IV",
   "context": null,
-  "question": "4, 4 [Option ID = 700]\n11) is a language teaching method built around the co-ordination of speech and\naction.",
+  "question": "_____ is a language teaching method built around the co-ordination of speech and action.",
   "options": [
    "Direct method",
    "Total Physical Response",
@@ -4531,7 +4531,7 @@
   "qno": 118,
   "part": "IV",
   "context": null,
-  "question": "4, 4 [Option ID = 708]\n13) Which among these is derived from ‘genre theory’ ‘of the nature of language and role of\ntext in social context ?",
+  "question": "Which among these is derived from ‘genre theory’ ‘of the nature of language and role of text in social context’ ?",
   "options": [
    "Text Based Instruction",
    "Whole language",

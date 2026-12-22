@@ -1221,7 +1221,7 @@
   "qno": 49,
   "part": "II",
   "context": null,
-  "question": "Which among the following statements related with use(s) of games in mathematics is/are true\n?\n(a) New concepts can be developed only through formal lecturing and not\nthrough games.\n(b) Games can be effectively used for practising newly developed mathematical\nskills.\n(c) Games cannot be used for assesment.\nChoose the correct option :",
+  "question": "Which among the following statements related with use(s) of games in mathematics is/are true\n?\n(a) New concepts can be developed only through formal lecturing and not\nthrough games.\n(b) Games can be effectively used for practising newly developed mathematical\nskills.\n(c) Games cannot be used for assessment.\nChoose the correct option :",
   "options": [
    "Only (a)",
    "Only (b)",
@@ -1521,7 +1521,7 @@
   "qno": 61,
   "part": "III",
   "context": null,
-  "question": "A tourist has reported as follows :\n“lam in a village. Heavy rains is a common feature at this place. Hence, the villagers have\nmade their houses almost 10 to 12 ft (i.e., 3 to 3.5 metres) above the ground on the bamboo\npillars. The inner sides are also made of wood. The roofs are slopy.”\nThe village must be in",
+  "question": "A tourist has reported as follows :\n“I am in a village. Heavy rains is a common feature at this place. Hence, the villagers have\nmade their houses almost 10 to 12 ft (i.e., 3 to 3.5 metres) above the ground on the bamboo\npillars. The inner sides are also made of wood. The roofs are slopy.”\nThe village must be in",
   "options": [
    "Himachal Pradesh",
    "Uttarakhand",
@@ -1627,7 +1627,7 @@
   "options": [
    "Only A",
    "A andD",
-   "A, BandC",
+   "A, B and C",
    "A, B andD"
   ],
   "flags": [
@@ -1734,7 +1734,7 @@
    "A, B and C",
    "B, C andD",
    "A, C andD",
-   "A, BandD"
+   "A, B and D"
   ],
   "flags": [
    "ocr-options"
@@ -1990,7 +1990,7 @@
   "qno": 79,
   "part": "III",
   "context": null,
-  "question": "CCEin EVS stands for",
+  "question": "CCE in EVS stands for",
   "options": [
    "Continuous and Cumulative Evaluation",
    "Cumulative and Cognitive Evaluation",
@@ -2174,7 +2174,7 @@
   "question": "Radha, an EVS teacher was making “Poori” at her home on Diwali. Her daughter Geeta\nwondered why the poori puffed on frying. As a teacher what should Radha do ?\nA. Tell her that water molecules get converted into steam and poori gets puffed\ndue to steam thus formed.\nB. Ask her to think about other similar eatables that get puffed like “chapati” and\nthink about the reason.\nC. Ask her to think about the reason and explain why poori gets puffed upon frying\nin oil.\nD. Show her that plate covering the rice utensil during cooking also moves\nupwards and ask why it moves upwards.",
   "options": [
    "AandB",
-   "BandC",
+   "B and C",
    "C andD",
    "B andD"
   ],
@@ -2477,8 +2477,8 @@
   "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Scientists discovered that some naturally-occurring lake bacteria grow faster and more\nefficiently on the remains of plastic bags than on natural matter like leaves and twigs. The\nstudy involved sampling 29 lakes across Scandinavia between August and September 2019.\n2. The carbon compounds in plastic are broken down by bacteria and used as food for their\ngrowth. The effect is quite apparent: when plastic pollution raised the overall carbon level in\nlake water by just 4%, the rate of bacterial growth more than doubled. According to the\nfindings, the plastic pollution in lakes is likely ‘priming’ the bacteria for rapid growth. It's almost\nlike the plastic pollution is getting the bacteria’s appetite going. This suggests that plastic\npollution is stimulating the whole food web in lakes, because more bacteria means more food\nfor the bigger organisms like ducks and fish.\n3. Enriching waters with particular species of bacteria could be a natural way to remove plastic\npollution from the environment according to the researchers. Lake bacteria were found to\nprefer plastic-derived carbon compounds over natural ones. The scientists believe this is\nbecause the carbon compounds from plastics are easier for the bacteria to break down and\nuse as food.\n4. The effect varied depending on the diversity of bacterial species present in the lake water —\nlakes with more different species were better at breaking down plastic pollution. The study also\nfound that bacteria removed more plastic pollution in lakes that had fewer unique natural\ncarbon compounds. This is because the bacteria in the lake water had fewer other food\nsources.\n5. The results will help to prioritize lakes where pollution control is most urgent and to identify\nmicrobes that could be harnessed to help break down plastic waste and better manage\nenvironmental pollution.\n6. This does not condone ongoing plastic pollution, the scientists caution. Some of the\ncompounds within plastics can have toxic effects on the environment, particularly at high\nconcentrations. If a lake has a lot of plastic pollution, but low bacterial diversity and a lot of\ndifferent natural organic compounds, then its ecosystem will be more vulnerable to damage.\nRead the following statements :\nA: Lake bacteria prefers natural carbon compounds over plastic derived ones.",
   "question": "B: Plastic pollution increases the rate of bacterial growth.",
   "options": [
-   "Ais correct, B is incorrect.",
-   "Ais incorrect, B is correct.",
+   "A is correct, B is incorrect.",
+   "A is incorrect, B is correct.",
    "Both A and B are correct.",
    "Both A and B are incorrect."
   ],
@@ -2981,7 +2981,7 @@
   "context": null,
   "question": "A teacher while developing speaking skills among the learners said that we should keep some\nimportant factors while speaking. The factors that influence our choice of words when we\nspeak to someone are\n|. Context\nIl. Climate\nIll. The person we are speaking to\nIV. Motivation",
   "options": [
-   "1, Hand Ill",
+   "1, Hand III",
    "1, ll and IV",
    "11, land IV",
    "Ill and IV only"

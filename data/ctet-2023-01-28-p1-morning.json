@@ -561,7 +561,7 @@
   "qno": 23,
   "part": "I",
   "context": null,
-  "question": "In aconstructivist classroom, learning should be conceptualised as :",
+  "question": "In a constructivist classroom, learning should be conceptualised as :",
   "options": [
    "mere reproduction of knowledge.",
    "disconnected from real life.",
@@ -867,7 +867,7 @@
   "qno": 35,
   "part": "II",
   "context": null,
-  "question": "Ifx and y are two numbers such that their sum is 110 and difference is 100, then",
+  "question": "If x and y are two numbers such that their sum is 110 and difference is 100, then",
   "options": [
    "x = 100, y= 10",
    "x = 105, y=5",
@@ -967,7 +967,7 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "A teacher gave three figures to class 5 students - (i) Circle, (ii) Square and\n(ili) Triangle.\nShe asked them, “How many figures will look same after half a turn” ?\nShe wants her students to learn about",
+  "question": "A teacher gave three figures to class 5 students - (i) Circle, (ii) Square and\n(iii) Triangle.\nShe asked them, “How many figures will look same after half a turn” ?\nShe wants her students to learn about",
   "options": [
    "Rotational symmetry",
    "Lines of symmetry",
@@ -1224,7 +1224,7 @@
    "Only D",
    "A, Band C",
    "Only A",
-   "A, BandD"
+   "A, B and D"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1699,7 +1699,7 @@
   "qno": 68,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements about elephants :\nA. Athree month-old baby elephant generally weighs less than 1 quintal.\nB. Elephants do not rest very much. They sleep for only two to four hours in a\nday.\nC. An elephant herd mainly has females and baby elephants. The oldest\nfemale is the leader of the herd.\nD. A herd may have 20 to 25 female elephants and young ones. Male\nelephants live in the herd till they are 8-10 years old.\nThe correct statements are :",
+  "question": "Consider the following statements about elephants :\nA. A three month-old baby elephant generally weighs less than 1 quintal.\nB. Elephants do not rest very much. They sleep for only two to four hours in a\nday.\nC. An elephant herd mainly has females and baby elephants. The oldest\nfemale is the leader of the herd.\nD. A herd may have 20 to 25 female elephants and young ones. Male\nelephants live in the herd till they are 8-10 years old.\nThe correct statements are :",
   "options": [
    "A, Band C",
    "B, C andD",
@@ -2032,7 +2032,7 @@
   "context": null,
   "question": "Which of the following experiences are important for an EVS learner ?\nA. Contextual Experience\nB. Contrived Experience\nC. Real life Experience\nD. Simulated Experience",
   "options": [
-   "A, BandC",
+   "A, B and C",
    "B, CandD",
    "C, DandA",
    "D, AandB"

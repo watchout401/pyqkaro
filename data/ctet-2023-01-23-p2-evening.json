@@ -1471,7 +1471,7 @@
   "context": null,
   "question": "Which of the following are the methods of mathematical reasoning ?\n(A) Empirical reasoning\n(B) Syllogism\n(C) Observational reasoning\n(D) Logical reasoning\nChoose the correct option",
   "options": [
-   "@) and (C)",
+   "(B) and (C)",
    "(C) and (D)",
    "(B) and (D)",
    "(A) and (C)"
@@ -1625,7 +1625,7 @@
   "qno": 63,
   "part": "II",
   "context": null,
-  "question": "Xisa digestive juice in human beings which does not contain any enzymes.\n‘X’ is:",
+  "question": "X is a digestive juice in human beings which does not contain any enzymes.\n‘X’ is:",
   "options": [
    "Pancreatic juice",
    "Bile juice",
@@ -3223,9 +3223,9 @@
   "question": "International woman's day is celebrated every year on :",
   "options": [
    "8th March",
-   "18t April",
-   "11\" June",
-   "215 December"
+   "18th April",
+   "11th June",
+   "21st December"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3732,7 +3732,7 @@
    "What is a latitude ?",
    "How can stereotypes impact the life of a girl ?",
    "What actions are required to realise fundamental rights a reality ?",
-   "Who is a muncipal councillor ?"
+   "Who is a municipal councillor ?"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -3852,7 +3852,7 @@
   "qno": 90,
   "part": "III",
   "context": null,
-  "question": "How would you discuss the theme, ‘Equality in Indian democracy’ in the class ?\n(A) As a Fundamental Right we are entitled to,\n(B) Asan ideal quality for living a fulfilling life.\n(C) _ By giving its proper definition and features.\n(D) By highlighting the inequalities that exists in Society.\nOptions :\n@) (A), 8). (C)\n2) (C), (C),)\n(3) (C), (D), (A)\n(4) (A), (B), (D)\n‘onda cireada 4 gare’ fava cat srg an A ha sal aL? sagaa foes FAI\n(A) 4 fier gu tfc tft wy A\n(B) wer Uiegel sitet & fare em sragi IT a wT\n(OQ) eat ofr sik fated aad ga\n(D) Bars 4 faery srearraistl al Sore AL ET\nfacned :",
+  "question": "How would you discuss the theme, ‘Equality in Indian democracy’ in the class ?\n(A) As a Fundamental Right we are entitled to,\n(B) Asan ideal quality for living a fulfilling life.\n(C) By giving its proper definition and features.\n(D) By highlighting the inequalities that exists in Society.\nOptions :\n@) (A), 8). (C)\n2) (C), (C),)\n(3) (C), (D), (A)\n(4) (A), (B), (D)\n‘onda cireada 4 gare’ fava cat srg an A ha sal aL? sagaa foes FAI\n(A) 4 fier gu tfc tft wy A\n(B) wer Uiegel sitet & fare em sragi IT a wT\n(OQ) eat ofr sik fated aad ga\n(D) Bars 4 faery srearraistl al Sore AL ET\nfacned :",
   "options": [
    "(A), (8). (C)",
    "(B) (C), (C)",
@@ -4270,7 +4270,7 @@
    "@-(), (ii)-(0), (iii)-(), (iv)-(a)",
    "@-(@), (ii)-(b), (iii)-(C), (iv)-(d)",
    "@-(¢), ()-(4), (iii)-(@), (iv)-(b)",
-   "-(C), (i)-€@), (ili)-(d), (iv)-(€)"
+   "-(C), (i)-€@), (iii)-(d), (iv)-(€)"
   ],
   "flags": [
    "hindi-residue",
@@ -4522,12 +4522,12 @@
   "qno": 116,
   "part": "IV",
   "context": null,
-  "question": "A teacher asks the students to write about the mood and tone of a poem using textual\nclues like vocabulary, imagery, literary devices used etc. Which of the following skills will\nthe student use ?\nA _____ B _____ Cc\nScanning for details _____ Skimming for main idea Making inference\nD\nGlobal comprehension",
+  "question": "A teacher asks the students to write about the mood and tone of a poem using textual clues like vocabulary, imagery, literary devices used etc. Which of the following skills will the student use ? A. Scanning for details B. Skimming for main idea C. Making inference D. Global comprehension",
   "options": [
-   "Only ABD",
-   "Only ABC",
-   "Only ACD",
-   "OnlyBCD"
+   "Only A B D",
+   "Only A B C",
+   "Only A C D",
+   "Only B C D"
   ],
   "flags": [],
   "section": "English (Language I)",

@@ -288,7 +288,7 @@
   "options": [
    "shaped by social structures.",
    "totally determined by heredity factors.",
-   "predetermined by genetic characterstics.",
+   "predetermined by genetic characteristics.",
    "an innate quality."
   ],
   "flags": [],
@@ -715,7 +715,7 @@
   "options": [
    "(i), (ii)",
    "(ii), (iii)",
-   "(ili), (iv)",
+   "(iii), (iv)",
    "(ii), (iv)"
   ],
   "flags": [
@@ -869,7 +869,7 @@
   "qno": 35,
   "part": "II",
   "context": null,
-  "question": "Ifthe sum of the digits is a multiple of 3, then the number is divisible by",
+  "question": "If the sum of the digits is a multiple of 3, then the number is divisible by",
   "options": [
    "2",
    "3",
@@ -977,7 +977,7 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "A train starts from Bhopal at 16:35 hours on 28\" August, 2021 and reaches Ernakulam\nJunction on 30\" August, 2021 at 07:30 hours. What is the total travel time from Bhopal to\nErnakulam ?",
+  "question": "A train starts from Bhopal at 16:35 hours on 28th August, 2021 and reaches Ernakulam\nJunction on 30th August, 2021 at 07:30 hours. What is the total travel time from Bhopal to\nErnakulam ?",
   "options": [
    "29 hours 55 minutes",
    "42 hours 25 minutes",
@@ -1177,7 +1177,7 @@
   "qno": 47,
   "part": "II",
   "context": null,
-  "question": "Amathematics teacher asks her students — “You have 9 hundreds and you have to take away\n9 tens from it. Which number do you get ?” One of the students responded — “I! will get zero”.\nWhich of the following statements is most appropriate with respect to the answer given by the\nstudents ?",
+  "question": "A mathematics teacher asks her students — “You have 9 hundreds and you have to take away\n9 tens from it. Which number do you get ?” One of the students responded — “I! will get zero”.\nWhich of the following statements is most appropriate with respect to the answer given by the\nstudents ?",
   "options": [
    "The teacher should have written the problem in the form of numerals for students to solve it.",
    "The answer given by the student is correct.",
@@ -1227,7 +1227,7 @@
   "qno": 49,
   "part": "II",
   "context": null,
-  "question": "Amathematics teacher gave the following question in her class\n37+. _____ +9=424+94_\nWhich of the following concepts can be taught through the above question ?\n(a) Equality\n(b) Proportionality\n(c) Place Value\n(d) Associative law of Addition\n(e) Patterns\nChoose the correct option :",
+  "question": "A mathematics teacher gave the following question in her class\n37+. _____ +9=424+94_\nWhich of the following concepts can be taught through the above question ?\n(a) Equality\n(b) Proportionality\n(c) Place Value\n(d) Associative law of Addition\n(e) Patterns\nChoose the correct option :",
   "options": [
    "(a) and (c)",
    "(b), (¢) and",
@@ -1355,7 +1355,7 @@
   "qno": 54,
   "part": "II",
   "context": null,
-  "question": "Aprimary grade student solves the problem on addition in the following way\n4+ (6+ 14) =(4+6)+14\n=(6+4)+14=10+14=14+10=24\nWhich of the following property/properties of addition the student has used in solving the\nproblem ?\n(a) Commutative Property\n(b) Distributive Property\n(c) Associative Property\n(d) Inverse of Addition Property\nChoose the correct option :",
+  "question": "A primary grade student solves the problem on addition in the following way\n4+ (6+ 14) =(4+6)+14\n=(6+4)+14=10+14=14+10=24\nWhich of the following property/properties of addition the student has used in solving the\nproblem ?\n(a) Commutative Property\n(b) Distributive Property\n(c) Associative Property\n(d) Inverse of Addition Property\nChoose the correct option :",
   "options": [
    "(a), (b) and (c)",
    "(b) and (d)",
@@ -1430,7 +1430,7 @@
   "qno": 57,
   "part": "II",
   "context": null,
-  "question": "A Primary grade student solves a problem on subtraction in the following way,\n301\n301 - 30 = -30 = 331\n331\nWhich of the following is the most appropriate reason for this type of error ?",
+  "question": "A Primary grade student solves a problem on subtraction in the following way : 301 − 30 = 331. (Written in columns as 301 over −30, with the answer 331.) Which of the following is the most appropriate reason for this type of error ?",
   "options": [
    "The student is careless and inattentive in the class.",
    "The student has over generalised the concept of addition of zero to subtraction.",
@@ -1661,8 +1661,8 @@
   "options": [
    "Only A",
    "Only D",
-   "BandC",
-   "A and"
+   "B and C",
+   "A and C"
   ],
   "flags": [],
   "section": "Environmental Studies",
@@ -1915,10 +1915,10 @@
   "qno": 76,
   "part": "III",
   "context": null,
-  "question": "Assessment as learning provides opportunities for\nA. Self-reflection\nB. Peer assessment\nC. Summative assesment\nD. Constructive feedback",
+  "question": "Assessment as learning provides opportunities for\nA. Self-reflection\nB. Peer assessment\nC. Summative assessment\nD. Constructive feedback",
   "options": [
    "AandD",
-   "A,BandD",
+   "A,B and D",
    "B, C andD",
    "A, B and"
   ],
@@ -2198,7 +2198,7 @@
   "qno": 87,
   "part": "III",
   "context": null,
-  "question": "In the chapter, “The Plant Fairy” of EVS Class Ill, in didi’s play, children had to touch the plant\non the basis of given characteristics.\nWhich of the following objective is most suitable for organising this game ?\nA. Identification of child capable of identifying most correct plants.\nB. To aquaint students with the characteristics of plants around them through\nplay.\nC. To develop the feeling of joy and group cohesiveness through games among\nchildren.\nD. To develop an interest towards learning through the feeling of competition\namong students.",
+  "question": "In the chapter, “The Plant Fairy” of EVS Class III, in didi’s play, children had to touch the plant\non the basis of given characteristics.\nWhich of the following objective is most suitable for organising this game ?\nA. Identification of child capable of identifying most correct plants.\nB. To aquaint students with the characteristics of plants around them through\nplay.\nC. To develop the feeling of joy and group cohesiveness through games among\nchildren.\nD. To develop an interest towards learning through the feeling of competition\namong students.",
   "options": [
    "AandB",
    "B andC",
@@ -2360,8 +2360,8 @@
   "options": [
    "(i), (ii), i) (iv), (v)",
    "(i),(iv),(il),(v), (ill)",
-   "(i),(v) (ili), (il) (iv)",
-   "(i), (ti), (v) (ili) (iv)"
+   "(i),(v) (iii), (il) (iv)",
+   "(i), (ti), (v) (iii) (iv)"
   ],
   "flags": [
    "ocr-options"
@@ -2638,7 +2638,7 @@
   "question": "Which word from stanza 1 means the same as ‘mirthful’?",
   "options": [
    "Gay",
-   "Haleyon",
+   "Halcyon",
    "Robes",
    "Break"
   ],

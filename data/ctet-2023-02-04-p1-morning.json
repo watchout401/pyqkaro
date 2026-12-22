@@ -536,12 +536,12 @@
   "qno": 22,
   "part": "I",
   "context": null,
-  "question": "Which methods of learning are emphasized upon by National Education Policy 2020 ?\n(i) Experiential learning\n(ii) Digital Learning\n(ili) Scientific learning\n(iv) Learning by doing",
+  "question": "Which methods of learning are emphasized upon by National Education Policy 2020 ?\n(i) Experiential learning\n(ii) Digital Learning\n(iii) Scientific learning\n(iv) Learning by doing",
   "options": [
    "(i), (ii)",
-   "(ili), (iv)",
+   "(iii), (iv)",
    "(i), (ii), (iv)",
-   "(i), (ii), (ili), (iv)"
+   "(i), (ii), (iii), (iv)"
   ],
   "flags": [
    "ocr-options"
@@ -1422,7 +1422,7 @@
   "options": [
    "to reduce the mathematics syllabus.",
    "to relate mathematics to daily life of children.",
-   "to provide liesure activities to children.",
+   "to provide leisure activities to children.",
    "to provide for humuor in a mathematics class."
   ],
   "flags": [],
@@ -1801,7 +1801,7 @@
   "qno": 72,
   "part": "III",
   "context": null,
-  "question": "A train departed from Bhiwandi Raod Railway Station on 22” November, 2022 at 20:30 hours\nand reached Nagercoil railway station on 24\" November, 2022 at 03:00 hours. If the distance\ncovered by the train between these two railway stations is 1877 kilometres, the average speed\nof the train is (close to)",
+  "question": "A train departed from Bhiwandi Raod Railway Station on 22nd November, 2022 at 20:30 hours\nand reached Nagercoil railway station on 24th November, 2022 at 03:00 hours. If the distance\ncovered by the train between these two railway stations is 1877 kilometres, the average speed\nof the train is (close to)",
   "options": [
    "58 km/h",
    "59 km/h",
@@ -2105,7 +2105,7 @@
   "qno": 84,
   "part": "III",
   "context": null,
-  "question": "Ifyou find any topic in EVS difficult to teach, what would you do as a teacher ?",
+  "question": "If you find any topic in EVS difficult to teach, what would you do as a teacher ?",
   "options": [
    "Repeat the main points",
    "Do questioning with students",
@@ -2233,7 +2233,7 @@
   "question": "According to NEP, 2020, Environment Studies as a subject shall be taught in",
   "options": [
    "Class II and III",
-   "Class Ill, IV and V",
+   "Class III, IV and V",
    "Class VI to VIII",
    "Class IX and X"
   ],

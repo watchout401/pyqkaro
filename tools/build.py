@@ -752,7 +752,7 @@ def main():
 {passage(q['context']) if q['context'] else ''}
 <div class="single">{qblock(q, q['qno'], up, show_link=False)}</div>
 <nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">Full paper</a><a class="pbtn pri" href="{up}{spath}">More {esc(SUBJECTS[subject_of(q)][1])} PYQs</a></nav>
-<p class="src">Source: CBSE CTET {esc(session)}, {esc(PAPERS[paper]['name'])}, {esc(setlabel(q['set']))}, Q{q['qno']}. Answer: CBSE final answer key{' · explanation checked against NCERT/NCF' if EXPL.get(sid) else ''} · <a href="{up}about/">how we check answers</a>.</p>"""
+<p class="src">Source: CBSE CTET {esc(session)}, {esc(PAPERS[paper]['name'])}, {esc(setlabel(q['set']))}, Q{q['qno']}. Answer: CBSE final answer key{' · explanation written by PYQ Karo' if EXPL.get(sid) else ''} · <a href="{up}about/">how we check answers</a>.</p>"""
         if sid in HIQ:
             body += f'<p class="src"><a href="{up}hi/q/{sid}/" lang="hi" hreflang="hi">यह प्रश्न हिंदी में देखें →</a></p>'
         order = subj_order[(paper, subject_of(q))]

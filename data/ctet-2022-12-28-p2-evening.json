@@ -1114,7 +1114,7 @@
   "qno": 45,
   "part": "III",
   "context": null,
-  "question": "Consider the following pairs :\nPlanet _____ Time taken\n(for one spin on axis)\nE _____ Uranus - _____ 17 hours 14 minutes\nIl. Neptune - 16 hours 07 minutes\nTl. Saturn _____ - _____ 25 hours 40 minutes\nIV. Mars _____ - _____ 09 hours 56 minutes\nHow many above mentioned pairs are correctly matched ?",
+  "question": "Consider the following pairs : Planet - Time taken (for one spin on axis). I. Uranus - 17 hours 14 minutes. II. Neptune - 16 hours 07 minutes. III. Saturn - 25 hours 40 minutes. IV. Mars - 09 hours 56 minutes. How many above mentioned pairs are correctly matched ?",
   "options": [
    "Only one",
    "Only two",
@@ -1375,7 +1375,7 @@
    "Lead",
    "Tin",
    "Nickel",
-   "Zine"
+   "Zinc"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2790,11 +2790,11 @@
   "qno": 112,
   "part": "IV",
   "context": null,
-  "question": "A language teacher should provide _____ during second language teaching-learning.\n(A) comprehensible input\n(B) drill\n(C) good prompts\n(D) _ stress-free environment\nChoose the correct answer from the options given below :",
+  "question": "A language teacher should provide _____ during second language teaching-learning.\n(A) comprehensible input\n(B) drill\n(C) good prompts\n(D) stress-free environment\nChoose the correct answer from the options given below :",
   "options": [
    "(A), (B) and (C)",
    "(A), (B) and (D)",
-   "(A), (C) and",
+   "(A), (C) and (D)",
    "(B), (C) and (D)"
   ],
   "flags": [],
@@ -2895,7 +2895,7 @@
    "assess the considerable progress of students.",
    "collect the different writing of students.",
    "provide grades to the students.",
-   "choose the best writing for award."
+   "choose the best writing for a ward."
   ],
   "flags": [],
   "section": "English (Language I)",

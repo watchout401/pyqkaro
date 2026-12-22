@@ -239,7 +239,7 @@
   "question": "Howard Gardner challenged the notion that :",
   "options": [
    "intelligence is pre-determined and fixed",
-   "intelligence is a broad concept that is not unitary",
+   "intelligence is abroad concept that is not unitary",
    "there are multiple forms of intelligence",
    "individuals possess different types of intelligence in varying degrees"
   ],
@@ -390,7 +390,7 @@
   "qno": 16,
   "part": "I",
   "context": null,
-  "question": "Which of the following statements is true about inclusive education ?\n(i) It is a system of education, wherein students with and without ‘disability’ learn\ntogether.\n(ii) It is about ensuring participation of all children while removing exclusion,\ndiscrimination, barriers to learning and participation.\n(iti) It views differences between children and adults as hindrances for learning.",
+  "question": "Which of the following statements is true about inclusive education ?\n(i) It is a system of education, wherein students with and without ‘disability’ learn\ntogether.\n(ii) It is about ensuring participation of all children while removing exclusion,\ndiscrimination, barriers to learning and participation.\n(iii) It views differences between children and adults as hindrances for learning.",
   "options": [
    "(i), (ii)",
    "(i), (iii)",
@@ -2210,8 +2210,8 @@
   "options": [
    "S1 is observation and S2 is inference",
    "Slis inference and S2 is observation",
-   "Sl and S82 are observations",
-   "Sl and S2 are inferences"
+   "S1 and S82 are observations",
+   "S1 and S2 are inferences"
   ],
   "flags": [
    "hindi-residue"
@@ -3532,7 +3532,7 @@
   "context": null,
   "question": "‘Discuss why is the work done by women less valued than that of men in our society ?’\nWhat is the relevance of such a question in Social Science classroom ?\n(A) Such questions help in initiating discussion in class.\n(B) Such questions help in recognizing discrimination prevalent in society.\n(C) Such questions have no fixed answers and have no educational value.\nChoose the appropriate option :",
   "options": [
-   "(A) and",
+   "(A) and (B)",
    "(B) and (C)",
    "(A) and (C)",
    "All (A), (B) and (C)"
@@ -4394,7 +4394,7 @@
   "qno": 114,
   "part": "IV",
   "context": null,
-  "question": "is the smallest meaning unit of sound in a language.",
+  "question": "_____ is the smallest meaning unit of sound in a language.",
   "options": [
    "Morpheme",
    "Phoneme",

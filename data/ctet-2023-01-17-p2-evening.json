@@ -1332,7 +1332,7 @@
   "qno": 54,
   "part": "II",
   "context": null,
-  "question": "student in class VI gives the following statement in a mathematics class :\n“A 3D shape can be transformed into a 2D shape”.\nWhich of the following concepts, the child is correctly applying to the above situation ?",
+  "question": "A student in class VI gives the following statement in a mathematics class : “A 3D shape can be transformed into a 2D shape”. Which of the following concepts, the child is correctly applying to the above situation ?",
   "options": [
    "Viewing objects from different sides",
    "Scaling",
@@ -1357,7 +1357,7 @@
   "qno": 55,
   "part": "II",
   "context": null,
-  "question": "It was observed that a class VII student was able to find the answer of + + 2 , but was\nnot able to give a real-life situation of application of the same. The reason could be :",
+  "question": "It was observed that a class VII student was able to find the answer of 1/4 ÷ 2/3, but was not able to give a real-life situation of application of the same. The reason could be :",
   "options": [
    "The teacher did not develop the idea of division of fractions using concrete materials before introducing the standard algorithm",
    "There are hardly any real-life applications of fractions",
@@ -1410,7 +1410,7 @@
   "question": "According to many research studies, which of the following is the most appropriate reason\nfor gender based differences in mathematical achievement in school mathematics education.",
   "options": [
    "Inherent differences in cognitive capacities of males and females",
-   "Persistent social stereotype carried outin classroom that mathematics is a male domain",
+   "Persistent social stereotype carried out in classroom that mathematics is a male domain",
    "A natural difference in males and females with respect to interests in learning mathematics",
    "Differences in physiological and biological features of males and females"
   ],
@@ -2162,12 +2162,12 @@
   "qno": 86,
   "part": "II",
   "context": null,
-  "question": "A student suspends a bar magnet by a thread and writes the following statements in her copy :\nS1 - The bar magnet comes to rest in such a position that one end points in the north and the other\nin the south direction\n$2 - A freely suspended magnet aligns in North - South direction\nWhich of the following statements is/are correct ?",
+  "question": "A student suspends a bar magnet by a thread and writes the following statements in her copy :\nS1 - The bar magnet comes to rest in such a position that one end points in the north and the other\nin the south direction\nS2 - A freely suspended magnet aligns in North - South direction\nWhich of the following statements is/are correct ?",
   "options": [
-   "$1 is observation and S2 is inference",
-   "$1 is inference and $2 is observation",
+   "S1 is observation and S2 is inference",
+   "S1 is inference and S2 is observation",
    "Both SI and S2 are observations",
-   "Both S1 and $2 are inferences"
+   "Both S1 and S2 are inferences"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2557,7 +2557,7 @@
   "question": "The Tamil epic, ‘Silappadikaram’ was composed by :",
   "options": [
    "Sattanar",
-   "Tlango",
+   "Ilango",
    "Thiruvalluvar",
    "Kuttuvanar"
   ],
@@ -2970,7 +2970,7 @@
   "qno": 62,
   "part": "III",
   "context": null,
-  "question": "\" _____ ‘, sods _____ +\n” Fisher persons do not engage in fishing during monsoon to ensure :\n(A) _ fish population is not depleted, as it is their breeding season.\n(B) big trawlers can fish in this period.\n(C) safety of the boats.\nOptions :",
+  "question": "\" _____ ‘, sods _____ +\n” Fisher persons do not engage in fishing during monsoon to ensure :\n(A) fish population is not depleted, as it is their breeding season.\n(B) big trawlers can fish in this period.\n(C) safety of the boats.\nOptions :",
   "options": [
    "(A) and (B) only",
    "(B) and () only",
@@ -3157,7 +3157,7 @@
   "context": "Read the following (A) and (B) in the context of laws, and identify which law protects\nthe interests of consumers :\n(A) Law ensuring that factories do not pollute air or water.\n(B) Law against child labour in workplaces.\n(C) Law ensuring electrical appliances meet safety standards.",
   "question": "Choose the correct option :",
   "options": [
-   "Only (A) and",
+   "Only (A) and (B)",
    "Only (B) and (C)",
    "Only (A) and (C)",
    "Only (C)"
@@ -3180,7 +3180,7 @@
   "qno": 73,
   "part": "III",
   "context": null,
-  "question": "_____ A _____ yi _____ i + A _____ A\n” As a teacher, you could make inter linkages while discussing ‘human environment-\nsettlement, Transport and communication, a theme in geography, with which of the\nfollowing themes in ‘Social and Political life’ :\n(A) Key elements of democratic Government\n(B) Rural and urban administration\n(C) Panchayati Raj\n(D) Rural and urban livelihoods\nOptions :",
+  "question": "As a teacher, you could make inter linkages while discussing ‘human environment - settlement, Transport and communication’, a theme in geography, with which of the following themes in ‘Social and Political life’ : (A) Key elements of democratic Government (B) Rural and urban administration (C) Panchayati Raj (D) Rural and urban livelihoods Options :",
   "options": [
    "(A) and (C)",
    "(A), (B) and (C)",
@@ -3545,7 +3545,7 @@
   "options": [
    "Explain the question hour in Indian parliament.",
    "Describe the role of the lekhpal.",
-   "If you were a ward councillor, which two issues would you prioritise ?",
+   "If you were award councillor, which two issues would you prioritise ?",
    "Who is the head of a state government ?"
   ],
   "flags": [],

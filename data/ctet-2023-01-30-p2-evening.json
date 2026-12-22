@@ -1260,7 +1260,7 @@
   "qno": 49,
   "part": "II",
   "context": null,
-  "question": "Following table shows marks obtained by 40 students. What is the mode of this data ?\nMarks obtained _____ 42 _____ 36 _____ 30 _____ 45 _____ 50\nNo. of students _____ # _____ 10 _____ 13 _____ 8 _____ 2",
+  "question": "Following table shows marks obtained by 40 students. What is the mode of this data ? Marks obtained : 42, 36, 30, 45, 50. No. of students : 7, 10, 13, 8, 2 (in the same order).",
   "options": [
    "50",
    "30",
@@ -1873,7 +1873,7 @@
   "qno": 73,
   "part": "II",
   "context": null,
-  "question": "s13iks2 ai aed ei\n(3) $1 Wel Baik S2 Te eI\n(4) S2¥e @ ak S1 Tea ze",
+  "question": "s13iks2 ai aed ei\n(3) S1 Wel Baik S2 Te eI\n(4) S2¥e @ ak S1 Tea ze",
   "options": [
    "",
    "",
@@ -2350,7 +2350,7 @@
    "Sutta Pitaka",
    "Vinay Pitaka",
    "Abhidhamma Pitaka",
-   "Buddacharita"
+   "Buddhacharita"
   ],
   "flags": [],
   "section": "Social Studies",
@@ -2504,7 +2504,7 @@
   "options": [
    "Khonds",
    "Munda",
-   "Gouds",
+   "Gonds",
    "Khasi"
   ],
   "flags": [],
@@ -2954,7 +2954,7 @@
   "qno": 58,
   "part": "III",
   "context": null,
-  "question": "Civil Rights Act of 1964 in the United States of America Prohibits discrimination on the\nbasis of _____ 4\n(A) race\n(B) _ religion\n(C) gender\n(D) national origin\nChoose the correct option.",
+  "question": "Civil Rights Act of 1964 in the United States of America Prohibits discrimination on the\nbasis of _____\n(A) race\n(B) religion\n(C) gender\n(D) national origin\nChoose the correct option.",
   "options": [
    "(A), (B) and (C)",
    "(A), (B) and (D)",
@@ -3925,8 +3925,8 @@
   "options": [
    "There is a glimmer of hope in the latest medical report.",
    "A glimmer of hope prevailed when it became known that the enemy had advanced.",
-   "Isaw a glimmer of hope in what he said just now.",
-   "Contrary to earlier speculation, anew glimmer of hope now appeared on the horizon."
+   "I saw a glimmer of hope in what he said just now.",
+   "Contrary to earlier speculation, a new glimmer of hope now appeared on the horizon."
   ],
   "flags": [],
   "section": "English (Language I)",

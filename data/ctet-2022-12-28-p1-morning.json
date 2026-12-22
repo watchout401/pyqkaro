@@ -391,7 +391,7 @@
   "question": "Role of teacher in an inclusive classroom is to",
   "options": [
    "address and respond to the diverse needs of all children",
-   "give attention to some special students ony",
+   "give attention to some special students only",
    "identify and segregate children based on their academic abilities",
    "refer special needs children to a specialist and ensure that they are taught in a separate section"
   ],
@@ -416,7 +416,7 @@
   "question": "What should a teacher keep in mind while teaching a diverse group of learners ?\n(i) Acknowledge and respect every student\n(ii) Ignore cultural differences\n(iii), Maintain consistent communication\n(iv) Give indirect instructions\n(v) Give students autonomy and flexibility",
   "options": [
    "(i) (ii) (ii)",
-   "(ii) (ili) (iv)",
+   "(ii) (iii) (iv)",
    "(i) (iti) (v)",
    "(ill) (iv) (v)"
   ],
@@ -1382,7 +1382,7 @@
   "qno": 55,
   "part": "II",
   "context": null,
-  "question": "A teacher uses manipulatives such as blocks, marbles, etc. for developing the concept of\nmultiplication. Use of such mainpulatives :",
+  "question": "A teacher uses manipulatives such as blocks, marbles, etc. for developing the concept of\nmultiplication. Use of such manipulatives :",
   "options": [
    "creates confusion among learners",
    "hinders the understanding of the formal algorithms",
@@ -1435,9 +1435,9 @@
   "question": "On the basis of the information given in the statement, which of the following teaching strategy\ngives first-hand experience to the learner to construct mathematical knowledge ?\nStatement : A teacher wants to teach the concept that sum of the angles in a quadrilateral is\n360°.\nTeaching strategies :\n|. Teacher draws a quadrilateral on blackboard and measures its angles using\nprotractor and shows that sum of the angles is equal to 360°.\nll. Teacher draws a quadrilateral on a piece of paper and draws its diagonal to\ndivide it in to two triangles. He uses angle sum property of triangles to show that\nsum of the angles of a quadrilateral is 360°.\nlll. Teacher asks students to construct various types of quadrilaterals on a piece of\npaper and measure their interior angles and find out the sum of the angles in\neach type of quadrilateral.\nChoose the correct option :",
   "options": [
    "Only |",
-   "Only Ill",
+   "Only III",
    "! and Il",
-   "land Ill"
+   "land III"
   ],
   "flags": [
    "hindi-residue",
@@ -1485,7 +1485,7 @@
   "qno": 59,
   "part": "II",
   "context": null,
-  "question": "Acommon error that a mathematics teacher often encounters when children are asked to add\ntwo fractions is; Adding the numerator with the numerator and denominator with the\ndenominator. What could be the most probable reason for such error ?",
+  "question": "A common error that a mathematics teacher often encounters when children are asked to add\ntwo fractions is; Adding the numerator with the numerator and denominator with the\ndenominator. What could be the most probable reason for such error ?",
   "options": [
    "Lack of written practice",
    "Lack of attention in the class",
@@ -1795,7 +1795,7 @@
   "options": [
    "Both A and R are true and R is the correct explanation for A",
    "Both A and R are true but R is not correct explanation for A",
-   "Ais correct but R is not correct",
+   "A is correct but R is not correct",
    "Both A and R are not correct"
   ],
   "flags": [],
@@ -1841,9 +1841,9 @@
   "qno": 73,
   "part": "III",
   "context": null,
-  "question": "Which of the following statements regarding eyes in birds is/are true ?\nS71: All birds have eyes on either side of their head.\n$2: Birds cannot focus on two different things at a time.",
+  "question": "Which of the following statements regarding eyes in birds is/are true ? S1 : All birds have eyes on either side of their head. S2 : Birds cannot focus on two different things at a time.",
   "options": [
-   "$1 is true and S2 is false",
+   "S1 is true and S2 is false",
    "S1 is false and S2 is true",
    "Both S1 and S2 are true",
    "Both S1 and S2 are false"
@@ -2098,9 +2098,9 @@
   "question": "Questioning by students is important in teaching-learning of Environmental Studies because it\nreflects\nA. students’ curiosity\nB. gap in students’ understanding\nC. capability of teacher",
   "options": [
    "AandB",
-   "B and Cc",
+   "B and C",
    "C only",
-   "A, B and"
+   "A, B and C"
   ],
   "flags": [],
   "section": "Environmental Studies",

@@ -387,7 +387,7 @@
   "question": "Which of the following need to be promoted for creating an inclusive culture which successfully\nincludes students from diverse socio-economic backgrounds ?\n(i) | Respect for diversity\n(ii) Ignorance of individual differences\n(iii) Focus on performance-oriented goals\n(iv) Flexible curriculum",
   "options": [
    "(i), (ii)",
-   "(i), (ili)",
+   "(i), (iii)",
    "(ii), (iii)",
    "(i), (iv)"
   ],
@@ -538,7 +538,7 @@
   "qno": 22,
   "part": "I",
   "context": null,
-  "question": "Which of the following should not be emphasised to enhance students’ engagement in learning\n2?",
+  "question": "Which of the following should not be emphasised to enhance students’ engagement in learning ?",
   "options": [
    "Relevance of content",
    "Competition among students",
@@ -1146,7 +1146,7 @@
   "qno": 46,
   "part": "II",
   "context": null,
-  "question": "Which of the following does notcome under pre-number skills ?",
+  "question": "Which of the following does not come under pre-number skills ?",
   "options": [
    "Classification",
    "Ordering",
@@ -1298,7 +1298,7 @@
   "qno": 52,
   "part": "II",
   "context": null,
-  "question": "Aprimary class teacher gave a collection of shapes to the students and asked them to sort\nthem into different groups based on the properties of the shapes. She is assessing her\nstudents at _____ level of geometric thinking according to Van-Hiele’s theory.",
+  "question": "A primary class teacher gave a collection of shapes to the students and asked them to sort\nthem into different groups based on the properties of the shapes. She is assessing her\nstudents at _____ level of geometric thinking according to Van-Hiele’s theory.",
   "options": [
    "Visualization",
    "Axiomatic",
@@ -1473,7 +1473,7 @@
   "qno": 59,
   "part": "II",
   "context": null,
-  "question": "Which of the following is least appropriate to develop mathematical reasoning among learners\n2",
+  "question": "Which of the following is least appropriate to develop mathematical reasoning among learners ?",
   "options": [
    "Making and testing generalizations",
    "Solving a problem using a given formula",
@@ -1498,7 +1498,7 @@
   "qno": 60,
   "part": "II",
   "context": null,
-  "question": "Howcan a teacher address a student's misconceptions of a mathematical concept ?",
+  "question": "How can a teacher address a student's misconceptions of a mathematical concept ?",
   "options": [
    "Asking the parents to arrange home tuitions for the student.",
    "Giving worksheets and focusing on learning procedures to solve the problem.",
@@ -1657,7 +1657,7 @@
    "A, BandE",
    "B, CandE",
    "A, DandE",
-   "B, Cand D"
+   "B, C and D"
   ],
   "flags": [],
   "section": "Environmental Studies",

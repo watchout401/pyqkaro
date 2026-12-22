@@ -1203,7 +1203,7 @@
   "qno": 47,
   "part": "II",
   "context": null,
-  "question": "In a trapezium ABCD with AB||DC, AD=18 cm, BC=16 cm and CD=22 cm. If the\ndistance between AB and CD is 12 cm and the area of the trapezium is 252 cm, then the\nperimeter of the trapezium is :\n(GQ) 84cm\n(2) 80cm\n(3) 76cm\n(4) 72cm\nfrat sacia ABCD 4; AB||DC, AD=18 cm, BC=16 em 4 CD=22 em @1 af AB SIRCD\nots Hl Sl 12cm & TM SF VAs Hl ATH 252 cm, a Fa VAeia a GAA I",
+  "question": "In a trapezium ABCD with AB||DC, AD=18 cm, BC=16 cm and CD=22 cm. If the\ndistance between AB and CD is 12 cm and the area of the trapezium is 252 cm, then the\nperimeter of the trapezium is :\n(GQ) 84cm\n(2) 80cm\n(3) 76cm\n(4) 72cm\nfrat sacia ABCD 4; AB||DC, AD=18 cm, BC=16 em 4 CD=22 em @1 af AB SIRCD\nots Hl S1 12cm & TM SF VAs Hl ATH 252 cm, a Fa VAeia a GAA I",
   "options": [
    "84cm",
    "80cm",
@@ -1574,7 +1574,7 @@
   "qno": 61,
   "part": "II",
   "context": null,
-  "question": "(A) _ is the largest gland in our body and secretes __(B) __ which helps in digestion\nof _(C)_.\n(A), (B) and (C) respectively are :",
+  "question": "__(A)__ is the largest gland in our body and secretes __(B)__ which helps in digestion of __(C)__. (A), (B) and (C) respectively are :",
   "options": [
    "Pancreas, insulin, carbohydrates",
    "Liver, bile juice, fats",
@@ -2073,9 +2073,9 @@
   "question": "Identify the type of cells on the basis of the information about cell organelles.\n‘A’ Cell Wall, Vacuole, Mitochondria, Nucleus\n‘B’ Cell membrane, Vacuole, Mitochondria, Nucleus\n‘C’ Cell membrane, Plastids, Mitochondria, Cytoplasm",
   "options": [
    "‘A’ and ‘C’ are plant cells, ‘B’ is animal cell",
-   "‘A’, “BY, ‘C’ are plant cells",
+   "‘A’, ‘B’, ‘C’ are plant cells",
    "‘B’ and ‘C’ plant cells and ‘A’ is animal cell",
-   "‘A’ and ‘B’ plant cells, “C’ is animal cell"
+   "‘A’ and ‘B’ plant cells, ‘C’ is animal cell"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2197,11 +2197,11 @@
   "qno": 85,
   "part": "II",
   "context": null,
-  "question": "S1: Plants contain chlorophyll in the cells of their leaves.\n$2: Plants need sunlight, water and carbon dioxode for photosynthesis.",
+  "question": "S1: Plants contain chlorophyll in the cells of their leaves.\nS2: Plants need sunlight, water and carbon dioxode for photosynthesis.",
   "options": [
    "S1 is fact and 82 is inference",
-   "Sl is inference and $2 is fact",
-   "Both SI and $2 are facts",
+   "S1 is inference and S2 is fact",
+   "Both SI and S2 are facts",
    "Both S1 and S82 are inferences"
   ],
   "flags": [
@@ -4301,10 +4301,10 @@
   "context": null,
   "question": "Which of the following statements do NOT pertain to challenges faced by learners in\nlistening practice ?",
   "options": [
-   "Ihave trouble catching the actual sounds when I listen to the news in English.",
+   "I have trouble catching the actual sounds when I listen to the news in English.",
    "I find it difficult to respond to questions quickly.",
    "I find it difficult to keep up with all the information I am getting.",
-   "Ican’t understand fast, natural native-sounding speech"
+   "I can’t understand fast, natural native-sounding speech"
   ],
   "flags": [],
   "section": "English (Language I)",
@@ -4430,8 +4430,8 @@
   "options": [
    "to use what you know to understand what you don’t.",
    "making a hypothesis about the contents and functions of the text and following your own ideas.",
-   "aconstant process of guessing. What one brings to the text is not as important as what one finds in it.",
-   "aconstant process of guessing. What one brings to the text is more important than what one finds in it."
+   "a constant process of guessing. What one brings to the text is not as important as what one finds in it.",
+   "a constant process of guessing. What one brings to the text is more important than what one finds in it."
   ],
   "flags": [
    "ocr-noise"

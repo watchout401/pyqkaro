@@ -1456,9 +1456,9 @@
   "context": null,
   "question": "Which among the following is/are advantages of number puzzles ?\n(a) It helps to make mathematics enjoyable\n(b) It helps to over come mathematics anxiety among students\n(c) It helps in memorising mathematical concepts\n(d) It helps in managing classroom time effectively\nChoose the correct option.",
   "options": [
-   "(@) and (b)",
-   "(b) and (e)",
-   "(C) and (d)",
+   "(a) and (b)",
+   "(b) and (c)",
+   "(c) and (d)",
    "(a), (b) and (d)"
   ],
   "flags": [],
@@ -1585,12 +1585,12 @@
   "qno": 62,
   "part": "II",
   "context": null,
-  "question": "Which one of the following assertions is/are true and which is false about human throat ?\nAssertion $1. Wind pipe runs adjacent to the food pipe in throat\nAssertion $2. _A flap like valve is present in the throat\nAssertion $3, Air and food share a common passage in the throat\nAssertion $4. Sometimes food particles enters the wind pipe which may cause hiccups",
+  "question": "Which one of the following assertions is/are true and which is false about human throat ?\nAssertion S1. Wind pipe runs adjacent to the food pipe in throat\nAssertion S2. _A flap like valve is present in the throat\nAssertion S3, Air and food share a common passage in the throat\nAssertion S4. Sometimes food particles enters the wind pipe which may cause hiccups",
   "options": [
-   "Sl and $2 are false ; $3 and S4 are true",
-   "$2and $4 are false ; $1 and $2 are true",
-   "$1, $2, $4 are true ; S3 is false",
-   "$2, $3, $4 are true ; S1 is false"
+   "S1 and S2 are false ; S3 and S4 are true",
+   "S2 and S4 are false ; S1 and S2 are true",
+   "S1, S2, S4 are true ; S3 is false",
+   "S2, S3, S4 are true ; S1 is false"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2463,7 +2463,7 @@
   "qno": 36,
   "part": "III",
   "context": "Read the statements (A) and (R) and choose the appropriate option.\nStatement (A): Murshid Quli Khan ordered a major reassessment of the revenues\nof Bengal.",
-  "question": "Statement (R)_ : Murshid Quli Khan wanted to reduce Mughal influence in Bengal.",
+  "question": "Statement (R) : Murshid Quli Khan wanted to reduce Mughal influence in Bengal.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -2855,7 +2855,7 @@
   "qno": 53,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements about insolation and choose the correct option.\n(A) _ Insolation is the incoming solar energy intercepted by the earth\n(B) The amount and the intensity of the insolation vary during a day, in a season and in\na year\n(C) The amount of insolation increases from the equator towards the poles.\nOptions :",
+  "question": "Consider the following statements about insolation and choose the correct option.\n(A) Insolation is the incoming solar energy intercepted by the earth\n(B) The amount and the intensity of the insolation vary during a day, in a season and in\na year\n(C) The amount of insolation increases from the equator towards the poles.\nOptions :",
   "options": [
    "Only (A) and (B) are true",
    "Only (B) and (C) are true",
@@ -3513,7 +3513,7 @@
   "qno": 80,
   "part": "III",
   "context": null,
-  "question": "Which of the following questions promote critical thinking skills among social science\nstudents ?\n(A) _ Is it correct to say women should not be in politics ? Give reasons.\n(B) What are the differences between evergreen forest and deciduous forest ?\n(C) What do you mean by earthquake ? Describe three waves that originate during\nearthquake.\n(D) What does the word ‘equality’ means in the Preamble of the Constitution ?\nOptions :",
+  "question": "Which of the following questions promote critical thinking skills among social science\nstudents ?\n(A) Is it correct to say women should not be in politics ? Give reasons.\n(B) What are the differences between evergreen forest and deciduous forest ?\n(C) What do you mean by earthquake ? Describe three waves that originate during\nearthquake.\n(D) What does the word ‘equality’ means in the Preamble of the Constitution ?\nOptions :",
   "options": [
    "Only (A)",
    "Only (A) and (C)",
@@ -3563,7 +3563,7 @@
   "qno": 82,
   "part": "III",
   "context": null,
-  "question": "Read the following statements (A) and (R) and choose the appropriate option.\nStatement (A): Holistic understanding of social science at the middle stage is\npossible through interdisciplinary approach\nStatement (R)_ : Social science curriculum in India is organised mainly through\ndisciplinary approach\nChoose the correct option.",
+  "question": "Read the following statements (A) and (R) and choose the appropriate option.\nStatement (A): Holistic understanding of social science at the middle stage is\npossible through interdisciplinary approach\nStatement (R) : Social science curriculum in India is organised mainly through\ndisciplinary approach\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -3590,7 +3590,7 @@
   "context": null,
   "question": "With regard to understanding social science as a discipline, consider the following statements\nand choose the correct option.\nI. The disciplines in social science have distinct methodologies and hence disciplinary\nboundaries should be preserved for a better understanding of the social phenomena.\nII. Social science as a discipline is interpretative in nature and hence do not lend itself\nto scientific inquiry.",
   "options": [
-   "Only Tis correct",
+   "Only I is correct",
    "Only I and I are correct",
    "Both I and II are correct",
    "Both I and II are incorrect"
@@ -3613,7 +3613,7 @@
   "qno": 85,
   "part": "III",
   "context": null,
-  "question": "Which of the following rubrics may be more appropriate for doing projects on the topic -\nFrench Revolution ?\n(A) Analytical Rubric\n(B) Checkist\n(C) Holistic Rubric\nOptions :",
+  "question": "Which of the following rubrics may be more appropriate for doing projects on the topic -\nFrench Revolution ?\n(A) Analytical Rubric\n(B) Checklist\n(C) Holistic Rubric\nOptions :",
   "options": [
    "Only (A)",
    "Both (A) and (B)",
@@ -3888,7 +3888,7 @@
   "qno": 98,
   "part": "IV",
   "context": "Read the following passage and answer the question that follows :\nSoapy began to shout as if he had too much to drink. His voice was as loud as he could\nmake it. He danced. He cried out.\nAnd the cop turned his back to Soapy, and said to the man standing near him, “It’s one of\nthose college boys. He won't hurt anything. We have orders to let them shout”. Soapy was quiet\nas no cop was going to touch him? He began to think of the Island as if it were as far away as a\nstar. He pulled his thin coat around him. The wind was very cold. Then he saw a man in a shop\nbuying a newspaper. The man’s umbrella stood beside the door. Soapy stepped inside the shop,\ntook the umbrella and walked away slowly. The man followed him quickly and said, “My umbrella”.\n“Oh; is it?” said Soapy, “Why don’t you call a cop ?\nI took it. “Why don’t you call a cop ? There’s one standing at the corner”,\n“1...” said the umbrella man. “... that is ... you know how these things happen ; if that’s your\numbrella. I'm very sorry. I found it this morning in a restaurant.”\n“It’s mine!” cried Soapy, with anger in his voice.\nThe umbrella man hurried away. Soapy talked to himself about cops. Because he wished to\nbe arrested, they seemed to believe that he was like a king who could do no wrong.\nAt last, Soapy came to one of the quiet streets on the side of the city. He was going home,\nalthough home was only a seat in a park.",
-  "question": "4“\ncried Soapy, with anger in his voice”. Here ‘anger’ is used as a/an :",
+  "question": "“cried Soapy, with anger in his voice”. Here ‘anger’ is used as a/an :",
   "options": [
    "adverb",
    "adjective",
@@ -3968,7 +3968,7 @@
   "question": "Which of the following statements about the poet and his shadow is not true ?",
   "options": [
    "It runs along with the poet.",
-   "Itresembles the poet.",
+   "It resembles the poet.",
    "It goes in and out just like him.",
    "It grows at the same pace as the poet."
   ],

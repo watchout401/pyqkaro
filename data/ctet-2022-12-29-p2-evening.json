@@ -1652,12 +1652,12 @@
   "qno": 64,
   "part": "II",
   "context": null,
-  "question": "Read the statements below and choose the correct option :\nS,: We will not experience any gravitational force on the surface of moon.\nS,: There is no oxygen on the surface of moon.",
+  "question": "Read the statements below and choose the correct option : S1 : We will not experience any gravitational force on the surface of moon. S2 : There is no oxygen on the surface of moon.",
   "options": [
-   "Both S, and S, are true and S, is the correct reason for S;",
-   "Both S, and S, are true but S, is not the correct reason for S,",
-   "S, is incorrect and S, is correct",
-   "Both S, and S, are incorrect"
+   "Both S1 and S2 are true and S2 is the correct reason for S1",
+   "Both S1 and S2 are true but S2 is not the correct reason for S1",
+   "S1 is incorrect and S2 is correct",
+   "Both S1 and S2 are incorrect"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2159,7 +2159,7 @@
   "context": null,
   "question": "Which of the following is incorrect ?\nSkill _____ Examples\nInference _____ * Identify conductors and insulators on the basis of experimentation.",
   "options": [
-   "_____ * Identify acids and bases using litmus paper. Classification * Identify parts of a flower. * Identify the causes of sudden thunderstorm at night. Observation * Notice different shapes of leaves. * Differentiate between sounds of different frequencies. Experimentation |* Test for presence of starch in food items. (4) _____ * Examine effect of resistance on flow of current in a circuit. Prfatad 4 8 ar a wat rete? BRT _____ Sq * yan & ova 1 areral aie areal HT Tea | (1)) fread * forena te (Wa) & sar a area SR areat Ht Tea | * Wy & anit al Wear",
+   "_____ * Identify acids and bases using litmus paper. Classification * Identify parts of a flower. * Identify the causes of sudden thunderstorm at night. Observation * Notice different shapes of leaves. * Differentiate between sounds of different frequencies. Experimentation |* Test for presence of starch in food items. (4) _____ * Examine effect of resistance on flow of current in a circuit. Prfatad 4 8 ar a wat rete? BRT _____ Sq * yan & ova 1 areral aie a real HT Tea | (1)) fread * forena te (Wa) & sar a area SR areat Ht Tea | * Wy & anit al Wear",
    "ater * of a a afecagin & spar SA HRT Ht Vea HAT * adi at fat arepfedi a ear Sar",
    "stare * fra argia at eatral 4 Fe er * ara veri a nis (zed) Ht soeafa wt ara",
    ") arr * afta Fan yore we wate & yore at is SET"
@@ -2212,12 +2212,12 @@
   "qno": 88,
   "part": "II",
   "context": null,
-  "question": "Read the statements given below and choose the correct option :\nS,: A teacher should teach the concepts from the very basics assuming students know nothing.\nS,: Students intuitive ideas are always misconceptions.",
+  "question": "Read the statements given below and choose the correct option : S1 : A teacher should teach the concepts from the very basics assuming students know nothing. S2 : Students intuitive ideas are always misconceptions.",
   "options": [
-   "Both S, and S, are correct and S, is the correct explanation for S,",
-   "Both S, and S, are correct but S, is not the correct explanation for S,",
-   "Sy is correct but S, is incorrect",
-   "Both S, and S, are incorrect"
+   "Both S1 and S2 are correct and S2 is the correct explanation for S1",
+   "Both S1 and S2 are correct but S2 is not the correct explanation for S1",
+   "S1 is correct but S2 is incorrect",
+   "Both S1 and S2 are incorrect"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -2558,7 +2558,7 @@
   "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.\nA Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End",
   "question": "In line 9, ‘Him’ refers to",
   "options": [
-   "acitizen of paradise",
+   "a citizen of paradise",
    "the sun",
    "a friend who has died",
    "christ"
@@ -2660,7 +2660,7 @@
   "qno": 105,
   "part": "IV",
   "context": "Read the poem carefully and answer the question that follow by choosing the most\nappropriate option from the ones given.\nA Coffin- is a small Domain\nYet able to contain\nA citizen of paradise\nIn its diminished place\nA Grave - is a restricted Breadth\nYet ampler than the Sun\nAnd all the seas he populates\nAnd Lands He looks upon\nTo Him who on its small Repose\nBestows a single Friend\nCircumference without Relief\nor estimate - or End",
-  "question": "Which of thefollowing lines shows that the speaker is alluding to God ?\n(A) A citizen of paradise\n(B) To Him who on its small Repose\n(C) Bestows a single friend",
+  "question": "Which of the following lines shows that the speaker is alluding to God ?\n(A) A citizen of paradise\n(B) To Him who on its small Repose\n(C) Bestows a single friend",
   "options": [
    "only (A)",
    "Both (A) and (C)",
@@ -2735,7 +2735,7 @@
   "qno": 108,
   "part": "IV",
   "context": null,
-  "question": "The smallest unit of sound that distinguishes on word from another in a particular language\nis _____ 4",
+  "question": "The smallest unit of sound that distinguishes one word from another in a particular language is _____",
   "options": [
    "Phoneme",
    "Morpheme",

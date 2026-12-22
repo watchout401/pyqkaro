@@ -236,7 +236,7 @@
   "context": null,
   "question": "Intelligence Quotient (IQ) tests are often critiqued for",
   "options": [
-   "their ability to measure a broad range of skills",
+   "their ability to measure abroad range of skills",
    "having an implicit western culture bias",
    "considering social influence on intelligence",
    "overestimating the influence of emotions of cognition"
@@ -1636,7 +1636,7 @@
    "Karnam Malleswari",
    "Sunita Williams",
    "Suryamani",
-   "Bacchhendri Pal"
+   "Bachendri Pal"
   ],
   "flags": [],
   "section": "Environmental Studies",
@@ -1661,7 +1661,7 @@
    "A only",
    "A, C and D",
    "A, B and C",
-   "A and"
+   "A and C"
   ],
   "flags": [],
   "section": "Environmental Studies",
@@ -1919,7 +1919,7 @@
    "A, B and C",
    "B, CandD",
    "A, B and D",
-   "A, Cand D"
+   "A, C and D"
   ],
   "flags": [],
   "section": "Environmental Studies",
@@ -2351,10 +2351,10 @@
   "context": "Directions : Read the passage given below and answer the questions that follow by selecting\nthe correct / most appropriate options.\n1. Mankind’s relationship with nature has always been interdependent because both nurture\neach other. Despite our urge to dominate our environment through barbaric acts of destroying\necological balance, nature has always honoured this bond with man. Exhaling oxygen,\nproviding food, fodder, shelter and hope to mankind, albeit in a diminished way. We have\nruined the environment at a rapid pace in the past few decades. It took a pandemic and the\nresultant health crisis to remind us about our unpardonable acts. Many of us have for the first\ntime started thinking about the quality of air, water, the dying rivers and ponds, vanishing\ncoastal ecosystems, and in the process discovered new birds that apparently had disappeared\nlong ago.\n2. The mystery is not about these birds suddenly reappearing into our lives, but whether they\nhad gone in hiding fearing our invasion into their territory? Is the reappearance of these\nspecies an announcement of nature reclaiming itself when most of mankind is locked inside\ntheir homes? The answer is an absolute ‘Yes’.\n3. We have killed nature, uprooted forests, and squeezed the animal habitat in order to grow as\nan advanced economy. Our inner being stops getting nourishment when trees in our\nsurroundings are chopped. It happens because man and nature are deeply connected. Life is\none whole, which includes people, hills, rivers, trees, birds, and all animal life. Life, therefore, is\nnot one-dimensional. The deterioration of nature was, in fact, a reflection of our own descent\ninto misery.\n4. In ancient scriptures, trees were always considered a part of the family, but rampant\necological destruction has threatened the very fabric of our lives.\n5. The energy in our surroundings exists today not because of high-rise buildings but because\nof trees, plants and animals. It is said that when someone touches a flower or hugs a tree,\nsuddenly there is a flow of warmth, life and energy of consciousness. This communion with\nnature directly communicates with the very soul. When nature is destroyed, it is bound to affect\nour inner ecology, and without proper balance between inner and outer ecology, our spiritual\nodyssey is not possible.\n6. Nurturing the environment simply means nurturing our own soul.\nRead the following statements:\nAssertion (A) :\nWe have killed nature.",
   "question": "Reason (R):\nThe deterioration of nature is a reflection of our own descent into misery.",
   "options": [
-   "Ais correct and R is the correct reason of A.",
+   "A is correct and R is the correct reason of A.",
    "Both A and R are not correct.",
    "A is correct but R is not the correct reason for A.",
-   "Ais wrong and R is correct."
+   "A is wrong and R is correct."
   ],
   "flags": [
    "ocr-stem"

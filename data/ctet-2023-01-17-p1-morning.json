@@ -967,7 +967,7 @@
   "qno": 39,
   "part": "II",
   "context": null,
-  "question": "22 of aright angle is equal to",
+  "question": "22 of a right angle is equal to",
   "options": [
    "180°",
    "200°",
@@ -1227,7 +1227,7 @@
   "question": "Individuals are assessed by comparing their performance or score against their own previous\nperformance or score in",
   "options": [
    "Benchmark Assessment",
-   "lpsative Assessment",
+   "Ipsative Assessment",
    "Criterion-Referenced Assessment",
    "Norm-Referenced Assessment"
   ],
@@ -1457,7 +1457,7 @@
   "qno": 58,
   "part": "II",
   "context": null,
-  "question": "A primary grade mathematics teacher distributes various circular cut-outs, rectangular strips to\ndifferent groups of students in her class. She then asks them to use the material and solve the\nfollowing question :\n“Sum of which fractions would make $ ev\nSuch questions :",
+  "question": "A primary grade mathematics teacher distributes various circular cut-outs, rectangular strips to different groups of students in her class. She then asks them to use the material and solve the following question : “Sum of which fractions would make 1/2 ?” Such questions :",
   "options": [
    "should be discouraged as it leads development of misconceptions related to fractions",
    "are too difficult for children to solve at this level",
@@ -1532,7 +1532,7 @@
   "qno": 61,
   "part": "III",
   "context": null,
-  "question": "DA person boarded a train on 6\" September, 2022 at Anmedabad for Thiruvananthapuram. The\ntrain departed at 11:30 hours from Ahmedabad and reached Thiruvananthapuram at 3:00\nhours on 8\" September, 2022. If the distance covered by the train is 2277 kilometres, the\naverage speed of the train is",
+  "question": "DA person boarded a train on 6th September, 2022 at Anmedabad for Thiruvananthapuram. The\ntrain departed at 11:30 hours from Ahmedabad and reached Thiruvananthapuram at 3:00\nhours on 8th September, 2022. If the distance covered by the train is 2277 kilometres, the\naverage speed of the train is",
   "options": [
    ".60-5 km/h",
    "57°9 km/h",
@@ -1920,7 +1920,7 @@
    "A andB",
    "AandE",
    "B and C",
-   "BandD"
+   "B and D"
   ],
   "flags": [
    "ocr-stem",
@@ -2172,9 +2172,9 @@
   "context": null,
   "question": "Which of the following are the process skills of Environmental Studies ?\nA. Enlisting facts\nB. Questioning\nC. Hypothesizing\nD. Experimenting\n—E. Reaching final conclusion\nF. Dialogue\nG. Changing conclusion based on observation\nH. Analysis of data",
   "options": [
-   "B, D, F, Gand H",
-   "A, B, C, Dand E",
-   "A, C, D, FandG",
+   "B, D, F, G and H",
+   "A, B, C, D and E",
+   "A, C, D, F and G",
    "A, D, E, F and H"
   ],
   "flags": [],

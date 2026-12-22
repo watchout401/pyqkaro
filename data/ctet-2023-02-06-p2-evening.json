@@ -1379,7 +1379,7 @@
   "context": null,
   "question": "Mrs. Madhu presents the following question to the class : Which of the two numbers can be added\nto make 54 ? Her question is :",
   "options": [
-   "Acclosed-ended question to check the skill of addition",
+   "A closed-ended question to check the skill of addition",
    "An ill-framed question to confuse the students",
    "An open-ended question to promote mathematical thinking",
    "Not according to the psychological theories of learning"
@@ -1684,12 +1684,12 @@
   "qno": 65,
   "part": "II",
   "context": null,
-  "question": "Reaction Ry; - Quick lime reacts with water to produce slaked lime.\nReaction R, - Slaked lime reacts with carbon dioxide to produce limestone.\nWhich of the following is true in respect of Ry & R, ?\nRy _____ R,",
+  "question": "Reaction R1 - Quick lime reacts with water to produce slaked lime. Reaction R2 - Slaked lime reacts with carbon dioxide to produce limestone. Which of the following is true in respect of R1 & R2 ?",
   "options": [
-   "Combination reaction _____ Combination reaction",
-   "Displacement reaction _____ Combination reaction",
-   "Decomposition reaction _____ Combination reaction",
-   "Combination reaction _____ Displacement reaction"
+   "R1 : Combination reaction; R2 : Combination reaction",
+   "R1 : Displacement reaction; R2 : Combination reaction",
+   "R1 : Decomposition reaction; R2 : Combination reaction",
+   "R1 : Combination reaction; R2 : Displacement reaction"
   ],
   "flags": [],
   "section": "Mathematics & Science",
@@ -1942,7 +1942,7 @@
   "question": "Which of the following is true regarding pollination ?",
   "options": [
    "It involves transfer of pollen from anther to ovule",
-   "Itinvolves transfer of pollen from anther to ovary",
+   "It involves transfer of pollen from anther to ovary",
    "It involves transfer of pollen from anther to stigma",
    "It involves transfer of pollen from stigma to anther"
   ],
@@ -1964,7 +1964,7 @@
   "qno": 76,
   "part": "II",
   "context": null,
-  "question": "Step A: Few drops of sulphuric acid are added to a copper sulphate powder and a small amount\nof hot water.\nStepB: On cooling the above, blue coloured crystals are separated.",
+  "question": "Step A: Few drops of sulphuric acid are added to a copper sulphate powder and a small amount\nof hot water.\nStep B: On cooling the above, blue coloured crystals are separated.",
   "options": [
    "Step A is a physical change and Step B is a physical change",
    "Step A is a physical change and Step B is a chemical change",
@@ -3165,7 +3165,7 @@
   "qno": 63,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements about putting out system :\n(A) It is prevalent in most of the big industries in India.\n(B) Inthis system merchant supplies the raw material and receives the finished product.\n(C) In this system craftsman mostly work at their home or at workshop.\nChoose the correct option :",
+  "question": "Consider the following statements about putting out system :\n(A) It is prevalent in most of the big industries in India.\n(B) In this system merchant supplies the raw material and receives the finished product.\n(C) In this system craftsman mostly work at their home or at workshop.\nChoose the correct option :",
   "options": [
    "Only (B) is true",
    "Both (A) and (B) are true",
@@ -3959,8 +3959,8 @@
   "options": [
    "an adjective",
    "an adverb",
-   "anoun",
-   "averb"
+   "a noun",
+   "a verb"
   ],
   "flags": [
    "needs-visual",
@@ -4244,7 +4244,7 @@
   "qno": 107,
   "part": "IV",
   "context": null,
-  "question": "x _____ a\n) _____ is how sounds are combined.",
+  "question": "_____ is how sounds are combined.",
   "options": [
    "Phonology",
    "Morphology",

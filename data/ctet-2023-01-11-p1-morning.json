@@ -86,7 +86,7 @@
   "context": null,
   "question": "In accordance with Jean Piaget's theory of Cognitive Development, at what stage can children\n‘mentally do reverse thinking’ ?",
   "options": [
-   "Sensimotor",
+   "Sensorimotor",
    "Preoperational",
    "Concrete operational",
    "Formal operational"
@@ -486,7 +486,7 @@
   "qno": 20,
   "part": "I",
   "context": null,
-  "question": "Akey characteristic of ‘Giftedness’ is",
+  "question": "A key characteristic of ‘Giftedness’ is",
   "options": [
    "High levels of intellectual ability",
    "Lack of creativity",
@@ -1196,7 +1196,7 @@
   "qno": 48,
   "part": "II",
   "context": null,
-  "question": "According to National Curriculum Framework, 2005, which of the following mathematical skills\nare notinvolved in visual learning ?",
+  "question": "According to National Curriculum Framework, 2005, which of the following mathematical skills\nare not involved in visual learning ?",
   "options": [
    "Data handling",
    "Representation",
@@ -1527,8 +1527,8 @@
   "options": [
    "Sugar into alcohol",
    "Yeast into alcohol",
-   "Sugar into COz",
-   "Yeast into CO,"
+   "Sugar into CO₂",
+   "Yeast into CO₂"
   ],
   "flags": [],
   "section": "Environmental Studies",
@@ -1623,7 +1623,7 @@
   "qno": 65,
   "part": "III",
   "context": null,
-  "question": "A person boarded an express train on 5\" September, 2022 at Bhiwandi Road Railway Station\nfor Nagercoil. The train departed at 21:15 hours from Bhiwandi Road and reached Nagercoil at\n04:45 hours on 7\" September, 2022. If the distance covered by the train is 1877 kilometres, the\naverage speed of the train is",
+  "question": "A person boarded an express train on 5th September, 2022 at Bhiwandi Road Railway Station\nfor Nagercoil. The train departed at 21:15 hours from Bhiwandi Road and reached Nagercoil at\n04:45 hours on 7th September, 2022. If the distance covered by the train is 1877 kilometres, the\naverage speed of the train is",
   "options": [
    "60-5 km/h",
    "59°9 km/h",
@@ -1854,7 +1854,7 @@
   "qno": 74,
   "part": "III",
   "context": null,
-  "question": "In acultural festival, Shruti wore a traditional saree/dress of Maharashtra known as",
+  "question": "In a cultural festival, Shruti wore a traditional saree/dress of Maharashtra known as",
   "options": [
    "Banarasi",
    "Nauvari",
@@ -2165,7 +2165,7 @@
    "A, Band C",
    "A,C andD",
    "B, C andD",
-   "A, BandD"
+   "A, B and D"
   ],
   "flags": [
    "ocr-options"
@@ -2239,9 +2239,9 @@
   "qno": 89,
   "part": "III",
   "context": null,
-  "question": "During the transaction of class Ill topic on ‘Water’ students shared instances of people being\ntefused to drink water from common resources like wells, ponds, etc. How would you deal with\nsuch a situation ?\nA. Ask students to not get distracted and focus on the topic.\nB. Ask students to not share such situations in class.\nC. Ask them to share experiences and emphasise the values of\nequality.\nD. Ask them to share experiences and write an essay on ‘water\nconservation’",
+  "question": "During the transaction of class III topic on ‘Water’ students shared instances of people being\ntefused to drink water from common resources like wells, ponds, etc. How would you deal with\nsuch a situation ?\nA. Ask students to not get distracted and focus on the topic.\nB. Ask students to not share such situations in class.\nC. Ask them to share experiences and emphasise the values of\nequality.\nD. Ask them to share experiences and write an essay on ‘water\nconservation’",
   "options": [
-   "BandC",
+   "B and C",
    "A, Band D",
    "A,C andD",
    "Only D"
@@ -2982,7 +2982,7 @@
   "qno": 118,
   "part": "IV",
   "context": null,
-  "question": "Which one of the following is mot advocated as an element for assessment in a poem?",
+  "question": "Which one of the following is not advocated as an element for assessment in a poem?",
   "options": [
    "Grammar",
    "Vocabulary",
