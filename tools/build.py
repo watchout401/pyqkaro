@@ -337,7 +337,6 @@ def qblock(q, n, up, show_link=True, lang="en", no=None):
 <div class="qtext">{para(q['question'])}</div>
 <ol class="opts">{opts}</ol>
 <div class="result" hidden></div>
-<div class="qfoot"><button class="reveal">Show answer</button></div>
 <div class="answer" hidden>Correct answer: <b>Option {' or '.join(str(a) for a in q['answer'])}</b>{multi}
 <p class="keysrc">Source: CBSE final answer key{', also verified by an independent solve' if q['status'] == 'verified' else ''}.</p>{expl}</div>
 </article>"""
@@ -369,7 +368,7 @@ def qblock_hi(q, n, up, show_link=True, no=None):
 <div class="qtext">{para(h['question'])}</div>
 <ol class="opts">{opts}</ol>
 <div class="result" hidden></div>
-<div class="qfoot"><button class="reveal">उत्तर देखें</button> <a class="enlink" href="{up}ctet/q/{qslug(q)}/" lang="en">English</a></div>
+<div class="qfoot"><a class="enlink" href="{up}ctet/q/{qslug(q)}/" lang="en">English</a></div>
 <div class="answer" hidden>सही उत्तर: <b>विकल्प {' या '.join(str(a) for a in q['answer'])}</b>{multi}
 <p class="keysrc">स्रोत: CBSE की अंतिम उत्तर कुंजी।</p>{expl}</div>
 </article>"""

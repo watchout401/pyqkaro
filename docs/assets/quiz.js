@@ -10,10 +10,10 @@
   // Answer stats server (Cloudflare Worker). Empty = feature off. Page works the same if it is down.
   var STATS = 'https://pyqkaro-stats.pyqkaro.workers.dev', MIN_VOTES = 20;
 
-  function mark(q, chosen, silent) {
+  function mark(q, chosen) {
     var ans = q.getAttribute('data-ans').split(',');
     var ok = ans.indexOf(String(chosen)) > -1;
-    q.classList.add('done');
+    q.classList.add('done'); q.setAttribute('data-chosen', chosen);
     q.querySelectorAll('.opt').forEach(function (o) {
       var n = o.getAttribute('data-n');
       if (ans.indexOf(n) > -1) o.classList.add('right');
@@ -23,7 +23,6 @@
     res.hidden = false; res.className = 'result ' + (ok ? 'r' : 'w');
     res.textContent = HI ? (ok ? 'सही उत्तर!' : 'गलत। सही उत्तर विकल्प ' + ans.join(' या ') + ' है।')
       : (ok ? 'Correct!' : 'Not quite. The correct answer is option ' + ans.join(' or ') + '.');
-    q.querySelector('.reveal').hidden = true;
     var a = q.querySelector('.answer'); if (a) a.hidden = false; // show correct answer + explanation after any attempt
     var p = document.querySelector('.pgrid a[data-p="' + q.getAttribute('data-n') + '"]');
     if (p) p.className = ok ? 'r' : 'w';
@@ -46,23 +45,26 @@
 
   document.querySelectorAll('.q').forEach(function (q) {
     var id = q.getAttribute('data-id');
-    if (att[id]) mark(q, att[id], true);
+    // Restore an earlier answer only in the place it was given, so one tap never opens answers
+    // elsewhere (the same question also sits on subject, paper, single and Hindi pages).
+    // att[id] = latest choice anywhere; att[place + '|' + id] = the choice made here.
+    var set = layout && layout.getAttribute('data-set'), here = (set || location.pathname) + '|' + id;
+    var old = att[here] || (set && load('pk_set_' + set, {}).hasOwnProperty(id) && att[id]);
+    if (old) mark(q, old);
     q.querySelectorAll('.opt').forEach(function (b) {
       b.addEventListener('click', function () {
         if (q.classList.contains('done')) return;
         var n = b.getAttribute('data-n');
         var ok = mark(q, n);
-        att[id] = n; save('pk_att', att);
-        vote(q, id, n);
+        var first = !att[id];  // count one vote per question, however many pages it is answered on
+        att[id] = att[here] = n; save('pk_att', att);
+        if (first) vote(q, id, n); else loadStats([q]);
         if (layout) {
           var key = 'pk_set_' + layout.getAttribute('data-set'), s = load(key, {});
           s[id] = ok ? 1 : 0; save(key, s); score();
         }
         remember(q);
       });
-    });
-    q.querySelector('.reveal').addEventListener('click', function (e) {
-      q.querySelector('.answer').hidden = false; e.target.hidden = true; remember(q);
     });
     var star = q.querySelector('.star');
     function paint() {
@@ -197,13 +199,12 @@
     api('/vote', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: id, o: parseInt(n, 10) }) })
       .then(function (d) { showStats(q, d.c, parseInt(n, 10)); }).catch(function () {});
   }
-  function loadStats() {
-    var qs = [];
-    document.querySelectorAll('.q.done').forEach(function (q) { var id = q.getAttribute('data-id'); if (att[id]) qs.push(q); });
+  function loadStats(only) {
+    var qs = only || [].slice.call(document.querySelectorAll('.q.done'));
     for (var i = 0; i < qs.length; i += 30) (function (part) {
       api('/stats?ids=' + part.map(function (q) { return encodeURIComponent(q.getAttribute('data-id')); }).join(','))
         .then(function (d) {
-          part.forEach(function (q) { var id = q.getAttribute('data-id'); showStats(q, d[id], parseInt(att[id], 10)); });
+          part.forEach(function (q) { var id = q.getAttribute('data-id'); showStats(q, d[id], parseInt(q.getAttribute('data-chosen'), 10)); });
         }).catch(function () {});
     })(qs.slice(i, i + 30));
   }
