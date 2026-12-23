@@ -92,6 +92,7 @@ main>.search{margin:0 0 18px;max-width:none}
 .pager{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0}
 .pbtn{padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:#fff;text-decoration:none;font-weight:600}
 .pbtn.pri{background:var(--brand);color:#fff;border-color:var(--brand)}.pbtn.off{color:#b8bccb}
+.nextq{display:block;text-align:center;margin:18px 0 0}
 .palette{position:sticky;top:72px}
 .pbox{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px}
 .pbox h3{margin:0 0 10px;font-size:16px}.pbox .muted{font-size:13px;margin:12px 0 6px}

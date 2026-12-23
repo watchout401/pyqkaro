@@ -132,7 +132,7 @@ def para(t):
     lines = [l.strip() for l in (t or "").split("\n") if l.strip()]
     out = []
     for l in lines:
-        starts_item = re.match(r"^(\(?[ivxA-E]{1,4}[\).:]|[A-E]\s*:|[A-Z][a-z]+ \(?[A-Z]\)? ?:|Assertion|Reason|Statement|Step|Situation|Column|S[₁₂₃]|A[₁₂₃]|\d+\.)", l)
+        starts_item = re.match(r"^(\(?[ivxA-E]{1,4}[\).:]|[A-E]\s*:|[A-Z][a-z]+ \(?(?:[A-Z]|[IVX]{2,4})\)? ?:|Which of the following|Assertion|Reason|Statement|Step|Situation|Column|S[₁₂₃]|A[₁₂₃]|\d+\.)", l)
         if out and not starts_item and not out[-1].endswith((":", "?")):
             out[-1] += " " + l
         else:
@@ -175,8 +175,23 @@ def qslug(q):
     return f"ctet-{q['date']}-{PAPERS[q['paper']]['slug']}{sec}-q{q['qno']}"
 
 
+def held(session, d):
+    """Date for headings. Some exams were held in a later month than the session they belong to
+    (Feb 2026 session on 1 March 2026, Dec 2022 session in January and February 2023): name both."""
+    if fdate(d, "%b %Y") == session:
+        return fdate(d, "%d %B %Y")
+    return f"{session} session, held {fdate(d, '%d %B %Y')}"
+
+
+def held_hi(session, d):
+    if fdate(d, "%b %Y") == session:
+        return fdate_hi(d)
+    mon = MONTH_HI[[date(2000, m, 1).strftime("%b") for m in range(1, 13)].index(session[:3])]
+    return f"{mon} {session[4:]} सत्र, परीक्षा {fdate_hi(d)}"
+
+
 def exam_label(q):
-    return f"CTET {fdate(q['date'])}" + (f" {q['set']}" if q["set"] in ("Morning", "Evening") else "")
+    return f"CTET {held(q['session'], q['date']) if fdate(q['date'], '%b %Y') != q['session'] else fdate(q['date'])}" + (f" {q['set']}" if q["set"] in ("Morning", "Evening") else "")
 
 
 # ---------------------------------------------------------------- page shell
@@ -298,9 +313,10 @@ FOOT_HI = ('<div class="fcols"><div><b>PYQ<span>Karo</span></b><p>CTET के �
 
 
 # ---------------------------------------------------------------- quiz pages
-def qblock(q, n, up, show_link=True, lang="en"):
+def qblock(q, n, up, show_link=True, lang="en", no=None):
+    no = no or n  # number shown on the card; n is the position used for anchors
     if lang == "hi":
-        return qblock_hi(q, n, up, show_link)
+        return qblock_hi(q, n, up, show_link, no)
     opts = "".join(
         f'<li><button class="opt" data-n="{k + 1}"><b>{k + 1}</b><span>{esc(o)}</span></button></li>'
         for k, o in enumerate(q["options"]))
@@ -313,10 +329,10 @@ def qblock(q, n, up, show_link=True, lang="en"):
     if qslug(q) in DOUBTS:
         multi += '<p class="note">Our own check does not fully agree with CBSE\'s key here. We show the official answer; this question is under review.</p>'
     qurl = f"{up}ctet/q/{qslug(q)}/"
-    label = f'<a href="{qurl}">Q{n}</a>' if show_link else f"Q{n}"
+    label = f'<a href="{qurl}">Q{no}</a>' if show_link else f"Q{no}"
     src = f"{exam_label(q)} · {PAPERS[q['paper']]['short']} Q{q['qno']}"
     snippet = re.sub(r"\s+", " ", q["question"])[:110]
-    return f"""<article class="q" id="q{n}" data-n="{n}" data-id="{qslug(q)}" data-ans="{ans}" data-url="{BASE_PATH}ctet/q/{qslug(q)}/" data-src="{esc(src)}" data-t="{esc(snippet)}">
+    return f"""<article class="q" id="q{n}" data-n="{n}" data-no="{no}" data-id="{qslug(q)}" data-ans="{ans}" data-url="{BASE_PATH}ctet/q/{qslug(q)}/" data-src="{esc(src)}" data-t="{esc(snippet)}">
 <div class="qhead"><span class="qno">{label}</span><span class="chip">{esc(src)}</span><span class="chip sub">{esc(SUBJECTS[subject_of(q)][1])}</span>{badge}<button class="star" title="Bookmark" aria-label="Bookmark">☆</button></div>
 <div class="qtext">{para(q['question'])}</div>
 <ol class="opts">{opts}</ol>
@@ -328,10 +344,11 @@ def qblock(q, n, up, show_link=True, lang="en"):
 
 
 def exam_label_hi(q):
-    return f"CTET {fdate_hi(q['date'])}" + (f" {SHIFT_HI[q['set']]}" if q["set"] in SHIFT_HI else "")
+    return f"CTET {held_hi(q['session'], q['date'])}" + (f" {SHIFT_HI[q['set']]}" if q["set"] in SHIFT_HI else "")
 
 
-def qblock_hi(q, n, up, show_link=True):
+def qblock_hi(q, n, up, show_link=True, no=None):
+    no = no or n
     h = HIQ[qslug(q)]
     opts = "".join(f'<li><button class="opt" data-n="{k + 1}"><b>{k + 1}</b><span>{esc(o)}</span></button></li>' for k, o in enumerate(h["options"]))
     ans = ",".join(str(a) for a in q["answer"])
@@ -344,10 +361,10 @@ def qblock_hi(q, n, up, show_link=True):
     if qslug(q) in DOUBTS:
         multi += '<p class="note">हमारी जाँच CBSE की उत्तर कुंजी से पूरी तरह सहमत नहीं है। यहाँ आधिकारिक उत्तर दिखाया गया है; यह प्रश्न समीक्षा में है।</p>'
     qurl = f"{up}hi/q/{qslug(q)}/"
-    label = f'<a href="{qurl}">प्र.{n}</a>' if show_link else f"प्र.{n}"
+    label = f'<a href="{qurl}">प्र.{no}</a>' if show_link else f"प्र.{no}"
     src = f"{exam_label_hi(q)} · {PAPER_HI[q['paper']]} प्र.{q['qno']}"
     snippet = re.sub(r"\s+", " ", h["question"])[:110]
-    return f"""<article class="q" id="q{n}" data-n="{n}" data-id="{qslug(q)}" data-ans="{ans}" data-url="{BASE_PATH}hi/q/{qslug(q)}/" data-src="{esc(src)}" data-t="{esc(snippet)}">
+    return f"""<article class="q" id="q{n}" data-n="{n}" data-no="{no}" data-id="{qslug(q)}" data-ans="{ans}" data-url="{BASE_PATH}hi/q/{qslug(q)}/" data-src="{esc(src)}" data-t="{esc(snippet)}">
 <div class="qhead"><span class="qno">{label}</span><span class="chip">{esc(src)}</span><span class="chip sub">{esc(SUBJ_HI[subject_of(q)])}</span><button class="star" title="बुकमार्क" aria-label="बुकमार्क">☆</button></div>
 <div class="qtext">{para(h['question'])}</div>
 <ol class="opts">{opts}</ol>
@@ -358,13 +375,32 @@ def qblock_hi(q, n, up, show_link=True):
 </article>"""
 
 
+def next_btn(q, prefix, label):
+    """Button to the next question of the same paper; empty on the paper's last question."""
+    return f'<a class="pbtn pri nextq" rel="next" href="{prefix}{qslug(q)}/">{label} →</a>' if q else ""
+
+
 def page_path(base, p):
     return base + ("" if p == 1 else f"page-{p}/")
 
 
-def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra_ld=(), lang="en", alts=None):
+def span(nums):
+    """'1–25', or '85–90, 31–49' where Paper 2 starts its second stream and the numbers go back to 31."""
+    runs = [[nums[0], nums[0]]]
+    for x in nums[1:]:
+        if x > runs[-1][1]:
+            runs[-1][1] = x
+        else:
+            runs.append([x, x])
+    return ", ".join(f"{a}–{b}" for a, b in runs)
+
+
+def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra_ld=(), lang="en", alts=None, real_no=False):
     """Write a paginated quiz for questions qs under directory base (e.g. 'ctet/paper-1/mathematics/').
-    Returns {qid: (page_path, n)} so single-question pages can link back."""
+    Returns {qid: (page_path, n)} so single-question pages can link back.
+    real_no: show each question's number in the exam booklet instead of its position in the set
+    (the #q anchors stay positions, because Paper 2 uses Q31-90 twice)."""
+    no = [q["qno"] if real_no else i + 1 for i, q in enumerate(qs)]
     pages = max(1, -(-len(qs) // PER_PAGE))
     where = {}
     written = []
@@ -380,26 +416,29 @@ def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra
             if q["context"] and q["context"] != last_ctx:
                 blocks.append(passage(q["context"]))
             last_ctx = q["context"]
-            blocks.append(qblock(q, n, up, lang=lang))
-        palette = "".join(f'<a href="#q{first + i}" data-p="{first + i}">{first + i}</a>' for i in range(len(chunk)))
+            blocks.append(qblock(q, n, up, lang=lang, no=no[n - 1]))
+        palette = "".join(f'<a href="#q{first + i}" data-p="{first + i}">{no[first + i - 1]}</a>' for i in range(len(chunk)))
         ranges = "".join(
-            f'<a class="{"cur" if k == p else ""}" href="{up}{page_path(base, k)}">{(k - 1) * PER_PAGE + 1}–{min(k * PER_PAGE, len(qs))}</a>'
+            f'<a class="{"cur" if k == p else ""}" href="{up}{page_path(base, k)}">{span(no[(k - 1) * PER_PAGE: k * PER_PAGE])}</a>'
             for k in range(1, pages + 1))
         T = UI_HI if lang == "hi" else UI_EN
         prev_l = f'<a class="pbtn" rel="prev" href="{up}{page_path(base, p - 1)}">{T["prev"]}</a>' if p > 1 else f'<span class="pbtn off">{T["prev"]}</span>'
         next_l = f'<a class="pbtn pri" rel="next" href="{up}{page_path(base, p + 1)}">{T["next"]}</a>' if p < pages else f'<span class="pbtn off">{T["next"]}</span>'
+        count = (f'{T["qs"]} {span(no[first - 1: first - 1 + len(chunk)])} · {T["total"].format(len(qs))}' if real_no
+                 else f'{T["qs"]} {first}–{first + len(chunk) - 1} / {len(qs)}')
+        nos = f' data-nos="{",".join(map(str, no))}"' if real_no else ""
         ptitle = title if p == 1 else f"{title} – {T['page']} {p}"
         body = f"""<div class="quizlayout" data-set="{esc(set_id)}" data-total="{len(qs)}" data-title="{esc(h1)}" data-page="{p}">
 <div class="qmain">
 <div class="qtop"><h1>{esc(h1 if p == 1 else f"{h1} – {T['page']} {p}")}</h1>
-<p class="meta">{T["qs"]} {first}–{first + len(chunk) - 1} / {len(qs)} · <span class="setscore">{T["score"]}: 0 / 0</span></p>
+<p class="meta">{count} · <span class="setscore">{T["score"]}: 0 / 0</span></p>
 <div class="bar"><i style="width:{round(100 * (first + len(chunk) - 1) / len(qs))}%"></i></div></div>
 {intro if p == 1 else ''}
 {''.join(blocks)}
 <nav class="pager">{prev_l}<span>{T["page"]} {p} / {pages}</span>{next_l}</nav>
 </div>
 <aside class="palette"><div class="pbox"><h3>{T["palette"]}</h3>
-<form class="jump"><input type="number" min="1" max="{len(qs)}" placeholder="{T["jump"]} (1–{len(qs)})" aria-label="{T["jump"]}"><button>{T["go"]}</button></form>
+<form class="jump"{nos}><input type="number" min="1" max="{max(no)}" placeholder="{T["jump"]} (1–{max(no)})" aria-label="{T["jump"]}"><button>{T["go"]}</button></form>
 <p class="muted">{T["onpage"]}</p><div class="pgrid">{palette}</div>
 <p class="legend"><i class="lr"></i>{T["right"]} <i class="lw"></i>{T["wrong"]} <i class="lb"></i>{T["bm"]}</p>
 <p class="muted">{T["allpages"]}</p><div class="rgrid">{ranges}</div></div></aside>
@@ -416,9 +455,9 @@ def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra
 
 
 UI_EN = {"prev": "← Previous", "next": "Next page →", "page": "Page", "qs": "Questions", "score": "Score", "palette": "Question palette",
-         "jump": "Jump to Q", "go": "Go", "onpage": "On this page", "right": "Correct", "wrong": "Wrong", "bm": "Bookmarked", "allpages": "All pages"}
+         "jump": "Jump to Q", "total": "{} in this paper", "go": "Go", "onpage": "On this page", "right": "Correct", "wrong": "Wrong", "bm": "Bookmarked", "allpages": "All pages"}
 UI_HI = {"prev": "← पिछला", "next": "अगला पेज →", "page": "पेज", "qs": "प्रश्न", "score": "स्कोर", "palette": "प्रश्न सूची",
-         "jump": "प्रश्न पर जाएँ", "go": "जाएँ", "onpage": "इस पेज पर", "right": "सही", "wrong": "गलत", "bm": "बुकमार्क", "allpages": "सभी पेज"}
+         "jump": "प्रश्न पर जाएँ", "total": "इस पेपर में {}", "go": "जाएँ", "onpage": "इस पेज पर", "right": "सही", "wrong": "गलत", "bm": "बुकमार्क", "allpages": "सभी पेज"}
 
 
 def faq_html(faqs):
@@ -529,13 +568,14 @@ def build_hindi(live, partorder):
     groups = {}
     for q in hq:
         groups.setdefault((q["session"], q["date"], q["paper"], q["set"]), []).append(q)
+    next_of = {}  # question -> the one after it in the same paper
     where_y, cards = {}, {"P1": [], "P2": []}
     for (session, d, paper, setc), qs in sorted(groups.items(), key=lambda kv: (kv[0][1], kv[0][2]), reverse=True):
         qs.sort(key=lambda q: (partorder[q["part"]], q["qno"]))
         pslug = f"{d}-{PAPERS[paper]['slug']}"
         base = f"hi/ctet/{pslug}/"
         sh = f", {SHIFT_HI[setc]}" if setc in SHIFT_HI else ""
-        h1 = f"CTET {PAPER_HI[paper]} प्रश्न पत्र हिंदी में ({fdate_hi(d)}{sh})"
+        h1 = f"CTET {PAPER_HI[paper]} प्रश्न पत्र हिंदी में ({held_hi(session, d)}{sh})"
         title = f"CTET {fdate_hi(d)} {PAPER_HI[paper]} प्रश्न पत्र हिंदी में, उत्तर कुंजी सहित"
         desc = f"CTET {fdate_hi(d)}{sh} {PAPER_HI[paper]} के {len(qs)} प्रश्न हिंदी में हल करें, CBSE की आधिकारिक उत्तर कुंजी के साथ। मुफ़्त, बिना लॉगिन।"
         subj = sorted({subject_of(q) for q in qs}, key=lambda k: list(SUBJECTS).index(k))
@@ -544,7 +584,9 @@ def build_hindi(live, partorder):
         crumbs = crumbs0 + [(f"{fdate_hi(d)} {PAPER_HI[paper]}", base)]
         OGIMG[base] = f"og-{PAPERS[paper]['slug']}.png"
         w, written = quiz_set("hi-" + pslug, base, h1, title, desc, crumbs, qs, intro=intro, lang="hi",
-                              alts=[("hi", base), ("en", f"ctet/{pslug}/"), ("x-default", f"ctet/{pslug}/")])
+                              alts=[("hi", base), ("en", f"ctet/{pslug}/"), ("x-default", f"ctet/{pslug}/")], real_no=True)
+        for a, b in zip(qs, qs[1:]):
+            next_of[qslug(a)] = b
         where_y.update(w); urls += written
         cards[paper].append((d, setc, base, len(qs)))
     # subject-wise
@@ -585,10 +627,11 @@ def build_hindi(live, partorder):
                           "acceptedAnswer": [{"@type": "Answer", "text": h["options"][a - 1]} for a in q["answer"]]}}
         if EXPL_HI.get(sid):
             ld["hasPart"]["acceptedAnswer"][0]["answerExplanation"] = {"@type": "Comment", "text": EXPL_HI[sid]}
-        body = f"""<h1 class="qh">CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्रश्न {q['qno']} ({esc(SUBJ_HI[subject_of(q)])})</h1>
+        body = f"""<h1 class="qh">CTET {held_hi(q['session'], q['date'])}{',' if 'सत्र' in held_hi(q['session'], q['date']) else ''} {PAPER_HI[q['paper']]} प्रश्न {q['qno']} ({esc(SUBJ_HI[subject_of(q)])})</h1>
 <div class="single">{qblock(q, q['qno'], up, show_link=False, lang="hi")}</div>
-<nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">पूरा पेपर</a><a class="pbtn pri" href="{up}{spath}">{esc(SUBJ_HI[subject_of(q)])} के और प्रश्न</a></nav>
-<p class="src">स्रोत: CBSE CTET {fdate_hi(q['date'])}, {PAPER_HI[q['paper']]}{', ' + SHIFT_HI[q['set']] if q['set'] in SHIFT_HI else ''}, प्रश्न {q['qno']}। उत्तर: CBSE की अंतिम उत्तर कुंजी। हिंदी पाठ आधिकारिक पेपर से OCR द्वारा लिया गया है।</p>"""
+{next_btn(next_of.get(sid), up + "hi/q/", "अगला प्रश्न")}
+<nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">पूरा पेपर</a><a class="pbtn" href="{up}{spath}">{esc(SUBJ_HI[subject_of(q)])} के और प्रश्न</a></nav>
+<p class="src">स्रोत: CBSE CTET {held_hi(q['session'], q['date'])}, {PAPER_HI[q['paper']]}{', ' + SHIFT_HI[q['set']] if q['set'] in SHIFT_HI else ''}, प्रश्न {q['qno']}। उत्तर: CBSE की अंतिम उत्तर कुंजी। हिंदी पाठ आधिकारिक पेपर से OCR द्वारा लिया गया है।</p>"""
         crumbs = crumbs0 + [(f"{fdate_hi(q['date'])} {PAPER_HI[q['paper']]}", ypath), (f"प्र.{q['qno']}", path)]
         suffix = f" – CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्र.{q['qno']}"
         title = clip(plain, max(20, 60 - len(suffix))) + suffix
@@ -683,13 +726,14 @@ def main():
     for q in live:
         groups.setdefault((q["session"], q["date"], q["paper"], q["set"]), []).append(q)
     year_where = {}
+    next_of = {}  # question -> the one after it in the same paper
     papers = []  # (paper, session, date, set, pslug, n, subjects)
     for (session, d, paper, setc), qs in sorted(groups.items(), key=lambda kv: (kv[0][1], kv[0][2]), reverse=True):
         qs.sort(key=lambda q: (partorder[q["part"]], q["qno"]))
         pslug = f"{d}-{PAPERS[paper]['slug']}"
         pname = PAPERS[paper]["short"]
         shift = f", {setc} shift" if setc in ("Morning", "Evening") else ""
-        h1 = f"CTET {session} {pname} Question Paper ({fdate(d)}{shift})"
+        h1 = f"CTET {session} {pname} Question Paper ({'' if fdate(d, '%b %Y') == session else 'held '}{fdate(d, '%d %B %Y')}{shift})"
         title = (f"CTET {session} {pname} ({fdate(d)}{shift.replace(' shift', '')}) with Answer Key" if shift
                  else f"CTET {session} {pname} Question Paper with Answer Key ({fdate(d)})")
         desc = (f"Solve all {len(qs)} questions of the CTET {session} {PAPERS[paper]['name']} paper held on {fdate(d, '%d %B %Y')}{shift}, "
@@ -706,9 +750,11 @@ def main():
         intro = f'<p class="lead">{esc(setlabel(setc))}, English version.{note} Tap an option to check your answer.</p><p class="jumps">Sections: {jumps}</p>'
         crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{pname} year wise", f"ctet/{PAPERS[paper]['slug']}/year-wise/"), (f"{session} ({fdate(d)})", f"ctet/{pslug}/")]
         alts = [("en", f"ctet/{pslug}/"), ("hi", f"hi/ctet/{pslug}/"), ("x-default", f"ctet/{pslug}/")] if pslug in hi_pslugs else None
-        where, written = quiz_set(pslug, f"ctet/{pslug}/", h1, title, desc, crumbs, qs, intro=intro, alts=alts)
+        where, written = quiz_set(pslug, f"ctet/{pslug}/", h1, title, desc, crumbs, qs, intro=intro, alts=alts, real_no=True)
         # the section links on page 1 are relative to page 1; make them work from page 1 only
         year_where.update(where)
+        for a, b in zip(qs, qs[1:]):
+            next_of[qslug(a)] = b
         urls += written
         papers.append((paper, session, d, setc, pslug, len(qs), subj))
 
@@ -772,11 +818,12 @@ def main():
                           "acceptedAnswer": [{"@type": "Answer", "text": q["options"][a - 1]} for a in q["answer"]]}}
         spath, _ = subj_where[sid]
         shiftw = f" {q['set']}" if q["set"] in ("Morning", "Evening") else ""
-        body = f"""<h1 class="qh">CTET {fdate(q['date'], '%d %B %Y')}{shiftw} {esc(pname)} Question {q['qno']} ({esc(SUBJECTS[subject_of(q)][1])})</h1>
+        body = f"""<h1 class="qh">CTET {held(session, q['date'])}{shiftw}{',' if 'held' in held(session, q['date']) else ''} {esc(pname)} Question {q['qno']} ({esc(SUBJECTS[subject_of(q)][1])})</h1>
 {passage(q['context']) if q['context'] else ''}
 <div class="single">{qblock(q, q['qno'], up, show_link=False)}</div>
-<nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">Full paper</a><a class="pbtn pri" href="{up}{spath}">More {esc(SUBJECTS[subject_of(q)][1])} PYQs</a></nav>
-<p class="src">Source: CBSE CTET {esc(session)}, {esc(PAPERS[paper]['name'])}, {esc(setlabel(q['set']))}, Q{q['qno']}. Answer: CBSE final answer key{' · explanation written by PYQ Karo' if EXPL.get(sid) else ''} · <a href="{up}about/">how we check answers</a>.</p>"""
+{next_btn(next_of.get(sid), up + "ctet/q/", "Next question")}
+<nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">Full paper</a><a class="pbtn" href="{up}{spath}">More {esc(SUBJECTS[subject_of(q)][1])} PYQs</a></nav>
+<p class="src">Source: CBSE CTET {esc(held(session, q['date']))}, {esc(PAPERS[paper]['name'])}, {esc(setlabel(q['set']))}, Q{q['qno']}. Answer: CBSE final answer key{' · explanation written by PYQ Karo' if EXPL.get(sid) else ''} · <a href="{up}about/">how we check answers</a>.</p>"""
         if sid in HIQ:
             body += f'<p class="src"><a href="{up}hi/q/{sid}/" lang="hi" hreflang="hi">यह प्रश्न हिंदी में देखें →</a></p>'
         order = subj_order[(paper, subject_of(q))]
@@ -823,7 +870,7 @@ def main():
                 extra = (f" · computer-based, {cnt} shifts" if setc in ("Morning", "Evening") else f" · {cnt} exam dates") if cnt > 1 else ""
                 out.append(f'<h2 class="yh">CTET {esc(session)}<small>{extra}</small></h2><div class="ygrid">')
             shift = f" · {setc}" if setc in ("Morning", "Evening") else ""
-            out.append(f'<a class="ycard" data-name="{esc(session.lower())} {d} {fdate(d).lower()}" href="{up}ctet/{pslug}/"><b>{fdate(d)}{shift}</b><small>{n} questions</small></a>')
+            out.append(f'<a class="ycard" data-name="{esc(session.lower())} {d} {fdate(d).lower()}" href="{up}ctet/{pslug}/"><b>{'' if fdate(d, '%b %Y') == session else 'Held '}{fdate(d)}{shift}</b><small>{n} questions</small></a>')
         out.append("</div>")
         return "".join(out)
 

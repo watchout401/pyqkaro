@@ -41,7 +41,7 @@
   function remember(q) {
     if (!layout) return;
     save('pk_last', { u: location.pathname + '#q' + q.getAttribute('data-n'), t: layout.getAttribute('data-title'),
-      n: q.getAttribute('data-n'), total: layout.getAttribute('data-total') });
+      n: q.getAttribute('data-no') });
   }
 
   document.querySelectorAll('.q').forEach(function (q) {
@@ -89,9 +89,21 @@
     if (jump) jump.addEventListener('submit', function (e) {
       e.preventDefault();
       var n = parseInt(jump.querySelector('input').value, 10), per = 25;
-      var total = parseInt(layout.getAttribute('data-total'), 10);
-      if (!n || n < 1 || n > total) return;
-      var page = Math.ceil(n / per), cur = parseInt(layout.getAttribute('data-page'), 10);
+      var total = parseInt(layout.getAttribute('data-total'), 10), cur = parseInt(layout.getAttribute('data-page'), 10);
+      if (!n || n < 1) return;
+      var nos = jump.getAttribute('data-nos');
+      if (nos) {
+        // full paper: the typed number is the booklet's. Take the closest published one; Paper 2 has
+        // Q31-90 in two streams, so on a tie pick the one nearest to the page being read.
+        var here = (cur - 0.5) * per, best = 0, bd = 1e9, bp = 1e9;
+        nos.split(',').forEach(function (v, i) {
+          var d = Math.abs(v - n), pd = Math.abs(i + 1 - here);
+          if (d < bd || (d === bd && pd < bp)) { best = i + 1; bd = d; bp = pd; }
+        });
+        n = best;
+      }
+      if (n > total) return;
+      var page = Math.ceil(n / per);
       if (page === cur) { location.hash = 'q' + n; return; }
       var base = location.pathname.replace(/page-\d+\/(index\.html)?$/, '').replace(/index\.html$/, '');
       location.href = base + (page === 1 ? '' : 'page-' + page + '/') + '#q' + n;
@@ -103,7 +115,7 @@
     var l = load('pk_last', null);
     if (!l || (layout && l.u.split('#')[0] === location.pathname)) return;
     r.hidden = false;
-    r.querySelector('span').textContent = l.t + (HI ? ' · आप प्रश्न ' + l.n + ' / ' + l.total + ' पर रुके थे' : ' · you stopped at question ' + l.n + ' of ' + l.total);
+    r.querySelector('span').textContent = l.t + (HI ? ' · आप प्रश्न ' + l.n + ' पर रुके थे' : ' · you stopped at question ' + l.n);
     r.querySelector('a').href = l.u;
   });
 
