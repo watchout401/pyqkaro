@@ -132,7 +132,7 @@ def para(t):
     lines = [l.strip() for l in (t or "").split("\n") if l.strip()]
     out = []
     for l in lines:
-        starts_item = re.match(r"^(\(?[ivxA-E]{1,4}[\).:]|[A-E]\s*:|[A-Z][a-z]+ \(?(?:[A-Z]|[IVX]{2,4})\)? ?:|Which of the following|Assertion|Reason|Statement|Step|Situation|Column|S[₁₂₃]|A[₁₂₃]|\d+\.)", l)
+        starts_item = re.match(r"^(\([a-f]\)\s|Choose the correct|\(?[ivxA-E]{1,4}[\).:]|[A-E]\s*:|[A-Z][a-z]+ \(?(?:[A-Z]|[IVX]{2,4})\)? ?:|Which of the following|Assertion|Reason|Statement|Step|Situation|Column|S[₁₂₃]|A[₁₂₃]|\d+\.)", l)
         if out and not starts_item and not out[-1].endswith((":", "?")):
             out[-1] += " " + l
         else:
@@ -373,6 +373,17 @@ def qblock_hi(q, n, up, show_link=True, no=None):
 <div class="answer" hidden>सही उत्तर: <b>विकल्प {' या '.join(str(a) for a in q['answer'])}</b>{multi}
 <p class="keysrc">स्रोत: CBSE की अंतिम उत्तर कुंजी।</p>{expl}</div>
 </article>"""
+
+
+def flashcard(subject, question, answers, joiner, explanation):
+    """Quiz fields for Google's Education Q&A result, which only accepts the "Flashcard" question type.
+    https://developers.google.com/search/docs/appearance/structured-data/education-qa"""
+    ans = {"@type": "Answer", "text": joiner.join(answers)}
+    if explanation:
+        ans["answerExplanation"] = {"@type": "Comment", "text": explanation}
+    return {"about": {"@type": "Thing", "name": subject}, "educationalLevel": "CTET",
+            "educationalAlignment": [{"@type": "AlignmentObject", "alignmentType": "educationalSubject", "targetName": subject}],
+            "hasPart": [{"@type": "Question", "eduQuestionType": "Flashcard", "text": question, "acceptedAnswer": ans}]}
 
 
 def next_btn(q, prefix, label):
@@ -621,12 +632,7 @@ def build_hindi(live, partorder):
         spath, _ = where_s[sid]
         plain = re.sub(r"\s+", " ", h["question"])
         ld = {"@context": "https://schema.org", "@type": "Quiz", "inLanguage": "hi", "name": f"CTET {fdate_hi(q['date'])} {PAPER_HI[q['paper']]} प्र.{q['qno']}",
-              "about": SUBJ_HI[subject_of(q)], "educationalLevel": "CTET",
-              "hasPart": {"@type": "Question", "text": plain, "eduQuestionType": "Multiple choice",
-                          "suggestedAnswer": [{"@type": "Answer", "text": o} for k, o in enumerate(h["options"]) if k + 1 not in q["answer"]],
-                          "acceptedAnswer": [{"@type": "Answer", "text": h["options"][a - 1]} for a in q["answer"]]}}
-        if EXPL_HI.get(sid):
-            ld["hasPart"]["acceptedAnswer"][0]["answerExplanation"] = {"@type": "Comment", "text": EXPL_HI[sid]}
+              **flashcard(SUBJ_HI[subject_of(q)], plain, [h["options"][a - 1] for a in q["answer"]], " या ", EXPL_HI.get(sid))}
         body = f"""<h1 class="qh">CTET {held_hi(q['session'], q['date'])}{',' if 'सत्र' in held_hi(q['session'], q['date']) else ''} {PAPER_HI[q['paper']]} प्रश्न {q['qno']} ({esc(SUBJ_HI[subject_of(q)])})</h1>
 <div class="single">{qblock(q, q['qno'], up, show_link=False, lang="hi")}</div>
 {next_btn(next_of.get(sid), up + "hi/q/", "अगला प्रश्न")}
@@ -812,10 +818,7 @@ def main():
         pname = PAPERS[paper]["short"]
         plain = re.sub(r"\s+", " ", q["question"])
         ld = {"@context": "https://schema.org", "@type": "Quiz", "name": f"CTET {fdate(q['date'])} {pname} Q{q['qno']}", "dateModified": BUILD_DAY,
-              "about": SUBJECTS[subject_of(q)][1], "educationalLevel": "CTET",
-              "hasPart": {"@type": "Question", "text": plain, "eduQuestionType": "Multiple choice",
-                          "suggestedAnswer": [{"@type": "Answer", "text": o} for k, o in enumerate(q["options"]) if k + 1 not in q["answer"]],
-                          "acceptedAnswer": [{"@type": "Answer", "text": q["options"][a - 1]} for a in q["answer"]]}}
+              **flashcard(SUBJECTS[subject_of(q)][1], plain, [q["options"][a - 1] for a in q["answer"]], " or ", EXPL.get(sid))}
         spath, _ = subj_where[sid]
         shiftw = f" {q['set']}" if q["set"] in ("Morning", "Evening") else ""
         body = f"""<h1 class="qh">CTET {held(session, q['date'])}{shiftw}{',' if 'held' in held(session, q['date']) else ''} {esc(pname)} Question {q['qno']} ({esc(SUBJECTS[subject_of(q)][1])})</h1>
@@ -838,8 +841,6 @@ def main():
         kw = keyword_phrase(q, 60 - len(suffix) - 7) or SUBJECTS[subject_of(q)][1]
         qtitle = kw + suffix + (" Answer" if len(kw + suffix) <= 53 else "")
         qdesc = f"{clip(plain, 105)} CTET {fdate(q['date'])} Paper {paper[1]} Q{q['qno']}, {SUBJECTS[subject_of(q)][1]}, with CBSE's official answer."
-        if EXPL.get(sid):
-            ld["hasPart"]["acceptedAnswer"][0]["answerExplanation"] = {"@type": "Comment", "text": EXPL[sid]}
         has_ex = bool(EXPL.get(sid))
         if not has_ex:
             thin.add(path)
