@@ -123,3 +123,5 @@ main>.search{margin:0 0 18px;max-width:none}
 .pdfkey{margin-top:28px;break-before:page}.akey{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:4px 12px;margin-bottom:10px}
 .printbtn{font:inherit;font-weight:600;padding:10px 16px;border:0;border-radius:10px;background:#3b3aa8;color:#fff;cursor:pointer}
 @media print{header.top,footer.foot,.crumbs,.noprint{display:none!important}body{background:#fff;color:#000}main.wrap{max-width:none;padding:0}details.passage{border:0;padding:0}}
+.reset{margin-left:10px;font-size:14px}.reset[hidden],.reset [hidden]{display:none}.foot .reset,.single .reset{margin-left:0}
+.reset button{font:inherit;font-weight:600;background:none;border:0;padding:6px 0;margin-right:14px;color:var(--brand);text-decoration:underline;cursor:pointer}.reset button.yes{color:var(--bad)}

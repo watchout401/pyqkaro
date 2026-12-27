@@ -5,10 +5,54 @@
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   var att = load('pk_att', {});   // question id -> chosen option
   var bm = load('pk_bm', {});     // question id -> {t, u, s}
+  var voted = load('pk_voted', {}); // question id -> 1, votes sent before a "clear everything"
+  var stamp = load('pk_reset', 0); // time of the last reset, so other open pages know they are out of date
   var layout = document.querySelector('.quizlayout');
   var HI = document.documentElement.lang === 'hi';
   // Answer stats server (Cloudflare Worker). Empty = feature off. Page works the same if it is down.
   var STATS = 'https://pyqkaro-stats.pyqkaro.workers.dev', MIN_VOTES = 20;
+
+  // ---------- reset saved answers ----------
+  // Resets never forget which questions this browser has voted on, so nobody is counted twice in the percentages.
+  var setReset = null;
+  // Link-style button that asks once more before it runs go(). No browser pop-up.
+  function resetBtn(label, ask, go) {
+    var w = document.createElement('span'), b = document.createElement('button');
+    w.className = 'reset'; b.type = 'button'; b.textContent = label; w.appendChild(b);
+    b.addEventListener('click', function () {
+      var c = document.createElement('span'), t = document.createElement('span');
+      var y = document.createElement('button'), n = document.createElement('button');
+      c.setAttribute('role', 'group'); t.textContent = ask + ' ';
+      y.type = n.type = 'button'; y.className = 'yes';
+      y.textContent = HI ? 'हाँ, हटाएँ' : 'Yes, clear'; n.textContent = HI ? 'रद्द करें' : 'Cancel';
+      y.addEventListener('click', function () { go(); save('pk_reset', Date.now()); location.reload(); });
+      n.addEventListener('click', function () { w.removeChild(c); b.hidden = false; b.focus(); });
+      c.appendChild(t); c.appendChild(y); c.appendChild(n);
+      b.hidden = true; w.appendChild(c); n.focus();
+    });
+    return w;
+  }
+  function drop(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  // Forget the answers given in one place: a set (all its pages) or a single question page.
+  function clearPlace(place) {
+    att = load('pk_att', {});
+    for (var k in att) if (k.indexOf(place + '|') === 0) delete att[k];
+    save('pk_att', att); drop('pk_set_' + place);
+  }
+  function clearAll() {
+    att = load('pk_att', {}); voted = load('pk_voted', {});
+    for (var k in att) if (k.indexOf('|') < 0) voted[k] = 1;
+    save('pk_voted', voted);
+    try {
+      Object.keys(localStorage).forEach(function (k) {
+        if (k === 'pk_att' || k === 'pk_bm' || k === 'pk_last' || k.indexOf('pk_set_') === 0) drop(k);
+      });
+    } catch (e) {}
+  }
+  // A page left open in another tab, or brought back by the Back button, still holds the old answers.
+  function stale() { if (load('pk_reset', 0) !== stamp) location.reload(); }
+  window.addEventListener('storage', function (e) { if (e.key === 'pk_reset') stale(); });
+  window.addEventListener('pageshow', function (e) { if (e.persisted) stale(); });
 
   function mark(q, chosen) {
     var ans = q.getAttribute('data-ans').split(',');
@@ -35,12 +79,34 @@
     var s = load('pk_set_' + set, {}), r = 0, t = 0;
     for (var k in s) { t++; if (s[k]) r++; }
     document.querySelectorAll('.setscore').forEach(function (e) { e.textContent = HI ? 'स्कोर: ' + r + ' / ' + t + ' हल किए' : 'Score: ' + r + ' / ' + t + ' attempted'; });
+    if (setReset) setReset.hidden = !t;
   }
 
   function remember(q) {
     if (!layout) return;
     save('pk_last', { u: location.pathname + '#q' + q.getAttribute('data-n'), t: layout.getAttribute('data-title'),
       n: q.getAttribute('data-no') });
+  }
+
+  var singleReset = null, meta = document.querySelector('.quizlayout .setscore'), one = document.querySelector('.single');
+  if (meta) {
+    setReset = resetBtn(HI ? 'उत्तर रीसेट करें' : 'Reset answers',
+      HI ? 'इस सेट के सभी पेजों के आपके उत्तर और स्कोर हटाएँ?' : 'Clear your answers and score on all pages of this set?',
+      function () { clearPlace(layout.getAttribute('data-set')); });
+    setReset.hidden = true; meta.parentNode.appendChild(setReset);
+  }
+  if (one && !layout) {
+    singleReset = resetBtn(HI ? 'उत्तर रीसेट करें' : 'Reset answer', HI ? 'इस प्रश्न का आपका उत्तर हटाएँ?' : 'Clear your answer to this question?',
+      function () { clearPlace(location.pathname); });
+    singleReset.hidden = true; one.appendChild(singleReset);
+  }
+  var fine = document.querySelector('.foot .fine');
+  if (fine) {
+    var all = document.createElement('p');
+    all.appendChild(resetBtn(HI ? 'मेरा सारा सेव डेटा हटाएँ' : 'Clear all my saved data',
+      HI ? 'पूरी साइट के आपके सभी उत्तर, स्कोर, बुकमार्क और रुकने की जगह हटाएँ? यह वापस नहीं आएगा।'
+        : 'Clear all your answers, scores, bookmarks and the place you stopped, across the whole site? This cannot be undone.', clearAll));
+    fine.parentNode.insertBefore(all, fine);
   }
 
   document.querySelectorAll('.q').forEach(function (q) {
@@ -50,19 +116,20 @@
     // att[id] = latest choice anywhere; att[place + '|' + id] = the choice made here.
     var set = layout && layout.getAttribute('data-set'), here = (set || location.pathname) + '|' + id;
     var old = att[here] || (set && load('pk_set_' + set, {}).hasOwnProperty(id) && att[id]);
-    if (old) mark(q, old);
+    if (old) { mark(q, old); if (singleReset) singleReset.hidden = false; }
     q.querySelectorAll('.opt').forEach(function (b) {
       b.addEventListener('click', function () {
         if (q.classList.contains('done')) return;
         var n = b.getAttribute('data-n');
         var ok = mark(q, n);
-        var first = !att[id];  // count one vote per question, however many pages it is answered on
+        var first = !att[id] && !voted[id];  // count one vote per question, however many pages it is answered on
         att[id] = att[here] = n; save('pk_att', att);
         if (first) vote(q, id, n); else loadStats([q]);
         if (layout) {
           var key = 'pk_set_' + layout.getAttribute('data-set'), s = load(key, {});
           s[id] = ok ? 1 : 0; save(key, s); score();
         }
+        if (singleReset) singleReset.hidden = false;
         remember(q);
       });
     });
@@ -86,7 +153,8 @@
   if (layout) {
     var firstQ = document.querySelector('.q');
     var last = load('pk_last', null);
-    if (firstQ && (!last || last.u.split('#')[0] !== location.pathname)) remember(firstQ);
+    // not on the reload right after a reset, or "clear everything" would leave a Continue practice card behind
+    if (firstQ && Date.now() - stamp > 5000 && (!last || last.u.split('#')[0] !== location.pathname)) remember(firstQ);
     var jump = document.querySelector('.jump');
     if (jump) jump.addEventListener('submit', function (e) {
       e.preventDefault();
