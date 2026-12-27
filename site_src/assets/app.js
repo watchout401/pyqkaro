@@ -126,7 +126,7 @@
   }
   let sampleOf = '', asking = '', fixOn = '', fixOff = '';
 
-  // ---------- the set being practised, taken from the address: #sub/1/cdp, #topic/1/cdp/H, #paper/1/2026-03-01, #test/..., #mix/1, #wrong/1, #saved/1, #one/<id> ----------
+  // ---------- the set being practised, taken from the address: #sub/1/cdp, #topic/1/cdp/H, #paper/1/2026-03-01, #paper/1/2026-03-01/maths, #test/..., #mix/1, #wrong/1, #saved/1, #one/<id> ----------
   const listOf = (kind, id) => {
     const [a, b] = id.split('/');
     if (kind === 'mix') return mix();
@@ -134,7 +134,7 @@
     if (kind === 'saved') return saved();
     if (kind === 'sub') return pool(q => q.s === a).map(q => q.k);
     if (kind === 'topic') return pool(q => q.s === a && q.t === b).map(q => q.k);
-    return X[P.p].q.filter(q => q.d === a && subs().includes(q.s)).map(q => q.k);
+    return X[P.p].q.filter(q => q.d === a && (b ? q.s === b : subs().includes(q.s))).map(q => q.k);
   };
   const own = { mix: 1, wrong: 1, saved: 1 };   // sets whose question list is remembered, because it changes as you answer
   function title(s) {
@@ -145,7 +145,20 @@
     if (s.kind === 'one') return L('One question', 'एक प्रश्न');
     if (s.kind === 'sub') return SUB[a][+HI()];
     if (s.kind === 'topic') return topicName(s.p, a, b);
-    return L(`Paper ${s.p}, ${day(a)}`, `पेपर ${s.p}, ${day(a)}`) + shiftOf(s.p, a);
+    return (b && SUB[b] ? SHORT[b][+HI()] + ', ' : '') + L(`Paper ${s.p}, ${day(a)}`, `पेपर ${s.p}, ${day(a)}`) + shiftOf(s.p, a);
+  }
+  // A paper has 150 questions, in sections of 30 (Social Studies 60). Some are left out of the site, and some whole sections.
+  const PART = k => k === 'sst' ? 60 : 30;
+  const paperRow = (p, d) => X[p].p.find(r => r[0] === d);
+  const parts = (p, d) => { const r = paperRow(p, d); return r ? subs().filter(k => r[2][k]) : []; };
+  const inPart = (p, d, k) => X[p].q.filter(q => q.d === d && q.s === k);
+  function missing(p, d, sec) {
+    const r = paperRow(p, d); if (!r) return '';
+    const n = sec ? (r[2][sec] || []).length : size(r), all = sec ? PART(sec) : 150, gone = sec || p === '2' && !P.st ? [] : subs().filter(k => !r[2][k]);
+    if (n >= all) return '';
+    return (sec ? L(`${n} of this section’s ${all} questions are here.`, `इस भाग के ${all} में से ${n} प्रश्न यहाँ हैं।`) : L(`${n} of this paper’s ${all} questions are here.`, `इस पेपर के ${all} में से ${n} प्रश्न यहाँ हैं।`)) + ' '
+      + (gone.length ? L(`This paper’s ${gone.map(k => SUB[k][0]).join(', ')} section${gone.length > 1 ? 's are' : ' is'} not on the site. `, `इस पेपर का ${gone.map(k => SUB[k][1]).join(', ')} भाग साइट पर नहीं है। `) : '')
+      + L('Questions are left out mostly because their text or figures did not come out clearly from the official paper.', 'प्रश्न ज़्यादातर इसलिए छोड़े गए हैं कि आधिकारिक पेपर से उनका पाठ या चित्र साफ़ नहीं निकला।');
   }
   const shiftOf = (p, d) => { const r = X[p] && X[p].p.find(r => r[0] === d); return r && r[1] ? L(` (${r[1]})`, r[1] === 'Morning' ? ' (सुबह)' : ' (शाम)') : ''; };
   const given = k => S.set && S.set.re ? S.set.re[k] : att[k];
@@ -235,11 +248,19 @@
   const stream = () => P.p === '2' ? seg('stream', [['ms', L('Maths & Science', 'गणित व विज्ञान'), P.st === 'ms'], ['ss', L('Social Studies', 'सामाजिक अध्ययन'), P.st === 'ss']]) : '';
   const tryCard = t => `<div class="try qz"><div class="body"><p class="mu sm">${t}</p><h2 tabindex="-1"${HI() && !sample.hq ? ' lang="en"' : ''}>${esc(HI() && sample.hq || sample.q)}</h2>${options(sample, att[sample.k], false, true)}${why(sample, att[sample.k])}</div>${att[sample.k] != null ? B('more', '', L('Next question', 'अगला प्रश्न'), 'big') : B('more', '', L('Another question', 'दूसरा प्रश्न'), 'big g')}</div>`;
   function palette() {
-    const s = S.set, t = T(), many = s.ks.length > 12 && new Set(s.ks.map(k => Q[k].s)).size > 1;
+    const s = S.set, t = T(), [d, sec] = s.id.split('/'), note = s.kind === 'paper' || t ? missing(s.p, d, sec) : '', many = s.ks.length > 12 && new Set(s.ks.map(k => Q[k].s)).size > 1;
     const b = i => { const k = s.ks[i], a = t ? t.a[k] : given(k); return B('jump', i, s.kind === 'paper' || t ? Q[k].n : i + 1, (a == null ? '' : t ? 'se' : right(Q[k], a) ? 'ok' : 'no') + (i === S.i ? ' cu' : '')); };
     const all = s.ks.map((k, i) => i);
-    const g = many ? [...new Set(s.ks.map(k => Q[k].s))].map(x => `<h3>${subName(x)}</h3><div class="gr nm">${all.filter(i => Q[s.ks[i]].s === x).map(b).join('')}</div>`).join('') : `<div class="gr nm">${all.map(b).join('')}</div>`;
-    return g + (t ? `<div class="end">${B('finish', '', L('Submit test', 'टेस्ट जमा करें'), 'big')}${B('away', '', L('Pause and leave', 'रोककर बाहर जाएँ'), 'lnk')}</div>` : '');
+    const g = many ? [...new Set(s.ks.map(k => Q[k].s))].map(x => `<h3>${s.kind === 'paper' ? A(`paper/${s.p}/${d}/${x}`, subName(x) + ic('go')) : subName(x)}</h3><div class="gr nm">${all.filter(i => Q[s.ks[i]].s === x).map(b).join('')}</div>`).join('') : `<div class="gr nm">${all.map(b).join('')}</div>`;
+    return (note ? `<p class="mu sm">${note}</p>` : '') + g + (t ? `<div class="end">${B('finish', '', L('Submit test', 'टेस्ट जमा करें'), 'big')}${B('away', '', L('Pause and leave', 'रोककर बाहर जाएँ'), 'lnk')}</div>` : '');
+  }
+
+  // Sections of the paper being practised, above the question: tap one to do only its questions.
+  function sections() {
+    const s = S.set; if (s.kind !== 'paper') return '';
+    const [d, sec] = s.id.split('/'), l = parts(s.p, d); if (l.length < 2) return '';
+    const c = (id, t, ks) => A(`paper/${s.p}/${d}${id && '/' + id}`, `${t} <span class="nm">${ks.filter(q => att[q.k] != null).length}/${ks.length}</span>`, '', id === (sec || '') ? 'aria-current="page"' : '');
+    return `<nav class="secs" aria-label="${L('Sections of this paper', 'इस पेपर के भाग')}"><div class="wrap">${l.map(k => c(k, SHORT[k][+HI()], inPart(s.p, d, k))).join('')}${c('', L('Full paper', 'पूरा पेपर'), l.flatMap(k => inPart(s.p, d, k)))}</div></nav>`;
   }
 
   // ---------- pages ----------
@@ -264,14 +285,14 @@
       const s = S.set;
       if (!s.ks.length) return frame(`<div class="note1"><p>${L('There are no questions here yet.', 'यहाँ अभी कोई प्रश्न नहीं है।')}</p>${A(`mix/${P.p}/new`, L('Start 10 questions', '10 प्रश्न शुरू करें'), 'big')}</div>`);
       if (s.end) return result(s);
-      const q = Q[s.ks[S.i]], t = T(), c = t ? t.a[q.k] : given(q.k), n = s.ks.length, last = S.i === n - 1;
+      const q = Q[s.ks[S.i]], t = T(), c = t ? t.a[q.k] : given(q.k), n = s.ks.length, last = S.i === n - 1, did = t ? Object.keys(t.a).length : count(s);
       let main = wait();
       if (q.o) {
         if (!t && c != null) stats(q.k);
         const hq = HI() && q.hq;
         main = `<div class="wrap pr"><article class="qz" style="--fs:${P.fs || 1}">${q.cx ? `<details class="psg" ${S.psg === q.cid ? '' : 'open'} data-c="${q.cid}"><summary>${q.cx.v ? L('Read the poem', 'कविता पढ़ें') : L('Read the passage', 'गद्यांश पढ़ें')}</summary><div lang="en">${esc(q.cx.p)}</div></details>` : ''}<p class="mu sm">${source(q)}</p><h1 tabindex="-1"${HI() && !hq ? ' lang="en"' : ''}>${esc(hq || q.q)}</h1>${HI() && !hq ? '<p class="mu sm">यह प्रश्न अभी केवल अंग्रेज़ी में है।</p>' : ''}${options(q, c, !!t)}${t ? '' : why(q, c)}</article><aside class="side pal">${palette()}</aside></div>`;
       }
-      return `<header class="ptop"><div class="wrap">${B('leave', '', ic('back'), '', `aria-label="${L('Back', 'वापस')}"`)}<div class="tt"><b>${esc(title(s))}</b><span class="mu sm nm">${S.i + 1} / ${n}</span></div>${t ? `<span class="clock nm" aria-label="${L('Time left', 'बचा समय')}">${clock()}</span>` : ''}${B('sheet', 'set', 'Aa', '', `aria-label="${L('Language and text size', 'भाषा और अक्षर का आकार')}"`)}${B('sheet', 'list', ic('grid'), 'ls', `aria-label="${L('All questions', 'सभी प्रश्न')}"`)}</div></header><div class="pbar"><i style="width:${(t ? Object.keys(t.a).length : count(s)) / n * 100}%"></i></div>
+      return `<header class="ptop"><div class="wrap">${B('leave', '', ic('back'), '', `aria-label="${L('Back', 'वापस')}"`)}<div class="tt"><b>${esc(title(s.kind === 'paper' ? { ...s, id: s.id.split('/')[0] } : s))}</b><span class="mu sm nm"><i>${L('Question ', 'प्रश्न ')}</i>${S.i + 1}${L(' of ', ' / ')}${n}<i class="${t ? '' : 'an'}">, ${L(`${did} answered`, `${did} किए`)}</i></span></div>${t ? `<span class="clock nm" aria-label="${L('Time left', 'बचा समय')}">${clock()}</span>` : ''}${B('sheet', 'set', 'Aa', '', `aria-label="${L('Language and text size', 'भाषा और अक्षर का आकार')}"`)}${B('sheet', 'list', ic('grid'), 'ls', `aria-label="${L('All questions', 'सभी प्रश्न')}"`)}</div></header><div class="pbar"><i style="width:${did / n * 100}%"></i></div>${sections()}
 <div class="scr">${main}</div>
 <div class="pf"><div class="wrap">${B('step', -1, ic('back'), 'sq', `aria-label="${L('Previous question', 'पिछला प्रश्न')}" ${S.i ? '' : 'disabled'}`)}${B('star', q.k, ic('star'), 'sq', on(bm[q.k]) + ` aria-label="${L('Save question', 'प्रश्न सहेजें')}" ${q.o ? '' : 'disabled'}`)}${last ? B('finish', '', t ? L('Submit test', 'टेस्ट जमा करें') : L('Finish', 'समाप्त'), 'big') : B('step', 1, c != null ? L('Next', 'अगला') : L('Skip', 'छोड़ें'), 'big' + (c != null ? '' : ' g'))}</div></div>`;
     }
@@ -279,7 +300,8 @@
   const size = r => subs().reduce((n, k) => n + (r[2][k] || []).length, 0);
   function result(s) {
     const at = s.res || s.re || att, g = s.ks.filter(k => at[k] != null && right(Q[k], at[k])), w = s.ks.filter(k => at[k] != null && !right(Q[k], at[k])), left = s.ks.length - g.length - w.length, ss = [...new Set(s.ks.map(k => Q[k].s))];
-    return frame(`<div class="res"><h1 tabindex="-1">${esc(title(s))}</h1><p class="n nm">${g.length}/${s.ks.length}</p><p>${L(`${g.length} right, ${w.length} wrong, ${left} not answered.`, `${g.length} सही, ${w.length} गलत, ${left} छोड़े।`)}</p>${ss.length > 1 ? `<div class="rows">${ss.map(x => { const l = s.ks.filter(k => Q[k].s === x), n = l.filter(k => g.includes(k)).length; return row('', subName(x), `${n} / ${l.length}`, bar(n / l.length * 100, 'd')); }).join('')}</div>` : ''}${w.length ? A(`wrong/${P.p}/new`, L('Fix your mistakes', 'गलतियाँ सुधारें'), 'big') : ''}${s.res ? A(`paper/${s.p}/${s.id}/first`, L('See every answer', 'सभी उत्तर देखें'), 'big g') : left ? B('unanswered', '', L('Go to unanswered questions', 'छूटे हुए प्रश्नों पर जाएँ'), 'big g') : ''}${A(`mix/${P.p}/new`, L('10 new questions', '10 नए प्रश्न'), 'big' + (w.length ? ' g' : ''))}${A('home', L('Go to home', 'होम पर जाएँ'), 'big g')}</div>`);
+    const [d, sec] = s.kind === 'paper' || s.res ? s.id.split('/') : [], ps = sec ? parts(s.p, d) : [], next = ps.slice(ps.indexOf(sec) + 1).concat(ps).find(k => k !== sec && inPart(s.p, d, k).some(q => att[q.k] == null));
+    return frame(`<div class="res"><h1 tabindex="-1">${esc(title(s))}</h1><p class="n nm">${g.length}/${s.ks.length}</p><p>${L(`${g.length} right, ${w.length} wrong, ${left} not answered.`, `${g.length} सही, ${w.length} गलत, ${left} छोड़े।`)}</p>${ss.length > 1 ? `<div class="rows">${ss.map(x => { const l = s.ks.filter(k => Q[k].s === x), n = l.filter(k => g.includes(k)).length; return row(d ? `paper/${s.p}/${d}/${x}` : '', subName(x), `${n} / ${l.length}`, bar(n / l.length * 100, 'd')); }).join('')}</div>` : ''}${next ? A(`paper/${s.p}/${d}/${next}`, L('Next section: ', 'अगला भाग: ') + SHORT[next][+HI()], 'big') : ''}${w.length ? A(`wrong/${P.p}/new`, L('Fix your mistakes', 'गलतियाँ सुधारें'), 'big' + (next ? ' g' : '')) : ''}${s.res ? A(`paper/${s.p}/${s.id}/first`, L('See every answer', 'सभी उत्तर देखें'), 'big g') : left ? B('unanswered', '', L('Go to unanswered questions', 'छूटे हुए प्रश्नों पर जाएँ'), 'big g') : ''}${A(`mix/${P.p}/new`, L('10 new questions', '10 नए प्रश्न'), 'big' + (w.length || next ? ' g' : ''))}${A('home', L('Go to home', 'होम पर जाएँ'), 'big g')}</div>`);
   }
 
   // ---------- home page top ----------
@@ -328,7 +350,8 @@
       t = L(`Paper ${P.p}, ${day(d)}`, `पेपर ${P.p}, ${day(d)}`) + shiftOf(P.p, d);
       const go = test && test.p === P.p && test.d === d;
       if (P.p === '2' && !P.st) h = `<p><b>${L('Your subject in Paper 2', 'पेपर 2 में आपका विषय')}</b></p>` + stream();
-      else h = A(`paper/${P.p}/${d}`, `${L('Practise', 'अभ्यास करें')}<small>${L('See each answer as you go', 'हर उत्तर साथ-साथ देखें')}</small>`, 'big') + A(`test/${P.p}/${d}`, `${go ? L('Continue your test', 'अपना टेस्ट जारी रखें') : L('Timed test', 'समय के साथ टेस्ट')}<small>${go ? L(`${clock()} left`, `${clock()} बाकी`) : L('2 hours 30 minutes, answers at the end', '2 घंटे 30 मिनट, उत्तर अंत में')}</small>`, 'big g')
+      else h = `<p class="mu sm">${missing(P.p, d)}</p><h3>${L('Choose a section', 'भाग चुनें')}</h3><div class="rows">${parts(P.p, d).map(k => { const l = inPart(P.p, d, k), n = l.filter(q => att[q.k] != null).length; return row(`paper/${P.p}/${d}/${k}`, subName(k), n ? L(`${n} of ${l.length} done`, `${l.length} में से ${n} हुए`) : `${l.length} ${L('questions', 'प्रश्न')}`); }).join('')}</div>`
+        + A(`paper/${P.p}/${d}`, `${L('Practise the full paper', 'पूरे पेपर का अभ्यास')}<small>${L('See each answer as you go', 'हर उत्तर साथ-साथ देखें')}</small>`, 'big') + A(`test/${P.p}/${d}`, `${go ? L('Continue your test', 'अपना टेस्ट जारी रखें') : L('Timed test', 'समय के साथ टेस्ट')}<small>${go ? L(`${clock()} left`, `${clock()} बाकी`) : L('2 hours 30 minutes, answers at the end', '2 घंटे 30 मिनट, उत्तर अंत में')}</small>`, 'big g')
         + (test && !go ? `<p class="mu sm">${L('Starting this test ends the one you paused.', 'यह टेस्ट शुरू करने पर आपका रुका हुआ टेस्ट हट जाएगा।')}</p>` : '')
         + `<a class="big g" href="${BASE}ctet/${d}-paper-${P.p}/pdf/">${L('PDF with answer key', 'उत्तर कुंजी के साथ PDF')}<small>${L('To print or keep', 'छापने या रखने के लिए')}</small></a>`;
     }
@@ -383,7 +406,8 @@
       document.documentElement.lang = P.hi ? 'hi' : 'en';
       APP.innerHTML = (!P.p ? `${head()}<div class="scr"><div class="hero"><div class="wrap narrow"><h1>${L('Which paper are you preparing for?', 'आप किस पेपर की तैयारी कर रहे हैं?')}</h1>${choose()}</div></div></div>`
         : !X[P.p] || S.v === 'practice' && !S.set ? frame(wait()) : V[S.v]()) + sheet();
-      const n = APP.querySelector('.scr');
+      const n = APP.querySelector('.scr'), cs = APP.querySelector('.secs [aria-current]');
+      if (cs) { const b = cs.closest('.wrap'); b.scrollLeft = cs.offsetLeft - (b.clientWidth - cs.offsetWidth) / 2; }
       if (k === page) n.scrollTop = y;
       else if (page && S.v === 'practice' && !S.sheet) { const h = APP.querySelector('.scr h1'); if (h) h.focus({ preventScroll: true }); }
       if (k !== page) document.title = (S.v === 'practice' && S.set && X[P.p] ? title(S.set) : S.v === 'practice' || !P.p ? L('Practise CTET questions', 'CTET प्रश्न अभ्यास') : nav().find(x => x[0] === S.v)[1]) + ' | PYQ Karo';
@@ -525,10 +549,10 @@
     const opt = ['new', 'first'].includes(r[r.length - 1]) ? r.pop() : '';
     // the address decides the paper, and the stream when it names a subject of the other one
     P.p = paper;
-    const sub = m ? (m[2] ? 'sst' : '') : ['sub', 'topic'].includes(kind) ? r[0] : '';
+    const sub = m ? (m[2] ? 'sst' : '') : ['sub', 'topic'].includes(kind) ? r[0] : kind === 'paper' ? r[1] : '';
     if (sub === 'sst') P.st = 'ss'; else if (paper === '2' && (sub === 'maths' || sub === 'science')) P.st = 'ms';
     keep();
-    if (paper === '2' && !P.st && ['paper', 'test', 'mix'].includes(kind)) {   // which half of Paper 2? Ask first, then go on.
+    if (paper === '2' && !P.st && ['paper', 'test', 'mix'].includes(kind) && !sub) {   // which half of Paper 2? Ask first, then go on.
       S.v = 'papers'; S.sheet = 'paper'; route.held = true;
       return need();
     }
