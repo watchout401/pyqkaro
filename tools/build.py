@@ -10,12 +10,14 @@ Site map:
   /ctet/paper-1/<subject>/[page-N/]   subject quiz, 25 questions a page
   /ctet/<date>-paper-1/[page-N/]      one exam paper, 25 questions a page
   /ctet/q/<slug>/                     one question
+  /ctet/paper-1/weightage/            marks per topic in an average paper (tools/weightage.py)
   /bookmarks/                         questions starred in this browser
 """
 import hashlib, html, json, os, re, shutil, sys
 from datetime import date
 BUILD_DAY = date.today().isoformat()
 from urllib.parse import urlparse
+import weightage
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs")
@@ -214,12 +216,16 @@ def crumbs_html(crumbs, up):
     return '<nav class="crumbs" aria-label="Breadcrumb">' + ' <i>›</i> '.join(parts) + "</nav>"
 
 
+# Menu link to the weightage page. Like the counter, it is on every page and is left out of the lastmod hash.
+WEIGHT_NAV = '<a class="b" href="{up}ctet/{s}/weightage/">Topic-wise weightage</a>'
+
+
 def nav_html(up):
     def menu(p):
         s = PAPERS[p]["slug"]
         subs = "".join(f'<a href="{up}ctet/{s}/{SUBJECTS[k][0]}/">{esc(SUBJECTS[k][1])}</a>' for k in PAPER_SUBJECTS[p])
         return (f'<div class="dd"><button class="ddb">CTET {PAPERS[p]["short"]} <i>▾</i></button><div class="ddm">'
-                f'<a class="b" href="{up}ctet/{s}/subject-wise/">Subject wise</a><a class="b" href="{up}ctet/{s}/year-wise/">Year wise</a>'
+                f'<a class="b" href="{up}ctet/{s}/subject-wise/">Subject wise</a><a class="b" href="{up}ctet/{s}/year-wise/">Year wise</a>{WEIGHT_NAV.format(up=up, s=s)}'
                 f'<hr>{subs}</div></div>')
     return (f'<nav class="mainnav" id="mainnav">{menu("P1")}{menu("P2")}'
             f'<a href="{up}search/">⌕ Search</a><a href="{up}bookmarks/">★ Bookmarks</a><a href="{up}about/">How we check</a><a href="{up}hi/" lang="hi">हिंदी</a></nav>')
@@ -538,6 +544,7 @@ def write(path, text):
         # So is the visitor counter, which is the same on every page.
         key = path[:-len("index.html")] if path.endswith("index.html") else path
         norm = re.sub(r'(\?v=|data-v=")[0-9a-f]+', "", text).replace(ANALYTICS + "\n", "")
+        norm = re.sub(WEIGHT_NAV.format(up="[./]*", s="paper-[12]"), "", norm)
         h = hashlib.sha1(norm.encode("utf-8")).hexdigest()[:12]
         old = LASTMOD_OLD.get(key)
         day = old[1] if old and old[0] == h else BUILD_DAY
@@ -556,6 +563,101 @@ def search_box(ph, filter_cards=False):
 
 
 RESUME = '<div class="resume" hidden><div><b>Continue practice</b><span></span></div><a class="btn light" href="#">Resume →</a></div>'
+
+
+# ---------------------------------------------------------------- topic-wise weightage
+def weight_table(w, caption, rows=None, tags=None):
+    """Topics with average marks, longest bar first. rows: subset to show; tags: {(code, name): subject label}."""
+    rows = rows or w["rows"]
+    top = max(m for _, _, m, _ in rows)
+    trs = "".join(
+        f'<tr><th scope="row">{esc(name)}{f"<small>{esc(tags[(t, name)])}</small>" if tags else ""}'
+        f'<i class="wbar" style="width:{100 * m / top:.0f}%"></i></th><td>{m:.1f}</td><td class="rec">{r:.1f}</td></tr>'
+        for t, name, m, r in rows)
+    return (f'<table class="wt"><caption>{esc(caption)}</caption><thead><tr><th scope="col">Topic</th><th scope="col">All papers</th>'
+            f'<th scope="col">2024–26</th></tr></thead><tbody>{trs}</tbody></table>')
+
+
+def content_split(weights, paper, k):
+    """(content marks, pedagogy marks) of a subject, or None where the section is not split that way."""
+    if k not in weightage.PEDAGOGY:
+        return None
+    w = weights[(paper, k)]
+    ped = sum(m for t, _, m, _ in w["rows"] if t in weightage.PEDAGOGY[k])
+    return w["total"] - ped, ped
+
+
+def weightage_page(paper, weights, npapers):
+    s, pname = PAPERS[paper]["slug"], PAPERS[paper]["short"]
+    path = f"ctet/{s}/weightage/"
+    subs = PAPER_SUBJECTS[paper]
+    nrec = max(weights[(paper, k)]["recent"] for k in subs)
+    counted = sum(weights[(paper, k)]["counted"] for k in subs)
+
+    def top_list(keys, caption):
+        rows, tags = [], {}
+        for k in keys:
+            for t, name, m, r in weights[(paper, k)]["rows"]:
+                if t != "comp":
+                    rows.append((t, name, m, r))
+                    tags[(t, name)] = tags.get((t, name)) or SUBJECTS[k][1]
+        rows.sort(key=lambda x: -x[2])
+        return weight_table(None, caption, rows[:10], tags)
+
+    langs = ("eng1", "eng2")
+    if paper == "P1":
+        tops = top_list([k for k in subs if k not in langs], "Top 10 topics of Paper 1 by average marks")
+    else:
+        tops = (top_list(["cdp", "maths", "science"], "Top 10 topics: Mathematics & Science stream")
+                + top_list(["cdp", "sst"], "Top 10 topics: Social Studies stream"))
+    blocks = []
+    for k in subs:
+        w = weights[(paper, k)]
+        slug, name, _ = SUBJECTS[k]
+        sp = content_split(weights, paper, k)
+        split = f" About {sp[0]:.0f} marks are content and {sp[1]:.0f} are pedagogy." if sp else ""
+        blocks.append(f'<section class="wsec" id="{slug}"><h2>{esc(name)} <small>{w["total"]} marks</small></h2>'
+                      f'<p class="muted">Counted from {w["papers"]} papers, {w["recent"]} of them from 2024–26.{split}</p>'
+                      + weight_table(w, "Average marks per paper") +
+                      f'<p><a href="../{slug}/">Practise {esc(name)} questions →</a></p></section>')
+
+    cdp = [f"{n} ({m:.1f})" for _, n, m, _ in weights[(paper, "cdp")]["rows"][:3]]
+    ped = [f"{SUBJECTS[k][1]} about {content_split(weights, paper, k)[1]:.0f} of {weights[(paper, k)]['total']}" for k in subs if k in weightage.PEDAGOGY]
+    pattern = ("150 marks from 150 questions in five compulsory sections of 30 marks each: Child Development & Pedagogy, Mathematics, Environmental Studies, Language I and Language II."
+               if paper == "P1" else
+               "150 marks from 150 questions: Child Development & Pedagogy, Language I and Language II carry 30 marks each, and you choose either Mathematics & Science or Social Studies for the other 60.")
+    faqs = [
+        (f"What is the marks distribution in CTET {pname}?", pattern + " The time is 2 hours 30 minutes."),
+        (f"Is there negative marking in CTET {pname}?", "No. Every question carries one mark and nothing is cut for a wrong answer, so attempt all 150."),
+        (f"Which CDP topics carry the most marks in CTET {pname}?", f"By average marks per paper: {', '.join(cdp[:2])} and {cdp[2]}. The whole section has 30 marks."),
+        (f"How much of CTET {pname} is pedagogy?", f"All 30 marks of CDP and 15 marks in each language, plus a part of the subject sections. In the papers we counted: {'; '.join(ped)}."),
+        ("Has the CTET syllabus changed?", "The CTET 2026 information bulletin does not announce any change in the syllabus or the exam pattern. Check the latest bulletin on ctet.nic.in before you start, because CBSE issues a new one for every session."),
+        (f"Can I attempt CTET {pname} previous year papers online for free?", f"Yes. All {npapers} {pname} papers on PYQ Karo are free and need no login. Tap an option to see the official answer at once."),
+    ]
+    jump = " ".join(f'<a href="#{SUBJECTS[k][0]}">{esc(SUBJECTS[k][1])}</a>' for k in subs)
+    other = "P2" if paper == "P1" else "P1"
+    title = f"CTET {pname} Topic-Wise Weightage 2026 (Marks)"
+    body = f"""<h1>CTET {pname} Topic-Wise Weightage</h1>
+<p class="lead">Average marks per paper for every topic, counted from {npapers} official CTET {pname} papers (2018–2026).</p>
+<p class="jumps">Subjects: {jump}</p>
+{'<p>You attempt either Mathematics and Science or Social Studies, so follow the list for your stream.</p>' if paper == 'P2' else ''}
+<div class="wtops">{tops}</div>
+{''.join(blocks)}
+<section class="seo"><h2>How we counted</h2>
+<p>We sorted {counted:,} questions from these papers into topics, including questions with figures that are not on the site yet. For each paper we took a topic's share of its section and converted it to marks, then averaged the papers. “2024–26” is the average of the latest {nrec} papers only.</p>
+<p>The sorting was done by software and corrected by hand. In a random check of 315 questions, about 93% were in the right topic, so read small differences, such as 1.0 against 1.3, as equal. CBSE does not publish topic-wise marks, and the next paper can differ. For the languages, only the English sections were counted; the December 2022 papers on this site do not include English as Language II.</p>
+<h2>Frequently asked questions</h2>{faq_html(faqs)}
+<p class="links"><a href="../../{PAPERS[other]['slug']}/weightage/">CTET {PAPERS[other]['short']} weightage</a> · <a href="../subject-wise/">Subject-wise questions</a> · <a href="../year-wise/">Year-wise papers</a></p></section>"""
+    desc = f"CTET {pname} topic-wise and subject-wise weightage: average marks of every topic from {npapers} official papers (2018–2026), with the 2024–26 trend."
+    write(path + "index.html", page(title, desc, body, path, [("Home", ""), ("CTET", "ctet/"), (f"{pname} weightage", path)],
+                                    [faq_ld(faqs)], image=f"og-{s}.png"))
+    return path
+
+
+def weight_cards(up):
+    return ('<div class="pgrid2">' + "".join(
+        f'<a class="scard" href="{up}ctet/{PAPERS[p]["slug"]}/weightage/"><i>{p}</i><span><b>{PAPERS[p]["short"]} weightage</b>'
+        f'<small>Average marks of every topic, subject wise</small></span><em>→</em></a>' for p in PAPERS) + "</div>")
 
 
 # ---------------------------------------------------------------- main
@@ -786,6 +888,7 @@ def main():
                         HIQ[rid2slug[rid]] = h
     partorder = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}
     urls = []
+    weights = weightage.compute(data, subject_of)
 
     hi_pslugs = {f"{q['date']}-{PAPERS[q['paper']]['slug']}" for q in live if qslug(q) in HIQ}
     hi_subj = {(q["paper"], subject_of(q)) for q in live if qslug(q) in HIQ}
@@ -858,6 +961,8 @@ def main():
             ]
             tail = f"""<section class="seo"><h2>About CTET {esc(pname)} {esc(name)}</h2><p>{esc(what)}</p>
 <h3>Topics covered</h3><ul>{''.join(f'<li>{esc(t)}</li>' for t in topics)}</ul>
+<h3>Topic-wise weightage</h3>{weight_table(weights[(paper, k)], f"Average marks per paper, out of {weights[(paper, k)]['total']}, counted from {weights[(paper, k)]['papers']} papers")}
+<p><a href="../weightage/">Full CTET {esc(pname)} weightage →</a></p>
 <h3>How to prepare</h3><p>{esc(tip)}</p>
 <h3>Frequently asked questions</h3>{faq_html(faqs)}
 <h3>More {esc(pname)} practice</h3><p class="links">{' · '.join(f'<a href="../{SUBJECTS[o][0]}/">{esc(SUBJECTS[o][1])}</a>' for o in PAPER_SUBJECTS[paper] if o != k)} · <a href="../year-wise/">Year-wise papers</a></p></section>"""
@@ -962,17 +1067,21 @@ def main():
                                         body, path, [("Home", ""), ("CTET", "ctet/"), (f"{pname} year wise", path)], image=f"og-{s}.png"))
         urls.append(path)
 
+    for paper in PAPERS:
+        urls.append(weightage_page(paper, weights, sum(1 for x in papers if x[0] == paper)))
+
     def paper_card(paper, up):
         s, pname = PAPERS[paper]["slug"], PAPERS[paper]["short"]
         n = sum(1 for q in live if q["paper"] == paper)
         npap = sum(1 for x in papers if x[0] == paper)
         return (f'<div class="pcard"><span class="tag">CTET {pname}</span><h3>{esc(PAPERS[paper]["name"])}</h3>'
                 f'<p class="muted">For {PAPERS[paper]["who"]} · {n:,} PYQs · {npap} papers</p>'
-                f'<p><a href="{up}ctet/{s}/subject-wise/">Subject wise →</a><a href="{up}ctet/{s}/year-wise/">Year wise →</a></p></div>')
+                f'<p><a href="{up}ctet/{s}/subject-wise/">Subject wise →</a><a href="{up}ctet/{s}/year-wise/">Year wise →</a><a href="{up}ctet/{s}/weightage/">Weightage →</a></p></div>')
 
     hub = f"""<h1>CTET Previous Year Questions</h1>
 <p class="lead">{total:,} solved questions from {len(papers)} CTET papers (2018–2026). Practise by subject or attempt a full paper.</p>
 {RESUME}<div class="pgrid2">{paper_card('P1', '../')}{paper_card('P2', '../')}</div>
+<h2>Topic-wise weightage</h2>{weight_cards('../')}
 <h2>Paper 1 subjects</h2><div class="sgrid">{subject_cards('P1', '../')}</div>
 <h2>Paper 2 subjects</h2><div class="sgrid">{subject_cards('P2', '../')}</div>"""
     write("ctet/index.html", page(f"CTET Previous Year Question Papers with Answers (2018–2026) | {SITE}",
@@ -991,6 +1100,7 @@ def main():
 <h2>Subject wise practice</h2>
 <h3 class="sub">Paper 1 (Classes I–V)</h3><div class="sgrid">{subject_cards('P1', '')}</div>
 <h3 class="sub">Paper 2 (Classes VI–VIII)</h3><div class="sgrid">{subject_cards('P2', '')}</div>
+<h2>Topic-wise weightage</h2>{weight_cards('')}
 <h2>Year wise papers</h2><div class="ygrid">
 <a class="ycard" data-name="paper 1 year" href="ctet/paper-1/year-wise/"><b>All Paper 1 papers</b><small>{sum(1 for x in papers if x[0] == 'P1')} papers</small></a>
 <a class="ycard" data-name="paper 2 year" href="ctet/paper-2/year-wise/"><b>All Paper 2 papers</b><small>{sum(1 for x in papers if x[0] == 'P2')} papers</small></a>
@@ -1045,6 +1155,7 @@ def main():
         s_ = PAPERS[paper]["slug"]; pn = PAPERS[paper]["short"]
         idx.append(["p", f"CTET {pn} subject wise", f"ctet {pn} subject wise {PAPERS[paper]['name']}", f"ctet/{s_}/subject-wise/"])
         idx.append(["p", f"CTET {pn} year wise papers", f"ctet {pn} year wise previous year papers question paper", f"ctet/{s_}/year-wise/"])
+        idx.append(["p", f"CTET {pn} topic-wise weightage", f"ctet {pn} topic wise subject wise weightage marks distribution important topics", f"ctet/{s_}/weightage/"])
         for k in PAPER_SUBJECTS[paper]:
             if (paper, k) in subj_counts:
                 nm = SUBJECTS[k][1]
