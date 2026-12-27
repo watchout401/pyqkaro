@@ -24,6 +24,10 @@ BASE_URL = os.environ.get("BASE_URL", "https://watchout401.github.io/pyqkaro/")
 BASE_PATH = urlparse(BASE_URL).path
 REPO = "https://github.com/watchout401/pyqkaro"
 NOINDEX = "--index" not in sys.argv
+# Cloudflare Web Analytics (cookie-free visitor count). The token is a public site id, not a secret.
+# "spa": false because every page is a full load; otherwise a #q5 jump inside a page counts as another view.
+ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
+             """data-cf-beacon='{"token": "2278a09e7e4341b49868361b9d584c9f", "spa": false}'></script><!-- End Cloudflare Web Analytics -->""")
 PER_PAGE = 25
 EXPL = {}
 EXPL_HI = {}
@@ -302,6 +306,7 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", i
 <p class="fine">Questions are from official CBSE CTET papers. Answers follow CBSE's final answer key. PYQ Karo is not affiliated with CBSE.</p>
 </div></footer>
 <script src="{up}assets/quiz.js?v={VER['quiz.js']}"></script>
+{ANALYTICS}
 </body>
 </html>
 """
@@ -530,8 +535,9 @@ def write(path, text):
     if path.endswith(".html") and path != "404.html":
         # A page keeps its old date until its content changes, so the sitemap and dateModified stay honest.
         # Asset version strings change on every deploy and say nothing about the page, so they are left out of the hash.
+        # So is the visitor counter, which is the same on every page.
         key = path[:-len("index.html")] if path.endswith("index.html") else path
-        norm = re.sub(r'(\?v=|data-v=")[0-9a-f]+', "", text)
+        norm = re.sub(r'(\?v=|data-v=")[0-9a-f]+', "", text).replace(ANALYTICS + "\n", "")
         h = hashlib.sha1(norm.encode("utf-8")).hexdigest()[:12]
         old = LASTMOD_OLD.get(key)
         day = old[1] if old and old[0] == h else BUILD_DAY
