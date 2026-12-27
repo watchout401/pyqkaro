@@ -132,7 +132,7 @@ def para(t):
     lines = [l.strip() for l in (t or "").split("\n") if l.strip()]
     out = []
     for l in lines:
-        starts_item = re.match(r"^(\([a-f]\)\s|Choose the correct|\(?[ivxA-E]{1,4}[\).:]|[A-E]\s*:|[A-Z][a-z]+ \(?(?:[A-Z]|[IVX]{2,4})\)? ?:|Which of the following|Assertion|Reason|Statement|Step|Situation|Column|S[₁₂₃]|A[₁₂₃]|\d+\.)", l)
+        starts_item = re.match(r"^(\([a-f]\)\s|Choose the correct|\(?[ivxA-E]{1,4}[\).:]|\(?[IVX]{1,4}[\).:]\s|[A-E]\s*:|[A-Z][a-z]+ \(?(?:[A-Z]|[IVX]{2,4})\)? ?:|Which of the following|Assertion|Reason|Statement|Step|Situation|Column|S[₁₂₃]|A[₁₂₃]|\d+\.)", l)
         if out and not starts_item and not out[-1].endswith((":", "?")):
             out[-1] += " " + l
         else:
@@ -464,6 +464,48 @@ def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra
     return where, written
 
 
+def pdf_page(qs, pslug, session, d, paper, setc, crumbs):
+    """One page with the whole paper and CBSE's answer key, made to be printed or saved as a PDF."""
+    path = f"ctet/{pslug}/pdf/"
+    pname = PAPERS[paper]["short"]
+    shift = f", {setc} shift" if setc in ("Morning", "Evening") else ""
+    blocks, last_ctx, cur_sub = [], None, None
+    for q in qs:
+        k = subject_of(q)
+        if k != cur_sub:
+            cur_sub = k
+            blocks.append(f'<h2 class="pdfsec">{esc(SUBJECTS[k][1])}</h2>')
+        if q["context"] and q["context"] != last_ctx:
+            blocks.append(passage(q["context"]))
+        last_ctx = q["context"]
+        opts = "".join(f"<li>{esc(o)}</li>" for o in q["options"])
+        blocks.append(f'<div class="pdfq"><p><b>Q{q["qno"]}.</b> {para(q["question"])}</p><ol>{opts}</ol></div>')
+    key, cur_sub = [], None
+    for q in qs:
+        k = subject_of(q)
+        if k != cur_sub:
+            if cur_sub is not None:
+                key.append("</div>")
+            cur_sub = k
+            key.append(f'<h3>{esc(SUBJECTS[k][1])}</h3><div class="akey">')
+        key.append(f'<span>Q{q["qno"]}: <b>{" or ".join(str(a) for a in q["answer"])}</b></span>')
+    key.append("</div>")
+    h1 = f"CTET {session} {pname} Question Paper PDF with Answer Key"
+    title = (f"CTET {pname} {fdate(d)} {setc} Shift PDF with Answer Key" if shift
+             else f"CTET {pname} {fdate(d)} Question Paper PDF + Answer Key")
+    desc = (f"Download the CTET {session} {PAPERS[paper]['name']} question paper held on {fdate(d, '%d %B %Y')}{shift} as a PDF: "
+            f"{len(qs)} questions with CBSE's official answer key. Free, no login.")
+    body = f"""<h1>{esc(h1)}</h1>
+<p class="lead">{esc(setlabel(setc))}, English version, held on {fdate(d, '%d %B %Y')}{shift}. This page has the {len(qs)} questions of this paper that are on PYQ Karo, with CBSE's official answer key at the end. Questions with figures or unclear text are held back.</p>
+<p class="noprint"><button class="printbtn" onclick="window.print()">⬇ Save as PDF</button> <a href="../">Practise this paper online</a> and see each answer with its explanation.</p>
+<p class="muted noprint">In the print window, choose "Save as PDF". On iPhone, tap Share, then Print, and save from there.</p>
+{''.join(blocks)}
+<section class="pdfkey"><h2>Answer key (CBSE final key)</h2>{''.join(key)}</section>
+<p class="muted">Source: CBSE CTET {esc(held(session, d))}, {esc(PAPERS[paper]['name'])}. Practise online at PYQ Karo.</p>"""
+    write(path + "index.html", page(title, desc, body, path, crumbs + [("PDF", path)]))
+    return path
+
+
 UI_EN = {"prev": "← Previous", "next": "Next page →", "page": "Page", "qs": "Questions", "score": "Score", "palette": "Question palette",
          "jump": "Jump to Q", "total": "{} in this paper", "go": "Go", "onpage": "On this page", "right": "Correct", "wrong": "Wrong", "bm": "Bookmarked", "allpages": "All pages"}
 UI_HI = {"prev": "← पिछला", "next": "अगला पेज →", "page": "पेज", "qs": "प्रश्न", "score": "स्कोर", "palette": "प्रश्न सूची",
@@ -479,7 +521,22 @@ def faq_ld(faqs):
             "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}
 
 
+LASTMOD_FILE = os.path.join(ROOT, "tools", "lastmod.json")
+LASTMOD_OLD = json.load(open(LASTMOD_FILE)) if os.path.exists(LASTMOD_FILE) else {}
+LASTMOD = {}  # page url -> [content hash, date it last changed]
+
+
 def write(path, text):
+    if path.endswith(".html") and path != "404.html":
+        # A page keeps its old date until its content changes, so the sitemap and dateModified stay honest.
+        # Asset version strings change on every deploy and say nothing about the page, so they are left out of the hash.
+        key = path[:-len("index.html")] if path.endswith("index.html") else path
+        norm = re.sub(r'(\?v=|data-v=")[0-9a-f]+', "", text)
+        h = hashlib.sha1(norm.encode("utf-8")).hexdigest()[:12]
+        old = LASTMOD_OLD.get(key)
+        day = old[1] if old and old[0] == h else BUILD_DAY
+        LASTMOD[key] = [h, day]
+        text = text.replace("__LASTMOD__", day)
     full = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf-8").write(text)
@@ -755,7 +812,9 @@ def main():
         intro = f'<p class="lead">{esc(setlabel(setc))}, English version.{note} Tap an option to check your answer.</p><p class="jumps">Sections: {jumps}</p>'
         crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{pname} year wise", f"ctet/{PAPERS[paper]['slug']}/year-wise/"), (f"{session} ({fdate(d)})", f"ctet/{pslug}/")]
         alts = [("en", f"ctet/{pslug}/"), ("hi", f"hi/ctet/{pslug}/"), ("x-default", f"ctet/{pslug}/")] if pslug in hi_pslugs else None
+        intro = intro.replace("</p><p class=\"jumps\">", f' <a href="pdf/">Question paper PDF with answer key</a>.</p><p class="jumps">', 1)
         where, written = quiz_set(pslug, f"ctet/{pslug}/", h1, title, desc, crumbs, qs, intro=intro, alts=alts, real_no=True)
+        written.append(pdf_page(qs, pslug, session, d, paper, setc, crumbs))
         # the section links on page 1 are relative to page 1; make them work from page 1 only
         year_where.update(where)
         for a, b in zip(qs, qs[1:]):
@@ -816,7 +875,7 @@ def main():
         session, paper = q["session"], q["paper"]
         pname = PAPERS[paper]["short"]
         plain = re.sub(r"\s+", " ", q["question"])
-        ld = {"@context": "https://schema.org", "@type": "Quiz", "name": f"CTET {fdate(q['date'])} {pname} Q{q['qno']}", "dateModified": BUILD_DAY,
+        ld = {"@context": "https://schema.org", "@type": "Quiz", "name": f"CTET {fdate(q['date'])} {pname} Q{q['qno']}", "dateModified": "__LASTMOD__",
               **flashcard(SUBJECTS[subject_of(q)][1], plain, [q["options"][a - 1] for a in q["answer"]], " or ", EXPL.get(sid))}
         spath, _ = subj_where[sid]
         shiftw = f" {q['set']}" if q["set"] in ("Morning", "Evening") else ""
@@ -1005,7 +1064,9 @@ def main():
     write("404.html", page(f"Page not found | {SITE}", "This page does not exist. Go to the PYQ Karo home page to practise CTET previous year questions.", f'<h1>Page not found</h1><p><a href="{BASE_PATH}">Go to the home page</a></p>', "404.html"))
     today = date.today().isoformat()
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-          "".join(f"<url><loc>{BASE_URL}{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls if u not in thin) + "</urlset>\n")
+          "".join(f"<url><loc>{BASE_URL}{u}</loc><lastmod>{LASTMOD.get(u, [0, today])[1]}</lastmod></url>\n" for u in urls if u not in thin) + "</urlset>\n")
+    if not NOINDEX:
+        json.dump(LASTMOD, open(LASTMOD_FILE, "w"), separators=(",", ":"), sort_keys=True)
     write("robots.txt", "User-agent: *\n" + ("Disallow: /\n" if NOINDEX else f"Allow: /\nSitemap: {BASE_URL}sitemap.xml\n"))
     write(".nojekyll", "")
     print(f"built {len(urls)} pages, {total} questions ({verified} double-checked), noindex={NOINDEX}")
