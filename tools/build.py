@@ -787,10 +787,10 @@ def keyword_phrase(q, maxlen):
 
 
 # ---------------------------------------------------------------- home page top and the practice page (drawn by assets/app.js)
-TRY_SLUG = "ctet-2023-01-11-paper-1-q15"    # the sample question a first-time visitor sees; has Hindi text and explanation
+TRY_SLUG = "ctet-2023-01-11-paper-1-q15"    # sample question in the HTML; assets/app.js puts a new one there on every visit
 # Before the page is painted: hide the first-visit top for a returning visitor, and take a visitor who chose Hindi to the Hindi home.
 HOME_HEAD = """
-<script>try{var o=JSON.parse(localStorage.getItem('pk_app')||'{}'),h=document.documentElement;if(h.lang==='en'&&o.hi===true)location.replace('hi/');if(o.p||localStorage.getItem('pk_last')){h.classList.add('ret');setTimeout(function(){h.classList.remove('ret')},4000)}}catch(e){}</script>"""
+<script>try{var o=JSON.parse(localStorage.getItem('pk_app')||'{}'),h=document.documentElement;if(h.lang==='en'&&o.hi===true)location.replace('hi/');if(o.p||localStorage.getItem('pk_last')){h.classList.add('ret');setTimeout(function(){h.classList.remove('ret')},4000)}else{h.classList.add('newq');setTimeout(function(){h.classList.remove('newq')},2500)}}catch(e){}</script>"""
 
 
 def app_script(up):
@@ -798,7 +798,7 @@ def app_script(up):
 <script src="{up}assets/app.js?v={VER['app.js']}"></script>"""
 
 
-def home_top(up, lang, byid, h1):
+def home_top(up, lang, byid, h1, tries):
     """First-visit top of the home page: choose a paper, or try one question. assets/app.js draws the same thing and takes over."""
     hi = lang == "hi"
     q = byid[TRY_SLUG]
@@ -812,7 +812,7 @@ def home_top(up, lang, byid, h1):
     return f"""<section class="hero" id="home"><div class="cols2"><div><h1><small>{h1}</small>{"आप किस पेपर की तैयारी कर रहे हैं?" if hi else "Which paper are you preparing for?"}</h1><div class="two">{two}</div>
 <p class="hp">{"हम आपकी पसंद याद रखेंगे। कभी भी बदल सकते हैं।" if hi else "We remember your choice. You can change it any time."}</p></div>
 <div class="try qz"><p class="mu sm">{"या पहले एक असली प्रश्न आज़माएँ" if hi else "Or try a real question first"}</p><h2>{esc(text)}</h2>{opts}</div></div></section>
-<script type="application/json" id="tryq">{data}</script>"""
+<script type="application/json" id="tryq" data-n="{tries}">{data}</script>"""
 
 
 def practice_page():
@@ -827,7 +827,7 @@ def practice_page():
 
 
 # ---------------------------------------------------------------- Hindi section (/hi/)
-def build_hindi(live, partorder, byid):
+def build_hindi(live, partorder, byid, tries):
     """Hindi pages for every question that has Hindi text. Returns the list of page paths written."""
     urls = []
     hq = [q for q in live if qslug(q) in HIQ]
@@ -918,7 +918,7 @@ def build_hindi(live, partorder, byid):
             ("हिंदी में कौन-से पेपर उपलब्ध हैं?", f"अभी दिसंबर 2022 के कंप्यूटर आधारित (CBT) पेपर, जिनमें CBSE ने हर प्रश्न हिंदी में भी दिया था। कुल {len(hq):,} प्रश्न। बाकी वर्षों के हिंदी प्रश्न जोड़े जा रहे हैं।"),
             ("क्या PYQ Karo मुफ़्त है?", "हाँ, पूरी तरह मुफ़्त है और लॉगिन की ज़रूरत नहीं। आपका स्कोर और बुकमार्क आपके ब्राउज़र में ही सेव रहते हैं।"),
             ("CTET में कितने प्रश्न आते हैं?", "हर पेपर में 150 बहुविकल्पीय प्रश्न होते हैं, हर प्रश्न 1 अंक का, समय 2 घंटे 30 मिनट। कोई नेगेटिव मार्किंग नहीं है।")]
-    body = f"""{home_top('../', 'hi', byid, 'CTET पिछले वर्ष के प्रश्न पत्र हिंदी में')}
+    body = f"""{home_top('../', 'hi', byid, 'CTET पिछले वर्ष के प्रश्न पत्र हिंदी में', tries)}
 <p class="lead intro">{len(hq):,} प्रश्न हिंदी में, CBSE की आधिकारिक उत्तर कुंजी के साथ। मुफ़्त, बिना लॉगिन। <a href="../" lang="en" data-l="0">English में देखें</a></p>
 <h2 id="paper-1">पेपर 1 के विषय, हिंदी में (कक्षा 1–5)</h2><div class="sgrid">{scards("P1")}</div>
 <h2 id="paper-2">पेपर 2 के विषय, हिंदी में (कक्षा 6–8)</h2><div class="sgrid">{scards("P2")}</div>
@@ -1184,7 +1184,8 @@ def main():
     urls.append("ctet/")
 
     latest = {p: next(x for x in papers if x[0] == p) for p in PAPERS}
-    home = f"""{home_top('', 'en', byid, 'CTET previous year questions with answers')}
+    tries = appdata.write_try(live, write, subject_of, qslug, EXPL, EXPL_HI, HIQ, DOUBTS)
+    home = f"""{home_top('', 'en', byid, 'CTET previous year questions with answers', tries)}
 <p class="lead intro">{total:,} solved questions from {len(papers)} official papers, 2018 to 2026, with CBSE's own answer key. Free, no login.</p>
 {search_box('Search any question, subject or year, e.g. Piaget, fractions, 2024…')}
 <div class="dup"><h2>Paper 1 subjects (Classes I–V)</h2><div class="sgrid">{subject_cards('P1', '')}</div>
@@ -1239,7 +1240,7 @@ def main():
     write("about/index.html", page(f"About {SITE}: how we check CTET answers", "How PYQ Karo sources every CTET question from official CBSE papers, matches it to CBSE's final answer key, checks the text and adds explanations.",
                                    about, "about/", [("Home", ""), ("How we check", "about/")]))
     urls.append("about/")
-    urls += build_hindi(live, partorder, byid)
+    urls += build_hindi(live, partorder, byid, tries)
     # search index: pages first, then every live question
     idx = [["p", "Home", "PYQ Karo home CTET previous year questions", ""]]
     for paper in PAPERS:

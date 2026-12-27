@@ -68,8 +68,22 @@
       }
     }).catch(e => { delete got[f]; throw e; });
   }
-  const sample = document.getElementById('tryq') && JSON.parse(document.getElementById('tryq').textContent);
-  if (sample) { const m = /^ctet-(\d{4}-\d\d-\d\d)-paper-([12]).*-q(\d+)$/.exec(sample.k); Q[sample.k] = Object.assign(sample, { d: m[1], p: m[2], n: +m[3] }); }
+  // Home page card "Or try a real question first": a new question on every visit, and after every answer.
+  // Each browser starts at a random place in the list and moves on by one, so nothing repeats until the list is over.
+  const TRY = document.getElementById('tryq'), TRIES = TRY ? +TRY.dataset.n : 0;
+  let sample = TRY && JSON.parse(TRY.textContent);
+  const enter = () => { const m = /^ctet-(\d{4}-\d\d-\d\d)-paper-([12]).*-q(\d+)$/.exec(sample.k); Q[sample.k] = Object.assign(sample, { d: m[1], p: m[2], n: +m[3] }); };
+  if (sample) enter();
+  function another(ok = () => true) {
+    P.ti = (P.ti == null ? Math.floor(Math.random() * TRIES) : P.ti + 1) % TRIES; keep();
+    const at = P.ti;
+    return json(`try-${Math.floor(at / 10)}.json`).then(l => {
+      if (!ok()) return;                   // came too late: the visitor already sees the question in the page
+      const i = l.findIndex((q, i) => i >= at % 10 && att[q.k] == null);   // skip what this browser has answered
+      sample = l[i < 0 ? at % 10 : i]; if (i >= 0) { P.ti = at - at % 10 + i; keep(); }
+      enter();
+    });
+  }
 
   // ---------- questions of the visitor's paper ----------
   const subsOf = (p, st) => p === '1' ? ['cdp', 'maths', 'evs', 'eng1', 'eng2'] : st === 'ss' ? ['cdp', 'sst', 'eng1', 'eng2'] : ['cdp', 'maths', 'science', 'eng1', 'eng2'];
@@ -246,7 +260,7 @@
 
   // ---------- home page top ----------
   function home() {
-    if (!P.p) return `<div class="cols2"><div><h1>${ROOT.dataset.h1}</h1>${choose()}<p class="hp">${L('We remember your choice. You can change it any time.', 'हम आपकी पसंद याद रखेंगे। कभी भी बदल सकते हैं।')}</p></div><div class="try qz"><p class="mu sm">${L('Or try a real question first', 'या पहले एक असली प्रश्न आज़माएँ')}</p><h2>${esc(HI() && sample.hq || sample.q)}</h2>${options(sample, att[sample.k])}${why(sample, att[sample.k])}</div></div>`;
+    if (!P.p) return `<div class="cols2"><div><h1>${ROOT.dataset.h1}</h1>${choose()}<p class="hp">${L('We remember your choice. You can change it any time.', 'हम आपकी पसंद याद रखेंगे। कभी भी बदल सकते हैं।')}</p></div><div class="try qz"><p class="mu sm">${L('Or try a real question first', 'या पहले एक असली प्रश्न आज़माएँ')}</p><h2 tabindex="-1">${esc(HI() && sample.hq || sample.q)}</h2>${options(sample, att[sample.k])}${why(sample, att[sample.k])}${att[sample.k] != null ? B('more', '', L('Next question', 'अगला प्रश्न'), 'big') : ''}</div></div>`;
     if (!X[P.p]) return S.err ? wait() : '';
     const w = wrong().length, tp = byMarks(topics().filter(r => r.t !== 'comp')).slice(0, 5), l = P.last && X[P.last.p] && P.last.n ? P.last : null;
     // the most recent place: a timed test in progress, a set here, or a list page
@@ -376,6 +390,10 @@
       P.hi = v === '' ? !HI() : v === '1'; redraw();
     },
     fs(v) { P.fs = +v; redraw(); }, ask(v) { S.ask = +v; draw(); }, ts(v) { S.ts = v; draw(); }, retry() { need(); },
+    more() {
+      const show = () => { draw(); const h = HOME.querySelector('.try h2'); h.focus({ preventScroll: true }); if (h.getBoundingClientRect().top < 90) scrollTo({ top: h.getBoundingClientRect().top + scrollY - 110 }); };
+      another().then(show).catch(() => { });
+    },
     sheet(v) { if (v === 'search') getSearch(); S.sheet = v || null; draw(); },
     paper(v) {
       const first = !P.p; P.p = v; P.st = P.st || 'ms';
@@ -495,5 +513,9 @@
       sessionStorage.setItem('pk_from', path === BASE || path === BASE + 'hi/' ? 'home' : path);
     }
     route();
-  } else need();
+  } else {
+    const c = document.documentElement.classList;
+    need();
+    if (!P.p && TRIES) another(() => c.contains('newq')).then(() => { if (c.contains('newq')) draw(); }).catch(() => { }).then(() => c.remove('newq'));
+  }
 })();

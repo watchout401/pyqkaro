@@ -1,9 +1,10 @@
 """Data files of the one-question-at-a-time practice page (docs/practice/).
 
   practice/data/index-<1|2>.json        what is in Paper 1 / Paper 2: topics, papers, and subject, topic, answer of every question
+  practice/data/try-<n>.json            sample questions for the home page, TRY_BATCH in each file
   practice/data/<date>-<1|2>-<subject>.json   the text of one paper's section, loaded when a question of it is opened
 """
-import json, os, re
+import hashlib, json, os, re
 import weightage
 
 ITEM = re.compile(r"(\(?[A-Za-z0-9]{1,3}[\).]|Assertion|Reason|Statement|कथन|तर्क|अभिकथन|कारण)")
@@ -50,6 +51,26 @@ def record(q, slug, expl, expl_hi, hindi, doubts):
     if slug in doubts:
         d["r"] = 1
     return d
+
+
+TRY_BATCH = 10
+
+
+def write_try(live, write, subject_of, qslug, expl, expl_hi, hindi, doubts):
+    """Short questions with Hindi text and both explanations, in a fixed mixed order. Returns how many there are."""
+    out = []
+    for q in live:
+        k = qslug(q)
+        if q["context"] or k not in hindi or not expl.get(k) or not expl_hi.get(k) or k in doubts or len(q["answer"]) != 1:
+            continue
+        r = record(q, k, expl, expl_hi, hindi, doubts)
+        if len(r["q"]) <= 170 and "\n" not in r["q"] and max(map(len, r["o"] + r["ho"])) <= 75:
+            out.append({"k": k, "s": subject_of(q), "a": str(q["answer"][0]), **r})
+    out.sort(key=lambda r: hashlib.md5(r["k"].encode()).hexdigest())
+    out = out[:len(out) // TRY_BATCH * TRY_BATCH]
+    for i in range(0, len(out), TRY_BATCH):
+        write(f"practice/data/try-{i // TRY_BATCH}.json", json.dumps(out[i:i + TRY_BATCH], ensure_ascii=False, separators=(",", ":")))
+    return len(out)
 
 
 def build(live, root, write, weights, subjects_of_paper, subject_of, qslug, expl, expl_hi, hindi, doubts):
