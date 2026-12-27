@@ -489,7 +489,7 @@ def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra
 {''.join(blocks)}
 <nav class="pager">{prev_l}<span>{T["page"]} {p} / {pages}</span>{next_l}</nav>
 </div>
-<aside class="palette"><div class="pbox"><h3>{T["palette"]}</h3>
+<aside class="palette"><div class="pbox"><h2>{T["palette"]}</h2>
 <form class="jump"{nos}><input type="number" min="1" max="{max(no)}" placeholder="{T["jump"]} (1–{max(no)})" aria-label="{T["jump"]}"><button>{T["go"]}</button></form>
 <p class="muted">{T["onpage"]}</p><div class="pgrid">{palette}</div>
 <p class="legend"><i class="lr"></i>{T["right"]} <i class="lw"></i>{T["wrong"]} <i class="lb"></i>{T["bm"]}</p>
@@ -707,6 +707,7 @@ COMPOUND = {"non", "self", "socio", "multi", "uni", "well", "problem", "teaching
 
 def fix_text(t, vocab):
     """Join words split by PDF line-break hyphens ("environ- ment" -> "environment"); keep real compounds ("teaching-learning")."""
+    t = appdata.punct(t)
     if not t or not re.search(r"[A-Za-z]-\s", t):
         return t
     def rep(m):
@@ -963,7 +964,7 @@ def main():
             if f.endswith(".json"):
                 for rid, h in json.load(open(os.path.join(hdir, f), encoding="utf-8")).items():
                     if rid in rid2slug and len(h["options"]) == 4:
-                        HIQ[rid2slug[rid]] = h
+                        HIQ[rid2slug[rid]] = {"question": appdata.punct(h["question"]), "options": [appdata.punct(o) for o in h["options"]]}
     partorder = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}
     urls = []
     weights = weightage.compute(data, subject_of)
@@ -1152,7 +1153,7 @@ def main():
         s, pname = PAPERS[paper]["slug"], PAPERS[paper]["short"]
         n = sum(1 for q in live if q["paper"] == paper)
         npap = sum(1 for x in papers if x[0] == paper)
-        return (f'<div class="pcard"><span class="tag">CTET {pname}</span><h3>{esc(PAPERS[paper]["name"])}</h3>'
+        return (f'<div class="pcard"><span class="tag">CTET {pname}</span><h2>{esc(PAPERS[paper]["name"])}</h2>'
                 f'<p class="muted">For {PAPERS[paper]["who"]} · {n:,} PYQs · {npap} papers</p>'
                 f'<p><a href="{up}ctet/{s}/subject-wise/">Subject wise →</a><a href="{up}ctet/{s}/year-wise/">Year wise →</a><a href="{up}ctet/{s}/weightage/">Weightage →</a></p></div>')
 

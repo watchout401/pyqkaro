@@ -21,8 +21,13 @@ DIRECTIONS = re.compile(
     r"\s*[.:,]*(?:\s*\([\d\s–to-]+\))?\s*")
 
 
+def punct(s):
+    """The booklets print "What is this ?", "drums , flute" and "Choose the correct option :"; take out that space."""
+    return re.sub(r"(?<=[^\s:]) +:(?=\s*(?:\n|$))", ":", re.sub(r"(?<=\S) +(?=[?,;])", "", s or ""))
+
+
 def clean(s):
-    return re.sub(r"[ \t]+", " ", (s or "").replace(" ?", "?")).strip()
+    return punct(re.sub(r"[ \t]+", " ", s or "")).strip()
 
 
 def flow(s):
