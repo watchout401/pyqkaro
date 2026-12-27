@@ -43,9 +43,10 @@
     att = load('pk_att', {}); voted = load('pk_voted', {});
     for (var k in att) if (k.indexOf('|') < 0) voted[k] = 1;
     save('pk_voted', voted);
+    var p = load('pk_app', {}); delete p.last; save('pk_app', p);
     try {
       Object.keys(localStorage).forEach(function (k) {
-        if (k === 'pk_att' || k === 'pk_bm' || k === 'pk_last' || k.indexOf('pk_set_') === 0) drop(k);
+        if (k === 'pk_att' || k === 'pk_bm' || k === 'pk_last' || k === 'pk_test' || k.indexOf('pk_set_') === 0) drop(k);
       });
     } catch (e) {}
   }
@@ -85,7 +86,7 @@
   function remember(q) {
     if (!layout) return;
     save('pk_last', { u: location.pathname + '#q' + q.getAttribute('data-n'), t: layout.getAttribute('data-title'),
-      n: q.getAttribute('data-no') });
+      n: q.getAttribute('data-no'), d: Date.now() });
   }
 
   var singleReset = null, meta = document.querySelector('.quizlayout .setscore'), one = document.querySelector('.single');
@@ -283,7 +284,7 @@
   function norm(t) { return (t || '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9\u0900-\u097f₹%]+/g, ' ').trim(); }
   function getIdx() {
     if (!IDXP) IDXP = fetch(BASE + 'assets/search.json?v=' + (document.body.getAttribute('data-v') || '1')).then(function (r) { return r.json(); }).then(function (d) {
-      IDX = d.map(function (e) { return { k: e[0], l: e[1], t: e[2], u: e[3], h: ' ' + norm(e[1] + ' ' + e[2]) + ' ' }; });
+      IDX = d.map(function (e) { return { k: e[0], l: e[1], t: e[2], u: e[3], h: ' ' + norm(e[1] + ' ' + e[2] + ' ' + (e[4] || '')) + ' ' }; });
       return IDX;
     });
     return IDXP;
@@ -357,16 +358,8 @@
     if (q0) show(q0); else si.focus();
   }
 
-  // dropdown menus (tap to open on phones)
-  document.querySelectorAll('.ddb').forEach(function (b) {
-    b.addEventListener('click', function (e) {
-      e.stopPropagation();
-      var d = b.parentNode, open = d.classList.contains('open');
-      document.querySelectorAll('.dd.open').forEach(function (x) { x.classList.remove('open'); });
-      if (!open) d.classList.add('open');
-    });
-  });
-  document.addEventListener('click', function () {
-    document.querySelectorAll('.dd.open').forEach(function (x) { x.classList.remove('open'); });
+  // the language link in the header is remembered for the practice page and the home page (assets/app.js)
+  document.querySelectorAll('a[data-l]').forEach(function (a) {
+    a.addEventListener('click', function () { var p = load('pk_app', {}); p.hi = a.getAttribute('data-l') === '1'; save('pk_app', p); });
   });
 })();

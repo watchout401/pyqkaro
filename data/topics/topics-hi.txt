@@ -1,0 +1,75 @@
+Maths pedagogy: methods, NCF & NEP|गणित शिक्षण: विधियाँ, NCF और NEP
+Errors, assessment & remedial teaching|त्रुटियाँ, आकलन और उपचारात्मक शिक्षण
+Van Hiele levels of geometric thinking|वैन हिले के ज्यामितीय चिंतन स्तर
+Reading comprehension (passages & poem)|अपठित गद्यांश और कविता
+Teaching methods & approaches|शिक्षण विधियाँ और उपागम
+Teaching reading|पठन शिक्षण
+Language acquisition & learning|भाषा अर्जन और अधिगम
+Grammar, vocabulary & nature of language|व्याकरण, शब्दावली और भाषा की प्रकृति
+Multilingualism & language policy|बहुभाषिकता और भाषा नीति
+Teaching-learning materials & literature|शिक्षण सामग्री और साहित्य
+Listening & speaking|सुनना और बोलना
+Teaching writing|लेखन शिक्षण
+How children learn & problem solving|बच्चे कैसे सीखते हैं और समस्या समाधान
+Inclusive education & diversity|समावेशी शिक्षा और विविधता
+Growth & development|वृद्धि और विकास
+Vygotsky’s theory|वायगोत्स्की का सिद्धांत
+Piaget’s theory|पियाजे का सिद्धांत
+Motivation & emotions|अभिप्रेरणा और संवेग
+Child-centred & progressive education|बाल-केंद्रित और प्रगतिशील शिक्षा
+Assessment & evaluation|आकलन और मूल्यांकन
+Gender|जेंडर
+Kohlberg’s moral development|कोहलबर्ग का नैतिक विकास
+Giftedness & creativity|प्रतिभा और सृजनात्मकता
+Intelligence (Gardner)|बुद्धि (गार्डनर)
+Socialisation|समाजीकरण
+Language & thought|भाषा और विचार
+Numbers & operations|संख्याएँ और संक्रियाएँ
+Fractions & decimals|भिन्न और दशमलव
+Geometry & shapes|ज्यामिति और आकृतियाँ
+Measurement, area & weight|मापन, क्षेत्रफल और भार
+Time|समय
+Money|मुद्रा
+Data handling|आँकड़ों का प्रबंधन
+Patterns|पैटर्न
+Number system|संख्या पद्धति
+Algebra|बीजगणित
+Ratio, percentage & profit-loss|अनुपात, प्रतिशत और लाभ-हानि
+Geometry|ज्यामिति
+Mensuration|क्षेत्रमिति
+Data handling & probability|आँकड़े और प्रायिकता
+EVS pedagogy: methods & activities|EVS शिक्षण: विधियाँ और गतिविधियाँ
+Aims, scope & curriculum of EVS|EVS के उद्देश्य, क्षेत्र और पाठ्यचर्या
+Assessment in EVS|EVS में आकलन
+Travel, maps & places|यात्रा, नक्शे और स्थान
+Family, culture, work & play|परिवार, संस्कृति, काम और खेल
+Animals|जंतु
+Plants & forests|पौधे और वन
+Food, farming & health|भोजन, खेती और स्वास्थ्य
+Water|जल
+Environment, fuels & disasters|पर्यावरण, ईंधन और आपदाएँ
+Shelter|आवास
+Science pedagogy: methods & activities|विज्ञान शिक्षण: विधियाँ और गतिविधियाँ
+Nature & aims of science|विज्ञान की प्रकृति और उद्देश्य
+Assessment in science|विज्ञान में आकलन
+Materials, metals & chemical changes|पदार्थ, धातु और रासायनिक परिवर्तन
+Plants, animals & microbes|पौधे, जंतु और सूक्ष्मजीव
+Force, motion & pressure|बल, गति और दाब
+Human body, nutrition & health|मानव शरीर, पोषण और स्वास्थ्य
+Light & sound|प्रकाश और ध्वनि
+Natural resources, soil & environment|प्राकृतिक संसाधन, मृदा और पर्यावरण
+Electricity & magnetism|विद्युत और चुंबकत्व
+Heat & combustion|ऊष्मा और दहन
+Stars & solar system|तारे और सौर मंडल
+SST pedagogy: methods, sources & projects|SST शिक्षण: विधियाँ, स्रोत और परियोजना
+Assessment in social science|सामाजिक विज्ञान में आकलन
+Nature & aims of social science|सामाजिक विज्ञान की प्रकृति और उद्देश्य
+Equality, gender, media & markets|समानता, जेंडर, मीडिया और बाज़ार
+Constitution, democracy & government|संविधान, लोकतंत्र और सरकार
+Modern history & freedom movement|आधुनिक इतिहास और स्वतंत्रता आंदोलन
+Medieval history|मध्यकालीन इतिहास
+Ancient history|प्राचीन इतिहास
+Earth, maps & landforms|पृथ्वी, मानचित्र और स्थलरूप
+Climate, water & life on Earth|जलवायु, जल और पृथ्वी पर जीवन
+Resources, farming & industry|संसाधन, कृषि और उद्योग
+Assessment, errors & remedial teaching|आकलन, त्रुटियाँ और उपचारात्मक शिक्षण

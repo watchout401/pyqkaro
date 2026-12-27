@@ -12,12 +12,13 @@ Site map:
   /ctet/q/<slug>/                     one question
   /ctet/paper-1/weightage/            marks per topic in an average paper (tools/weightage.py)
   /bookmarks/                         questions starred in this browser
+  /practice/                          one question at a time, topics, papers, timed test, revision (tools/appdata.py, assets/app.js)
 """
 import hashlib, html, json, os, re, shutil, sys
 from datetime import date
 BUILD_DAY = date.today().isoformat()
 from urllib.parse import urlparse
-import weightage
+import appdata, weightage
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs")
@@ -53,7 +54,7 @@ def _ver(name):
     return hashlib.md5(open(os.path.join(ROOT, "site_src", "assets", name), "rb").read()).hexdigest()[:8]
 
 
-VER = {n: _ver(n) for n in ("style.css", "quiz.js")}
+VER = {n: _ver(n) for n in ("style.css", "quiz.js", "app.js")}
 VER["data"] = hashlib.md5(b"".join(open(os.path.join(ROOT, "data", f), "rb").read() for f in sorted(os.listdir(os.path.join(ROOT, "data"))) if f.endswith(".json"))).hexdigest()[:8]
 
 PAPERS = {
@@ -216,27 +217,66 @@ def crumbs_html(crumbs, up):
     return '<nav class="crumbs" aria-label="Breadcrumb">' + ' <i>›</i> '.join(parts) + "</nav>"
 
 
-# Menu link to the weightage page. Like the counter, it is on every page and is left out of the lastmod hash.
-WEIGHT_NAV = '<a class="b" href="{up}ctet/{s}/weightage/">Topic-wise weightage</a>'
+ICON = {
+    "home": '<path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',
+    "topics": '<path d="M4 6h16M4 12h11M4 18h6"/>',
+    "papers": '<path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/>',
+    "revise": '<path d="M4 12a8 8 0 1 0 3-6.2M4 4v5h5"/>',
+    "find": '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/>',
+    "go": '<path d="m9 5 7 7-7 7"/>',
+}
+NAV = {"en": ["Home", "Topics", "Papers", "Revise"], "hi": ["होम", "टॉपिक", "पेपर", "दोहराएँ"]}
 
 
-def nav_html(up):
-    def menu(p):
-        s = PAPERS[p]["slug"]
-        subs = "".join(f'<a href="{up}ctet/{s}/{SUBJECTS[k][0]}/">{esc(SUBJECTS[k][1])}</a>' for k in PAPER_SUBJECTS[p])
-        return (f'<div class="dd"><button class="ddb">CTET {PAPERS[p]["short"]} <i>▾</i></button><div class="ddm">'
-                f'<a class="b" href="{up}ctet/{s}/subject-wise/">Subject wise</a><a class="b" href="{up}ctet/{s}/year-wise/">Year wise</a>{WEIGHT_NAV.format(up=up, s=s)}'
-                f'<hr>{subs}</div></div>')
-    return (f'<nav class="mainnav" id="mainnav">{menu("P1")}{menu("P2")}'
-            f'<a href="{up}search/">⌕ Search</a><a href="{up}bookmarks/">★ Bookmarks</a><a href="{up}about/">How we check</a><a href="{up}hi/" lang="hi">हिंदी</a></nav>')
+def icon(n):
+    return f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true">{ICON[n]}</svg>'
 
 
-def nav_html_hi(up):
-    subs = lambda p: "".join(f'<a href="{up}hi/ctet/{PAPERS[p]["slug"]}/{SUBJECTS[k][0]}/">{SUBJ_HI[k]}</a>' for k in PAPER_SUBJECTS[p] if k not in ("eng1", "eng2"))
-    menu = lambda p: (f'<div class="dd"><button class="ddb">CTET {PAPER_HI[p]} <i>▾</i></button><div class="ddm">'
-                      f'<a class="b" href="{up}hi/#papers">वर्षवार पेपर</a><hr>{subs(p)}</div></div>')
-    return (f'<nav class="mainnav" id="mainnav">{menu("P1")}{menu("P2")}'
-            f'<a href="{up}bookmarks/">★ बुकमार्क</a><a href="{up}">English</a></nav>')
+def practice_url(up, lang, view):
+    """Address of a view of the practice page, e.g. practice/#topics."""
+    return f"{up}practice/{'?l=hi' if lang == 'hi' else ''}#{view}"
+
+
+def nav_links(up, lang, path):
+    """(key, address, label, is it this page) of the four main places. assets/app.js draws the same menu."""
+    here = ("home" if path in ("index.html", "hi/") else "topics" if path.endswith("/weightage/") else "papers" if path.endswith("/year-wise/")
+            else "revise" if path == "bookmarks/" else "")
+    urls = [(up + "hi/" if lang == "hi" else up) or "./"] + [practice_url(up, lang, v) for v in ("topics", "papers", "revise")]
+    return [(k, u, n, k == here) for k, u, n in zip(("home", "topics", "papers", "revise"), urls, NAV[lang])]
+
+
+def header_html(up, lang, path, alts):
+    other = dict(alts or []).get("en" if lang == "hi" else "hi")
+    if other is None:
+        other = "" if lang == "hi" else "hi/"
+    links = "".join(f'<a href="{u}"{" aria-current=page" if cur else ""}>{n}</a>' for _, u, n, cur in nav_links(up, lang, path))
+    sw = (f'<a class="tb" href="{(up + other) or "./"}" lang="en" data-l="0">EN</a>' if lang == "hi"
+          else f'<a class="tb" href="{up + other}" lang="hi" data-l="1">हिंदी</a>')
+    return (f'<header class="top"><div class="wrap"><a class="logo" href="{nav_links(up, lang, path)[0][1]}">PYQ<i>Karo</i></a><nav>{links}</nav>'
+            f'<a class="tb" href="{up}search/" aria-label="{"खोजें" if lang == "hi" else "Search"}">{icon("find")}</a>{sw}</div></header>')
+
+
+def tabs_html(up, lang, path):
+    """The same four places as a bar at the bottom of a phone screen."""
+    return ('<nav class="tabs">' + "".join(f'<a href="{u}"{" aria-current=page" if cur else ""}>{icon(k)}{n}</a>'
+                                            for k, u, n, cur in nav_links(up, lang, path)) + "</nav>")
+
+
+def footer_html(up, lang):
+    if lang == "hi":
+        cols = FOOT_HI.format(up=up)
+    else:
+        def subs(p):
+            s = PAPERS[p]["slug"]
+            return (f'<div><b>CTET {PAPERS[p]["short"]}</b><a href="{up}ctet/{s}/subject-wise/">Subject wise</a><a href="{up}ctet/{s}/year-wise/">Year wise</a>'
+                    f'<a href="{up}ctet/{s}/weightage/">Topic-wise weightage</a>'
+                    + "".join(f'<a href="{up}ctet/{s}/{SUBJECTS[k][0]}/">{esc(SUBJECTS[k][1])}</a>' for k in PAPER_SUBJECTS[p]) + "</div>")
+        cols = (f'<div class="fcols"><div><b>PYQ Karo</b><p>Free CTET previous year questions with CBSE\'s official answers. No login.</p></div>{subs("P1")}{subs("P2")}'
+                f'<div><b>More</b><a href="{up}about/">How we check answers</a><a href="{up}bookmarks/">My bookmarks</a><a href="{up}search/">Search</a>'
+                f'<a href="{up}hi/" lang="hi">हिंदी में</a><a href="{REPO}/issues/new?title=Error%20report">Report an error</a></div></div>')
+    fine = ("प्रश्न CBSE के आधिकारिक CTET पेपर से हैं और उत्तर CBSE की अंतिम उत्तर कुंजी से। PYQ Karo का CBSE से कोई संबंध नहीं है।" if lang == "hi"
+            else "Questions are from official CBSE CTET papers. Answers follow CBSE's final answer key. PYQ Karo is not affiliated with CBSE.")
+    return f'<footer class="foot"><div class="wrap">\n{cols}\n<p class="fine">{fine}</p>\n</div></footer>'
 
 
 SHRINK = [f" | {SITE}", " (2018–2026)", " with Answer Key", " Question Paper", ", उत्तर कुंजी सहित", ", उत्तर सहित", " प्रश्न पत्र", " Previous Year Questions", " with Answers"]
@@ -253,7 +293,7 @@ def short_title(title):
     return title
 
 
-def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", image="og-home.png", robots_override=None, lang="en", alts=None):
+def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", image="og-home.png", robots_override=None, lang="en", alts=None, head="", foot=""):
     """path: output path relative to the site root, ending in '/' for a directory page."""
     depth = path.count("/")
     up = "../" * depth
@@ -291,34 +331,27 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", i
 <meta property="og:image:alt" content="{esc(title)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{BASE_URL}assets/og/{image}">
-<meta name="theme-color" content="#3b3aa8">
+<meta name="theme-color" content="#2f2e96">
 <link rel="stylesheet" href="{up}assets/style.css?v={VER['style.css']}">
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
-{''.join(ld_script(x) for x in lds)}
+{''.join(ld_script(x) for x in lds)}{head}
 </head>
 <body data-base="{BASE_PATH}" data-v="{VER['data']}">
-<header class="top"><div class="wrap"><a class="brand" href="{up or './'}">PYQ<span>Karo</span></a>
-<button class="burger" aria-label="Menu" onclick="document.getElementById('mainnav').classList.toggle('open')">☰</button>
-{nav_html_hi(up) if lang == 'hi' else nav_html(up)}</div></header>
+{header_html(up, lang, path, alts)}
 <main class="wrap">
 {crumbs_html(crumbs, up) if crumbs else ''}
 {body}
 </main>
-<footer class="foot"><div class="wrap">
-{FOOT_HI.format(up=up) if lang == 'hi' else ''}<div class="fcols"{' hidden' if lang == 'hi' else ''}><div><b>PYQ<span>Karo</span></b><p>Free CTET previous year questions with CBSE's official answers. No login.</p></div>
-<div><b>CTET Paper 1</b><a href="{up}ctet/paper-1/subject-wise/">Subject wise</a><a href="{up}ctet/paper-1/year-wise/">Year wise</a></div>
-<div><b>CTET Paper 2</b><a href="{up}ctet/paper-2/subject-wise/">Subject wise</a><a href="{up}ctet/paper-2/year-wise/">Year wise</a></div>
-<div><b>More</b><a href="{up}about/">How we check answers</a><a href="{up}bookmarks/">My bookmarks</a><a href="{REPO}/issues/new?title=Error%20report">Report an error</a></div></div>
-<p class="fine">Questions are from official CBSE CTET papers. Answers follow CBSE's final answer key. PYQ Karo is not affiliated with CBSE.</p>
-</div></footer>
-<script src="{up}assets/quiz.js?v={VER['quiz.js']}"></script>
+{footer_html(up, lang)}
+{tabs_html(up, lang, path)}
+<script src="{up}assets/quiz.js?v={VER['quiz.js']}"></script>{foot}
 {ANALYTICS}
 </body>
 </html>
 """
 
 
-FOOT_HI = ('<div class="fcols"><div><b>PYQ<span>Karo</span></b><p>CTET के पिछले वर्ष के प्रश्न, CBSE की आधिकारिक उत्तर कुंजी के साथ। मुफ़्त, बिना लॉगिन।</p></div>'
+FOOT_HI = ('<div class="fcols"><div><b>PYQ Karo</b><p>CTET के पिछले वर्ष के प्रश्न, CBSE की आधिकारिक उत्तर कुंजी के साथ। मुफ़्त, बिना लॉगिन।</p></div>'
            '<div><b>हिंदी</b><a href="{up}hi/">हिंदी होम</a><a href="{up}hi/#papers">वर्षवार पेपर</a></div>'
            '<div><b>English</b><a href="{up}">English home</a><a href="{up}about/">How we check answers</a></div></div>')
 
@@ -416,6 +449,20 @@ def span(nums):
     return ", ".join(f"{a}–{b}" for a, b in runs)
 
 
+def one_by_one(up, lang, view, label=None, test=None):
+    """Orange button from a list page to the same questions on the practice page. Left out of the lastmod hash."""
+    label = label or ("एक-एक करके अभ्यास करें" if lang == "hi" else "Practise one by one")
+    t = f'<a class="big g" href="{practice_url(up, lang, test)}">{"समय के साथ टेस्ट" if lang == "hi" else "Timed test"}</a>' if test else ""
+    return f'<p class="onecta"><a class="big" href="{practice_url(up, lang, view)}">{label}</a>{t}</p>'
+
+
+def set_view(set_id):
+    """'P1-cdp' -> ('sub/1/cdp', None); '2026-03-01-paper-1' -> ('paper/1/2026-03-01', 'test/1/2026-03-01')."""
+    sid = set_id[3:] if set_id.startswith("hi-") else set_id
+    m = re.fullmatch(r"([0-9-]{10})-paper-(\d)", sid)
+    return (f"paper/{m[2]}/{m[1]}", f"test/{m[2]}/{m[1]}") if m else (f"sub/{sid[1]}/{sid[3:]}", None)
+
+
 def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra_ld=(), lang="en", alts=None, real_no=False):
     """Write a paginated quiz for questions qs under directory base (e.g. 'ctet/paper-1/mathematics/').
     Returns {qid: (page_path, n)} so single-question pages can link back.
@@ -454,7 +501,7 @@ def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra
 <div class="qtop"><h1>{esc(h1 if p == 1 else f"{h1} – {T['page']} {p}")}</h1>
 <p class="meta">{count} · <span class="setscore">{T["score"]}: 0 / 0</span></p>
 <div class="bar"><i style="width:{round(100 * (first + len(chunk) - 1) / len(qs))}%"></i></div></div>
-{intro if p == 1 else ''}
+{one_by_one(up, lang, set_view(set_id)[0], test=set_view(set_id)[1]) if p == 1 else ''}{intro if p == 1 else ''}
 {''.join(blocks)}
 <nav class="pager">{prev_l}<span>{T["page"]} {p} / {pages}</span>{next_l}</nav>
 </div>
@@ -537,15 +584,21 @@ LASTMOD_OLD = json.load(open(LASTMOD_FILE)) if os.path.exists(LASTMOD_FILE) else
 LASTMOD = {}  # page url -> [content hash, date it last changed]
 
 
+def content_hash(text):
+    """Hash of what a page says. Everything that is the same on every page (menu, footer, tab bar, visitor counter, asset links,
+    the button to the practice page) is left out, so changing it does not re-date every page in the sitemap."""
+    for rx in (r'<header class="top">.*?</header>', r'<footer class="foot">.*?</footer>', r'<nav class="tabs">.*?</nav>', r'<p class="onecta">.*?</p>',
+               r'<script (?:type=\'module\' )?src=[^>]*></script>', r'<!--.*?-->', r'<link rel="(?:stylesheet|icon|preload)"[^>]*>',
+               r'<meta name="theme-color"[^>]*>', r'data-v="[0-9a-f]+"'):
+        text = re.sub(rx, "", text, flags=re.S)
+    return hashlib.sha1(re.sub(r"\s+", " ", text).encode("utf-8")).hexdigest()[:12]
+
+
 def write(path, text):
     if path.endswith(".html") and path != "404.html":
         # A page keeps its old date until its content changes, so the sitemap and dateModified stay honest.
-        # Asset version strings change on every deploy and say nothing about the page, so they are left out of the hash.
-        # So is the visitor counter, which is the same on every page.
         key = path[:-len("index.html")] if path.endswith("index.html") else path
-        norm = re.sub(r'(\?v=|data-v=")[0-9a-f]+', "", text).replace(ANALYTICS + "\n", "")
-        norm = re.sub(WEIGHT_NAV.format(up="[./]*", s="paper-[12]"), "", norm)
-        h = hashlib.sha1(norm.encode("utf-8")).hexdigest()[:12]
+        h = content_hash(text)
         old = LASTMOD_OLD.get(key)
         day = old[1] if old and old[0] == h else BUILD_DAY
         LASTMOD[key] = [h, day]
@@ -566,12 +619,13 @@ RESUME = '<div class="resume" hidden><div><b>Continue practice</b><span></span><
 
 
 # ---------------------------------------------------------------- topic-wise weightage
-def weight_table(w, caption, rows=None, tags=None):
-    """Topics with average marks, longest bar first. rows: subset to show; tags: {(code, name): subject label}."""
+def weight_table(w, caption, link, rows=None, tags=None):
+    """Topics with average marks, longest bar first. link(code, name): address to practise a topic;
+    rows: subset to show; tags: {(code, name): subject label}."""
     rows = rows or w["rows"]
     top = max(m for _, _, m, _ in rows)
     trs = "".join(
-        f'<tr><th scope="row">{esc(name)}{f"<small>{esc(tags[(t, name)])}</small>" if tags else ""}'
+        f'<tr><th scope="row"><a href="{link(t, name)}">{esc(name)}</a>{f"<small>{esc(tags[(t, name)])}</small>" if tags else ""}'
         f'<i class="wbar" style="width:{100 * m / top:.0f}%"></i></th><td>{m:.1f}</td><td class="rec">{r:.1f}</td></tr>'
         for t, name, m, r in rows)
     return (f'<table class="wt"><caption>{esc(caption)}</caption><thead><tr><th scope="col">Topic</th><th scope="col">All papers</th>'
@@ -595,14 +649,15 @@ def weightage_page(paper, weights, npapers):
     counted = sum(weights[(paper, k)]["counted"] for k in subs)
 
     def top_list(keys, caption):
-        rows, tags = [], {}
+        rows, tags, keyof = [], {}, {}
         for k in keys:
             for t, name, m, r in weights[(paper, k)]["rows"]:
                 if t != "comp":
                     rows.append((t, name, m, r))
+                    keyof[(t, name)] = k
                     tags[(t, name)] = tags.get((t, name)) or SUBJECTS[k][1]
         rows.sort(key=lambda x: -x[2])
-        return weight_table(None, caption, rows[:10], tags)
+        return weight_table(None, caption, lambda t, n: practice_url("../../../", "en", f"topic/{paper[1]}/{keyof[(t, n)]}/{t}"), rows[:10], tags)
 
     langs = ("eng1", "eng2")
     if paper == "P1":
@@ -618,7 +673,7 @@ def weightage_page(paper, weights, npapers):
         split = f" About {sp[0]:.0f} marks are content and {sp[1]:.0f} are pedagogy." if sp else ""
         blocks.append(f'<section class="wsec" id="{slug}"><h2>{esc(name)} <small>{w["total"]} marks</small></h2>'
                       f'<p class="muted">Counted from {w["papers"]} papers, {w["recent"]} of them from 2024–26.{split}</p>'
-                      + weight_table(w, "Average marks per paper") +
+                      + weight_table(w, "Average marks per paper", lambda t, n, k=k: practice_url("../../../", "en", f"topic/{paper[1]}/{k}/{t}")) +
                       f'<p><a href="../{slug}/">Practise {esc(name)} questions →</a></p></section>')
 
     cdp = [f"{n} ({m:.1f})" for _, n, m, _ in weights[(paper, "cdp")]["rows"][:3]]
@@ -638,7 +693,7 @@ def weightage_page(paper, weights, npapers):
     other = "P2" if paper == "P1" else "P1"
     title = f"CTET {pname} Topic-Wise Weightage 2026 (Marks)"
     body = f"""<h1>CTET {pname} Topic-Wise Weightage</h1>
-<p class="lead">Average marks per paper for every topic, counted from {npapers} official CTET {pname} papers (2018–2026).</p>
+<p class="lead">Average marks per paper for every topic, counted from {npapers} official CTET {pname} papers (2018–2026). Tap a topic to practise its questions.</p>
 <p class="jumps">Subjects: {jump}</p>
 {'<p>You attempt either Mathematics and Science or Social Studies, so follow the list for your stream.</p>' if paper == 'P2' else ''}
 <div class="wtops">{tops}</div>
@@ -731,8 +786,48 @@ def keyword_phrase(q, maxlen):
     return ph[0].upper() + ph[1:]
 
 
+# ---------------------------------------------------------------- home page top and the practice page (drawn by assets/app.js)
+TRY_SLUG = "ctet-2023-01-11-paper-1-q15"    # the sample question a first-time visitor sees; has Hindi text and explanation
+# Before the page is painted: hide the first-visit top for a returning visitor, and take a visitor who chose Hindi to the Hindi home.
+HOME_HEAD = """
+<script>try{var o=JSON.parse(localStorage.getItem('pk_app')||'{}'),h=document.documentElement;if(h.lang==='en'&&o.hi===true)location.replace('hi/');if(o.p||localStorage.getItem('pk_last')){h.classList.add('ret');setTimeout(function(){h.classList.remove('ret')},4000)}}catch(e){}</script>"""
+
+
+def app_script(up):
+    return f"""
+<script src="{up}assets/app.js?v={VER['app.js']}"></script>"""
+
+
+def home_top(up, lang, byid, h1):
+    """First-visit top of the home page: choose a paper, or try one question. assets/app.js draws the same thing and takes over."""
+    hi = lang == "hi"
+    q = byid[TRY_SLUG]
+    rec = appdata.record(q, TRY_SLUG, EXPL, EXPL_HI, HIQ, DOUBTS)
+    text, options = (rec["hq"], rec["ho"]) if hi else (rec["q"], rec["o"])
+    card = lambda p, name, who: (f'<a href="{up}{f"hi/#paper-{p}" if hi else f"ctet/paper-{p}/subject-wise/"}" data-a="paper" data-v="{p}"><span><b>{name}</b>{who}</span>{icon("go")}</a>')
+    two = (card(1, "पेपर 1", "कक्षा 1 से 5 पढ़ाने के लिए") + card(2, "पेपर 2", "कक्षा 6 से 8 पढ़ाने के लिए") if hi
+           else card(1, "Paper 1", "To teach Classes 1 to 5") + card(2, "Paper 2", "To teach Classes 6 to 8"))
+    opts = "".join(f'<button type="button" class="o" data-a="pick" data-v="{TRY_SLUG}:{i}"><b>{i}</b><span>{esc(o)}</span></button>' for i, o in enumerate(options, 1))
+    data = json.dumps({"k": TRY_SLUG, "s": subject_of(q), "a": "".join(str(a) for a in q["answer"]), **rec}, ensure_ascii=False).replace("</", "<\\/")
+    return f"""<section class="hero" id="home"><div class="cols2"><div><h1><small>{h1}</small>{"आप किस पेपर की तैयारी कर रहे हैं?" if hi else "Which paper are you preparing for?"}</h1><div class="two">{two}</div>
+<p class="hp">{"हम आपकी पसंद याद रखेंगे। कभी भी बदल सकते हैं।" if hi else "We remember your choice. You can change it any time."}</p></div>
+<div class="try qz"><p class="mu sm">{"या पहले एक असली प्रश्न आज़माएँ" if hi else "Or try a real question first"}</p><h2>{esc(text)}</h2>{opts}</div></div></section>
+<script type="application/json" id="tryq">{data}</script>"""
+
+
+def practice_page():
+    body = """<div id="app"><div class="scr"><div class="wrap"><h1 class="h1">Practise CTET questions</h1>
+<noscript><p>This page needs JavaScript. You can read every question without it on the <a href="../ctet/">CTET page</a>.</p></noscript></div></div></div>"""
+    t = page(f"Practise CTET questions one by one | {SITE}", "Practise CTET previous year questions one at a time, by topic, by subject or as a timed paper, with CBSE's official answers.",
+             "@@", "practice/", robots_override="noindex, follow", foot=app_script("../"))
+    a, b = t.index('<header class="top">'), t.index("<script src=")
+    t = t[:a] + body + "\n" + t[b:]
+    t = re.sub(r'<script src="[^"]*quiz\.js[^>]*></script>\n', "", t).replace("<html ", '<html class="full" ')
+    write("practice/index.html", t)
+
+
 # ---------------------------------------------------------------- Hindi section (/hi/)
-def build_hindi(live, partorder):
+def build_hindi(live, partorder, byid):
     """Hindi pages for every question that has Hindi text. Returns the list of page paths written."""
     urls = []
     hq = [q for q in live if qslug(q) in HIQ]
@@ -823,19 +918,18 @@ def build_hindi(live, partorder):
             ("हिंदी में कौन-से पेपर उपलब्ध हैं?", f"अभी दिसंबर 2022 के कंप्यूटर आधारित (CBT) पेपर, जिनमें CBSE ने हर प्रश्न हिंदी में भी दिया था। कुल {len(hq):,} प्रश्न। बाकी वर्षों के हिंदी प्रश्न जोड़े जा रहे हैं।"),
             ("क्या PYQ Karo मुफ़्त है?", "हाँ, पूरी तरह मुफ़्त है और लॉगिन की ज़रूरत नहीं। आपका स्कोर और बुकमार्क आपके ब्राउज़र में ही सेव रहते हैं।"),
             ("CTET में कितने प्रश्न आते हैं?", "हर पेपर में 150 बहुविकल्पीय प्रश्न होते हैं, हर प्रश्न 1 अंक का, समय 2 घंटे 30 मिनट। कोई नेगेटिव मार्किंग नहीं है।")]
-    body = f"""<section class="hero"><h1>CTET पिछले वर्ष के प्रश्न पत्र हिंदी में</h1>
-<p class="lead">{len(hq):,} CTET प्रश्न हिंदी में, CBSE की आधिकारिक उत्तर कुंजी के साथ। विकल्प पर टैप करें और तुरंत उत्तर जाँचें। मुफ़्त, बिना लॉगिन।</p>
-<p><a href="../" lang="en">English में देखें →</a></p></section>
-<h2>विषयवार अभ्यास</h2>
-<h3>CTET पेपर 1 (कक्षा 1–5)</h3><div class="sgrid">{scards("P1")}</div>
-<h3>CTET पेपर 2 (कक्षा 6–8)</h3><div class="sgrid">{scards("P2")}</div>
-<h2 id="papers">वर्षवार प्रश्न पत्र</h2>
+    body = f"""{home_top('../', 'hi', byid, 'CTET पिछले वर्ष के प्रश्न पत्र हिंदी में')}
+<p class="lead intro">{len(hq):,} प्रश्न हिंदी में, CBSE की आधिकारिक उत्तर कुंजी के साथ। मुफ़्त, बिना लॉगिन। <a href="../" lang="en" data-l="0">English में देखें</a></p>
+<h2 id="paper-1">पेपर 1 के विषय, हिंदी में (कक्षा 1–5)</h2><div class="sgrid">{scards("P1")}</div>
+<h2 id="paper-2">पेपर 2 के विषय, हिंदी में (कक्षा 6–8)</h2><div class="sgrid">{scards("P2")}</div>
+<h2 id="papers">वर्षवार प्रश्न पत्र, हिंदी में</h2>
 <h3>पेपर 1</h3><div class="ygrid">{pcards("P1")}</div>
 <h3>पेपर 2</h3><div class="ygrid">{pcards("P2")}</div>
 <section class="seo"><h2>अक्सर पूछे जाने वाले प्रश्न</h2>{faq_html(faqs)}</section>"""
     write("hi/index.html", page("CTET पिछले वर्ष के प्रश्न पत्र हिंदी में, उत्तर सहित | PYQ Karo",
                                 f"{len(hq):,} CTET पिछले वर्ष के प्रश्न हिंदी में, CBSE की आधिकारिक उत्तर कुंजी के साथ। पेपर 1 और पेपर 2, विषयवार और वर्षवार। मुफ़्त, बिना लॉगिन।",
-                                body, "hi/", None, [faq_ld(faqs)], lang="hi", alts=[("hi", "hi/"), ("en", ""), ("x-default", "")]))
+                                body, "hi/", None, [faq_ld(faqs)], lang="hi", alts=[("hi", "hi/"), ("en", ""), ("x-default", "")],
+                                head=HOME_HEAD, foot=app_script("../")))
     urls.append("hi/")
     return urls
 
@@ -961,7 +1055,7 @@ def main():
             ]
             tail = f"""<section class="seo"><h2>About CTET {esc(pname)} {esc(name)}</h2><p>{esc(what)}</p>
 <h3>Topics covered</h3><ul>{''.join(f'<li>{esc(t)}</li>' for t in topics)}</ul>
-<h3>Topic-wise weightage</h3>{weight_table(weights[(paper, k)], f"Average marks per paper, out of {weights[(paper, k)]['total']}, counted from {weights[(paper, k)]['papers']} papers")}
+<h3>Topic-wise weightage</h3>{weight_table(weights[(paper, k)], f"Average marks per paper, out of {weights[(paper, k)]['total']}, counted from {weights[(paper, k)]['papers']} papers", lambda t, n: practice_url("../../../", "en", f"topic/{paper[1]}/{k}/{t}"))}
 <p><a href="../weightage/">Full CTET {esc(pname)} weightage →</a></p>
 <h3>How to prepare</h3><p>{esc(tip)}</p>
 <h3>Frequently asked questions</h3>{faq_html(faqs)}
@@ -1090,23 +1184,18 @@ def main():
     urls.append("ctet/")
 
     latest = {p: next(x for x in papers if x[0] == p) for p in PAPERS}
-    home = f"""<section class="hero"><p class="kicker">CTET previous year questions · 2018–2026</p>
-<h1>Crack CTET with <span>real exam questions</span></h1>
-<p class="lead">{total:,} solved PYQs from {len(papers)} official papers, subject wise and year wise, with CBSE's own answer key. Free, no login.</p>
-{search_box('Search any question, subject or year, e.g. Piaget, fractions, 2024…')}</section>
-{RESUME}
-<h2>Start with your paper</h2><div class="pgrid2">{paper_card('P1', '')}{paper_card('P2', '')}</div>
-<div class="stats"><div><b>{total:,}</b><span>questions</span></div><div><b>{len(papers)}</b><span>papers</span></div><div><b>2018–26</b><span>exams covered</span></div><div><b>0</b><span>logins needed</span></div></div>
-<h2>Subject wise practice</h2>
-<h3 class="sub">Paper 1 (Classes I–V)</h3><div class="sgrid">{subject_cards('P1', '')}</div>
-<h3 class="sub">Paper 2 (Classes VI–VIII)</h3><div class="sgrid">{subject_cards('P2', '')}</div>
+    home = f"""{home_top('', 'en', byid, 'CTET previous year questions with answers')}
+<p class="lead intro">{total:,} solved questions from {len(papers)} official papers, 2018 to 2026, with CBSE's own answer key. Free, no login.</p>
+{search_box('Search any question, subject or year, e.g. Piaget, fractions, 2024…')}
+<div class="dup"><h2>Paper 1 subjects (Classes I–V)</h2><div class="sgrid">{subject_cards('P1', '')}</div>
+<h2>Paper 2 subjects (Classes VI–VIII)</h2><div class="sgrid">{subject_cards('P2', '')}</div>
 <h2>Topic-wise weightage</h2>{weight_cards('')}
 <h2>Year wise papers</h2><div class="ygrid">
-<a class="ycard" data-name="paper 1 year" href="ctet/paper-1/year-wise/"><b>All Paper 1 papers</b><small>{sum(1 for x in papers if x[0] == 'P1')} papers</small></a>
-<a class="ycard" data-name="paper 2 year" href="ctet/paper-2/year-wise/"><b>All Paper 2 papers</b><small>{sum(1 for x in papers if x[0] == 'P2')} papers</small></a>
-<a class="ycard" data-name="latest paper 1 {latest['P1'][1].lower()}" href="ctet/{latest['P1'][4]}/"><b>Latest: {esc(latest['P1'][1])} P1</b><small>{latest['P1'][5]} questions</small></a>
-<a class="ycard" data-name="latest paper 2 {latest['P2'][1].lower()}" href="ctet/{latest['P2'][4]}/"><b>Latest: {esc(latest['P2'][1])} P2</b><small>{latest['P2'][5]} questions</small></a></div>
-<h2>Why practise on PYQ Karo</h2><div class="why">
+<a class="ycard" href="ctet/paper-1/year-wise/"><b>All Paper 1 papers</b><small>{sum(1 for x in papers if x[0] == 'P1')} papers</small></a>
+<a class="ycard" href="ctet/paper-2/year-wise/"><b>All Paper 2 papers</b><small>{sum(1 for x in papers if x[0] == 'P2')} papers</small></a>
+<a class="ycard" href="ctet/{latest['P1'][4]}/"><b>Latest: {esc(latest['P1'][1])} Paper 1</b><small>{latest['P1'][5]} questions</small></a>
+<a class="ycard" href="ctet/{latest['P2'][4]}/"><b>Latest: {esc(latest['P2'][1])} Paper 2</b><small>{latest['P2'][5]} questions</small></a></div></div>
+<h2>Why practise on PYQ Karo</h2><div class="whyp">
 <div><b>Official answers</b><p>Every answer is taken from CBSE's final answer key, after objections were settled.</p></div>
 <div><b>Instant check</b><p>Tap an option and see right away if you got it. Your score is kept as you go.</p></div>
 <div><b>Pick up where you left off</b><p>Your progress and bookmarks stay saved in your browser, with no account needed.</p></div>
@@ -1119,8 +1208,10 @@ def main():
     write("index.html", page(f"CTET PYQs 2026 – {total:,} Previous Year Questions with Answers | {SITE}",
                              f"Free CTET previous year questions for Paper 1 & Paper 2, subject wise and year wise (2018–2026), with CBSE's official answer key. Instant check, no login.",
                              home, "index.html", None, [site_ld, org_ld, faq_ld(HOME_FAQ)],
-                             alts=[("en", ""), ("hi", "hi/"), ("x-default", "")] if HIQ else None))
+                             alts=[("en", ""), ("hi", "hi/"), ("x-default", "")] if HIQ else None, head=HOME_HEAD, foot=app_script("")))
     urls.insert(0, "")
+    practice_page()
+    appdata.build(live, ROOT, write, weights, PAPER_SUBJECTS, subject_of, qslug, EXPL, EXPL_HI, HIQ, DOUBTS)
 
     nex = sum(1 for q in live if EXPL.get(qslug(q)))
     about = f"""<h1>About PYQ Karo and how we check answers</h1>
@@ -1148,7 +1239,7 @@ def main():
     write("about/index.html", page(f"About {SITE}: how we check CTET answers", "How PYQ Karo sources every CTET question from official CBSE papers, matches it to CBSE's final answer key, checks the text and adds explanations.",
                                    about, "about/", [("Home", ""), ("How we check", "about/")]))
     urls.append("about/")
-    urls += build_hindi(live, partorder)
+    urls += build_hindi(live, partorder, byid)
     # search index: pages first, then every live question
     idx = [["p", "Home", "PYQ Karo home CTET previous year questions", ""]]
     for paper in PAPERS:
@@ -1169,7 +1260,8 @@ def main():
     for sid, q in byid.items():
         qt = re.sub(r"\s+", " ", q["question"])[:240]
         ot = " | ".join(o[:60] for o in q["options"])
-        idx.append(["q", f"{exam_label(q)} · {PAPERS[q['paper']]['short']} Q{q['qno']} · {SUBJECTS[subject_of(q)][1]}", qt + " || " + ot, f"ctet/q/{sid}/"])
+        idx.append(["q", f"{exam_label(q)} · {PAPERS[q['paper']]['short']} Q{q['qno']} · {SUBJECTS[subject_of(q)][1]}", qt + " || " + ot, f"ctet/q/{sid}/"]
+                   + ([re.sub(r"\s+", " ", HIQ[sid]["question"])[:240]] if sid in HIQ else []))
     write("assets/search.json", json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
     write("search/index.html", page(f"Search CTET questions | {SITE}", "Search all CTET previous year questions, subjects and papers on PYQ Karo.",
                                     '<h1>Search CTET questions</h1>' + search_box("Type a word from any question, a subject or a year…") +

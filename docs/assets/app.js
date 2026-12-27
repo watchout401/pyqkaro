@@ -1,0 +1,499 @@
+/* PYQ Karo: the practice page (/practice/) and the top of the home pages.
+   One question at a time, topics by marks, papers, timed test, revision. English and Hindi.
+   Everything is saved in this browser. Shares pk_att (answers), pk_bm (saved questions), pk_voted and pk_reset with quiz.js. */
+(() => {
+  const APP = document.getElementById('app'), HOME = document.getElementById('home');
+  const ROOT = APP || HOME;
+  if (!ROOT) return;
+  const BASE = document.body.dataset.base, VER = document.body.dataset.v;
+  const STATS = 'https://pyqkaro-stats.pyqkaro.workers.dev', MIN_VOTES = 20, TEST_SECONDS = 9000;
+
+  // ---------- saved state ----------
+  const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } };
+  const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { } };
+  const drop = k => { try { localStorage.removeItem(k); } catch { } };
+  let P = load('pk_app', {});              // p paper, st stream of Paper 2, hi Hindi, fs text size, last set being practised
+  let att = load('pk_att', {});            // question id -> chosen option '1'..'4' ('place|id' keys belong to quiz.js)
+  let bm = load('pk_bm', {});              // question id -> {t, u, s}
+  let test = load('pk_test', null);        // timed test in progress: {p, d, st, a: answers, left: seconds, i}
+  const old = load('pk_last', null);       // last list page opened, written by quiz.js
+  const S = { v: 'home', set: null, i: 0, ts: '', sheet: null, q: '', ask: 0, res: null, err: 0, psg: '' };
+  const keep = () => save('pk_app', P);
+  if (!P.p && old) {                       // someone who used the site before this page existed: take the paper from the last page
+    const m = /paper-([12])/.exec(old.u);
+    if (m) { P.p = m[1]; P.st = /social-studies/.test(old.u) ? 'ss' : 'ms'; keep(); }
+  }
+  const asked = new URLSearchParams(location.search).get('l');
+  if (APP && asked) { P.hi = asked === 'hi'; keep(); history.replaceState(null, '', location.pathname + location.hash); }
+  const HI = () => HOME ? document.documentElement.lang === 'hi' : !!P.hi;
+
+  // ---------- words ----------
+  const L = (e, h) => HI() ? h : e;
+  const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt() + ';');
+  const N = n => n.toLocaleString('en-IN');
+  const SUB = { cdp: ['Child Development & Pedagogy', 'बाल विकास और शिक्षाशास्त्र'], maths: ['Mathematics', 'गणित'], evs: ['Environmental Studies', 'पर्यावरण अध्ययन'], science: ['Science', 'विज्ञान'], sst: ['Social Studies', 'सामाजिक अध्ययन'], eng1: ['English (Language I)', 'अंग्रेज़ी (भाषा I)'], eng2: ['English (Language II)', 'अंग्रेज़ी (भाषा II)'] };
+  const SHORT = { cdp: ['CDP', 'बाल विकास'], maths: ['Maths', 'गणित'], evs: ['EVS', 'पर्यावरण'], science: ['Science', 'विज्ञान'], sst: ['SST', 'सामाजिक'], eng1: ['English I', 'अंग्रेज़ी I'], eng2: ['English II', 'अंग्रेज़ी II'] };
+  const MONTHS = ['Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '), 'जन फ़र मार्च अप्रैल मई जून जुल अग सित अक्टू नव दिस'.split(' ')];
+  const day = d => { const [y, m, a] = d.split('-'); return `${+a} ${MONTHS[+HI()][m - 1]} ${y}`; };
+  const subName = k => esc(SUB[k][+HI()]);
+  const IC = { home: '<path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>', topics: '<path d="M4 6h16M4 12h11M4 18h6"/>', papers: '<path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/>', revise: '<path d="M4 12a8 8 0 1 0 3-6.2M4 4v5h5"/>', find: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/>', go: '<path d="m9 5 7 7-7 7"/>', back: '<path d="m15 5-7 7 7 7"/>', x: '<path d="M6 6l12 12M18 6 6 18"/>', ok: '<path d="m5 13 4.500 4.500L19 7"/>', star: '<path d="m12 3 2.700 5.800 6.300.7-4.700 4.300 1.300 6.200L12 16.900 6.400 20l1.300-6.200L3 9.500l6.300-.7z"/>', grid: '<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>' };
+  const ic = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+  const B = (a, v, h, c = '', x = '') => `<button type="button" data-a="${a}" data-v="${esc(v)}" class="${c}" ${x}>${h}</button>`;
+  const A = (view, h, c = '', x = '') => `<a href="${link(view)}" class="${c}" ${x}>${h}</a>`;
+  const on = v => `aria-pressed="${!!v}"`;
+  const link = v => v === 'home' ? BASE + (HI() ? 'hi/' : '') : BASE + 'practice/#' + v;
+
+  // ---------- data: an index for each paper, and the text of a paper's section when it is needed ----------
+  const X = {};                            // paper -> {t: topics, p: papers, q: questions in order (newest paper first)}
+  const Q = {};                            // question id -> {k, p, d, n, s, t, a, h} and, once loaded, its text
+  const got = {}, idx = {};
+  const json = u => fetch(BASE + 'practice/data/' + u + '?v=' + VER).then(r => { if (!r.ok) throw r.status; return r.json(); });
+  function index(p) {
+    return idx[p] = idx[p] || json(`index-${p}.json`).then(d => {
+      d.q = [];
+      for (const [date, shift, subs] of d.p) for (const s in subs) for (const [n, t, a, h] of subs[s]) {
+        const k = `ctet-${date}-paper-${p}${s === 'sst' ? '-sst' : ''}-q${n}`;
+        d.q.push(Q[k] = Object.assign(Q[k] || {}, { k, p, d: date, n, s, t, a, h }));
+      }
+      return X[p] = d;
+    }).catch(e => { delete idx[p]; throw e; });
+  }
+  function text(k) {
+    const q = Q[k], f = `${q.d}-${q.p}-${q.s}.json`;
+    return got[f] = got[f] || json(f).then(d => {
+      for (const n in d.q) {
+        const r = d.q[n], t = Q[`ctet-${q.d}-paper-${q.p}${q.s === 'sst' ? '-sst' : ''}-q${n}`];
+        if (r.c != null) { r.cx = d.c[r.c]; r.cid = f + r.c; }
+        if (t) Object.assign(t, r);
+      }
+    }).catch(e => { delete got[f]; throw e; });
+  }
+  const sample = document.getElementById('tryq') && JSON.parse(document.getElementById('tryq').textContent);
+  if (sample) { const m = /^ctet-(\d{4}-\d\d-\d\d)-paper-([12]).*-q(\d+)$/.exec(sample.k); Q[sample.k] = Object.assign(sample, { d: m[1], p: m[2], n: +m[3] }); }
+
+  // ---------- questions of the visitor's paper ----------
+  const subsOf = (p, st) => p === '1' ? ['cdp', 'maths', 'evs', 'eng1', 'eng2'] : st === 'ss' ? ['cdp', 'sst', 'eng1', 'eng2'] : ['cdp', 'maths', 'science', 'eng1', 'eng2'];
+  const subs = () => subsOf(P.p, P.st);
+  const topics = () => subs().flatMap(k => X[P.p].t[k].filter(r => r[3] > 0).map(([t, en, hi, m]) => ({ s: k, t, en, name: HI() ? hi : en, m })));
+  const byMarks = l => l.sort((a, b) => b.m - a.m);
+  const pool = f => { const l = X[P.p].q.filter(f); return HI() ? l.filter(q => q.h).concat(l.filter(q => !q.h)) : l; };  // in Hindi, questions that have Hindi text come first
+  const right = (q, c) => q.a.includes(c);
+  const mine = k => Q[k] && Q[k].p === P.p && X[P.p];
+  const done = () => Object.keys(att).filter(k => mine(k));
+  const wrong = () => done().filter(k => !right(Q[k], att[k]));
+  const saved = () => Object.keys(bm).filter(k => mine(k));
+  const topicName = (p, s, t) => { const r = X[p].t[s].find(r => r[0] === t); return r ? r[HI() ? 2 : 1] : SUB[s][+HI()]; };
+  function mix() {                         // one unanswered question from each of the topics with the most marks
+    const o = [];
+    for (const r of byMarks(topics().filter(r => r.t !== 'comp'))) {
+      const q = pool(q => q.s === r.s && q.t === r.t && att[q.k] == null)[0];
+      if (q) o.push(q.k);
+      if (o.length === 10) break;
+    }
+    return o.length ? o : pool(() => true).slice(0, 10).map(q => q.k);
+  }
+
+  // ---------- the set being practised, taken from the address: #sub/1/cdp, #topic/1/cdp/H, #paper/1/2026-03-01, #test/..., #mix/1, #wrong/1, #saved/1, #one/<id> ----------
+  const listOf = (kind, id) => {
+    const [a, b] = id.split('/');
+    if (kind === 'mix') return mix();
+    if (kind === 'wrong') return wrong();
+    if (kind === 'saved') return saved();
+    if (kind === 'sub') return pool(q => q.s === a).map(q => q.k);
+    if (kind === 'topic') return pool(q => q.s === a && q.t === b).map(q => q.k);
+    return X[P.p].q.filter(q => q.d === a && subs().includes(q.s)).map(q => q.k);
+  };
+  const own = { mix: 1, wrong: 1, saved: 1 };   // sets whose question list is remembered, because it changes as you answer
+  function title(s) {
+    const [a, b] = s.id.split('/');
+    if (s.kind === 'mix') return L('10 mixed questions', '10 मिले-जुले प्रश्न');
+    if (s.kind === 'wrong') return L('Fix your mistakes', 'अपनी गलतियाँ सुधारें');
+    if (s.kind === 'saved') return L('Saved questions', 'सहेजे हुए प्रश्न');
+    if (s.kind === 'one') return L('One question', 'एक प्रश्न');
+    if (s.kind === 'sub') return SUB[a][+HI()];
+    if (s.kind === 'topic') return topicName(s.p, a, b);
+    return L(`Paper ${s.p}, ${day(a)}`, `पेपर ${s.p}, ${day(a)}`) + shiftOf(s.p, a);
+  }
+  const shiftOf = (p, d) => { const r = X[p] && X[p].p.find(r => r[0] === d); return r && r[1] ? L(` (${r[1]})`, r[1] === 'Morning' ? ' (सुबह)' : ' (शाम)') : ''; };
+  const given = k => S.set && S.set.re ? S.set.re[k] : att[k];
+  const count = s => s.ks.filter(k => (s.re ? s.re[k] : att[k]) != null).length;
+  const T = () => S.set && S.set.kind === 'test' && !S.set.end ? test : null;
+  function remember() {
+    const s = S.set;
+    if (!s || s.end || s.kind === 'one' || s.kind === 'test') return;
+    P.last = { kind: s.kind, id: s.id, p: s.p, st: P.st, i: S.i, n: s.ks.length, c: count(s), d: Date.now() };
+    if (own[s.kind]) { P.last.ks = s.ks; if (s.re) P.last.re = s.re; }
+    keep();
+  }
+  function open(kind, p, id, opt) {
+    const l = P.last, same = l && l.kind === kind && l.id === id && l.p === p && opt !== 'new';
+    if (kind === 'test') {
+      const again = test && test.p === p && test.d === id;
+      if (again) P.st = test.st; else test = { p, d: id, st: P.st, a: {}, left: TEST_SECONDS, i: 0 };
+      tick.at = Date.now();
+    }
+    const ks = (kind === 'one' ? [id] : same && l.ks || listOf(kind, id)).filter(k => Q[k]);
+    S.set = { kind, id, p, ks };
+    if (kind === 'wrong') S.set.re = same && l.re || {};
+    const next = ks.findIndex(k => given(k) == null);
+    S.i = kind === 'test' ? test.i : opt === 'first' ? 0 : same ? Math.min(l.i, ks.length - 1) : next < 0 || kind === 'saved' ? 0 : next;
+    if (kind === 'test') ks.forEach(k => text(k).catch(() => { }));   // whole paper now, so the test goes on if the network drops
+    if (opt) history.replaceState(null, '', `#${kind}/${p}${id ? '/' + id : ''}`);
+    S.v = 'practice'; remember();
+  }
+
+  // ---------- "X% of people chose this", one vote for each question in a browser ----------
+  const ST = {};
+  function api(path, opts = {}) {
+    const c = new AbortController(); setTimeout(() => c.abort(), 5000);
+    return fetch(STATS + path, Object.assign(opts, { signal: c.signal })).then(r => { if (!r.ok) throw 0; return r.json(); });
+  }
+  const showStats = k => { if (S.v === 'practice' && S.set && S.set.ks[S.i] === k || HOME && sample && sample.k === k) draw(); };
+  function vote(k, c) {
+    api('/vote', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: k, o: +c }) })
+      .then(d => { ST[k] = d.c; showStats(k); }).catch(() => { });
+  }
+  function stats(k) {
+    if (k in ST) return;
+    ST[k] = null;
+    api('/stats?ids=' + encodeURIComponent(k)).then(d => { if (d[k]) { ST[k] = d[k]; showStats(k); } }).catch(() => { });
+  }
+  const pct = (k, n) => { const c = ST[k]; if (!c || c.length !== 4) return null; const t = c[0] + c[1] + c[2] + c[3]; return t < MIN_VOTES ? null : Math.round(c[n - 1] * 100 / t); };
+  function statLine(q, c) {
+    const v = ST[q.k]; if (!v || v.length !== 4) return '';
+    const t = v[0] + v[1] + v[2] + v[3]; if (!t) return '';
+    if (t < MIN_VOTES) return L(`${N(t)} ${t === 1 ? 'person has' : 'people have'} answered this so far. Percentages appear after ${MIN_VOTES} answers.`, `अब तक ${N(t)} ${t === 1 ? 'व्यक्ति ने' : 'लोगों ने'} यह प्रश्न हल किया। ${MIN_VOTES} उत्तर होने पर प्रतिशत दिखेगा।`);
+    const r = Math.round([...q.a].reduce((x, a) => x + v[a - 1], 0) * 100 / t), m = pct(q.k, c);
+    return (right(q, c) ? L(`${r}% of people chose the correct answer.`, `${r}% लोगों ने सही उत्तर चुना।`)
+      : L(`${m}% of people also chose this wrong option. ${r}% got it right.`, `${m}% लोगों ने भी यही गलत विकल्प चुना। ${r}% ने सही उत्तर चुना।`)) + L(` (${N(t)} answers)`, ` (${N(t)} उत्तर)`);
+  }
+
+  // ---------- pieces of the page ----------
+  const nav = () => [['home', L('Home', 'होम')], ['topics', L('Topics', 'टॉपिक')], ['papers', L('Papers', 'पेपर')], ['revise', L('Revise', 'दोहराएँ')]];
+  const badge = v => { const n = v === 'revise' && X[P.p] ? wrong().length : 0; return n ? `<span class="dot nm" aria-label="${L(n + ' wrong answers', n + ' गलत उत्तर')}">${n > 99 ? '99+' : n}</span>` : ''; };
+  const cur = v => S.v === v ? 'aria-current="page"' : '';
+  const pill = () => B('sheet', 'paper', L('Paper ', 'पेपर ') + P.p, 'tb pp', `aria-label="${L(`Paper ${P.p}. Change paper`, `पेपर ${P.p}. पेपर बदलें`)}"`);
+  const head = () => `<header class="top"><div class="wrap">${A('home', 'PYQ<i>Karo</i>', 'logo')}${P.p ? `<nav>${nav().map(([v, l]) => A(v, l + badge(v), '', cur(v))).join('')}</nav>${pill()}${B('sheet', 'search', ic('find'), 'tb', `aria-label="${L('Search', 'खोजें')}"`)}` : ''}${B('lang', '', HI() ? 'EN' : 'हिंदी', 'tb', `lang="${HI() ? 'en' : 'hi'}"`)}</div></header>`;
+  const tabs = () => P.p ? `<nav class="tabs">${nav().map(([v, l]) => A(v, ic(v) + l + badge(v), '', cur(v))).join('')}</nav>` : '';
+  const row = (view, t, r, bar) => `<${view ? `a href="${link(view)}"` : 'div'} class="row"><b>${t}</b><span class="mu sm nm">${r}</span>${view ? ic('go') : ''}${bar || ''}</${view ? 'a' : 'div'}>`;
+  const brow = (a, v, t, r) => B(a, v, `<b>${t}</b><span class="mu sm nm">${r}</span>${ic('go')}`, 'row');
+  const bar = (p, c = '') => `<span class="t ${c}"><i style="width:${Math.max(p, p ? 2 : 0)}%"></i></span>`;
+  const topicRow = (r, max) => row(`topic/${P.p}/${r.s}/${r.t}`, esc(r.name + (/^eng/.test(r.s) && !S.ts ? `, ${SHORT[r.s][+HI()]}` : '')), r.m.toFixed(1) + ' ' + L('marks', 'अंक'), bar(r.m / max * 100));
+  const source = q => `${SHORT[q.s][+HI()]}, ${day(q.d)}, ${L('Paper', 'पेपर')} ${q.p}, Q${q.n}`;
+  function options(q, c, blind) {
+    const o = HI() && q.ho || q.o, shown = !blind && c != null;
+    return o.map((x, j) => {
+      const n = String(j + 1), cl = blind ? (c === n ? 'se' : '') : shown ? (right(q, n) ? 'ok' : c === n ? 'no' : '') : '', p = shown ? pct(q.k, n) : null;
+      const inner = `<b>${n}</b><span>${esc(x)}</span>${p != null ? `<em class="nm">${p}%</em>` : ''}${cl === 'ok' ? ic('ok') : cl === 'no' ? ic('x') : ''}`;
+      return shown ? `<div class="o ${cl}${p != null ? ' hasp' : ''}"${p != null ? ` style="--p:${p}%"` : ''}>${inner}</div>` : `<button type="button" data-a="pick" data-v="${q.k}:${n}" class="o ${cl}" ${blind ? on(c === n) : ''}>${inner}</button>`;
+    }).join('');
+  }
+  function why(q, c) {
+    if (c == null) return '';
+    const y = right(q, c), e = HI() && q.he || q.e, s = statLine(q, c);
+    return `<div class="why ${y ? 'ok' : 'no'}" role="status"><h2>${y ? L('Correct', 'सही जवाब') : L('Not quite. The answer is ', 'सही उत्तर है ') + [...q.a].join(L(' or ', ' या '))}</h2>${s ? `<p class="mu sm">${s}</p>` : ''}<p>${e ? esc(e) : L('This is the official answer from CBSE’s final key.', 'यह CBSE की अंतिम उत्तर कुंजी का उत्तर है।')}</p>${q.r ? `<p class="mu sm">${L('Our own check does not fully agree with CBSE’s key here. This question is under review.', 'हमारी जाँच CBSE की कुंजी से पूरी तरह सहमत नहीं है। यह प्रश्न समीक्षा में है।')}</p>` : ''}</div>`;
+  }
+  const numbers = () => { const a = done().length, w = wrong().length; return `<div class="nums nm"><div><b>${N(a)}</b>${L('answered', 'किए')}</div><div><b class="gd">${N(a - w)}</b>${L('right', 'सही')}</div><div><b class="bd">${N(w)}</b>${L('wrong', 'गलत')}</div></div>`; };
+  const clock = () => [test.left / 3600 | 0, (test.left % 3600) / 60 | 0, test.left % 60 | 0].map(x => String(x).padStart(2, '0')).join(':');
+  const choose = () => `<div class="two">${B('paper', 1, `<span><b>${L('Paper 1', 'पेपर 1')}</b>${L('To teach Classes 1 to 5', 'कक्षा 1 से 5 पढ़ाने के लिए')}</span>${ic('go')}`)}${B('paper', 2, `<span><b>${L('Paper 2', 'पेपर 2')}</b>${L('To teach Classes 6 to 8', 'कक्षा 6 से 8 पढ़ाने के लिए')}</span>${ic('go')}`)}</div>`;
+  function palette() {
+    const s = S.set, t = T(), many = s.ks.length > 12 && new Set(s.ks.map(k => Q[k].s)).size > 1;
+    const b = i => { const k = s.ks[i], a = t ? t.a[k] : given(k); return B('jump', i, s.kind === 'paper' || t ? Q[k].n : i + 1, (a == null ? '' : t ? 'se' : right(Q[k], a) ? 'ok' : 'no') + (i === S.i ? ' cu' : '')); };
+    const all = s.ks.map((k, i) => i);
+    const g = many ? [...new Set(s.ks.map(k => Q[k].s))].map(x => `<h3>${subName(x)}</h3><div class="gr nm">${all.filter(i => Q[s.ks[i]].s === x).map(b).join('')}</div>`).join('') : `<div class="gr nm">${all.map(b).join('')}</div>`;
+    return g + (t ? `<div class="end">${B('finish', '', L('Submit test', 'टेस्ट जमा करें'), 'big')}${B('away', '', L('Pause and leave', 'रोककर बाहर जाएँ'), 'lnk')}</div>` : '');
+  }
+
+  // ---------- pages ----------
+  const wait = () => S.err ? `<div class="wrap note1"><p>${L('This did not load. Check your internet connection.', 'यह लोड नहीं हुआ। अपना इंटरनेट जाँचें।')}</p>${B('retry', '', L('Try again', 'फिर कोशिश करें'), 'big')}</div>` : `<div class="wrap note1 mu" role="status">${L('Loading…', 'लोड हो रहा है…')}</div>`;
+  const frame = h => `${head()}<div class="scr"><div class="wrap">${h}</div></div>${tabs()}`;
+  const V = {
+    topics() {
+      const ks = subs(); if (!ks.includes(S.ts)) S.ts = '';
+      const all = byMarks(topics()), l = S.ts ? all.filter(r => r.s === S.ts) : all.filter(r => r.t !== 'comp').slice(0, 16);
+      return frame(`<h1 class="h1">${L('What to study first', 'पहले क्या पढ़ें')}</h1><p class="mu">${L('Average marks each topic carries in one paper, 2018 to 2026. Tap a topic to practise it.', '2018 से 2026 तक एक पेपर में हर टॉपिक के औसत अंक। अभ्यास के लिए टॉपिक दबाएँ।')}</p><div class="chips">${B('ts', '', L('Most marks', 'सबसे ज़्यादा अंक'), '', on(!S.ts))}${ks.map(k => B('ts', k, SHORT[k][+HI()], '', on(S.ts === k))).join('')}</div><div class="rows tg">${l.map(r => topicRow(r, l[0].m)).join('')}</div><p class="after"><a class="lnk" href="${BASE}ctet/paper-${P.p}/weightage/">${L('Full weightage table', 'पूरी वेटेज तालिका (अंग्रेज़ी में)')}</a></p>`);
+    },
+    papers() {
+      const g = {};
+      for (const r of X[P.p].p) (g[r[0].slice(0, 4)] ??= []).push(r);
+      return frame(`<h1 class="h1">${L(`Paper ${P.p}, year by year`, `पेपर ${P.p}, साल के अनुसार`)}</h1><p class="mu">${L('Tap a paper to practise it, take it as a timed test or get the PDF.', 'पेपर दबाएँ: अभ्यास करें, समय के साथ टेस्ट दें या PDF लें।')}</p>${Object.keys(g).sort((a, b) => b - a).map(y => `<section class="sec"><h2>${y}</h2><div class="rows tg">${g[y].map(r => brow('sheet', 'pp:' + r[0], day(r[0]) + shiftOf(P.p, r[0]), size(r) + ' ' + L('questions', 'प्रश्न'))).join('')}</div></section>`).join('')}`);
+    },
+    revise() {
+      const w = wrong().length, s = saved().length, n = done().length;
+      return frame(`<div class="narrow"><h1 class="h1">${L('Revise', 'दोहराएँ')}</h1>${numbers()}<div class="rows gap">${row(w ? `wrong/${P.p}/new` : '', L('Wrong answers', 'गलत उत्तर'), w)}${row(s ? `saved/${P.p}/new` : '', L('Saved questions', 'सहेजे हुए प्रश्न'), s)}</div>${n || s ? `${n ? `<section class="sec"><h2>${L('Right answers by subject', 'विषय के अनुसार सही उत्तर')}</h2><div class="rows">${subs().map(k => { const a = done().filter(x => Q[x].s === k), g = a.filter(x => right(Q[x], att[x])).length; return a.length ? row(`sub/${P.p}/${k}`, subName(k), `${g} / ${a.length}`, bar(g / a.length * 100, 'd')) : ''; }).join('')}</div></section>` : ''}` : `<p class="mu after">${L('Wrong answers collect here on their own. Tap the star on a question to save it.', 'गलत उत्तर यहाँ अपने-आप आते हैं। प्रश्न सहेजने के लिए तारा दबाएँ।')}</p>${A(`mix/${P.p}/new`, L('Start 10 questions', '10 प्रश्न शुरू करें'), 'big')}`}${Object.keys(att).length || Object.keys(bm).length ? `<p class="after">${S.ask ? `${L('Clear every answer, score and saved question on this site? This cannot be undone.', 'इस साइट के सभी उत्तर, स्कोर और सहेजे प्रश्न हटाएँ? यह वापस नहीं आएगा।')}<br>${B('reset', '', L('Yes, clear', 'हाँ, हटाएँ'), 'lnk bad')} &nbsp; ${B('ask', 0, L('Keep them', 'रहने दें'), 'lnk')}` : B('ask', 1, L('Clear all my answers', 'मेरे सभी उत्तर हटाएँ'), 'lnk')}</p>` : ''}<p class="mu sm after">${L('Saved only in this browser.', 'केवल इसी ब्राउज़र में सहेजा जाता है।')}</p></div>`);
+    },
+    practice() {
+      const s = S.set;
+      if (!s.ks.length) return frame(`<div class="note1"><p>${L('There are no questions here yet.', 'यहाँ अभी कोई प्रश्न नहीं है।')}</p>${A(`mix/${P.p}/new`, L('Start 10 questions', '10 प्रश्न शुरू करें'), 'big')}</div>`);
+      if (s.end) return result(s);
+      const q = Q[s.ks[S.i]], t = T(), c = t ? t.a[q.k] : given(q.k), n = s.ks.length, last = S.i === n - 1;
+      let main = wait();
+      if (q.o) {
+        if (!t && c != null) stats(q.k);
+        const hq = HI() && q.hq;
+        main = `<div class="wrap pr"><article class="qz" style="--fs:${P.fs || 1}">${q.cx ? `<details class="psg" ${S.psg === q.cid ? '' : 'open'} data-c="${q.cid}"><summary>${q.cx.v ? L('Read the poem', 'कविता पढ़ें') : L('Read the passage', 'गद्यांश पढ़ें')}</summary><div lang="en">${esc(q.cx.p)}</div></details>` : ''}<p class="mu sm">${source(q)}</p><h1 tabindex="-1"${HI() && !hq ? ' lang="en"' : ''}>${esc(hq || q.q)}</h1>${HI() && !hq ? '<p class="mu sm">यह प्रश्न अभी केवल अंग्रेज़ी में है।</p>' : ''}${options(q, c, !!t)}${t ? '' : why(q, c)}</article><aside class="side pal">${palette()}</aside></div>`;
+      }
+      return `<header class="ptop"><div class="wrap">${B('leave', '', ic('back'), '', `aria-label="${L('Back', 'वापस')}"`)}<div class="tt"><b>${esc(title(s))}</b><span class="mu sm nm">${S.i + 1} / ${n}</span></div>${t ? `<span class="clock nm" aria-label="${L('Time left', 'बचा समय')}">${clock()}</span>` : ''}${B('sheet', 'set', 'Aa', '', `aria-label="${L('Language and text size', 'भाषा और अक्षर का आकार')}"`)}${B('sheet', 'list', ic('grid'), 'ls', `aria-label="${L('All questions', 'सभी प्रश्न')}"`)}</div></header><div class="pbar"><i style="width:${(t ? Object.keys(t.a).length : count(s)) / n * 100}%"></i></div>
+<div class="scr">${main}</div>
+<div class="pf"><div class="wrap">${B('step', -1, ic('back'), 'sq', `aria-label="${L('Previous question', 'पिछला प्रश्न')}" ${S.i ? '' : 'disabled'}`)}${B('star', q.k, ic('star'), 'sq', on(bm[q.k]) + ` aria-label="${L('Save question', 'प्रश्न सहेजें')}" ${q.o ? '' : 'disabled'}`)}${last ? B('finish', '', t ? L('Submit test', 'टेस्ट जमा करें') : L('Finish', 'समाप्त'), 'big') : B('step', 1, c != null ? L('Next', 'अगला') : L('Skip', 'छोड़ें'), 'big' + (c != null ? '' : ' g'))}</div></div>`;
+    }
+  };
+  const size = r => subs().reduce((n, k) => n + (r[2][k] || []).length, 0);
+  function result(s) {
+    const at = s.res || s.re || att, g = s.ks.filter(k => at[k] != null && right(Q[k], at[k])), w = s.ks.filter(k => at[k] != null && !right(Q[k], at[k])), left = s.ks.length - g.length - w.length, ss = [...new Set(s.ks.map(k => Q[k].s))];
+    return frame(`<div class="res"><h1 tabindex="-1">${esc(title(s))}</h1><p class="n nm">${g.length}/${s.ks.length}</p><p>${L(`${g.length} right, ${w.length} wrong, ${left} not answered.`, `${g.length} सही, ${w.length} गलत, ${left} छोड़े।`)}</p>${ss.length > 1 ? `<div class="rows">${ss.map(x => { const l = s.ks.filter(k => Q[k].s === x), n = l.filter(k => g.includes(k)).length; return row('', subName(x), `${n} / ${l.length}`, bar(n / l.length * 100, 'd')); }).join('')}</div>` : ''}${w.length ? A(`wrong/${P.p}/new`, L('Fix your mistakes', 'गलतियाँ सुधारें'), 'big') : ''}${s.res ? A(`paper/${s.p}/${s.id}/first`, L('See every answer', 'सभी उत्तर देखें'), 'big g') : left ? B('unanswered', '', L('Go to unanswered questions', 'छूटे हुए प्रश्नों पर जाएँ'), 'big g') : ''}${A(`mix/${P.p}/new`, L('10 new questions', '10 नए प्रश्न'), 'big' + (w.length ? ' g' : ''))}${A('home', L('Go to home', 'होम पर जाएँ'), 'big g')}</div>`);
+  }
+
+  // ---------- home page top ----------
+  function home() {
+    if (!P.p) return `<div class="cols2"><div><h1>${ROOT.dataset.h1}</h1>${choose()}<p class="hp">${L('We remember your choice. You can change it any time.', 'हम आपकी पसंद याद रखेंगे। कभी भी बदल सकते हैं।')}</p></div><div class="try qz"><p class="mu sm">${L('Or try a real question first', 'या पहले एक असली प्रश्न आज़माएँ')}</p><h2>${esc(HI() && sample.hq || sample.q)}</h2>${options(sample, att[sample.k])}${why(sample, att[sample.k])}</div></div>`;
+    if (!X[P.p]) return S.err ? wait() : '';
+    const w = wrong().length, tp = byMarks(topics().filter(r => r.t !== 'comp')).slice(0, 5), l = P.last && X[P.last.p] && P.last.n ? P.last : null;
+    // the most recent place: a timed test in progress, a set here, or a list page
+    let go;
+    const more = A(`mix/${P.p}/new`, L('10 new questions', '10 नए प्रश्न'), 'al');
+    const cont = (t, sub, done, href) => `<p class="hp">${L('Continue where you stopped', 'जहाँ छोड़ा था वहीं से')}</p><h1>${esc(t)}</h1><p class="hp nm">${sub}</p>${done == null ? '<div class="sp"></div>' : `<div class="track"><i style="width:${done * 100}%"></i></div>`}<a class="big" href="${esc(href)}">${L('Continue', 'जारी रखें')}</a>${more}`;
+    if (test && X[test.p]) go = cont(L('Timed test, ', 'टेस्ट, ') + title({ kind: 'paper', id: test.d, p: test.p }), L(`${clock()} left`, `${clock()} बाकी`), null, link(`test/${test.p}/${test.d}`));
+    else if (l && !(old && old.d > l.d)) go = cont(title(l), L(`Question ${l.i + 1} of ${N(l.n)}`, `प्रश्न ${l.i + 1} / ${N(l.n)}`), l.c / l.n, link([l.kind, l.p, l.id].filter(Boolean).join('/')));
+    else if (old && old.u) go = cont(old.t, L(`You stopped at question ${old.n}`, `आप प्रश्न ${old.n} पर रुके थे`), null, old.u);
+    else go = `<h1>${L('Start with 10 questions', '10 प्रश्नों से शुरू करें')}</h1><p class="hp">${L('One from each of the topics that carry the most marks.', 'सबसे ज़्यादा अंकों वाले हर टॉपिक से एक।')}</p><div class="sp"></div>${A(`mix/${P.p}/new`, L('Start now', 'अभी शुरू करें'), 'big')}`;
+    const np = X[P.p].p[0];
+    const side = done().length ? `<h2>${L('Your work so far', 'अब तक आपका काम')}</h2>${numbers()}` : `<h2>${L('Or take the latest paper', 'या नया पेपर हल करें')}</h2><p class="mu">${day(np[0])}, ${size(np)} ${L('questions', 'प्रश्न')}</p>${B('sheet', 'pp:' + np[0], L('Open the paper', 'पेपर खोलें'), 'big g')}`;
+    const mineNow = `${w ? A(`wrong/${P.p}/new`, `${ic('revise')}<span><b>${L(`${w} wrong ${w > 1 ? 'answers' : 'answer'} to fix`, `${w} गलत उत्तर सुधारें`)}</b>${L('Try them again until they are right', 'सही होने तक दोबारा करें')}</span>${ic('go')}`, 'fix') : ''}<div class="cols"><section class="sec"><h2>${L('Practise a subject', 'विषय चुनें')}</h2><div class="rows">${subs().map(k => { const n = done().filter(x => Q[x].s === k).length; return row(`sub/${P.p}/${k}`, subName(k), n ? L(n + ' done', n + ' हुए') : N(X[P.p].q.filter(q => q.s === k).length)); }).join('')}</div></section><section class="sec"><h2>${L('Topics with the most marks', 'सबसे ज़्यादा अंकों वाले टॉपिक')}</h2><div class="rows">${tp.map(r => topicRow(r, tp[0].m)).join('')}</div>${A('topics', L('See all topics', 'सभी टॉपिक देखें'), 'lnk')}</section></div>`;
+    MINE.innerHTML = mineNow;
+    return `<div class="cols2"><div class="go">${go}</div><div class="try">${side}</div></div>`;
+  }
+
+  // ---------- sheets ----------
+  function sheet() {
+    const s = S.sheet; if (!s) return '';
+    let t, h;
+    const seg = (a, l) => `<div class="seg">${l.map(([v, x, o]) => B(a, v, x, '', on(o))).join('')}</div>`;
+    if (s === 'paper') {
+      t = L('Your paper', 'आपका पेपर');
+      h = seg('paper', [[1, L('Paper 1', 'पेपर 1'), P.p === '1'], [2, L('Paper 2', 'पेपर 2'), P.p === '2']]) + (P.p === '2' ? `<p><b>${L('Your subject in Paper 2', 'पेपर 2 में आपका विषय')}</b></p>` + seg('stream', [['ms', L('Maths & Science', 'गणित व विज्ञान'), P.st !== 'ss'], ['ss', L('Social Studies', 'सामाजिक अध्ययन'), P.st === 'ss']]) : '') + B('sheet', '', L('Done', 'हो गया'), 'big');
+    } else if (s === 'set') {
+      t = L('Reading options', 'पढ़ने के विकल्प');
+      const f = P.fs || 1;
+      h = `<p><b>${L('Language', 'भाषा')}</b></p>` + seg('lang', [['0', 'English', !HI()], ['1', 'हिंदी', HI()]]) + `<p><b>${L('Text size', 'अक्षर का आकार')}</b></p>` + seg('fs', [[1, L('Normal', 'सामान्य'), f === 1], [1.15, L('Large', 'बड़ा'), f === 1.15], [1.32, L('Largest', 'सबसे बड़ा'), f === 1.32]]);
+    } else if (s === 'list') { t = L('All questions', 'सभी प्रश्न'); h = `<div class="pal">${palette()}</div>`; }
+    else if (s === 'search') {
+      t = L('Search', 'खोजें');
+      h = `<input class="sin" id="find" type="search" autocomplete="off" placeholder="${L('Piaget, fractions, water', 'पियाजे, भिन्न, जल')}" aria-label="${L('Search questions and topics', 'प्रश्न और टॉपिक खोजें')}" value="${esc(S.q)}"><div class="rows" id="found">${found()}</div>`;
+    } else {
+      const d = s.slice(3);
+      t = L(`Paper ${P.p}, ${day(d)}`, `पेपर ${P.p}, ${day(d)}`) + shiftOf(P.p, d);
+      const go = test && test.p === P.p && test.d === d;
+      h = A(`paper/${P.p}/${d}`, `${L('Practise', 'अभ्यास करें')}<small>${L('See each answer as you go', 'हर उत्तर साथ-साथ देखें')}</small>`, 'big') + A(`test/${P.p}/${d}`, `${go ? L('Continue your test', 'अपना टेस्ट जारी रखें') : L('Timed test', 'समय के साथ टेस्ट')}<small>${go ? L(`${clock()} left`, `${clock()} बाकी`) : L('2 hours 30 minutes, answers at the end', '2 घंटे 30 मिनट, उत्तर अंत में')}</small>`, 'big g')
+        + (test && !go ? `<p class="mu sm">${L('Starting this test ends the one you paused.', 'यह टेस्ट शुरू करने पर आपका रुका हुआ टेस्ट हट जाएगा।')}</p>` : '')
+        + `<a class="big g" href="${BASE}ctet/${d}-paper-${P.p}/pdf/">${L('PDF with answer key', 'उत्तर कुंजी के साथ PDF')}<small>${L('To print or keep', 'छापने या रखने के लिए')}</small></a>`;
+    }
+    return `<div class="veil" data-a="sheet" data-v=""><div class="sh" data-a="" role="dialog" aria-modal="true" aria-label="${esc(t)}"><header><h2>${esc(t)}</h2>${B('sheet', '', ic('x'), '', `aria-label="${L('Close', 'बंद करें')}"`)}</header>${h}</div></div>`;
+  }
+  let SI = null, SP = null;                // search index of every question, loaded when search is first opened
+  const plain = t => t.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9\u0900-\u097f₹%]+/g, ' ').trim();
+  const getSearch = () => SP = SP || fetch(BASE + 'assets/search.json?v=' + VER).then(r => r.json()).then(d => {
+    SI = d.filter(e => e[0] === 'q').map(e => ({ k: e[3].slice(7, -1), t: e[2], h: e[4], s: ' ' + plain(e[2] + ' ' + (e[4] || '')) })); refind();
+  }).catch(() => { SP = null; });
+  const refind = () => { const f = document.getElementById('found'); if (f) f.innerHTML = found(); };
+  function found() {
+    const w = plain(S.q).split(' ').filter(x => x.length > 1);
+    if (!w.length) return `<p class="mu">${L('Type a word from a question or topic.', 'प्रश्न या टॉपिक का कोई शब्द लिखें।')}</p>`;
+    const all = s => w.every(x => s.includes(x));
+    const t = topics().filter(r => all(plain(r.en + ' ' + r.name))).slice(0, 4).map(r => row(`topic/${P.p}/${r.s}/${r.t}`, esc(r.name), L('Topic', 'टॉपिक'))).join('');
+    if (!SI) return t + `<p class="mu">${L('Searching the questions…', 'प्रश्नों में खोज रहे हैं…')}</p>`;
+    const ok = subs(), l = SI.filter(e => Q[e.k] && Q[e.k].p === P.p && ok.includes(Q[e.k].s) && w.every(x => e.s.includes(' ' + x) || x.length > 3 && e.s.includes(x)));
+    return t + l.slice(0, 15).map(e => { const z = HI() && e.h || e.t.split(' || ')[0]; return row('one/' + e.k, esc(z.length > 95 ? z.slice(0, 92) + '…' : z), ''); }).join('')
+      + (l.length > 15 ? `<a class="lnk" href="${BASE}search/?q=${encodeURIComponent(S.q)}">${L(`See all results`, `सभी परिणाम देखें`)}</a>` : '')
+      || `<p>${L('Nothing matches. Try another word.', 'कुछ नहीं मिला। दूसरा शब्द आज़माएँ।')}</p>`;
+  }
+
+  // ---------- drawing ----------
+  let page = '', shown = null, MINE, VEIL;
+  if (HOME) {
+    HOME.dataset.h1 = HOME.querySelector('h1').innerHTML;
+    MINE = document.createElement('div'); MINE.id = 'mine'; HOME.after(MINE);
+    VEIL = document.createElement('div'); document.body.append(VEIL);
+    const lang = document.querySelector('.top .tb[data-l]'), sp = document.createElement('span');
+    sp.id = 'pill'; sp.hidden = true; lang.parentNode.insertBefore(sp, lang.previousElementSibling);
+  }
+  function draw(o = {}) {
+    const f = document.activeElement && document.activeElement.dataset && document.activeElement.dataset.a != null ? { a: document.activeElement.dataset.a, v: document.activeElement.dataset.v } : null;
+    const osh = document.querySelector('.sh'), sy = osh ? osh.scrollTop : 0;
+    if (HOME) {
+      const first = !P.p;
+      if (first || X[P.p]) MINE.innerHTML = '';
+      HOME.innerHTML = home();
+      const pl = document.getElementById('pill'); pl.innerHTML = P.p ? pill() : ''; pl.hidden = !P.p;
+      document.documentElement.classList.toggle('has', !first);
+      if (first || X[P.p] || S.err) document.documentElement.classList.remove('ret');
+      const rv = P.p && X[P.p] ? badge('revise') : '';
+      document.querySelectorAll('.top nav a:last-child,.tabs a:last-child').forEach(a => { const d = a.querySelector('.dot'); if (d) d.remove(); a.insertAdjacentHTML('beforeend', rv); });
+      VEIL.innerHTML = sheet();
+    } else {
+      const sc = APP.querySelector('.scr'), y = sc ? sc.scrollTop : 0;
+      const k = S.v + (S.v === 'practice' && S.set ? S.set.kind + S.set.id + S.i + !!S.set.end : S.v === 'topics' ? S.ts : P.p);
+      document.documentElement.lang = P.hi ? 'hi' : 'en';
+      APP.innerHTML = (!P.p ? `${head()}<div class="scr"><div class="hero"><div class="wrap narrow"><h1>${L('Which paper are you preparing for?', 'आप किस पेपर की तैयारी कर रहे हैं?')}</h1>${choose()}</div></div></div>`
+        : !X[P.p] || S.v === 'practice' && !S.set ? frame(wait()) : V[S.v]()) + sheet();
+      const n = APP.querySelector('.scr');
+      if (k === page) n.scrollTop = y;
+      else if (page && S.v === 'practice' && !S.sheet) { const h = APP.querySelector('.scr h1'); if (h) h.focus({ preventScroll: true }); }
+      if (k !== page) document.title = (S.v === 'practice' && S.set && X[P.p] ? title(S.set) : S.v === 'practice' || !P.p ? L('Practise CTET questions', 'CTET प्रश्न अभ्यास') : nav().find(x => x[0] === S.v)[1]) + ' | PYQ Karo';
+      page = k;
+      if (o.why) {
+        const w = APP.querySelector('.why');
+        if (w) { const a = w.getBoundingClientRect(), b = n.getBoundingClientRect(), need = a.bottom - b.bottom + 14; if (need > 0) n.scrollBy({ top: Math.min(need, a.top - b.top - 90), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); }
+      }
+    }
+    const sh = document.querySelector('.sh');
+    if (sh && S.sheet === shown) sh.scrollTop = sy;
+    else if (sh && S.sheet === 'list') { const c = sh.querySelector('.cu'); if (c) c.scrollIntoView({ block: 'center' }); }
+    if (S.sheet && S.sheet !== shown) (sh.querySelector('#find') || sh.querySelector('header button')).focus({ preventScroll: true });
+    else if (f) { const e = [...document.querySelectorAll('[data-a]')].find(e => e.dataset.a === f.a && e.dataset.v === f.v); if (e) e.focus({ preventScroll: true }); }
+    shown = S.sheet;
+  }
+  function need() {                        // load the index, then the open question and the next one
+    S.err = 0;
+    if (!P.p) return draw();
+    const fail = () => { S.err = 1; draw(); };
+    const other = HOME ? [test && test.p, P.last && P.last.p].filter(p => p && p !== P.p) : [];
+    if (HOME) return Promise.all([index(P.p), ...other.map(p => index(p).catch(() => { }))]).then(() => draw()).catch(fail);
+    index(P.p).then(() => {
+      if (route.todo) { const t = route.todo; route.todo = null; open(...t); }
+      const s = S.v === 'practice' && S.set, k = s && !s.end && s.ks[S.i];
+      draw();
+      if (!k) return;
+      if (!Q[k].o) text(k).then(() => draw()).catch(fail);
+      if (s.ks[S.i + 1]) text(s.ks[S.i + 1]).catch(() => { });
+    }).catch(fail);
+  }
+
+  // ---------- actions ----------
+  const redraw = () => { keep(); if (P.p && !X[P.p]) need(); else draw(); };
+  const act = {
+    lang(v) {
+      P.hi = v === '' ? !HI() : v === '1'; redraw();
+    },
+    fs(v) { P.fs = +v; redraw(); }, ask(v) { S.ask = +v; draw(); }, ts(v) { S.ts = v; draw(); }, retry() { need(); },
+    sheet(v) { if (v === 'search') getSearch(); S.sheet = v || null; draw(); },
+    paper(v) {
+      const first = !P.p; P.p = v; P.st = P.st || 'ms';
+      if (first) { S.sheet = v === '2' ? 'paper' : null; scrollTo(0, 0); }
+      if (APP && S.v === 'practice') S.v = 'topics';
+      redraw();
+    },
+    stream(v) { P.st = v; redraw(); },
+    pick(v) {
+      const i = v.lastIndexOf(':'), k = v.slice(0, i), c = v.slice(i + 1), t = T();
+      if (t) { t.a[k] = c; save('pk_test', t); return draw(); }
+      if (given(k) != null) return;
+      if (S.set && S.set.re) S.set.re[k] = c;
+      answer(k, c); remember(); draw({ why: 1 });
+    },
+    step(v) { go(S.i + +v); }, jump(v) { S.sheet = null; go(+v); },
+    star(k) {
+      bm = load('pk_bm', {});
+      const q = Q[k], hi = HI() && q.hq;
+      if (bm[k]) delete bm[k];
+      else bm[k] = { t: (hi || q.q).replace(/\s+/g, ' ').slice(0, 110), u: `${BASE}${hi ? 'hi/q/' : 'ctet/q/'}${k}/`, s: `CTET ${day(q.d)} · ${L('Paper', 'पेपर')} ${q.p} Q${q.n}` };
+      save('pk_bm', bm); draw();
+    },
+    finish() {
+      const s = S.set, t = T(); S.sheet = null; s.end = 1;
+      if (t) {
+        s.res = t.a; att = load('pk_att', {}); Object.assign(att, t.a); save('pk_att', att);
+        test = null; drop('pk_test'); history.replaceState(null, '', '#papers');
+      } else if (P.last && count(s) === s.ks.length) { delete P.last; keep(); }
+      draw();
+    },
+    unanswered() { S.set.end = 0; go(S.set.ks.findIndex(k => given(k) == null)); },
+    leave() { if (T()) { S.sheet = 'list'; draw(); } else act.away(); },
+    away() { const f = sessionStorage.getItem('pk_from') || 'home'; if (test) save('pk_test', test); location.href = f.includes('/') ? f : link(f); },
+    reset() {
+      const voted = load('pk_voted', {}); att = load('pk_att', {});
+      for (const k in att) if (!k.includes('|')) voted[k] = 1;       // this browser has voted on these; never count it twice
+      save('pk_voted', voted);
+      Object.keys(localStorage).forEach(k => { if (['pk_att', 'pk_bm', 'pk_last', 'pk_test'].includes(k) || k.startsWith('pk_set_')) drop(k); });
+      save('pk_reset', Date.now()); att = {}; bm = {}; test = null; delete P.last; S.ask = 0; keep(); draw();
+    }
+  };
+  function answer(k, c) {
+    att = load('pk_att', {});              // another tab may have added answers
+    const first = !att[k] && !load('pk_voted', {})[k];
+    att[k] = c; save('pk_att', att);
+    if (first) vote(k, c); else stats(k);
+  }
+  function go(i) { S.i = Math.max(0, Math.min(S.set.ks.length - 1, i)); if (T()) { test.i = S.i; save('pk_test', test); } remember(); need(); }
+
+  document.addEventListener('click', e => {
+    const l = e.target.closest('a[data-l]');
+    if (l) { P.hi = l.dataset.l === '1'; keep(); return; }
+    const t = e.target.closest('[data-a]');
+    if (t && act[t.dataset.a]) { e.preventDefault(); act[t.dataset.a](t.dataset.v); }
+    else if (e.target.closest('.sh a')) { S.sheet = null; if (APP) draw(); }
+  });
+  ROOT.addEventListener('toggle', e => { if (e.target.matches('.psg')) S.psg = e.target.open ? '' : e.target.dataset.c; }, true);
+  document.addEventListener('input', e => { if (e.target.id === 'find') { S.q = e.target.value; refind(); } });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && S.sheet) { S.sheet = null; draw(); return; }
+    if (S.sheet && e.key === 'Tab') {
+      const box = document.querySelector('.sh'), l = [...box.querySelectorAll('button,a,input')], a = document.activeElement, z = e.shiftKey ? l[0] : l[l.length - 1];
+      if (a === z || !box.contains(a)) { e.preventDefault(); (e.shiftKey ? l[l.length - 1] : l[0]).focus(); }
+      return;
+    }
+    if (!APP || S.v !== 'practice' || S.sheet || !S.set || S.set.end || !S.set.ks.length || e.metaKey || e.ctrlKey || e.altKey) return;
+    const q = Q[S.set.ks[S.i]];
+    if ('1234'.includes(e.key) && q.o) act.pick(q.k + ':' + e.key);
+    else if (e.key === 'ArrowRight' && S.i < S.set.ks.length - 1) go(S.i + 1);
+    else if (e.key === 'ArrowLeft' && S.i) go(S.i - 1);
+  });
+
+  // ---------- timed test clock: runs while the test is open, pauses when you leave the page ----------
+  function tick() {
+    const t = T(), now = Date.now(), d = Math.round((now - (tick.at || now)) / 1000);
+    if (!t) { tick.at = now; return; }
+    if (d < 1) return;
+    tick.at = now; t.left = Math.max(0, t.left - d);
+    if (t.left <= 0) return act.finish();
+    if (t.left % 5 === 0 || d > 3) save('pk_test', t);
+    const c = APP.querySelector('.clock'); if (c) c.textContent = clock();
+  }
+
+  // ---------- addresses ----------
+  function route() {
+    const [kind, p, ...r] = decodeURIComponent(location.hash.slice(1)).split('/');
+    S.sheet = null; S.ask = 0; S.set = null; route.todo = null;
+    if (['topics', 'papers', 'revise'].includes(kind)) { S.v = kind; sessionStorage.setItem('pk_from', kind); return need(); }
+    const m = kind === 'one' && /^ctet-[\d-]+-paper-([12])(-sst)?-q\d+$/.exec(p || '');
+    const paper = m ? m[1] : p;
+    if (!/^[12]$/.test(paper || '') || !['sub', 'topic', 'paper', 'test', 'mix', 'wrong', 'saved', 'one'].includes(kind) || ['sub', 'topic'].includes(kind) && !subsOf(p, 'ms').concat('sst').includes(r[0])) { S.v = 'topics'; return need(); }
+    const opt = ['new', 'first'].includes(r[r.length - 1]) ? r.pop() : '';
+    // the address decides the paper, and the stream when it names a subject of the other one
+    P.p = paper;
+    const sub = m ? (m[2] ? 'sst' : '') : ['sub', 'topic'].includes(kind) ? r[0] : '';
+    if (sub === 'sst') P.st = 'ss'; else if (paper === '2' && (sub === 'maths' || sub === 'science')) P.st = 'ms';
+    P.st = P.st || 'ms'; keep();
+    S.v = 'practice'; page = '';
+    route.todo = [kind, paper, m ? p : r.join('/'), opt];
+    need();
+  }
+  function fresh() {                       // brought back by the Back button, or changed in another tab
+    att = load('pk_att', {}); bm = load('pk_bm', {}); const p = load('pk_app', {});
+    if (!APP) { P = p; test = load('pk_test', null); }
+    need();
+  }
+  addEventListener('pageshow', e => { if (e.persisted) fresh(); });
+  addEventListener('storage', e => { if (e.key === 'pk_reset') location.reload(); });
+  if (APP) {
+    addEventListener('hashchange', route);
+    addEventListener('pagehide', () => { if (T()) save('pk_test', test); });
+    setInterval(tick, 1000);
+    const ref = document.referrer;         // where the Back arrow of a set leads: the page of this site you came from
+    if (ref.startsWith(location.origin + BASE) && !ref.startsWith(location.origin + BASE + 'practice/')) {
+      const path = ref.slice(location.origin.length).split('#')[0];
+      sessionStorage.setItem('pk_from', path === BASE || path === BASE + 'hi/' ? 'home' : path);
+    }
+    route();
+  } else need();
+})();
