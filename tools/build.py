@@ -136,35 +136,19 @@ def fdate(d, fmt="%d %b %Y"):
 
 def para(t):
     """Keep the line breaks of statements/lists, join wrapped prose lines."""
-    lines = [l.strip() for l in (t or "").split("\n") if l.strip()]
-    out = []
-    for l in lines:
-        starts_item = re.match(r"^(\([a-f]\)\s|Choose the correct|\(?[ivxA-E]{1,4}[\).:]|\(?[IVX]{1,4}[\).:]\s|[A-E]\s*:|[A-Z][a-z]+ \(?(?:[A-Z]|[IVX]{2,4})\)? ?:|Which of the following|Assertion|Reason|Statement|Step|Situation|Column|S[₁₂₃]|A[₁₂₃]|\d+\.)", l)
-        if out and not starts_item and not out[-1].endswith((":", "?")):
-            out[-1] += " " + l
-        else:
-            out.append(l)
-    return "<br>".join(esc(l) for l in out)
+    return "<br>".join(esc(l) for l in appdata.flow(t).split("\n"))
 
 
 def passage(t):
-    lines = [l.strip() for l in (t or "").split("\n") if l.strip()]
-    if not lines:
+    """The passage or poem of a question, laid out the same way as on the practice page."""
+    p = appdata.passage(t)
+    if not p:
         return ""
-    head, body = lines[0], lines[1:]
-    poem = sum(len(l) < 60 for l in body) > len(body) * 0.6
-    if poem:
-        inner = "<br>".join(esc(l) for l in body)
-    else:
-        paras, cur = [], []
-        for l in body:
-            if re.match(r"^\d+\.\s", l) and cur:
-                paras.append(" ".join(cur)); cur = []
-            cur.append(l)
-        if cur:
-            paras.append(" ".join(cur))
-        inner = "".join(f"<p>{esc(p)}</p>" for p in paras)
-    return f'<details class="passage" open><summary>{esc(head)}</summary><div class="ptext{" poem" if poem else ""}">{inner}</div></details>'
+    poem = "v" in p
+    lines = p["p"].split("\n")
+    inner = "<br>".join(esc(l) for l in lines) if poem else "".join(f"<p>{esc(l)}</p>" for l in lines)
+    head = "Read the poem and answer the question." if poem else "Read the passage and answer the question."
+    return f'<details class="passage" open><summary>{head}</summary><div class="ptext{" poem" if poem else ""}">{inner}</div></details>'
 
 
 def subject_of(q):

@@ -1634,12 +1634,12 @@
   "qno": 65,
   "part": "II",
   "context": null,
-  "question": "Identify A, B, C and D in the following table :\nName of the salt Salt obtained from\nAcid Base\nAmmonium chloride HCl A\nSodium nitrate HNO 3 B\nSodium chloride C D\nChoose the correct option.",
+  "question": "Identify A, B, C and D in the following table :\nName of the salt Salt obtained from\nAcid Base\nAmmonium chloride HCl A\nSodium nitrate HNO₃ B\nSodium chloride C D\nChoose the correct option.",
   "options": [
-   "A—NH 4OH; B—Na(OH) 2 ; C—HClO 2 ; D—NaH",
-   "A—NH 4 ; B—NaOH; C—HCl; D—NaOH",
-   "A—NH 3 ; B—NaOH; C—HCl; D—NaOH",
-   "A—NH 4OH; B—NaO; C—HCl; D—NaHCO 3"
+   "A—NH₄OH; B—Na(OH)₂; C—HClO₂; D—NaH",
+   "A—NH₄; B—NaOH; C—HCl; D—NaOH",
+   "A—NH₃; B—NaOH; C—HCl; D—NaOH",
+   "A—NH₄OH; B—NaO; C—HCl; D—NaHCO₃"
   ],
   "flags": [],
   "source": "colsplit",
@@ -2061,7 +2061,7 @@
   "qno": 82,
   "part": "II",
   "context": null,
-  "question": "Sheena writes the following statements in her notebook :\nA1 : Cactus is a desert plant.\nA 2 : A desert plant has very small-sized leaves.\nA 3 : Small-sized leaves help in reducing loss of water.\nWhich of the following is true about A1, A 2 and A 3 respectively?",
+  "question": "Sheena writes the following statements in her notebook :\nA₁ : Cactus is a desert plant.\nA₂ : A desert plant has very small-sized leaves.\nA₃ : Small-sized leaves help in reducing loss of water.\nWhich of the following is true about A₁, A₂ and A₃ respectively?",
   "options": [
    "Inference, Observation, Hypothesis",
    "Inference, Inference, Inference",
@@ -2236,12 +2236,12 @@
   "qno": 89,
   "part": "II",
   "context": null,
-  "question": "Read the following statements :\nS1 : Systematic experimentation needs to be introduced in upper primary stage to verify\ntheoretical principles.\nS 2 : Activities and experimental evidence play an important role in understanding nature\nof science.\nS 3 : Most concepts should be arrived at by an inductive approach at upper primary level.\nChoose the correct option.",
+  "question": "Read the following statements :\nS₁ : Systematic experimentation needs to be introduced in upper primary stage to verify\ntheoretical principles.\nS₂ : Activities and experimental evidence play an important role in understanding nature\nof science.\nS₃ : Most concepts should be arrived at by an inductive approach at upper primary level.\nChoose the correct option.",
   "options": [
-   "Both S1 and S 2 are true and S 2 is the correct reason for S1",
-   "Both S1 and S 3 are true and S 3 is the correct reason for S1",
-   "Both S 2 and S 3 are true but S1 is false",
-   "Both S1 and S 3 are true but S 2 is false"
+   "Both S₁ and S₂ are true and S₂ is the correct reason for S₁",
+   "Both S₁ and S₃ are true and S₃ is the correct reason for S₁",
+   "Both S₂ and S₃ are true but S₁ is false",
+   "Both S₁ and S₃ are true but S₂ is false"
   ],
   "flags": [],
   "source": "colsplit",

@@ -59,7 +59,7 @@
   "qno": 3,
   "part": "I",
   "context": null,
-  "question": "Assertion (A) : During adolescence the pressures to conform to gender expectations and follow\nconventions of feminity or masculinity increases.\nReason (R) : Gender and gender roles are determined biologically.\nChoose the correct option.",
+  "question": "Assertion (A) : During adolescence the pressures to conform to gender expectations and follow\nconventions of femininity or masculinity increases.\nReason (R) : Gender and gender roles are determined biologically.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
@@ -364,7 +364,7 @@
    "Criterion - referenced assessment : includes mastery of specific topics",
    "Norm - references assessment : compares performance to that of peers",
    "Formative assessment : determining what the students can do before and after the class",
-   "Summative assessment : involves paper - pencil tests as well as detailed accounts of non- written behaviours"
+   "Summative assessment : involves paper - pencil tests as well as detailed accounts of non-written behaviours"
   ],
   "flags": [],
   "source": "layout",
@@ -1527,7 +1527,7 @@
   "qno": 61,
   "part": "II",
   "context": null,
-  "question": "(A) Metal oxides are basic in nature.\n(B) Air expands on heating.\n(C) Lime water turns milky on passing carbondioxide.\n(D) Sodium hydroxide and hydrochloric acid neutralise each other.\nIf observation is represented by O and inference by I, which of the following statements is correct ?",
+  "question": "(A) Metal oxides are basic in nature.\n(B) Air expands on heating.\n(C) Lime water turns milky on passing carbon dioxide.\n(D) Sodium hydroxide and hydrochloric acid neutralise each other.\nIf observation is represented by O and inference by I, which of the following statements is correct ?",
   "options": [
    "O - C, D; I - A, B",
    "O - B, C; I - A, D",
@@ -2130,9 +2130,9 @@
   "context": null,
   "question": "The atomic number of A is 13 and the atomic number of B is 17. The chemical formula of the\ncompound formed from A and B could be :",
   "options": [
-   "A 3B",
-   "AB 3",
-   "AB 2",
+   "A₃B",
+   "AB₃",
+   "AB₂",
    "AB"
   ],
   "flags": [],
@@ -3164,7 +3164,7 @@
   "qno": 66,
   "part": "III",
   "context": null,
-  "question": "Which of the following questions assess the analytical aspect of the cognitive process ?\n(a) What are national curricular objectives which can be achieved through heritage projects ?\n(b) How are methods of history useful in the research of (a) science; (b) art and management\nstudies ?\n(c) In how many regional languages and local dialects ‘VividhBharati’ programmes\nare broadcasted ?\n(d) Write a review on two historical serials you have watched.\n(e) What are Bharuds ? In which region / State this is popular ?\nChoose the correct option :",
+  "question": "Which of the following questions assess the analytical aspect of the cognitive process ?\n(a) What are national curricular objectives which can be achieved through heritage projects ?\n(b) How are methods of history useful in the research of (a) science; (b) art and management\nstudies ?\n(c) In how many regional languages and local dialects ‘Vividh Bharati’ programmes\nare broadcasted ?\n(d) Write a review on two historical serials you have watched.\n(e) What are Bharuds ? In which region / State this is popular ?\nChoose the correct option :",
   "options": [
    "(a), (b), (c) and (d) only",
    "(b), (c), (d) and (e) only",
@@ -3545,7 +3545,7 @@
   "question": "According to Indian Constitution this kind of reservation is not a violation of the right to equality.",
   "options": [
    "To give special treatment to someone in order to ensure equal opportunity.",
-   "To ensure jobs to people from States where an elected representive or Minister comes from.",
+   "To ensure jobs to people from States where an elected representative or Minister comes from.",
    "To ensure jobs based on nepotism.",
    "To give jobs to close kith and kin of political leaders."
   ],

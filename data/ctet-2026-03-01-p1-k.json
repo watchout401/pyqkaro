@@ -84,7 +84,7 @@
   "qno": 4,
   "part": "I",
   "context": null,
-  "question": "What should be the purposes of assessement ?\n(i) To analyze students’ responses to find out what they know and understand\n(ii) To identify gaps in knowledge\n(iii) To identify effective learning activities\n(iv) To assign comparative marks to students\nChoose the correct option :",
+  "question": "What should be the purposes of assessment ?\n(i) To analyze students’ responses to find out what they know and understand\n(ii) To identify gaps in knowledge\n(iii) To identify effective learning activities\n(iv) To assign comparative marks to students\nChoose the correct option :",
   "options": [
    "(ii) (iii) and (iv)",
    "(i) and (ii)",
@@ -1150,7 +1150,7 @@
    "The commutative law of addition",
    "Decomposition and associative law",
    "Decomposition and repeated groupings",
-   "The associative law of multipliation"
+   "The associative law of multiplication"
   ],
   "flags": [],
   "source": "layout",
@@ -1556,7 +1556,7 @@
    "Kerosene oil",
    "Wax",
    "Grease",
-   "Jatropa oil"
+   "Jatropha oil"
   ],
   "flags": [],
   "source": "layout",

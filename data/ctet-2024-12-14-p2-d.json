@@ -388,7 +388,7 @@
   "qno": 16,
   "part": "I",
   "context": null,
-  "question": "An example of ‘class inclusion’ :\nAssertion (A) : Lokesh has trouble with classifying one concept (Delhi) as a subset of another\n(India).\nReason (R) : Understanding how emotions affect memory and learning can lead to self-\nregulated learning.\nChoose the correct option.",
+  "question": "An example of ‘class inclusion’ :\nAssertion (A) : Lokesh has trouble with classifying one concept (Delhi) as a subset of another\n(India).\nReason (R) : Understanding how emotions affect memory and learning can lead to self-regulated learning.\nChoose the correct option.",
   "options": [
    "Both (A) and (R) are false.",
    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
@@ -1669,7 +1669,7 @@
   "question": "Which of the following strategies would support inquiry oriented science teaching ?",
   "options": [
    "Explaining the difference between real and apparent weight",
-   "Define and explain Archimede’s principle",
+   "Define and explain Archimedes’ principle",
    "Demonstrating the loss in weight of an object when immersed in water",
    "Engaging students in floating and sinking activities"
   ],
@@ -1691,9 +1691,9 @@
   "qno": 65,
   "part": "II",
   "context": null,
-  "question": "(A) hormone regulater Carbohydrate, protein and fat metabolism in our body. It is secreted\nby (B) gland and (C) in our diet impacts the functioning of this gland.\n(A), (B), (C) respectively are :",
+  "question": "(A) hormone regulator Carbohydrate, protein and fat metabolism in our body. It is secreted\nby (B) gland and (C) in our diet impacts the functioning of this gland.\n(A), (B), (C) respectively are :",
   "options": [
-   "Growth hormone, Pitutary, Proteins",
+   "Growth hormone, Pituitary, Proteins",
    "Insulin, Pancreas, Sugar",
    "Adrenaline, Adrenal, Salts",
    "Thyroxine, Thyroid, Iodine"
@@ -2222,10 +2222,10 @@
   "context": null,
   "question": "(A) Sunita takes 0.5 g of Sodium Carbonate in a test-tube and adds 5 ml of Dilute Hydrochloric\nacid.\n(B) She passes the gas produced in the above reaction through Lime water.\nWhich of the following represents the chemical reactions taking place in (A) and (B) ?",
   "options": [
-   "(A) - NaHCO3 + HCl → NaCl + H2O + CO2 (B) - CaCO3 + H2O + CO2 → Ca(HCO3)2",
-   "(A) - Na2CO3 + 2HCl → 2NaCl + H2O + CO2 (B) - CaCO3 + H2O + CO2 → Ca(HCO3)2",
-   "(A) - Na2CO3 + 2HCl → 2NaCl + H2O + CO2 (B) - Ca(OH)2 + CO2 → CaCO3 + H2O",
-   "(A) - NaHCO3 + HCl → NaCl + H2O + CO2 (B) - Ca(OH)2 + CO2 → CaCO3 + H2O"
+   "(A) - NaHCO₃ + HCl → NaCl + H₂O + CO₂ (B) - CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂",
+   "(A) - Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂ (B) - CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂",
+   "(A) - Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂ (B) - Ca(OH)₂ + CO₂ → CaCO₃ + H₂O",
+   "(A) - NaHCO₃ + HCl → NaCl + H₂O + CO₂ (B) - Ca(OH)₂ + CO₂ → CaCO₃ + H₂O"
   ],
   "flags": [],
   "source": "layout",
@@ -3097,7 +3097,7 @@
   "qno": 61,
   "part": "III",
   "context": null,
-  "question": "Consider the statements (A) and (B) and choose the correct option of the following.\nStatement (A) : Summative assessment monitors the learner’s progress throughout the teaching-\nlearning process.\nStatement (B) : Formative assessment is conducted at the end of the course.",
+  "question": "Consider the statements (A) and (B) and choose the correct option of the following.\nStatement (A) : Summative assessment monitors the learner’s progress throughout the teaching-learning process.\nStatement (B) : Formative assessment is conducted at the end of the course.",
   "options": [
    "(A) is false but (B) is true.",
    "Both (A) and (B) are true.",

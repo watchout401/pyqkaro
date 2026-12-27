@@ -948,7 +948,7 @@
    "Vygotsky",
    "Piaget",
    "Bruner",
-   "Van Hieles"
+   "Van Hiele"
   ],
   "flags": [],
   "source": "layout",
@@ -2421,7 +2421,7 @@
   "options": [
    "Constellations, Planets, Sun",
    "Satellites, Planets, Pole star",
-   "Sun, Planets, Satellites, Asteroids, Meteroites",
+   "Sun, Planets, Satellites, Asteroids, Meteorites",
    "Planets, Satellites, Asteroids, Saptarishi"
   ],
   "flags": [],
@@ -4497,7 +4497,7 @@
   "qno": 119,
   "part": "IV",
   "context": null,
-  "question": "Shreya is a Class VI learner who moves from the Jalander in Punjab to Madurai in Tamil Nadu as\nher father has been transferred. She knows Punjabi as her mother tongue and English language\nshe studies as her second language in school. She is able to speak and read Tamil learning from her\nneighbourhood. Which one of the following statements is true based on the languages she now\nknows ?",
+  "question": "Shreya is a Class VI learner who moves from the Jalandhar in Punjab to Madurai in Tamil Nadu as\nher father has been transferred. She knows Punjabi as her mother tongue and English language\nshe studies as her second language in school. She is able to speak and read Tamil learning from her\nneighbourhood. Which one of the following statements is true based on the languages she now\nknows ?",
   "options": [
    "Her Punjabi and Tamil come under language acquisition and English comes under language learning.",
    "Her Tamil comes under language acquisition and English and Punjabi come under language learning.",
@@ -5105,10 +5105,10 @@
   "context": null,
   "question": "Which of the following processes involved for learning to write well in a language ?",
   "options": [
-   "Braining storming – making an outline – drafting – jotting down points – editing – finalizing.",
-   "Braining storming – jotting down points – writing the draft – making an outline – editing – finalising.",
-   "Braining storming – jotting down points – writing the draft – editing – making an outline – finalizing.",
-   "Braining storming – jotting down points – making an outline – writing the draft – editing – finalising."
+   "Brainstorming – making an outline – drafting – jotting down points – editing – finalizing.",
+   "Brainstorming – jotting down points – writing the draft – making an outline – editing – finalising.",
+   "Brainstorming – jotting down points – writing the draft – editing – making an outline – finalizing.",
+   "Brainstorming – jotting down points – making an outline – writing the draft – editing – finalising."
   ],
   "flags": [],
   "source": "layout",

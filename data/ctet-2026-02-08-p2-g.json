@@ -1815,7 +1815,7 @@
   "qno": 70,
   "part": "II",
   "context": null,
-  "question": "The free ends of an electric circuit comprising a cell and switch are connected one by one to wires\nA, B, C and D. Which of these wires would produce least amount of heat ?\nWire length (cm) Area of Cross-section (m²)\nA 10 10 ×10−8\nB 10 8 ×10−8\nC 12 6 ×10−8\nD 5 10 ×10−8",
+  "question": "The free ends of an electric circuit comprising a cell and switch are connected one by one to wires\nA, B, C and D. Which of these wires would produce least amount of heat ?\nWire length (cm) Area of Cross-section (m²)\nA 10 10 ×10⁻⁸\nB 10 8 ×10⁻⁸\nC 12 6 ×10⁻⁸\nD 5 10 ×10⁻⁸",
   "options": [
    "C",
    "D",
@@ -1894,10 +1894,10 @@
   "context": null,
   "question": "Which of the following is a mismatched set ?\nColumn (A) Column (B) Column (C)",
   "options": [
-   "Bleaching powder CaOCl2 Used in Laundry",
+   "Bleaching powder CaOCl₂ Used in Laundry",
    "Slaked lime CaO Used for lowering the acidity of soil",
-   "Plaster of Paris CaSO4.½H2O Used in coating walls",
-   "Gypsum CaSO4.2H2O Used in Dentistry"
+   "Plaster of Paris CaSO₄.½H₂O Used in coating walls",
+   "Gypsum CaSO₄.2H₂O Used in Dentistry"
   ],
   "flags": [],
   "source": "layout",
@@ -3196,7 +3196,7 @@
   "qno": 64,
   "part": "III",
   "context": null,
-  "question": "Below are two statements, read them carefully and choose the correct answer with the help of\ngiven options :\nStatement I : Fieldwork, project work and group activities should form the basis of teaching-\nlearning in Social Sciences.\nStatement II : Projects having direct link with the local community may be encouraged to\ndevelop curiosity in Social Sciences teaching-learning.",
+  "question": "Below are two statements, read them carefully and choose the correct answer with the help of\ngiven options :\nStatement I : Fieldwork, project work and group activities should form the basis of teaching-learning in Social Sciences.\nStatement II : Projects having direct link with the local community may be encouraged to\ndevelop curiosity in Social Sciences teaching-learning.",
   "options": [
    "Statement I is true but Statement II is false.",
    "Statement I is false but Statement II is true.",

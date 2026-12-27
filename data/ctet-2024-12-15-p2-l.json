@@ -2256,12 +2256,12 @@
   "qno": 90,
   "part": "II",
   "context": null,
-  "question": "A teacher performed an experiment in the class and students recorded the following\nstatements S1 and S 2 :\nS1 : Oxygen is a supporter of combustion.\nS 2 : Oxygen is a non-combustible gas.\nWhich of the following is true?",
+  "question": "A teacher performed an experiment in the class and students recorded the following\nstatements S₁ and S₂ :\nS₁ : Oxygen is a supporter of combustion.\nS₂ : Oxygen is a non-combustible gas.\nWhich of the following is true?",
   "options": [
-   "S1—Observation; S 2 —Observation",
-   "S1—Inference; S 2 —Inference",
-   "S1—Inference; S 2 —Observation",
-   "S1—Observation; S 2 —Inference"
+   "S₁—Observation; S₂—Observation",
+   "S₁—Inference; S₂—Inference",
+   "S₁—Inference; S₂—Observation",
+   "S₁—Observation; S₂—Inference"
   ],
   "flags": [],
   "source": "layout",

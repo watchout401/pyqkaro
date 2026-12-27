@@ -7,8 +7,18 @@
 import hashlib, json, os, re
 import weightage
 
-ITEM = re.compile(r"(\(?[A-Za-z0-9]{1,3}[\).]|Assertion|Reason|Statement|कथन|तर्क|अभिकथन|कारण)")
-DIRECTIONS = re.compile(r"Directions[^\n]*?(?:\n[^\n]*?)?(?:options?\s*[.:]|\(Q\. ?Nos?\.[^)]*\)\s*[.:]?)(?:\s*by selecting[\s\S]{0,60}?options?\s*\.)?\s*", re.S | re.I)
+ITEM = re.compile(
+    r"\((?:[1-9])\)|\(?(?:[A-Ha-h]|[ivx]{1,4}|[IVX]{1,4}|[ARS][1-4₁-₄])\)[\s:.–—-]?|(?:[A-H]|[IVX]{1,4}|[a-h]|[ivx]{1,4})\.\s|\d{1,2}\.\s+[A-Z“‘]"
+    r"|(?:[A-H]|[IVX]{2,4}|[ARSF][1-4₁-₄])\s*[:–—]|[a-z]\s*:\s"
+    r"|Assertion\b|Reason(?:ing)?\s*[(:]|(?:Statements?|Column|List|Step|Situation)\b\s?.{0,12}[:.–—-]|Column[\s–—-]*[A-DI]"
+    r"|(?:Fuel|Medium|Group|Student|Set|Case)\s+(?:[A-Z]|[IVX]{1,4})\s?:"
+    r"|Choose the|Select the (?:correct|most)|Which (?:one )?of the (?:following|above)|Options?\s*:"
+    r"|(?:अभि|अधि)?कथन\s*[(:–-]|तर्क\s*[(:–-]|कारण\s*[(:–-]|(?:सही|उपयुक्त|उचित) विकल्प|विकल्प\s*:")
+DIRECTIONS = re.compile(
+    r"\s*(?:Directions?\s*:?\s*)?(?:Read|Study)\s+the\b"
+    r"(?:\s*(?:\b(?:given|below|carefully|following|poetic|lines?|passage|poem|extract|stanzas?|autobiographical|story|and|answer|the|questions?|that|follows?|by|of|out"
+    r"|choosing|selecting|best|correct|most|appropriate|options?|from|ones?|those|complete|statements)\b|[/,]|\((?:Q\.\s*Nos?\.)?[^()a-zA-Z]*(?:to)?[^()a-zA-Z]*\)))+"
+    r"\s*[.:,]*(?:\s*\([\d\s–to-]+\))?\s*")
 
 
 def clean(s):
@@ -16,27 +26,42 @@ def clean(s):
 
 
 def flow(s):
-    """Join lines wrapped by the booklet; keep statements and list items on their own lines."""
+    """Join lines wrapped by the booklet; keep statements, list items and the closing instruction on their own lines."""
     out = ""
     for line in filter(None, (l.strip() for l in clean(s).split("\n"))):
-        out += ("\n" if out and ITEM.match(line) else " " if out else "") + line
+        new = out and (ITEM.match(line) or out[-1] in ":?")
+        out += ("\n" if new else " " if out else "") + line
     return out
+
+
+def strip_directions(t):
+    """A passage without the booklet's 'Read the passage ...' line."""
+    m = DIRECTIONS.match(t)
+    return t[m.end():] if m and m.end() < len(t) else t
+
+
+def is_verse(lines):
+    """A poem: most lines start with a capital, or the lines are short and uneven. Prose from a narrow column is neither."""
+    starts = sum(l.lstrip("‘“\"'(—- ")[:1].isupper() for l in lines) / len(lines)
+    width = sorted(map(len, lines))[int(len(lines) * .9)]
+    full = sum(len(l) >= .8 * width for l in lines) / len(lines)
+    return len(lines) > 4 and (starts > .9 or width < 75 and (starts > .65 or full < .6))
 
 
 def passage(t):
     """{'p': text, 'v': 1 for a poem}, without the booklet's 'Directions' line, which the page replaces."""
-    t = clean(t)
-    m = DIRECTIONS.match(t)
-    if m and m.end() < len(t):
-        t = t[m.end():]
-    t = re.sub(r"^that follow by selecting[\s\S]{0,60}?options?\s*[.:]?\s*", "", t)
+    t = strip_directions(clean(t))
     lines = [l.strip() for l in t.split("\n") if l.strip()]
     if not lines:
         return None
-    longest = max(map(len, lines))
-    if sum(map(len, lines)) / len(lines) < 55:
+    if is_verse(lines):
         return {"p": "\n".join(lines), "v": 1}
-    return {"p": "".join(l + ("\n" if len(l) < .8 * longest else " ") for l in lines).strip()}
+    longest = max(map(len, lines))
+    out = lines[0]
+    for prev, l in zip(lines, lines[1:]):
+        new = re.match(r"\d{1,2}\. ", l) or len(prev) < .8 * longest and re.search(r"[.!?:”’\"']$", prev)
+        out += ("\n" if new else " ") + l
+    return {"p": out}
 
 
 def record(q, slug, expl, expl_hi, hindi, doubts):
