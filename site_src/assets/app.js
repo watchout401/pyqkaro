@@ -17,7 +17,7 @@
   let bm = load('pk_bm', {});              // question id -> {t, u, s}
   let test = load('pk_test', null);        // timed test in progress: {p, d, st, a: answers, left: seconds, i}
   const old = load('pk_last', null);       // last list page opened, written by quiz.js
-  const S = { v: 'home', set: null, i: 0, ts: '', sheet: null, q: '', ask: 0, res: null, err: 0, psg: '' };
+  const S = { v: 'home', set: null, i: 0, ts: '', yr: '', sheet: null, q: '', ask: 0, res: null, err: 0, psg: '' };
   const keep = () => save('pk_app', P);
   if (!P.p && old) {                       // someone who used the site before this page existed: take the paper from the last page
     const m = /paper-([12])/.exec(old.u);
@@ -273,9 +273,29 @@
       return frame(`<h1 class="h1">${L('What to study first', 'पहले क्या पढ़ें')}</h1><p class="mu">${L('Average marks each topic carries in one paper, 2018 to 2026. Tap a topic to practise it.', '2018 से 2026 तक एक पेपर में हर टॉपिक के औसत अंक। अभ्यास के लिए टॉपिक दबाएँ।')}</p>${stream()}<div class="chips">${B('ts', '', L('Most marks', 'सबसे ज़्यादा अंक'), '', on(!S.ts))}${ks.map(k => B('ts', k, SHORT[k][+HI()], '', on(S.ts === k))).join('')}</div><div class="rows tg">${l.map(r => topicRow(r, l[0].m)).join('')}</div><p class="after"><a class="lnk" href="${BASE}ctet/paper-${P.p}/weightage/">${L('Full weightage table', 'पूरी वेटेज तालिका (अंग्रेज़ी में)')}</a></p>`, 1);
     },
     papers() {
-      const g = {};
-      for (const r of X[P.p].p) (g[r[0].slice(0, 4)] ??= []).push(r);
-      return frame(`<h1 class="h1">${L(`Paper ${P.p}, year by year`, `पेपर ${P.p}, साल के अनुसार`)}</h1><p class="mu">${L('Tap a paper to practise it, take it as a timed test or get the PDF.', 'पेपर दबाएँ: अभ्यास करें, समय के साथ टेस्ट दें या PDF लें।')}</p>${stream()}${Object.keys(g).sort((a, b) => b - a).map(y => `<section class="sec"><h2>${y}</h2><div class="rows tg">${g[y].map(r => brow('sheet', 'pp:' + r[0], day(r[0]) + shiftOf(P.p, r[0]), size(r) + ' ' + L('questions', 'प्रश्न'))).join('')}</div></section>`).join('')}`, 1);
+      const p = P.p, by = {};                // questions of every paper that are in the visitor's subjects
+      for (const q of X[p].q) if (subs().includes(q.s)) ((by[q.d] ??= {})[q.s] ??= []).push(q);
+      const tally = l => { const a = l.filter(q => att[q.k] != null); return [a.length, a.filter(q => right(q, att[q.k])).length]; };
+      const all = d => Object.values(by[d]).flat(), some = p === '2' && !P.st;
+      // The December 2022 exam ran on computers in many shifts; every other exam has one paper a day.
+      const group = r => r[1] ? 'dec' : r[0] < '2022' ? 'old' : r[0].slice(0, 4);
+      const names = { dec: L('Dec 2022', 'दिस 2022'), old: L('2018 to 2021', '2018 से 2021') };
+      const g = {}, order = [];
+      for (const r of X[p].p) if (by[r[0]]) { const k = group(r); if (!g[k]) { g[k] = []; order.push(k); } g[k].push(r); }
+      if (!g[S.yr]) S.yr = '';
+      const card = ([d]) => {
+        const l = all(d), [n, ok] = tally(l), here = test && test.p === p && test.d === d;
+        return `<article class="paper"><header><h3>${day(d)}</h3>${d === X[p].p[0][0] ? `<span class="lat">${L('Latest', 'सबसे नया')}</span>` : ''}<p class="mu sm nm">${n ? L(`${n} of ${l.length} done, ${ok} right`, `${l.length} में से ${n} हुए, ${ok} सही`) : some ? '' : L(`${l.length} of 150 questions`, `150 में से ${l.length} प्रश्न`)}</p></header>${n ? bar(n / l.length * 100, 'd') : ''}
+<div class="ps" role="group" aria-label="${L('Practise one section', 'एक भाग का अभ्यास')}">${parts(p, d).map(k => { const m = tally(by[d][k])[0], z = by[d][k].length; return A(`paper/${p}/${d}/${k}`, `${SHORT[k][+HI()]} <span class="nm">${m ? m + '/' : ''}${z}</span>`, m === z ? 'fin' : ''); }).join('')}</div>
+<footer>${A(`paper/${p}/${d}`, n && n < l.length ? L('Continue', 'जारी रखें') : L('Practise', 'अभ्यास करें'), 'go1')}${A(`test/${p}/${d}`, here ? L('Continue test', 'टेस्ट जारी रखें') : L('Timed test', 'टेस्ट दें'), 'go2')}<a class="go3" href="${BASE}ctet/${d}-paper-${p}/pdf/">PDF</a></footer></article>`;
+      };
+      const tile = ([d]) => { const l = all(d), n = tally(l)[0]; return B('sheet', 'pp:' + d, `<b>${day(d)}</b><span class="mu nm">${n ? `${n}/${l.length} ${L('done', 'हुए')}` : `${l.length} ${L('questions', 'प्रश्न')}`}</span>${n ? bar(n / l.length * 100, 'd') : ''}`); };
+      const block = k => `<section class="sec"><h2>${k === 'dec' ? L('December 2022 exam', 'दिसंबर 2022 की परीक्षा') : names[k] || k}</h2>${k === 'dec'
+        ? `<p class="mu sm">${L(`Held on computers in ${g[k].length} shifts, from ${day(g[k].at(-1)[0])} to ${day(g[k][0][0])}. Tap a date to choose a section, a timed test or the PDF.`, `कंप्यूटर पर ${g[k].length} शिफ़्टों में हुई, ${day(g[k].at(-1)[0])} से ${day(g[k][0][0])} तक। भाग, टेस्ट या PDF चुनने के लिए तारीख दबाएँ।`)}</p><div class="tiles">${g[k].map(tile).join('')}</div>`
+        : `<div class="pcs">${g[k].map(card).join('')}</div>`}</section>`;
+      const l = P.last, go = l && l.kind === 'paper' && l.p === p && l.c < l.n && by[l.id.split('/')[0]]
+        ? `<a class="rsm" href="${link(`paper/${p}/${l.id}`)}"><span><b>${esc(title(l))}</b>${L(`Question ${l.i + 1} of ${l.n}`, `प्रश्न ${l.i + 1} / ${l.n}`)}</span><em>${L('Continue', 'जारी रखें')}</em></a>` : '';
+      return frame(`<h1 class="h1">${L(`Paper ${p} question papers`, `पेपर ${p} के प्रश्न पत्र`)}</h1><p class="mu">${L('Tap a section to solve only that part, or do the whole paper. In the exam: 150 questions, 2 hours 30 minutes, no negative marking.', 'केवल एक भाग हल करने के लिए उसे दबाएँ, या पूरा पेपर करें। परीक्षा में: 150 प्रश्न, 2 घंटे 30 मिनट, गलत उत्तर पर अंक नहीं कटते।')}</p>${some ? `<p class="pick2"><b>${L('Choose your subject in Paper 2', 'पेपर 2 में अपना विषय चुनें')}</b></p>` : ''}${stream()}${go}<div class="chips" role="group" aria-label="${L('Exam year', 'परीक्षा का साल')}">${[['', L('All', 'सभी')], ...order.map(k => [k, names[k] || k])].map(([k, t]) => B('yr', k, t, '', on(S.yr === k))).join('')}</div>${order.filter(k => !S.yr || k === S.yr).map(block).join('')}`, 1);
     },
     revise() {
       const w = wrong().length, s = saved().length, n = done().length;
@@ -446,7 +466,7 @@
     lang(v) {
       P.hi = v === '' ? !HI() : v === '1'; redraw();
     },
-    fs(v) { P.fs = +v; redraw(); }, ask(v) { S.ask = +v; draw(); }, ts(v) { S.ts = v; draw(); }, retry() { need(); },
+    fs(v) { P.fs = +v; redraw(); }, ask(v) { S.ask = +v; draw(); }, ts(v) { S.ts = v; draw(); }, yr(v) { S.yr = v; draw(); }, retry() { need(); },
     more() {
       const show = () => { draw(); const h = HOME.querySelector('.try h2'); h.focus({ preventScroll: true }); };
       another().then(show).catch(() => { });
