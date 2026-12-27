@@ -53,7 +53,7 @@ def tenths(vals, total):
     """Round to one decimal so that the figures still add up to the section's marks."""
     base = {t: int(v * 10 + 1e-9) for t, v in vals.items()}
     left = round(total * 10) - sum(base.values())
-    for t in sorted(vals, key=lambda t: vals[t] * 10 - base[t], reverse=True)[:left]:
+    for t in sorted(vals, key=lambda t: (-round(vals[t] * 10 - base[t], 6), t))[:left]:
         base[t] += 1
     return {t: n / 10 for t, n in base.items()}
 
@@ -77,7 +77,7 @@ def average(sections, k, total):
         got.append(marks)
     if not got:
         return {}, 0
-    names = {t for m in got for t in m}
+    names = sorted({t for m in got for t in m})   # fixed order, so every build gives the same figures
     return tenths({t: sum(m.get(t, 0) for m in got) / len(got) for t in names}, total), len(got)
 
 
