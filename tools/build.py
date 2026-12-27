@@ -809,9 +809,9 @@ def home_top(up, lang, byid, h1, tries):
            else card(1, "Paper 1", "To teach Classes 1 to 5") + card(2, "Paper 2", "To teach Classes 6 to 8"))
     opts = "".join(f'<button type="button" class="o" data-a="pick" data-v="{TRY_SLUG}:{i}"><b>{i}</b><span>{esc(o)}</span></button>' for i, o in enumerate(options, 1))
     data = json.dumps({"k": TRY_SLUG, "s": subject_of(q), "a": "".join(str(a) for a in q["answer"]), **rec}, ensure_ascii=False).replace("</", "<\\/")
-    return f"""<section class="hero" id="home"><div class="cols2"><div><h1><small>{h1}</small>{"आप किस पेपर की तैयारी कर रहे हैं?" if hi else "Which paper are you preparing for?"}</h1><div class="two">{two}</div>
+    return f"""<section class="hero" id="home"><div class="cols2 new"><div><h1><small>{h1}</small>{"आप किस पेपर की तैयारी कर रहे हैं?" if hi else "Which paper are you preparing for?"}</h1><div class="two">{two}</div>
 <p class="hp">{"हम आपकी पसंद याद रखेंगे। कभी भी बदल सकते हैं।" if hi else "We remember your choice. You can change it any time."}</p></div>
-<div class="try qz"><p class="mu sm">{"या पहले एक असली प्रश्न आज़माएँ" if hi else "Or try a real question first"}</p><h2>{esc(text)}</h2>{opts}</div></div></section>
+<div class="try qz"><div class="body"><p class="mu sm">{"या पहले एक असली प्रश्न आज़माएँ" if hi else "Or try a real question first"}</p><h2>{esc(text)}</h2>{opts}</div><button type="button" class="big g" data-a="more" data-v="">{"दूसरा प्रश्न" if hi else "Another question"}</button></div></div></section>
 <script type="application/json" id="tryq" data-n="{tries}">{data}</script>"""
 
 

@@ -64,7 +64,7 @@ def write_try(live, write, subject_of, qslug, expl, expl_hi, hindi, doubts):
         if q["context"] or k not in hindi or not expl.get(k) or not expl_hi.get(k) or k in doubts or len(q["answer"]) != 1:
             continue
         r = record(q, k, expl, expl_hi, hindi, doubts)
-        if len(r["q"]) <= 170 and "\n" not in r["q"] and max(map(len, r["o"] + r["ho"])) <= 75:
+        if max(len(r["q"]), len(r["hq"])) <= 150 and "\n" not in r["q"] + r["hq"] and max(map(len, r["o"] + r["ho"])) <= 60:
             out.append({"k": k, "s": subject_of(q), "a": str(q["answer"][0]), **r})
     out.sort(key=lambda r: hashlib.md5(r["k"].encode()).hexdigest())
     out = out[:len(out) // TRY_BATCH * TRY_BATCH]
