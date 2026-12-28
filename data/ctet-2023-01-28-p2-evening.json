@@ -2358,9 +2358,9 @@
   "context": null,
   "question": "Given below are the location of four archaeological sites in India.\n(A) Paiyampalli\n(B) Bhimbetka\n(C) Hunsgi\n(D) Burzhom\nWhich among the following presents the correct order of their locations from North to\nSouth ?",
   "options": [
-   "(A), (B), (C), (B)",
-   "(B), (C), (A), (B)",
-   "(B), (D), (A), 8)",
+   "(A), (B), (C), (D)",
+   "(B), (C), (A), (D)",
+   "(B), (D), (A), (B)",
    "(D), (B), (C), (A)"
   ],
   "flags": [],

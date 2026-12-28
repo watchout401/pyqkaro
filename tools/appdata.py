@@ -71,6 +71,8 @@ def passage(t):
 
 def record(q, slug, expl, expl_hi, hindi, doubts):
     d = {"q": flow(q["question"]), "o": [flow(o) for o in q["options"]]}
+    if q.get("underline"):
+        d["u"] = q["underline"]
     if expl.get(slug):
         d["e"] = clean(expl[slug])
     if slug in hindi:

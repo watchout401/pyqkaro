@@ -2380,10 +2380,10 @@
   "context": null,
   "question": "Which of the following statements are true about Buddha ?\n(A) Buddha first taught his message at Sarnath.\n(B) Buddha taught his message in Sanskrit language.\n(C) Buddha taught people to be kind and to respect the lives of others, including animals.\n(D) Buddha believed that the results of our actions (called Karma), whether good or bad, affect\nus both in this life and the next.\nChoose the appropriate option.",
   "options": [
-   "(A), 8), (C)",
+   "(A), (B), (C)",
    "(A), (B), (D)",
-   "(B), (C), (C)",
-   "(A), (C), )"
+   "(B), (C), (D)",
+   "(A), (C), (D)"
   ],
   "flags": [],
   "section": "Social Studies",

@@ -33,20 +33,35 @@
     return w;
   }
   function drop(k) { try { localStorage.removeItem(k); } catch (e) {} }
-  // Forget the answers given in one place: a set (all its pages) or a single question page.
+  // Take the answers given in one place (a set with all its pages, or a single question page) out of the whole site:
+  // Home, Revise, the practice page and the scores of other sets.
   function clearPlace(place) {
-    att = load('pk_att', {});
-    for (var k in att) if (k.indexOf(place + '|') === 0) delete att[k];
-    save('pk_att', att); drop('pk_set_' + place);
+    att = load('pk_att', {}); voted = load('pk_voted', {});
+    var ids = load('pk_set_' + place, {});
+    for (var k in att) if (k.indexOf(place + '|') === 0) ids[k.slice(place.length + 1)] = 1;
+    for (k in att) if (ids.hasOwnProperty(k.slice(k.indexOf('|') + 1))) { if (k.indexOf('|') < 0) voted[k] = 1; delete att[k]; }
+    save('pk_att', att); save('pk_voted', voted); drop('pk_set_' + place);
+    try {
+      Object.keys(localStorage).forEach(function (n) {
+        if (n.indexOf('pk_set_') !== 0) return;
+        var s = load(n, {}), hit = false;
+        for (var id in s) if (ids.hasOwnProperty(id)) { delete s[id]; hit = true; }
+        if (hit) save(n, s);
+      });
+    } catch (e) {}
+    var p = load('pk_app', {});
+    if (p.last) delete p.last.c;  // how many are done there: counted again when that set is opened
+    [p.last && p.last.re, p.res && p.res.a].forEach(function (o) { for (var id in o) if (ids.hasOwnProperty(id)) delete o[id]; });
+    save('pk_app', p);
   }
   function clearAll() {
     att = load('pk_att', {}); voted = load('pk_voted', {});
     for (var k in att) if (k.indexOf('|') < 0) voted[k] = 1;
     save('pk_voted', voted);
-    var p = load('pk_app', {}); delete p.last; save('pk_app', p);
+    var p = load('pk_app', {}); delete p.last; delete p.res; save('pk_app', p);
     try {
       Object.keys(localStorage).forEach(function (k) {
-        if (k === 'pk_att' || k === 'pk_bm' || k === 'pk_last' || k === 'pk_test' || k.indexOf('pk_set_') === 0) drop(k);
+        if (k === 'pk_att' || k === 'pk_bm' || k === 'pk_last' || k === 'pk_test' || k === 'pk_tests' || k.indexOf('pk_set_') === 0) drop(k);
       });
     } catch (e) {}
   }
@@ -92,7 +107,7 @@
   var singleReset = null, meta = document.querySelector('.quizlayout .setscore'), one = document.querySelector('.single');
   if (meta) {
     setReset = resetBtn(HI ? 'उत्तर रीसेट करें' : 'Reset answers',
-      HI ? 'इस सेट के सभी पेजों के आपके उत्तर और स्कोर हटाएँ?' : 'Clear your answers and score on all pages of this set?',
+      HI ? 'इस सेट के आपके उत्तर और स्कोर पूरी साइट से हटाएँ?' : 'Clear your answers and score for this set, everywhere on the site?',
       function () { clearPlace(layout.getAttribute('data-set')); });
     setReset.hidden = true; meta.parentNode.appendChild(setReset);
   }
@@ -150,12 +165,7 @@
   score();
   loadStats();
 
-  // remember the page even before the first answer
   if (layout) {
-    var firstQ = document.querySelector('.q');
-    var last = load('pk_last', null);
-    // not on the reload right after a reset, or "clear everything" would leave a Continue practice card behind
-    if (firstQ && Date.now() - stamp > 5000 && (!last || last.u.split('#')[0] !== location.pathname)) remember(firstQ);
     var jump = document.querySelector('.jump');
     if (jump) jump.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -309,11 +319,10 @@
   }
   function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
   function hl(t, q) {
-    var h = esc(t);
-    norm(q).split(' ').filter(function (w) { return w.length > 1; }).forEach(function (w) {
-      h = h.replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig'), '<mark>$1</mark>');
-    });
-    return h;
+    // All words in one pass over the plain text, so a word is never looked for inside the <mark> put around another one.
+    var w = norm(q).split(' ').filter(function (w) { return w.length > 1; }).sort(function (a, b) { return b.length - a.length; });
+    if (!w.length) return esc(t);
+    return t.split(new RegExp('(' + w.join('|') + ')', 'i')).map(function (s, i) { return i % 2 ? '<mark>' + esc(s) + '</mark>' : esc(s); }).join('');
   }
   function item(e, q) {
     var txt = e.k === 'q' ? e.t.split(' || ')[0] : '';

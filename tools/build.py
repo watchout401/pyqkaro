@@ -134,9 +134,16 @@ def fdate(d, fmt="%d %b %Y"):
     return date.fromisoformat(d).strftime(fmt).lstrip("0")
 
 
-def para(t):
-    """Keep the line breaks of statements/lists, join wrapped prose lines."""
-    return "<br>".join(esc(l) for l in appdata.flow(t).split("\n"))
+def para(t, underline=None):
+    """Keep the line breaks of statements/lists, join wrapped prose lines.
+    underline: the word that is underlined in the paper (its last occurrence in the text)."""
+    out = "<br>".join(esc(l) for l in appdata.flow(t).split("\n"))
+    if underline:
+        a, word, b = out.rpartition(esc(underline))
+        if not word:
+            raise SystemExit(f"underlined word {underline!r} is not in: {t}")
+        out = f"{a}<u>{word}</u>{b}"
+    return out
 
 
 def passage(t):
@@ -280,7 +287,7 @@ def short_title(title):
 def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", image="og-home.png", robots_override=None, lang="en", alts=None, head="", foot=""):
     """path: output path relative to the site root, ending in '/' for a directory page."""
     depth = path.count("/")
-    up = "../" * depth
+    up = BASE_PATH if path == "404.html" else "../" * depth    # the 404 page is shown at any address, however deep
     if NOINDEX:
         robots = '<meta name="robots" content="noindex, nofollow">'
     elif robots_override:
@@ -337,7 +344,7 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", i
 
 FOOT_HI = ('<div class="fcols"><div><b>PYQ Karo</b><p>CTET के पिछले वर्ष के प्रश्न, CBSE की आधिकारिक उत्तर कुंजी के साथ। मुफ़्त, बिना लॉगिन।</p></div>'
            '<div><b>हिंदी</b><a href="{up}hi/">हिंदी होम</a><a href="{up}hi/#papers">वर्षवार पेपर</a></div>'
-           '<div><b>English</b><a href="{up}">English home</a><a href="{up}about/">How we check answers</a></div></div>')
+           '<div><b>English</b><a href="{up}" lang="en" data-l="0">English home</a><a href="{up}about/">How we check answers</a></div></div>')
 
 
 # ---------------------------------------------------------------- quiz pages
@@ -362,7 +369,7 @@ def qblock(q, n, up, show_link=True, lang="en", no=None):
     snippet = re.sub(r"\s+", " ", q["question"])[:110]
     return f"""<article class="q" id="q{n}" data-n="{n}" data-no="{no}" data-id="{qslug(q)}" data-ans="{ans}" data-url="{BASE_PATH}ctet/q/{qslug(q)}/" data-src="{esc(src)}" data-t="{esc(snippet)}">
 <div class="qhead"><span class="qno">{label}</span><span class="chip">{esc(src)}</span><span class="chip sub">{esc(SUBJECTS[subject_of(q)][1])}</span>{badge}<button class="star" title="Bookmark" aria-label="Bookmark">☆</button></div>
-<div class="qtext">{para(q['question'])}</div>
+<div class="qtext">{para(q['question'], q.get('underline'))}</div>
 <ol class="opts">{opts}</ol>
 <div class="result" hidden></div>
 <div class="answer" hidden>Correct answer: <b>Option {' or '.join(str(a) for a in q['answer'])}</b>{multi}
@@ -521,7 +528,7 @@ def pdf_page(qs, pslug, session, d, paper, setc, crumbs):
             blocks.append(passage(q["context"]))
         last_ctx = q["context"]
         opts = "".join(f"<li>{esc(o)}</li>" for o in q["options"])
-        blocks.append(f'<div class="pdfq"><p><b>Q{q["qno"]}.</b> {para(q["question"])}</p><ol>{opts}</ol></div>')
+        blocks.append(f'<div class="pdfq"><p><b>Q{q["qno"]}.</b> {para(q["question"], q.get("underline"))}</p><ol>{opts}</ol></div>')
     key, cur_sub = [], None
     for q in qs:
         k = subject_of(q)
@@ -774,8 +781,9 @@ def keyword_phrase(q, maxlen):
 # ---------------------------------------------------------------- home page top and the practice page (drawn by assets/app.js)
 TRY_SLUG = "ctet-2023-01-11-paper-1-q15"    # sample question in the HTML; assets/app.js puts a new one there on every visit
 # Before the page is painted: hide the first-visit top for a returning visitor, and take a visitor who chose Hindi to the Hindi home.
+# Someone who comes to the English home from another page of the site asked for it, so they get it, and English from then on.
 HOME_HEAD = """
-<script>try{var o=JSON.parse(localStorage.getItem('pk_app')||'{}'),h=document.documentElement;if(h.lang==='en'&&o.hi===true)location.replace('hi/');if(o.p||localStorage.getItem('pk_last')){h.classList.add('ret');setTimeout(function(){h.classList.remove('ret')},4000)}else{h.classList.add('newq');setTimeout(function(){h.classList.remove('newq')},2500)}}catch(e){}</script>"""
+<script>try{var o=JSON.parse(localStorage.getItem('pk_app')||'{}'),h=document.documentElement;if(h.lang==='en'&&o.hi===true){if(document.referrer.indexOf(location.origin+'@BASE@')===0){o.hi=false;localStorage.setItem('pk_app',JSON.stringify(o))}else location.replace('hi/')}if(o.p||localStorage.getItem('pk_last')){h.classList.add('ret');setTimeout(function(){h.classList.remove('ret')},4000)}else{h.classList.add('newq');setTimeout(function(){h.classList.remove('newq')},2500)}}catch(e){}</script>""".replace("@BASE@", BASE_PATH)
 
 
 def app_script(up):
@@ -1256,7 +1264,9 @@ def main():
     write("bookmarks/index.html", page(f"My bookmarks | {SITE}", "Questions you starred on PYQ Karo.",
                                        '<h1>★ My bookmarks</h1><p class="lead">Questions you starred are saved in this browser.</p><div id="bmlist"><p class="muted">No bookmarks yet. Tap ☆ on any question to save it here.</p></div>',
                                        "bookmarks/", [("Home", ""), ("Bookmarks", "bookmarks/")], robots_override="noindex, follow"))
-    write("404.html", page(f"Page not found | {SITE}", "This page does not exist. Go to the PYQ Karo home page to practise CTET previous year questions.", f'<h1>Page not found</h1><p><a href="{BASE_PATH}">Go to the home page</a></p>', "404.html"))
+    write("404.html", page(f"Page not found | {SITE}", "This page does not exist. Go to the PYQ Karo home page to practise CTET previous year questions.", 
+                           f'<h1>Page not found</h1><p class="lead">This address does not exist. The link may be old or mistyped.</p><p><a class="big" href="{BASE_PATH}">Go to the home page</a></p>',
+                           "404.html", robots_override="noindex"))
     today = date.today().isoformat()
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"<url><loc>{BASE_URL}{u}</loc><lastmod>{LASTMOD.get(u, [0, today])[1]}</lastmod></url>\n" for u in urls if u not in thin) + "</urlset>\n")
