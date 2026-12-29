@@ -9,23 +9,38 @@
   const STATS = 'https://pyqkaro-stats.pyqkaro.workers.dev', MIN_VOTES = 20, TEST_SECONDS = 9000;
 
   // ---------- saved state ----------
-  const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } };
-  const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { } };
-  const drop = k => { try { localStorage.removeItem(k); } catch { } };
+  const mem = {};                          // what the browser refused to store (site data blocked, or full): kept until the page closes
+  const load = (k, d) => { try { return JSON.parse(k in mem ? mem[k] : localStorage.getItem(k)) || d; } catch { return d; } };
+  const save = (k, v) => { const s = JSON.stringify(v); try { localStorage.setItem(k, s); delete mem[k]; } catch { mem[k] = s; } };
+  const drop = k => { delete mem[k]; try { localStorage.removeItem(k); } catch { } };
+  const from = v => { try { if (v) sessionStorage.setItem('pk_from', v); return sessionStorage.getItem('pk_from'); } catch { return v; } };   // where the Back arrow of a set leads
   let P = load('pk_app', {});              // p paper, st stream of Paper 2, hi Hindi, fs text size, last set being practised
   let att = load('pk_att', {});            // question id -> chosen option '1'..'4' ('place|id' keys belong to quiz.js)
   let bm = load('pk_bm', {});              // question id -> {t, u, s}
-  // Timed tests in progress, one for each paper: 'p/date' -> {p, d, st, a: answers, left: seconds, i, at: last opened}
+  // Timed tests in progress, one for each paper, and in Paper 2 one for each subject choice: 'p/date' or '2/date/ms' -> {p, d, st, a: answers, left: seconds, i, at: last opened}
+  const keyOf = (p, d, st) => p + '/' + d + (p === '2' && st ? '/' + st : '');
   const loadTests = () => {
     const l = load('pk_tests', {}), t = load('pk_test', null);          // pk_test: the only test, as saved before 28 Dec 2026
     if (t && t.p) { l[t.p + '/' + t.d] ??= Object.assign(t, { at: Date.now() }); save('pk_tests', l); drop('pk_test'); }
+    for (const k in l) { const n = keyOf(l[k].p, l[k].d, l[k].st); if (n !== k) { l[n] ??= l[k]; delete l[k]; } }   // saved before 29 Dec 2026 without the subject
     return l;
   };
   let tests = loadTests(), test = null;    // test: the one that is open
-  const testOf = (p, d) => tests[p + '/' + d];
+  const testOf = (p, d) => tests[keyOf(p, d, P.st)];
   // The test to offer on the home page: the last one opened, but one without any answer only when there is no other.
   const lastTest = () => Object.values(tests).sort((a, b) => !!Object.keys(b.a).length - !!Object.keys(a.a).length || b.at - a.at)[0];
-  const keepTest = () => { tests = loadTests(); test.at = Date.now(); tests[test.p + '/' + test.d] = test; save('pk_tests', tests); };   // read again first: another tab may have its own test
+  // Saves the open test, with a new answer c to question k. Reads again first: another tab may have its own test, or this same one.
+  // False: the test is no longer there, because it was submitted in another tab.
+  function keepTest(k, c) {
+    tests = loadTests();
+    const id = keyOf(test.p, test.d, test.st), o = tests[id];
+    if (!o && test.at) return false;
+    if (o) { test.a = o.a; test.left = Math.min(test.left, o.left); }
+    if (k) test.a[k] = c;
+    test.at = Date.now(); tests[id] = test; save('pk_tests', tests);
+    return true;
+  }
+  const gone = () => { test = null; S.set = null; history.replaceState(null, '', '#papers'); route(); };
   const old = load('pk_last', null);       // last list page opened, written by quiz.js
   const S = { v: 'home', set: null, i: 0, ts: '', yr: '', sheet: null, q: '', ask: 0, res: null, err: 0, psg: '' };
   const keep = () => save('pk_app', P);
@@ -185,14 +200,14 @@
     const l = P.last, same = l && l.kind === kind && l.id === id && l.p === p && opt !== 'new';
     if (kind === 'test') {
       test = testOf(p, id);
-      if (test) P.st = test.st; else test = { p, d: id, st: P.st, a: {}, left: TEST_SECONDS, i: 0 };
-      keepTest();
+      if (test) test.st = P.st; else test = { p, d: id, st: P.st, a: {}, left: TEST_SECONDS, i: 0 };
+      if (!keepTest()) return gone();
       tick.at = Date.now();
     }
     const ks = (kind === 'one' ? [id] : same && l.ks || listOf(kind, id)).filter(k => Q[k]);
     S.set = { kind, id, p, ks };
     if (kind === 'wrong') S.set.re = same && l.re || {};
-    if (kind === 'answers') S.set.re = P.res && P.res.p === p && P.res.d === id ? P.res.a : att;
+    if (kind === 'answers') S.set.re = P.res && P.res.p === p && P.res.d === id && (P.res.st || P.st) === P.st ? P.res.a : att;
     const next = ks.findIndex(k => given(k) == null);
     S.i = kind === 'test' ? test.i : kind === 'answers' ? 0 : same ? Math.min(l.i, ks.length - 1) : next < 0 || kind === 'saved' ? 0 : next;
     if (kind === 'test') ks.forEach(k => text(k).catch(() => { }));   // whole paper now, so the test goes on if the network drops
@@ -349,7 +364,7 @@
     const more = A(`mix/${P.p}/new`, L('10 new questions', '10 नए प्रश्न'), 'al');
     const cont = (t, sub, done, href) => `<p class="hp">${L('Continue where you stopped', 'जहाँ छोड़ा था वहीं से')}</p><h1>${esc(t)}</h1><p class="hp nm">${sub}</p>${done == null ? '<div class="sp"></div>' : `<div class="track"><i style="width:${done * 100}%"></i></div>`}<a class="big" href="${esc(href)}">${L('Continue', 'जारी रखें')}</a>${more}`;
     const t = lastTest();
-    if (t && X[t.p]) go = cont(L('Timed test, ', 'टेस्ट, ') + title({ kind: 'paper', id: t.d, p: t.p }), L(`${clock(t)} left`, `${clock(t)} बाकी`), null, link(`test/${t.p}/${t.d}`));
+    if (t && X[t.p]) go = cont(L('Timed test, ', 'टेस्ट, ') + title({ kind: 'paper', id: t.d, p: t.p }), (t.p === '2' && t.st ? (t.st === 'ss' ? L('Social Studies', 'सामाजिक अध्ययन') : L('Maths &amp; Science', 'गणित व विज्ञान')) + ', ' : '') + L(`${clock(t)} left`, `${clock(t)} बाकी`), null, link(`test/${keyOf(t.p, t.d, t.st)}`));
     else if (l && !(old && old.d > l.d)) go = cont(title(l), L(`Question ${l.i + 1} of ${N(l.n)}`, `प्रश्न ${l.i + 1} / ${N(l.n)}`), l.c == null ? null : l.c / l.n, link([l.kind, l.p, l.id].filter(Boolean).join('/')));
     else if (old && old.u) go = cont(old.t, L(`You stopped at question ${old.n}`, `आप प्रश्न ${old.n} पर रुके थे`), null, old.u);
     else go = `<h1>${L('Start with 10 questions', '10 प्रश्नों से शुरू करें')}</h1><p class="hp">${L('One from each of the topics that carry the most marks.', 'सबसे ज़्यादा अंकों वाले हर टॉपिक से एक।')}</p><div class="sp"></div>${A(`mix/${P.p}/new`, L('Start now', 'अभी शुरू करें'), 'big')}`;
@@ -396,26 +411,29 @@
     }
     return `<div class="veil" data-a="sheet" data-v=""><div class="sh" data-a="" role="dialog" aria-modal="true" aria-label="${esc(t)}"><header><h2>${esc(t)}</h2>${B('sheet', '', ic('x'), '', `aria-label="${L('Close', 'बंद करें')}"`)}</header>${h}</div></div>`;
   }
-  let SI = null, SP = null;                // search index of every question, loaded when search is first opened
+  let SI = null, SP = null, SE = 0;                // search index of every question, loaded when search is first opened
   const plain = t => t.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9\u0900-\u097f₹%]+/g, ' ').trim();
-  const getSearch = () => SP = SP || fetch(BASE + 'assets/search.json?v=' + VER).then(r => r.json()).then(d => {
-    SI = d.filter(e => e[0] === 'q').map(e => ({ k: e[3].slice(7, -1), t: e[2], h: e[4], s: ' ' + plain(e[2] + ' ' + (e[4] || '')) })); refind();
-  }).catch(() => { SP = null; });
+  const getSearch = () => SP = SP || fetch(BASE + 'assets/search.json?v=' + VER).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+    SI = d.filter(e => e[0] === 'q').map(e => ({ k: e[3].slice(7, -1), t: e[2], h: e[4], s: ' ' + plain(e[2] + ' ' + (e[4] || '')) })); SE = 0; refind();
+  }).catch(() => { SP = null; SE = 1; refind(); });
   const refind = () => { const f = document.getElementById('found'); if (f) f.innerHTML = found(); };
   function found() {
     const w = plain(S.q).split(' ').filter(x => x.length > 1);
     if (!w.length) return `<p class="mu">${L('Type a word from a question or topic.', 'प्रश्न या टॉपिक का कोई शब्द लिखें।')}</p>`;
     const all = s => w.every(x => s.includes(x));
     const t = topics().filter(r => all(plain(r.en + ' ' + r.name))).slice(0, 4).map(r => row(`topic/${P.p}/${r.s}/${r.t}`, esc(r.name), L('Topic', 'टॉपिक'))).join('');
+    if (!SI && SE) return t + `<p>${L('The questions did not load. Check your internet connection.', 'प्रश्न लोड नहीं हुए। अपना इंटरनेट जाँचें।')}</p>${B('refind', '', L('Try again', 'फिर कोशिश करें'), 'big g')}`;
     if (!SI) return t + `<p class="mu">${L('Searching the questions…', 'प्रश्नों में खोज रहे हैं…')}</p>`;
-    const ok = subs(), l = SI.filter(e => Q[e.k] && Q[e.k].p === P.p && ok.includes(Q[e.k].s) && w.every(x => e.s.includes(' ' + x) || x.length > 3 && e.s.includes(x)));
+    const ok = subs(), hits = SI.filter(e => w.every(x => e.s.includes(' ' + x) || x.length > 3 && e.s.includes(x))), l = hits.filter(e => Q[e.k] && Q[e.k].p === P.p && ok.includes(Q[e.k].s));
+    const all2 = t2 => `<a class="lnk" href="${BASE}search/?q=${encodeURIComponent(S.q)}">${t2}</a>`;
     return t + l.slice(0, 15).map(e => { const z = HI() && e.h || e.t.split(' || ')[0]; return row('one/' + e.k, esc(z.length > 95 ? z.slice(0, 92) + '…' : z), ''); }).join('')
-      + (l.length > 15 ? `<a class="lnk" href="${BASE}search/?q=${encodeURIComponent(S.q)}">${L(`See all results`, `सभी परिणाम देखें`)}</a>` : '')
+      + (!l.length && hits.length ? `<p>${L('No question in your paper’s subjects has this.', 'आपके पेपर के विषयों में ऐसा कोई प्रश्न नहीं है।')}</p>` : '')
+      + (hits.length > l.length ? all2(L('See results from every paper and subject', 'सभी पेपर और विषयों के परिणाम देखें')) : l.length > 15 ? all2(L('See all results', 'सभी परिणाम देखें')) : '')
       || `<p>${L('Nothing matches. Try another word.', 'कुछ नहीं मिला। दूसरा शब्द आज़माएँ।')}</p>`;
   }
 
   // ---------- drawing ----------
-  let page = '', shown = null, shownCard = '', MINE, VEIL;
+  let opener = null, page = '', shown = null, shownCard = '', MINE, VEIL;
   if (HOME) {
     HOME.dataset.h1 = HOME.querySelector('h1').innerHTML;
     MINE = document.createElement('div'); MINE.id = 'mine'; HOME.after(MINE);
@@ -489,8 +507,14 @@
     const sh = document.querySelector('.sh');
     if (sh && S.sheet === shown) sh.scrollTop = sy;
     else if (sh && S.sheet === 'list') { const c = sh.querySelector('.cu'); if (c) c.scrollIntoView({ block: 'center' }); }
+    if (S.sheet && !shown) opener = f;
     if (S.sheet && S.sheet !== shown) (sh.querySelector('#find') || sh.querySelector('header button')).focus({ preventScroll: true });
-    else if (f) { const e = [...document.querySelectorAll('[data-a]')].find(e => e.dataset.a === f.a && e.dataset.v === f.v); if (e) e.focus({ preventScroll: true }); }
+    else {
+      const find = x => x && [...document.querySelectorAll('[data-a]')].find(e => e.dataset.a === x.a && e.dataset.v === x.v && e.offsetWidth);
+      // after an answer the options are no longer buttons: go on to Next. After a sheet closes: back to the button that opened it.
+      const e = find(f) || shown && !S.sheet && find(opener) || f && f.a === 'pick' && document.querySelector(HOME ? '.try [data-a=more]' : '.pf .big');
+      if (e) e.focus({ preventScroll: true });
+    }
     shown = S.sheet;
   }
   function need() {                        // load the index, then the open question and the next one
@@ -515,7 +539,7 @@
     lang(v) {
       P.hi = v === '' ? !HI() : v === '1'; redraw();
     },
-    fs(v) { P.fs = +v; redraw(); }, ask(v) { S.ask = +v; draw(); }, ts(v) { S.ts = v; draw(); }, yr(v) { S.yr = v; draw(); }, retry() { need(); },
+    fs(v) { P.fs = +v; redraw(); }, ask(v) { S.ask = +v; draw(); }, ts(v) { S.ts = v; draw(); }, yr(v) { S.yr = v; draw(); }, retry() { need(); }, refind() { SE = 0; getSearch(); refind(); document.getElementById('find').focus(); },
     more() {
       const show = () => { draw(); const h = HOME.querySelector('.try h2'); h.focus({ preventScroll: true }); };
       another().then(show).catch(() => { });
@@ -538,7 +562,7 @@
     },
     pick(v) {
       const i = v.lastIndexOf(':'), k = v.slice(0, i), c = v.slice(i + 1), t = T();
-      if (t) { t.a[k] = c; keepTest(); return draw(); }
+      if (t) { if (!keepTest(k, c)) return gone(); return draw(); }
       if (given(k) != null || S.set && S.set.kind === 'answers') return;
       if (S.set && S.set.re) S.set.re[k] = c;
       answer(k, c); remember(); draw({ why: 1 });
@@ -546,25 +570,27 @@
     up() { scroller().scrollTo({ top: 0, behavior: 'smooth' }); },
     step(v) { go(S.i + +v); }, jump(v) { S.sheet = null; go(+v); },
     star(k) {
-      bm = load('pk_bm', {});
+      const had = bm[k]; bm = load('pk_bm', {});
       const q = Q[k], hi = HI() && q.hq;
-      if (bm[k]) delete bm[k];
+      if (had) delete bm[k];
       else bm[k] = { t: (hi || q.q).replace(/\s+/g, ' ').slice(0, 110), u: `${BASE}${hi ? 'hi/q/' : 'ctet/q/'}${k}/`, s: `CTET ${day(q.d)} · ${L('Paper', 'पेपर')} ${q.p} Q${q.n}` };
       save('pk_bm', bm); draw();
     },
     finish() { if (T()) { S.sheet = 'submit'; draw(); } else act.submit(); },
     submit() {
-      const s = S.set, t = T(); S.sheet = null; s.end = 1;
+      const s = S.set, t = T(); S.sheet = null;
+      if (t && !keepTest()) return gone();
+      s.end = 1;
       if (t) {
         s.res = t.a; att = load('pk_att', {}); Object.assign(att, t.a); save('pk_att', att);
-        P.res = { p: t.p, d: t.d, a: t.a }; keep();
-        tests = loadTests(); delete tests[t.p + '/' + t.d]; save('pk_tests', tests); test = null; history.replaceState(null, '', '#papers');
+        P.res = { p: t.p, d: t.d, st: t.st, a: t.a }; keep();
+        tests = loadTests(); delete tests[keyOf(t.p, t.d, t.st)]; save('pk_tests', tests); test = null; history.replaceState(null, '', '#papers');
       } else if (s.kind !== 'answers' && P.last && count(s) === s.ks.length) { delete P.last; keep(); }
       draw();
     },
     unanswered() { S.set.end = 0; go(S.set.ks.findIndex(k => given(k) == null)); },
     leave() { if (T()) { S.sheet = 'list'; draw(); } else act.away(); },
-    away() { const f = sessionStorage.getItem('pk_from') || 'home'; if (T()) keepTest(); location.href = f.includes('/') ? f : link(f); },
+    away() { const f = from() || 'home'; if (T()) keepTest(); location.href = f.includes('/') ? f : link(f); },
     reset() {
       const voted = load('pk_voted', {}); att = load('pk_att', {});
       for (const k in att) if (!k.includes('|')) voted[k] = 1;       // this browser has voted on these; never count it twice
@@ -582,7 +608,7 @@
   function go(i) {
     const from = Q[S.set.ks[S.i]];         // on a phone the passage folds after its first question, so the next one is in sight; one tap opens it
     if (from && from.cx && !wide() && S.chose !== from.cid) S.psg = from.cid;
-    S.i = Math.max(0, Math.min(S.set.ks.length - 1, i)); if (T()) { test.i = S.i; keepTest(); } remember(); need();
+    S.i = Math.max(0, Math.min(S.set.ks.length - 1, i)); if (T()) { test.i = S.i; if (!keepTest()) return gone(); } remember(); need();
   }
 
   document.addEventListener('click', e => {
@@ -600,7 +626,7 @@
     APP.addEventListener('scroll', e => { if (e.target.matches('.scr,.qz')) peek(); }, true);
     addEventListener('resize', () => { if (APP.querySelector('.qz')) place(); });
   }
-  document.addEventListener('input', e => { if (e.target.id === 'find') { S.q = e.target.value; refind(); } });
+  document.addEventListener('input', e => { if (e.target.id === 'find') { S.q = e.target.value; if (!SI) getSearch(); refind(); } });
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && S.sheet) return act.sheet('');
     if (S.sheet && e.key === 'Tab') {
@@ -622,16 +648,17 @@
     if (d < 1) return;
     tick.at = now; t.left = Math.max(0, t.left - d);
     if (t.left <= 0) return act.submit();
-    if (t.left % 5 === 0 || d > 3) keepTest();
+    if ((t.left % 5 === 0 || d > 3) && !keepTest()) return gone();
     const c = APP.querySelector('.clock'); if (c) c.textContent = clock(t);
   }
 
   // ---------- addresses ----------
   function route() {
-    const [kind, p, ...r] = decodeURIComponent(location.hash.slice(1)).split('/');
+    let at = location.hash.slice(1); try { at = decodeURIComponent(at); } catch { }   // a damaged address opens Topics
+    const [kind, p, ...r] = at.split('/');
     if (T()) keepTest(); else tests = loadTests();
     S.sheet = null; S.ask = 0; S.set = null; route.todo = null; route.held = false;
-    if (['topics', 'papers', 'revise'].includes(kind)) { S.v = kind; sessionStorage.setItem('pk_from', kind); return need(); }
+    if (['topics', 'papers', 'revise'].includes(kind)) { S.v = kind; from(kind); return need(); }
     const m = kind === 'one' && /^ctet-[\d-]+-paper-([12])(-sst)?-q\d+$/.exec(p || '');
     const paper = m ? m[1] : p;
     if (!/^[12]$/.test(paper || '') || !['sub', 'topic', 'paper', 'test', 'answers', 'mix', 'wrong', 'saved', 'one'].includes(kind) || ['sub', 'topic'].includes(kind) && !subsOf(p, 'ms').concat('sst').includes(r[0])) { S.v = 'topics'; return need(); }
@@ -639,6 +666,7 @@
     // the address decides the paper, and the stream when it names a subject of the other one
     P.p = paper;
     const sub = m ? (m[2] ? 'sst' : '') : ['sub', 'topic'].includes(kind) ? r[0] : kind === 'paper' ? r[1] : '';
+    if (kind === 'test' && paper === '2' && ['ms', 'ss'].includes(r[1])) P.st = r.pop();   // the Continue button names the subject of the test
     if (sub === 'sst') P.st = 'ss'; else if (paper === '2' && (sub === 'maths' || sub === 'science')) P.st = 'ms';
     keep();
     if (paper === '2' && !P.st && ['paper', 'test', 'answers', 'mix'].includes(kind) && !sub) {   // which half of Paper 2? Ask first, then go on.
@@ -651,19 +679,21 @@
   }
   function fresh() {                       // brought back by the Back button, or changed in another tab
     att = load('pk_att', {}); bm = load('pk_bm', {}); const p = load('pk_app', {});
-    tests = loadTests(); if (!APP) P = p;
-    need();
+    if (!APP) P = p;
+    tick.at = Date.now();                  // the time away from the page is not taken from the test
+    if (T() && !keepTest()) return gone();
+    tests = loadTests(); need();
   }
   addEventListener('pageshow', e => { if (e.persisted) fresh(); });
   addEventListener('storage', e => { if (e.key === 'pk_reset') location.reload(); });
   if (APP) {
     addEventListener('hashchange', route);
-    addEventListener('pagehide', () => { if (T()) keepTest(); });
+    addEventListener('pagehide', () => { if (T()) keepTest(); tick.at = 0; });
     setInterval(tick, 1000);
     const ref = document.referrer;         // where the Back arrow of a set leads: the page of this site you came from
     if (ref.startsWith(location.origin + BASE) && !ref.startsWith(location.origin + BASE + 'practice/')) {
       const path = ref.slice(location.origin.length).split('#')[0];
-      sessionStorage.setItem('pk_from', path === BASE || path === BASE + 'hi/' ? 'home' : path);
+      from(path === BASE || path === BASE + 'hi/' ? 'home' : path);
     }
     route();
   } else {

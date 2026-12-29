@@ -138,6 +138,7 @@
         if (q.classList.contains('done')) return;
         var n = b.getAttribute('data-n');
         var ok = mark(q, n);
+        att = load('pk_att', {}); voted = load('pk_voted', {});   // read again: another tab may have added answers
         var first = !att[id] && !voted[id];  // count one vote per question, however many pages it is answered on
         att[id] = att[here] = n; save('pk_att', att);
         if (first) vote(q, id, n); else loadStats([q]);
@@ -157,7 +158,8 @@
     }
     paint();
     star.addEventListener('click', function () {
-      if (bm[id]) delete bm[id];
+      var had = !!bm[id]; bm = load('pk_bm', {});   // read again: another tab may have added bookmarks
+      if (had) delete bm[id];
       else bm[id] = { t: q.getAttribute('data-t'), u: q.getAttribute('data-url'), s: q.getAttribute('data-src') };
       save('pk_bm', bm); paint();
     });
@@ -293,12 +295,13 @@
   var IDX = null, IDXP = null;
   function norm(t) { return (t || '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9\u0900-\u097f₹%]+/g, ' ').trim(); }
   function getIdx() {
-    if (!IDXP) IDXP = fetch(BASE + 'assets/search.json?v=' + (document.body.getAttribute('data-v') || '1')).then(function (r) { return r.json(); }).then(function (d) {
+    if (!IDXP) IDXP = fetch(BASE + 'assets/search.json?v=' + (document.body.getAttribute('data-v') || '1')).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
       IDX = d.map(function (e) { return { k: e[0], l: e[1], t: e[2], u: e[3], h: ' ' + norm(e[1] + ' ' + e[2] + ' ' + (e[4] || '')) + ' ' }; });
       return IDX;
-    });
+    }, function (e) { IDXP = null; throw e; });   // not loaded: the next search tries again
     return IDXP;
   }
+  var NOLOAD = '<p class="snone">Search did not load. Check your internet connection and try again.</p>';
   function find(q, max) {
     var nq = norm(q); if (nq.length < 2) return [];
     var toks = nq.split(' '), out = [];
@@ -341,9 +344,9 @@
           '<a class="sall" href="' + BASE + 'search/?q=' + encodeURIComponent(v) + '">See all ' + res.n.toLocaleString('en-IN') + ' results →</a>'
           : '<p class="snone">No match. Try another word, e.g. <b>Piaget</b>, <b>fractions</b>, <b>2024</b>.</p>';
         box.hidden = false;
-      });
+      }).catch(function () { box.innerHTML = NOLOAD; box.hidden = false; });
     }
-    inp.addEventListener('focus', function () { getIdx(); if (inp.value) run(); });
+    inp.addEventListener('focus', function () { getIdx().catch(function () {}); if (inp.value) run(); });
     inp.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 120); });
     inp.addEventListener('keydown', function (e) { if (e.key === 'Escape') box.hidden = true; });
     document.addEventListener('click', function (e) { if (!f.contains(e.target)) box.hidden = true; });
@@ -353,17 +356,21 @@
     var sf = document.querySelector('form.search'), si = sf.querySelector('input');
     var q0 = new URLSearchParams(location.search).get('q') || '';
     si.value = q0;
+    var intro = full.innerHTML;
     function show(v) {
-      if (norm(v).length < 2) return;
+      if (norm(v).length < 2) { full.innerHTML = intro; return; }
       full.innerHTML = '<p class="muted">Searching…</p>';
       getIdx().then(function () {
+        if (si.value !== v) return;          // an older word: its answer came late
         var res = find(v, 100);
         full.innerHTML = '<p class="muted">' + res.n.toLocaleString('en-IN') + ' results for “' + esc(v) + '”' + (res.n > 100 ? ' (showing the top 100)' : '') + '</p>' +
           (res.r.length ? res.r.map(function (e) { return item(e, v); }).join('') : '<p>No match. Try a different word.</p>');
-      });
+      }).catch(function () { full.innerHTML = NOLOAD; });
     }
-    sf.addEventListener('submit', function (e) { e.preventDefault(); history.replaceState(null, '', '?q=' + encodeURIComponent(si.value)); show(si.value); });
-    var t2; si.addEventListener('input', function () { clearTimeout(t2); t2 = setTimeout(function () { show(si.value); }, 250); });
+    // the word stays in the address, so a reload or a shared link shows the same results
+    function go() { history.replaceState(null, '', si.value ? '?q=' + encodeURIComponent(si.value) : location.pathname); show(si.value); }
+    sf.addEventListener('submit', function (e) { e.preventDefault(); go(); });
+    var t2; si.addEventListener('input', function () { clearTimeout(t2); t2 = setTimeout(go, 250); });
     if (q0) show(q0); else si.focus();
   }
 

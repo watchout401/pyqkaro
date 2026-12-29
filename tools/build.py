@@ -783,7 +783,7 @@ TRY_SLUG = "ctet-2023-01-11-paper-1-q15"    # sample question in the HTML; asset
 # Before the page is painted: hide the first-visit top for a returning visitor, and take a visitor who chose Hindi to the Hindi home.
 # Someone who comes to the English home from another page of the site asked for it, so they get it, and English from then on.
 HOME_HEAD = """
-<script>try{var o=JSON.parse(localStorage.getItem('pk_app')||'{}'),h=document.documentElement;if(h.lang==='en'&&o.hi===true){if(document.referrer.indexOf(location.origin+'@BASE@')===0){o.hi=false;localStorage.setItem('pk_app',JSON.stringify(o))}else location.replace('hi/')}if(o.p||localStorage.getItem('pk_last')){h.classList.add('ret');setTimeout(function(){h.classList.remove('ret')},4000)}else{h.classList.add('newq');setTimeout(function(){h.classList.remove('newq')},2500)}}catch(e){}</script>""".replace("@BASE@", BASE_PATH)
+<script>try{var o=JSON.parse(localStorage.getItem('pk_app')||'{}'),h=document.documentElement;if(h.lang==='en'&&o.hi===true)location.replace('hi/');if(o.p||localStorage.getItem('pk_last')){h.classList.add('ret');setTimeout(function(){h.classList.remove('ret')},4000)}else{h.classList.add('newq');setTimeout(function(){h.classList.remove('newq')},2500)}}catch(e){}</script>""".replace("@BASE@", BASE_PATH)
 
 
 def app_script(up):
