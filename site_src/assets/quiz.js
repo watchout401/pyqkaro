@@ -367,6 +367,43 @@
     if (q0) show(q0); else si.focus();
   }
 
+  // ---------- the passage stays one tap away while its questions are read ----------
+  // A button appears when a question is on screen and its passage is not; it opens the passage at the bottom, next to the question.
+  (function () {
+    var groups = [].map.call(document.querySelectorAll('.passage[data-k]'), function (p) {
+      var l = [], e = p.nextElementSibling, k = +p.getAttribute('data-k');
+      while (e && l.length < k) { if (e.matches('.q,.single')) l.push(e); e = e.nextElementSibling; }
+      return { p: p, l: l };
+    }).filter(function (g) { return g.l.length; });
+    if (!groups.length) return;
+    var go = document.createElement('button'), dock = document.createElement('section'), now = null, open = false, wait = 0;
+    go.type = 'button'; go.className = 'pgo'; go.hidden = true;
+    dock.className = 'pdock'; dock.hidden = true;
+    document.body.appendChild(go); document.body.appendChild(dock);
+    function look() {
+      wait = 0;
+      var h = innerHeight, g = groups.filter(function (g) {
+        return g.p.getBoundingClientRect().bottom < 110 && g.l[g.l.length - 1].getBoundingClientRect().bottom > 160 && g.l[0].getBoundingClientRect().top < h;
+      })[0] || null;
+      if (g !== now) {
+        now = g;
+        if (g) {
+          var poem = g.p.querySelector('.poem'), t = HI ? (poem ? 'कविता' : 'गद्यांश') : poem ? 'Poem' : 'Passage';
+          go.textContent = HI ? t + ' देखें' : 'Show ' + t.toLowerCase();
+          dock.innerHTML = '<header><span>' + t + '</span><button type="button">' + (HI ? 'बंद करें' : 'Close') + '</button></header>';
+          dock.setAttribute('aria-label', t);
+          dock.appendChild(g.p.querySelector('.ptext').cloneNode(true));
+          dock.querySelector('button').addEventListener('click', function () { open = false; look(); if (!go.hidden) go.focus(); });
+        }
+      }
+      go.hidden = !g || open; dock.hidden = !g || !open;
+    }
+    go.addEventListener('click', function () { open = true; look(); dock.querySelector('button').focus(); });
+    addEventListener('scroll', function () { if (!wait) wait = requestAnimationFrame(look); }, { passive: true });
+    addEventListener('resize', look);
+    look();
+  })();
+
   // the language link in the header is remembered for the practice page and the home page (assets/app.js)
   document.querySelectorAll('a[data-l]').forEach(function (a) {
     a.addEventListener('click', function () { var p = load('pk_app', {}); p.hi = a.getAttribute('data-l') === '1'; save('pk_app', p); });

@@ -253,7 +253,7 @@
   function why(q, c, all) {
     if (c == null && !all) return '';
     const y = c != null && right(q, c), e = HI() && q.he || q.e, s = c == null ? '' : statLine(q, c), a = [...q.a].join(L(' or ', ' या '));
-    return `<div class="why ${y ? 'ok' : 'no'}" role="status"><h2>${y ? L('Correct', 'सही जवाब') : (c == null ? L('Not answered. ', 'आपने इसे छोड़ा था। ') : L('Not quite. ', '')) + L(`The answer is option ${a}`, `सही उत्तर विकल्प ${a} है`)}</h2>${s ? `<p class="mu sm">${s}</p>` : ''}<p>${e ? esc(e) : L('This is the official answer from CBSE’s final key.', 'यह CBSE की अंतिम उत्तर कुंजी का उत्तर है।')}</p>${q.r ? `<p class="mu sm">${L('Our own check does not fully agree with CBSE’s key here. This question is under review.', 'हमारी जाँच CBSE की कुंजी से पूरी तरह सहमत नहीं है। यह प्रश्न समीक्षा में है।')}</p>` : ''}</div>`;
+    return `<div class="why ${y ? 'ok' : 'no'}" role="status"><h2>${y ? L('Correct', 'सही जवाब') : (c == null ? L('Not answered. ', 'आपने इसे छोड़ा था। ') : L('Not quite. ', '')) + L(`The answer is option ${a}`, `सही उत्तर विकल्प ${a} है`)}</h2><p>${e ? esc(e) : L('This is the official answer from CBSE’s final key.', 'यह CBSE की अंतिम उत्तर कुंजी का उत्तर है।')}</p>${q.r ? `<p class="mu sm">${L('Our own check does not fully agree with CBSE’s key here. This question is under review.', 'हमारी जाँच CBSE की कुंजी से पूरी तरह सहमत नहीं है। यह प्रश्न समीक्षा में है।')}</p>` : ''}<p class="mu sm vs">${s}</p></div>`;
   }
   const numbers = () => { const a = done().length, w = wrong().length; return `<div class="nums nm"><div><b>${N(a)}</b>${L('answered', 'किए')}</div><div><b class="gd">${N(a - w)}</b>${L('right', 'सही')}</div><div><b class="bd">${N(w)}</b>${L('wrong', 'गलत')}</div></div>`; };
   const clock = t => [t.left / 3600 | 0, (t.left % 3600) / 60 | 0, t.left % 60 | 0].map(x => String(x).padStart(2, '0')).join(':');
@@ -324,10 +324,11 @@
       if (q.o) {
         if (!t && c != null) stats(q.k);
         const hq = HI() && q.hq;
-        main = `<div class="wrap pr"><article class="qz" style="--fs:${P.fs || 1}">${q.cx ? `<details class="psg" ${S.psg === q.cid ? '' : 'open'} data-c="${q.cid}"><summary>${q.cx.v ? L('Read the poem', 'कविता पढ़ें') : L('Read the passage', 'गद्यांश पढ़ें')}</summary><div lang="en">${esc(q.cx.p)}</div></details>` : ''}<p class="mu sm">${source(q)}</p><h1 tabindex="-1"${HI() && !hq ? ' lang="en"' : ''}>${words(q, hq)}</h1>${HI() && !hq ? '<p class="mu sm">यह प्रश्न अभी केवल अंग्रेज़ी में है।</p>' : ''}${options(q, c, !!t, false, all)}${t ? '' : why(q, c, all)}</article><aside class="side pal">${palette()}</aside></div>`;
+        const real = s.kind === 'paper' || all || t, o = HI() && q.ho || q.o, most = Math.max(...o.map(x => x.length)), txt = hq || q.q;
+        main = `<div class="wrap pr${q.cx ? ' haspsg' : ''}" style="--fs:${P.fs || 1}">${q.cx ? `<details class="psg" ${S.psg === q.cid ? '' : 'open'} data-c="${q.cid}"><summary>${q.cx.v ? L('Read the poem', 'कविता पढ़ें') : L('Read the passage', 'गद्यांश पढ़ें')}</summary><div lang="en">${esc(q.cx.p)}</div></details>` : ''}<article class="qz">${B('up', '', `<span${HI() && !hq ? ' lang="en"' : ''}><b>${real ? `Q${q.n}. ` : ''}${esc(txt.replace(/\s+/g, ' ').slice(0, 220))}</b></span>`, 'mini', `tabindex="-1" aria-hidden="true"`)}${real ? '' : `<p class="mu sm">${source(q)}</p>`}<h1 tabindex="-1" class="${txt.length > 170 ? 'long' : ''}"${HI() && !hq ? ' lang="en"' : ''}>${real ? `<span class="qn nm">Q${q.n}.</span> ` : ''}${words(q, hq)}</h1>${HI() && !hq ? '<p class="mu sm">यह प्रश्न अभी केवल अंग्रेज़ी में है।</p>' : ''}<div class="ops${most <= 9 ? ' o2' : most <= 32 && !q.cx ? ' o4' : ''}">${options(q, c, !!t, false, all)}</div>${t ? '' : why(q, c, all)}</article><aside class="side pal">${palette()}</aside></div>`;
       }
       return `<header class="ptop"><div class="wrap">${B('leave', '', ic('back'), '', `aria-label="${L('Back', 'वापस')}"`)}<div class="tt"><b>${esc(title(s.kind === 'paper' ? { ...s, id: s.id.split('/')[0] } : s))}</b><span class="mu sm nm"><i>${L('Question ', 'प्रश्न ')}</i>${S.i + 1}${L(' of ', ' / ')}${n}<i class="${t ? '' : 'an'}">, ${L(`${did} answered`, `${did} किए`)}</i></span></div>${t ? `<span class="clock nm" aria-label="${L('Time left', 'बचा समय')}">${clock(t)}</span>` : ''}${B('sheet', 'set', 'Aa', '', `aria-label="${L('Language and text size', 'भाषा और अक्षर का आकार')}"`)}${B('sheet', 'list', ic('grid'), 'ls', `aria-label="${L('All questions', 'सभी प्रश्न')}"`)}</div></header><div class="pbar"><i style="width:${did / n * 100}%"></i></div>${sections()}
-<div class="scr">${main}</div>
+<div class="scr split">${main}</div>
 <div class="pf"><div class="wrap">${B('step', -1, ic('back'), 'sq', `aria-label="${L('Previous question', 'पिछला प्रश्न')}" ${S.i ? '' : 'disabled'}`)}${B('star', q.k, ic('star'), 'sq', on(bm[q.k]) + ` aria-label="${L('Save question', 'प्रश्न सहेजें')}" ${q.o ? '' : 'disabled'}`)}${last ? B('finish', '', t ? L('Submit test', 'टेस्ट जमा करें') : L('Finish', 'समाप्त'), 'big') : B('step', 1, all || c != null ? L('Next', 'अगला') : L('Skip', 'छोड़ें'), 'big' + (all || c != null ? '' : ' g'))}</div></div>`;
     }
   };
@@ -422,6 +423,24 @@
     const lang = document.querySelector('.top .tb[data-l]'), sp = document.createElement('span');
     sp.id = 'pill'; sp.hidden = true; lang.parentNode.insertBefore(sp, lang.previousElementSibling);
   }
+  // Practice page. On a wide screen the question, its passage and the list of numbers each scroll on their own; on a phone the page scrolls.
+  // The question stays in sight: a short one is pinned at the top, a long one leaves a bar with its first words that leads back to it.
+  let settle = {};
+  const wide = () => matchMedia('(min-width:1000px)').matches;
+  const scroller = () => APP.querySelector(wide() ? '.scr .qz' : '.scr');
+  const above = () => { const g = APP.querySelector('.psg'); return g && !wide() ? g.offsetHeight : 0; };
+  const pinned = () => above() + (APP.querySelector('.qz h1.pin') || APP.querySelector('.mini span') || { offsetHeight: 0 }).offsetHeight;
+  function place() {
+    const h = APP.querySelector('.qz h1'), x = scroller(), g = APP.querySelector('.psg'), up = above();
+    h.classList.toggle('pin', h.offsetHeight < x.clientHeight * .34 && !(up && g.open));
+    h.closest('.pr').style.setProperty('--up', up + 'px');
+    peek();
+  }
+  function peek() {
+    const h = APP && APP.querySelector('.qz h1'); if (!h) return;
+    const m = APP.querySelector('.mini'), a = h.getBoundingClientRect(), b = scroller().getBoundingClientRect();
+    m.classList.toggle('on', !h.classList.contains('pin') && a.bottom < b.top + above() + 30);
+  }
   function draw(o = {}) {
     const f = document.activeElement && document.activeElement.dataset && document.activeElement.dataset.a != null ? { a: document.activeElement.dataset.a, v: document.activeElement.dataset.v } : null;
     const osh = document.querySelector('.sh'), sy = osh ? osh.scrollTop : 0;
@@ -437,22 +456,34 @@
       document.querySelectorAll('.top nav a:last-child,.tabs a:last-child').forEach(a => { const d = a.querySelector('.dot'); if (d) d.remove(); a.insertAdjacentHTML('beforeend', rv); });
       VEIL.innerHTML = sheet();
       const w = o.why && HOME.querySelector('.why');       // the card keeps its height; bring the answer into view inside it
-      if (w) { const b = w.closest('.body'); b.scrollTop = Math.min(w.offsetTop + w.offsetHeight - b.clientHeight, w.offsetTop - 70); } else if (cardAt[0] === (sample && sample.k)) { const b = HOME.querySelector('.try .body'); if (b) b.scrollTop = cardAt[1]; }
+      if (w) { const b = w.closest('.body'); b.scrollTop = Math.min(w.offsetTop + w.offsetHeight - b.clientHeight, w.offsetTop - b.querySelector('h2').offsetHeight - 10); } else if (cardAt[0] === (sample && sample.k)) { const b = HOME.querySelector('.try .body'); if (b) b.scrollTop = cardAt[1]; }
     } else {
-      const sc = APP.querySelector('.scr'), y = sc ? sc.scrollTop : 0;
+      const was = ['.scr', '.qz', '.side', '.psg div', '.psg'].map(x => { const e = APP.querySelector(x); return e ? e.scrollTop : 0; }), wasP = (APP.querySelector('.psg') || { dataset: {} }).dataset.c;
       const k = S.v + (S.v === 'practice' && S.set ? S.set.kind + S.set.id + S.i + !!S.set.end : S.v === 'topics' ? S.ts : P.p);
       document.documentElement.lang = P.hi ? 'hi' : 'en';
       APP.innerHTML = (!P.p ? `${head()}<div class="scr"><div class="hero"><div class="wrap narrow"><h1>${L('Which paper are you preparing for?', 'आप किस पेपर की तैयारी कर रहे हैं?')}</h1>${choose()}</div></div></div>`
         : !X[P.p] || S.v === 'practice' && !S.set ? frame(wait()) : V[S.v]()) + sheet();
       const n = APP.querySelector('.scr'), cs = APP.querySelector('.secs [aria-current]');
       if (cs) { const b = cs.closest('.wrap'); b.scrollLeft = cs.offsetLeft - (b.clientWidth - cs.offsetWidth) / 2; }
-      if (k === page) n.scrollTop = y;
+      const qz = n.querySelector('.qz'), side = n.querySelector('.side'), pg = n.querySelector('.psg');
+      if (k === page) { n.scrollTop = was[0]; if (qz) qz.scrollTop = was[1]; }
+      if (pg && pg.dataset.c === wasP) { pg.querySelector('div').scrollTop = was[3]; pg.scrollTop = was[4]; }   // stay at the same line of the passage
+      if (side) {                          // the list of numbers scrolls on its own and keeps the open question in sight
+        side.scrollTop = was[2];
+        const c = side.querySelector('.cu'), a = side.getBoundingClientRect(), b = c && c.getBoundingClientRect();
+        if (b && b.height && (b.top < a.top + 8 || b.bottom > a.bottom - 8)) side.scrollTop += b.top - a.top - a.height / 2;
+      }
+      if (qz) place();
       else if (page && S.v === 'practice' && !S.sheet) { const h = APP.querySelector('.scr h1'); if (h) h.focus({ preventScroll: true }); }
       if (k !== page) document.title = (S.v === 'practice' && S.set && X[P.p] ? title(S.set) : S.v === 'practice' || !P.p ? L('Practise CTET questions', 'CTET प्रश्न अभ्यास') : nav().find(x => x[0] === S.v)[1]) + ' | PYQ Karo';
       page = k;
-      if (o.why) {
-        const w = APP.querySelector('.why');
-        if (w) { const a = w.getBoundingClientRect(), b = n.getBoundingClientRect(), need = a.bottom - b.bottom + 14; if (need > 0) n.scrollBy({ top: Math.min(need, a.top - b.top - 90), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); }
+      if (o.why) settle = { k, t: Date.now() + 900 };
+      if (qz && settle.k === k && Date.now() < settle.t) {   // also when the votes arrive and redraw the page during the move
+        const w = qz.querySelector('.why'), x = scroller();
+        if (w) {
+          const a = w.getBoundingClientRect(), b = x.getBoundingClientRect(), need = a.bottom - b.bottom + 14, room = a.top - b.top - pinned() - 12;
+          if (need > 0) x.scrollBy({ top: Math.min(need, room), behavior: o.why && !matchMedia('(prefers-reduced-motion:reduce)').matches ? 'smooth' : 'auto' });
+        }
       }
     }
     const sh = document.querySelector('.sh');
@@ -512,6 +543,7 @@
       if (S.set && S.set.re) S.set.re[k] = c;
       answer(k, c); remember(); draw({ why: 1 });
     },
+    up() { scroller().scrollTo({ top: 0, behavior: 'smooth' }); },
     step(v) { go(S.i + +v); }, jump(v) { S.sheet = null; go(+v); },
     star(k) {
       bm = load('pk_bm', {});
@@ -547,7 +579,11 @@
     att[k] = c; save('pk_att', att);
     if (first) vote(k, c); else stats(k);
   }
-  function go(i) { S.i = Math.max(0, Math.min(S.set.ks.length - 1, i)); if (T()) { test.i = S.i; keepTest(); } remember(); need(); }
+  function go(i) {
+    const from = Q[S.set.ks[S.i]];         // on a phone the passage folds after its first question, so the next one is in sight; one tap opens it
+    if (from && from.cx && !wide() && S.chose !== from.cid) S.psg = from.cid;
+    S.i = Math.max(0, Math.min(S.set.ks.length - 1, i)); if (T()) { test.i = S.i; keepTest(); } remember(); need();
+  }
 
   document.addEventListener('click', e => {
     const l = e.target.closest('a[data-l]');
@@ -558,7 +594,12 @@
     else if (same && same.href === location.href && !(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); route(); }   // e.g. Papers on a test result: the browser sees no change of address
     else if (e.target.closest('.sh a')) { S.sheet = null; if (APP) draw(); }
   });
-  ROOT.addEventListener('toggle', e => { if (e.target.matches('.psg')) S.psg = e.target.open ? '' : e.target.dataset.c; }, true);
+  ROOT.addEventListener('toggle', e => { if (e.target.matches('.psg')) { S.psg = e.target.open ? '' : e.target.dataset.c; place(); } }, true);
+  if (APP) {
+    APP.addEventListener('click', e => { const g = e.target.closest('.psg summary'); if (g) S.chose = g.parentNode.dataset.c; });
+    APP.addEventListener('scroll', e => { if (e.target.matches('.scr,.qz')) peek(); }, true);
+    addEventListener('resize', () => { if (APP.querySelector('.qz')) place(); });
+  }
   document.addEventListener('input', e => { if (e.target.id === 'find') { S.q = e.target.value; refind(); } });
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && S.sheet) return act.sheet('');

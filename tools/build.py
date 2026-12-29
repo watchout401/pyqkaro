@@ -146,8 +146,8 @@ def para(t, underline=None):
     return out
 
 
-def passage(t):
-    """The passage or poem of a question, laid out the same way as on the practice page."""
+def passage(t, k=0):
+    """The passage or poem of a question, laid out the same way as on the practice page. k: how many questions after it belong to it."""
     p = appdata.passage(t)
     if not p:
         return ""
@@ -155,7 +155,7 @@ def passage(t):
     lines = p["p"].split("\n")
     inner = "<br>".join(esc(l) for l in lines) if poem else "".join(f"<p>{esc(l)}</p>" for l in lines)
     head = "Read the poem and answer the question." if poem else "Read the passage and answer the question."
-    return f'<details class="passage" open><summary>{head}</summary><div class="ptext{" poem" if poem else ""}">{inner}</div></details>'
+    return f'<details class="passage"{f" data-k={chr(34)}{k}{chr(34)}" if k else ""} open><summary>{head}</summary><div class="ptext{" poem" if poem else ""}">{inner}</div></details>'
 
 
 def subject_of(q):
@@ -473,7 +473,7 @@ def quiz_set(set_id, base, h1, title, desc, crumbs, qs, intro="", tail="", extra
             n = first + i
             where[qslug(q)] = (path, n)
             if q["context"] and q["context"] != last_ctx:
-                blocks.append(passage(q["context"]))
+                blocks.append(passage(q["context"], next((j for j, x in enumerate(chunk[i:]) if x["context"] != q["context"]), len(chunk) - i)))
             last_ctx = q["context"]
             blocks.append(qblock(q, n, up, lang=lang, no=no[n - 1]))
         palette = "".join(f'<a href="#q{first + i}" data-p="{first + i}">{no[first + i - 1]}</a>' for i in range(len(chunk)))
@@ -580,7 +580,7 @@ def content_hash(text):
     the button to the practice page) is left out, so changing it does not re-date every page in the sitemap."""
     for rx in (r'<header class="top">.*?</header>', r'<footer class="foot">.*?</footer>', r'<nav class="tabs">.*?</nav>', r'<p class="onecta">.*?</p>',
                r'<script (?:type=\'module\' )?src=[^>]*></script>', r'<!--.*?-->', r'<link rel="(?:stylesheet|icon|preload)"[^>]*>',
-               r'<meta name="theme-color"[^>]*>', r'data-v="[0-9a-f]+"'):
+               r'<meta name="theme-color"[^>]*>', r'data-v="[0-9a-f]+"', r' data-k="\d+"'):
         text = re.sub(rx, "", text, flags=re.S)
     return hashlib.sha1(re.sub(r"\s+", " ", text).encode("utf-8")).hexdigest()[:12]
 
@@ -1078,7 +1078,7 @@ def main():
         spath, _ = subj_where[sid]
         shiftw = f" {q['set']}" if q["set"] in ("Morning", "Evening") else ""
         body = f"""<h1 class="qh">CTET {held(session, q['date'])}{shiftw}{',' if 'held' in held(session, q['date']) else ''} {esc(pname)} Question {q['qno']} ({esc(SUBJECTS[subject_of(q)][1])})</h1>
-{passage(q['context']) if q['context'] else ''}
+{passage(q['context'], 1) if q['context'] else ''}
 <div class="single">{qblock(q, q['qno'], up, show_link=False)}</div>
 {next_btn(next_of.get(sid), up + "ctet/q/", "Next question")}
 <nav class="pager"><a class="pbtn" href="{up}{ypath}#q{yn}">Full paper</a><a class="pbtn" href="{up}{spath}">More {esc(SUBJECTS[subject_of(q)][1])} PYQs</a></nav>
