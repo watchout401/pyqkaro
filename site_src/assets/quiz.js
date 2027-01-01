@@ -411,6 +411,14 @@
     look();
   })();
 
+  // Topics and Papers in the menu are links to list pages; a plain tap opens the same place on the practice page
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-go]');
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    location.href = BASE + 'practice/' + (HI ? '?l=hi' : '') + '#' + a.getAttribute('data-go');
+  });
+
   // the language link in the header is remembered for the practice page and the home page (assets/app.js)
   document.querySelectorAll('a[data-l]').forEach(function (a) {
     a.addEventListener('click', function () { var p = load('pk_app', {}); p.hi = a.getAttribute('data-l') === '1'; save('pk_app', p); });
