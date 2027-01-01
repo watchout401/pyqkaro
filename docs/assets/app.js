@@ -355,19 +355,20 @@
   }
 
   // ---------- home page top ----------
+  const kw = () => `<h1 class="kw">${ROOT.dataset.h1}</h1>`;   // the same for every visitor; what is theirs comes under it
   function home() {
-    if (!P.p) return `<div class="cols2 new"><div><h1>${ROOT.dataset.h1}</h1>${choose()}<p class="hp">${L('We remember your choice. You can change it any time.', 'हम आपकी पसंद याद रखेंगे। कभी भी बदल सकते हैं।')}</p></div>${tryCard(L('Or try a real question first', 'या पहले एक असली प्रश्न आज़माएँ'))}</div>`;
+    if (!P.p) return `<div class="cols2 new"><div>${kw()}<h2 class="hh">${ROOT.dataset.h2}</h2>${choose()}<p class="hp">${L('We remember your choice. You can change it any time.', 'हम आपकी पसंद याद रखेंगे। कभी भी बदल सकते हैं।')}</p></div>${tryCard(L('Or try a real question first', 'या पहले एक असली प्रश्न आज़माएँ'))}</div>`;
     if (!X[P.p]) return S.err ? wait() : '';
     const w = wrong().length, tp = byMarks(topics().filter(r => r.t !== 'comp')).slice(0, 5), l = P.last && X[P.last.p] && P.last.n ? P.last : null;
     // the most recent place: a timed test in progress, a set here, or a list page
     let go;
     const more = A(`mix/${P.p}/new`, L('10 new questions', '10 नए प्रश्न'), 'al');
-    const cont = (t, sub, done, href) => `<p class="hp">${L('Continue where you stopped', 'जहाँ छोड़ा था वहीं से')}</p><h1>${esc(t)}</h1><p class="hp nm">${sub}</p>${done == null ? '<div class="sp"></div>' : `<div class="track"><i style="width:${done * 100}%"></i></div>`}<a class="big" href="${esc(href)}">${L('Continue', 'जारी रखें')}</a>${more}`;
+    const cont = (t, sub, done, href) => `<p class="hp">${L('Continue where you stopped', 'जहाँ छोड़ा था वहीं से')}</p><h2 class="hh">${esc(t)}</h2><p class="hp nm">${sub}</p>${done == null ? '<div class="sp"></div>' : `<div class="track"><i style="width:${done * 100}%"></i></div>`}<a class="big" href="${esc(href)}">${L('Continue', 'जारी रखें')}</a>${more}`;
     const t = lastTest();
     if (t && X[t.p]) go = cont(L('Timed test, ', 'टेस्ट, ') + title({ kind: 'paper', id: t.d, p: t.p }), (t.p === '2' && t.st ? (t.st === 'ss' ? L('Social Studies', 'सामाजिक अध्ययन') : L('Maths &amp; Science', 'गणित व विज्ञान')) + ', ' : '') + L(`${clock(t)} left`, `${clock(t)} बाकी`), null, link(`test/${keyOf(t.p, t.d, t.st)}`));
     else if (l && !(old && old.d > l.d)) go = cont(title(l), L(`Question ${l.i + 1} of ${N(l.n)}`, `प्रश्न ${l.i + 1} / ${N(l.n)}`), l.c == null ? null : l.c / l.n, link([l.kind, l.p, l.id].filter(Boolean).join('/')));
     else if (old && old.u) go = cont(old.t, L(`You stopped at question ${old.n}`, `आप प्रश्न ${old.n} पर रुके थे`), null, old.u);
-    else go = `<h1>${L('Start with 10 questions', '10 प्रश्नों से शुरू करें')}</h1><p class="hp">${L('One from each of the topics that carry the most marks.', 'सबसे ज़्यादा अंकों वाले हर टॉपिक से एक।')}</p><div class="sp"></div>${A(`mix/${P.p}/new`, L('Start now', 'अभी शुरू करें'), 'big')}`;
+    else go = `<h2 class="hh">${L('Start with 10 questions', '10 प्रश्नों से शुरू करें')}</h2><p class="hp">${L('One from each of the topics that carry the most marks.', 'सबसे ज़्यादा अंकों वाले हर टॉपिक से एक।')}</p><div class="sp"></div>${A(`mix/${P.p}/new`, L('Start now', 'अभी शुरू करें'), 'big')}`;
     const np = X[P.p].p[0], me = whose();
     if (fixOn !== me && fixOff !== me) { if (w) fixOn = me; else fixOff = me; }   // decided once, so an answer in the card does not push the page down
     if (sampleOf !== me && asking !== me) {
@@ -378,7 +379,7 @@
     const side = sampleOf === me && !sample ? '' : sampleOf === me ? tryCard(L('A question from your paper', 'आपके पेपर का एक प्रश्न')) : `<div class="try mu"><div class="body">${L('Loading…', 'लोड हो रहा है…')}</div></div>`;
     const mineNow = `${fixOn === me && w ? A(`wrong/${P.p}/new`, `${ic('revise')}<span><b>${L(`${w} wrong ${w > 1 ? 'answers' : 'answer'} to fix`, `${w} गलत उत्तर सुधारें`)}</b>${L('Try them again until they are right', 'सही होने तक दोबारा करें')}</span>${ic('go')}`, 'fix') : ''}<div class="cols"><section class="sec"><h2>${L('Practise a subject', 'विषय चुनें')}</h2>${stream()}<div class="rows">${subs().map(k => { const n = done().filter(x => Q[x].s === k).length; return row(`sub/${P.p}/${k}`, subName(k), n ? L(n + ' done', n + ' हुए') : N(X[P.p].q.filter(q => q.s === k).length)); }).join('')}</div></section><section class="sec"><h2>${L('Topics with the most marks', 'सबसे ज़्यादा अंकों वाले टॉपिक')}</h2><div class="rows">${tp.map(r => topicRow(r, tp[0].m)).join('')}</div>${A('topics', L('See all topics', 'सभी टॉपिक देखें'), 'lnk')}</section></div>`;
     MINE.innerHTML = mineNow;
-    return `<div class="cols2"><div class="go">${papers('inpage')}${go}</div>${side}<div class="work"><h2>${L('Your work so far', 'अब तक आपका काम')}</h2>${numbers()}${latest}</div></div>`;
+    return `<div class="cols2"><div class="go">${papers('inpage')}${kw()}${go}</div>${side}<div class="work"><h2>${L('Your work so far', 'अब तक आपका काम')}</h2>${numbers()}${latest}</div></div>`;
   }
 
   // ---------- sheets ----------
@@ -435,7 +436,7 @@
   // ---------- drawing ----------
   let opener = null, page = '', shown = null, shownCard = '', MINE, VEIL;
   if (HOME) {
-    HOME.dataset.h1 = HOME.querySelector('h1').innerHTML;
+    HOME.dataset.h1 = HOME.querySelector('h1').innerHTML; HOME.dataset.h2 = HOME.querySelector('h2').innerHTML;
     MINE = document.createElement('div'); MINE.id = 'mine'; HOME.after(MINE);
     VEIL = document.createElement('div'); document.body.append(VEIL);
     const lang = document.querySelector('.top .tb[data-l]'), sp = document.createElement('span');
