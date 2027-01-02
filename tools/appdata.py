@@ -21,6 +21,11 @@ DIRECTIONS = re.compile(
     r"\s*[.:,]*(?:\s*\([\d\s–to-]+\))?\s*")
 
 
+# A line break that the paper has and that must stay (rows of a table, lines of a poem) is stored as U+2028; a plain "\n" in the
+# data is only where the booklet wrapped the line. In a passage, U+2028 next to another break is an empty line (a new stanza).
+HARD = "\u2028"
+
+
 def punct(s):
     """The booklets print "What is this ?", "drums , flute" and "Choose the correct option :"; take out that space."""
     return re.sub(r"(?<=[^\s:]) +:(?=\s*(?:\n|$))", ":", re.sub(r"(?<=\S) +(?=[?,;])", "", s or ""))
@@ -33,10 +38,10 @@ def clean(s):
 def flow(s):
     """Join lines wrapped by the booklet; keep statements, list items and the closing instruction on their own lines."""
     out = ""
-    for line in filter(None, (l.strip() for l in clean(s).split("\n"))):
-        new = out and (ITEM.match(line) or out[-1] in ":?")
+    for line in filter(None, (l.strip(" \t") for l in clean(s).split("\n"))):
+        new = out and (ITEM.match(line) or out[-1] in ":?" or line[0] == HARD or out[-1] == HARD)
         out += ("\n" if new else " " if out else "") + line
-    return out
+    return re.sub(r"[ \n]*\u2028[ \n\u2028]*", "\n", out).strip()
 
 
 def strip_directions(t):
@@ -56,15 +61,18 @@ def is_verse(lines):
 def passage(t):
     """{'p': text, 'v': 1 for a poem}, without the booklet's 'Directions' line, which the page replaces."""
     t = strip_directions(clean(t))
-    lines = [l.strip() for l in t.split("\n") if l.strip()]
-    if not lines:
+    parts = re.split(r"(\s*[\n\u2028]\s*)", t)       # line, break, line, break, line ...
+    lines = [l.strip() for l in parts[::2]]
+    hard = [HARD in b for b in parts[1::2]]
+    gap = [HARD in b and len(re.findall(r"[\n\u2028]", b)) > 1 for b in parts[1::2]]
+    if not any(lines):
         return None
     if is_verse(lines):
-        return {"p": "\n".join(lines), "v": 1}
+        return {"p": lines[0] + "".join(("\n\n" if g else "\n") + l for g, l in zip(gap, lines[1:])), "v": 1}
     longest = max(map(len, lines))
     out = lines[0]
-    for prev, l in zip(lines, lines[1:]):
-        new = re.match(r"\d{1,2}\. ", l) or len(prev) < .8 * longest and re.search(r"[.!?:”’\"']$", prev)
+    for prev, l, h in zip(lines, lines[1:], hard):
+        new = h or re.match(r"\d{1,2}\. ", l) or len(prev) < .8 * longest and re.search(r"[.!?:”’\"']$", prev)
         out += ("\n" if new else " ") + l
     return {"p": out}
 

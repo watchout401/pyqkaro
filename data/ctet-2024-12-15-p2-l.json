@@ -1454,7 +1454,7 @@
   "qno": 58,
   "part": "II",
   "context": null,
-  "question": "If (x + 5) + 7y is written as 5 + (x + 7y ), then which of the following property/properties of\naddition is/are being used?",
+  "question": "If (x + 5) + 7y is written as 5 + (x + 7y), then which of the following property/properties of\naddition is/are being used?",
   "options": [
    "Commutative",
    "Distributive",
@@ -1933,10 +1933,10 @@
   "context": null,
   "question": "A teacher gives the following materials to two groups of students :\nGroup A : Three rectangular glass strips, a circular plane glass plate, some pieces of\nbangles and cardboard tube and disk\nGroup B : Two plane mirrors and a hard cardboard/box\nWhich of the following gadgets can be prepared by the groups A and B using the above sets of\nmaterials?\nGroup A Group B",
   "options": [
-   "Periscope Kaleidoscope",
-   "Kaleidoscope Newton’s disk",
-   "Kaleidoscope Periscope",
-   "Periscope Pinhole camera"
+   "Group A – Periscope; Group B – Kaleidoscope",
+   "Group A – Kaleidoscope; Group B – Newton’s disk",
+   "Group A – Kaleidoscope; Group B – Periscope",
+   "Group A – Periscope; Group B – Pinhole camera"
   ],
   "flags": [],
   "source": "layout",
@@ -2712,7 +2712,7 @@
   "qno": 48,
   "part": "III",
   "context": null,
-  "question": "Read the following statements :\nA. The areas bounded by the Tropic of Cancer and the Arctic Circle have moderate\ntemperatures.\nR. The mid-day sun never shines overhead on any latitude beyond the Tropic of Cancer.\nChoose the correct option.",
+  "question": "Read the following statements :\nA. The areas bounded by the Tropic of Cancer and the Arctic Circle have moderate temperatures. R. The mid-day sun never shines overhead on any latitude beyond the Tropic of Cancer.\nChoose the correct option.",
   "options": [
    "Both A and R are true and R is the correct explanation of A.",
    "Both A and R are true but R is not the correct explanation of A.",
@@ -2839,7 +2839,7 @@
   "qno": 53,
   "part": "III",
   "context": null,
-  "question": "Read the following statements :\nA. Hot air always rises up.\nR. Hot air is denser.\nChoose the correct option.",
+  "question": "Read the following statements :\nA. Hot air always rises up. R. Hot air is denser.\nChoose the correct option.",
   "options": [
    "Both A and R are correct and R is the correct explanation of A.",
    "Both A and R are correct but R is not the correct explanation of A.",
@@ -2914,7 +2914,7 @@
   "qno": 56,
   "part": "III",
   "context": null,
-  "question": "Read the following statements :\nA. Pittsburgh was once an important steel city of the United States of America.\nR. Iron ore was available in plenty in Pittsburgh and coal came from the mines at Minnesota.\nChoose the correct option.",
+  "question": "Read the following statements :\nA. Pittsburgh was once an important steel city of the United States of America. R. Iron ore was available in plenty in Pittsburgh and coal came from the mines at Minnesota.\nChoose the correct option.",
   "options": [
    "Both A and R are true and R is the correct explanation of A.",
    "Both A and R are true but R is not the correct explanation of A.",
@@ -3289,7 +3289,7 @@
   "qno": 71,
   "part": "III",
   "context": null,
-  "question": "Read the following statements :\nA. Teachers of social science should use an interdisciplinary approach in primary-level\nclasses.\nR. This approach helps children to understand integrated nature of social science\nknowledge.\nChoose the correct option.",
+  "question": "Read the following statements :\nA. Teachers of social science should use an interdisciplinary approach in primary-level classes. R. This approach helps children to understand integrated nature of social science\nknowledge.\nChoose the correct option.",
   "options": [
    "Both A and R are true and R is the correct explanation of A.",
    "Both A and R are true but R is not the correct explanation of A.",
@@ -3593,7 +3593,7 @@
   "qno": 83,
   "part": "III",
   "context": null,
-  "question": "Read the following statements :\nA. The teacher needs to be very selective and judicious in the selection of local content.\nR. Folk music, folk dance, stories and riddles used by the teachers to introduce the history\nof the community may at times contain biases.\nChoose the correct option.",
+  "question": "Read the following statements :\nA. The teacher needs to be very selective and judicious in the selection of local content. R. Folk music, folk dance, stories and riddles used by the teachers to introduce the history\nof the community may at times contain biases.\nChoose the correct option.",
   "options": [
    "Both A and R are true and R is the correct explanation of A.",
    "Both A and R are true but R is not the correct explanation of A.",
@@ -4023,7 +4023,7 @@
   "set": "L",
   "qno": 100,
   "part": "IV",
-  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\nInto the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\nInto the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\nGlorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
+  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\n Into the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\n Into the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\n Glorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
   "question": "The movement of the water of the fountain reflects",
   "options": [
    "joy",
@@ -4048,7 +4048,7 @@
   "set": "L",
   "qno": 101,
   "part": "IV",
-  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\nInto the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\nInto the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\nGlorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
+  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\n Into the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\n Into the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\n Glorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
   "question": "The poet wants his heart to remain fresh. It means that he wants",
   "options": [
    "to take a bath regularly",
@@ -4073,7 +4073,7 @@
   "set": "L",
   "qno": 102,
   "part": "IV",
-  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\nInto the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\nInto the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\nGlorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
+  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\n Into the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\n Into the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\n Glorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
   "question": "The poet admires the fountain and he feels thrilled to see it. Which word in the last stanza\nexpresses the poet’s admiration?",
   "options": [
    "Glorious",
@@ -4098,7 +4098,7 @@
   "set": "L",
   "qno": 103,
   "part": "IV",
-  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\nInto the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\nInto the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\nGlorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
+  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\n Into the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\n Into the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\n Glorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
   "question": "Identify and name the poetic device used in ‘waving so flower-like’.",
   "options": [
    "Metaphor",
@@ -4123,7 +4123,7 @@
   "set": "L",
   "qno": 104,
   "part": "IV",
-  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\nInto the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\nInto the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\nGlorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
+  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\n Into the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\n Into the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\n Glorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
   "question": "Which literary device has been used in stanza 2 to enhance the beauty of the lines?",
   "options": [
    "Alliteration",
@@ -4148,7 +4148,7 @@
   "set": "L",
   "qno": 105,
   "part": "IV",
-  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\nInto the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\nInto the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\nGlorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
+  "context": "Read the extract given below and answer the questions (Q. Nos. 100–105) that follow :\nInto the sunshine,\nFull of the light,\nLeaping and flashing\nFrom morn till night!\n Into the moonlight,\nWhiter than snow.\nWaving so flower-like\nWhen the winds blow!\n Into the starlight,\nRushing in spray,\nHappy at midnight,\nHappy by day!\n Glorious fountain!\nLet my heart be\nFresh, cheerful, constant,\nUpward, like thee!",
   "question": "The poet has used the words like whiter, blithesome, cheerful, etc.\nWhich part of the speech do these words belong to?",
   "options": [
    "Adjective",

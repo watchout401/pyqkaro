@@ -1127,11 +1127,11 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "Six children measured their heights and the results were as follows :\n109.0 cm, 114.7 cm, 102.9 cm, 99.7 cm, 109.5 cm, 112.2 cm\nWhat is the average height of all these children ?",
+  "question": "Six children measured their heights and the results were as follows :\n109.0 cm, 114.7 cm, 102.9 cm, 99.7 cm, 109.5 cm, 112.2 cm. What is the average height of all these children ?",
   "options": [
    "104.8 cm",
    "107.0cm",
-   "108.0. cm",
+   "108.0 cm",
    "108.5 cm"
   ],
   "flags": [],
@@ -1156,7 +1156,7 @@
   "options": [
    "George Polya",
    "David Wheeler",
-   "Henri Poincare’",
+   "Henri Poincaré",
    "Srinivasa Ramanujan"
   ],
   "flags": [],
@@ -1657,7 +1657,7 @@
   "qno": 66,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements/descriptions regarding the housing patterns :\nA. In Leh two floor houses are made with flat roof. Ground floor is for the\nanimals and storing necessary items.\nB. In Himachal Pradesh houses are made on bamboo pillars\nC. In the villages of Rajasthan people live in mud houses with roof of thorny\nbushes\nD. In Srinagar (Jammu and Kashmir) most people live on houseboats.\nThe correct statements/descriptions is/are",
+  "question": "Consider the following statements/descriptions regarding the housing patterns :\nA. In Leh two floor houses are made with flat roof. Ground floor is for the\nanimals and storing necessary items.\nB. In Himachal Pradesh houses are made on bamboo pillars\nC. In the villages of Rajasthan people live in mud houses with roof of thorny\nbushes\nD. In Srinagar (Jammu and Kashmir) most people live on houseboats. The correct statements/descriptions is/are",
   "options": [
    "Only A",
    "Only D",
@@ -1813,7 +1813,7 @@
   "qno": 72,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements about honey bees and beehives :\nA. There are only a few male honeybees in a beehive.\nB. A beehive has only one queen bee that lays eggs.\nC. Male bees are very important for making hives.\nD. Male bees fly around flowers in search of nectar and the female bees\ncollect nectar from flowers for honey.\nThe correct statements are",
+  "question": "Consider the following statements about honey bees and beehives :\nA. There are only a few male honeybees in a beehive.\nB. A beehive has only one queen bee that lays eggs.\nC. Male bees are very important for making hives.\nD. Male bees fly around flowers in search of nectar and the female bees\ncollect nectar from flowers for honey. The correct statements are",
   "options": [
    "A and B only",
    "A, B and C",
@@ -2534,7 +2534,7 @@
   "set": "Morning",
   "qno": 100,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow by choosing the\nmost appropriate options out of those given below.\nWeavers, weaving at break of day,\nWhy do you weave a garment so gay?...\nBlue as the wing of a halcyon wild,\nWe weave the robes of a newborn child.\nWeavers, weaving at fall of night,\nWhy do you weave a garment so bright?...\nLike the plumes of a peacock, purple and green,\nWe weave the marriage-veils of a queen.\nWeavers, weaving solemn and still,\nWhat do you weave in the moonlight chill?...\nWhite as a feather and white as a cloud,\nWe weave a dead man’s funeral shroud.",
+  "context": "Directions : Read the following poem and answer the questions that follow by choosing the\nmost appropriate options out of those given below.\nWeavers, weaving at break of day,\nWhy do you weave a garment so gay?...\nBlue as the wing of a halcyon wild,\nWe weave the robes of a newborn child.\n Weavers, weaving at fall of night,\nWhy do you weave a garment so bright?...\nLike the plumes of a peacock, purple and green,\nWe weave the marriage-veils of a queen.\n Weavers, weaving solemn and still,\nWhat do you weave in the moonlight chill?...\nWhite as a feather and white as a cloud,\nWe weave a dead man’s funeral shroud.",
   "question": "The poem is an example of",
   "options": [
    "Free verse",
@@ -2586,7 +2586,7 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow by choosing the\nmost appropriate options out of those given below.\nWeavers, weaving at break of day,\nWhy do you weave a garment so gay?...\nBlue as the wing of a halcyon wild,\nWe weave the robes of a newborn child.\nWeavers, weaving at fall of night,\nWhy do you weave a garment so bright?...\nLike the plumes of a peacock, purple and green,\nWe weave the marriage-veils of a queen.\nWeavers, weaving solemn and still,\nWhat do you weave in the moonlight chill?...\nWhite as a feather and white as a cloud,\nWe weave a dead man’s funeral shroud.",
+  "context": "Directions : Read the following poem and answer the questions that follow by choosing the\nmost appropriate options out of those given below.\nWeavers, weaving at break of day,\nWhy do you weave a garment so gay?...\nBlue as the wing of a halcyon wild,\nWe weave the robes of a newborn child.\n Weavers, weaving at fall of night,\nWhy do you weave a garment so bright?...\nLike the plumes of a peacock, purple and green,\nWe weave the marriage-veils of a queen.\n Weavers, weaving solemn and still,\nWhat do you weave in the moonlight chill?...\nWhite as a feather and white as a cloud,\nWe weave a dead man’s funeral shroud.",
   "question": "Weavers are important for our society because",
   "options": [
    "they make soft clothes for newborns.",
@@ -2611,7 +2611,7 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow by choosing the\nmost appropriate options out of those given below.\nWeavers, weaving at break of day,\nWhy do you weave a garment so gay?...\nBlue as the wing of a halcyon wild,\nWe weave the robes of a newborn child.\nWeavers, weaving at fall of night,\nWhy do you weave a garment so bright?...\nLike the plumes of a peacock, purple and green,\nWe weave the marriage-veils of a queen.\nWeavers, weaving solemn and still,\nWhat do you weave in the moonlight chill?...\nWhite as a feather and white as a cloud,\nWe weave a dead man’s funeral shroud.",
+  "context": "Directions : Read the following poem and answer the questions that follow by choosing the\nmost appropriate options out of those given below.\nWeavers, weaving at break of day,\nWhy do you weave a garment so gay?...\nBlue as the wing of a halcyon wild,\nWe weave the robes of a newborn child.\n Weavers, weaving at fall of night,\nWhy do you weave a garment so bright?...\nLike the plumes of a peacock, purple and green,\nWe weave the marriage-veils of a queen.\n Weavers, weaving solemn and still,\nWhat do you weave in the moonlight chill?...\nWhite as a feather and white as a cloud,\nWe weave a dead man’s funeral shroud.",
   "question": "Identify the poetic device in the given line:\n“White as a feather and white as a cloud.”",
   "options": [
    "Hyperbole",
@@ -2636,7 +2636,7 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow by choosing the\nmost appropriate options out of those given below.\nWeavers, weaving at break of day,\nWhy do you weave a garment so gay?...\nBlue as the wing of a halcyon wild,\nWe weave the robes of a newborn child.\nWeavers, weaving at fall of night,\nWhy do you weave a garment so bright?...\nLike the plumes of a peacock, purple and green,\nWe weave the marriage-veils of a queen.\nWeavers, weaving solemn and still,\nWhat do you weave in the moonlight chill?...\nWhite as a feather and white as a cloud,\nWe weave a dead man’s funeral shroud.",
+  "context": "Directions : Read the following poem and answer the questions that follow by choosing the\nmost appropriate options out of those given below.\nWeavers, weaving at break of day,\nWhy do you weave a garment so gay?...\nBlue as the wing of a halcyon wild,\nWe weave the robes of a newborn child.\n Weavers, weaving at fall of night,\nWhy do you weave a garment so bright?...\nLike the plumes of a peacock, purple and green,\nWe weave the marriage-veils of a queen.\n Weavers, weaving solemn and still,\nWhat do you weave in the moonlight chill?...\nWhite as a feather and white as a cloud,\nWe weave a dead man’s funeral shroud.",
   "question": "Which word from stanza 1 means the same as ‘mirthful’?",
   "options": [
    "Gay",
@@ -2661,7 +2661,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the following poem and answer the questions that follow by choosing the\nmost appropriate options out of those given below.\nWeavers, weaving at break of day,\nWhy do you weave a garment so gay?...\nBlue as the wing of a halcyon wild,\nWe weave the robes of a newborn child.\nWeavers, weaving at fall of night,\nWhy do you weave a garment so bright?...\nLike the plumes of a peacock, purple and green,\nWe weave the marriage-veils of a queen.\nWeavers, weaving solemn and still,\nWhat do you weave in the moonlight chill?...\nWhite as a feather and white as a cloud,\nWe weave a dead man’s funeral shroud.",
+  "context": "Directions : Read the following poem and answer the questions that follow by choosing the\nmost appropriate options out of those given below.\nWeavers, weaving at break of day,\nWhy do you weave a garment so gay?...\nBlue as the wing of a halcyon wild,\nWe weave the robes of a newborn child.\n Weavers, weaving at fall of night,\nWhy do you weave a garment so bright?...\nLike the plumes of a peacock, purple and green,\nWe weave the marriage-veils of a queen.\n Weavers, weaving solemn and still,\nWhat do you weave in the moonlight chill?...\nWhite as a feather and white as a cloud,\nWe weave a dead man’s funeral shroud.",
   "question": "What is the mood of the weavers in the last stanza of the poem?",
   "options": [
    "Happy",

@@ -221,7 +221,7 @@
   // bookmarks page
   var list = document.getElementById('bmlist');
   if (list) {
-    var ids = Object.keys(bm);
+    var EMPTY = list.innerHTML, ids = Object.keys(bm);
     if (ids.length) {
       list.innerHTML = '';
       ids.forEach(function (id) {
@@ -229,7 +229,13 @@
         a.className = 'bm'; a.href = b.u;
         var s = document.createElement('small'); s.textContent = b.s;
         var t = document.createElement('span'); t.textContent = b.t;
-        a.appendChild(s); a.appendChild(t); list.appendChild(a);
+        var r = document.createElement('div'), x = document.createElement('button');
+        r.className = 'bmr'; x.type = 'button'; x.className = 'bmx'; x.textContent = '×'; x.setAttribute('aria-label', 'Remove this bookmark');
+        x.addEventListener('click', function () {
+          bm = load('pk_bm', {}); delete bm[id]; save('pk_bm', bm); list.removeChild(r);
+          if (!list.children.length) list.innerHTML = EMPTY;
+        });
+        a.appendChild(s); a.appendChild(t); r.appendChild(a); r.appendChild(x); list.appendChild(r);
       });
     }
   }
@@ -411,13 +417,16 @@
     look();
   })();
 
-  // Topics and Papers in the menu are links to list pages; a plain tap opens the same place on the practice page
+  // Topics and Papers in the menu, and every topic name, are links to list pages; a plain tap opens the same place on the practice page
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[data-go]');
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     location.href = BASE + 'practice/' + (HI ? '?l=hi' : '') + '#' + a.getAttribute('data-go');
   });
+
+  // pages that were opened stay readable without internet (sw.js)
+  if ('serviceWorker' in navigator && location.protocol === 'https:') addEventListener('load', function () { navigator.serviceWorker.register(BASE + 'sw.js').catch(function () {}); });
 
   // the language link in the header is remembered for the practice page and the home page (assets/app.js)
   document.querySelectorAll('a[data-l]').forEach(function (a) {

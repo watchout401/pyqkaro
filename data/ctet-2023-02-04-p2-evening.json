@@ -317,7 +317,7 @@
   "qno": 13,
   "part": "I",
   "context": null,
-  "question": "According to Lev Vygotsky _____ are very important to facilitate cognitive\ndevelopment of children,",
+  "question": "According to Lev Vygotsky _____ are very important to facilitate cognitive development of children.",
   "options": [
    "Conditioning",
    "Punishment",
@@ -1881,7 +1881,7 @@
   "options": [
    "2Al + Cr₂O₃ → 2Cr + Al₂O₃",
    "Cu + 2H₂O → Cu(OH)₂ + H₂",
-   "Cl₂ + NaBr → Br₂ + 2NaCl",
+   "Cl₂ + 2NaBr → Br₂ + 2NaCl",
    "2KCl + Br₂ → Cl₂ + 2KBr"
   ],
   "flags": [],
@@ -2265,7 +2265,7 @@
   "qno": 88,
   "part": "II",
   "context": null,
-  "question": "Consider the following except from NCERT science text book (Grade VII).\n“The English physician, William Harvey (A.D. 1578 - 1657) discovered the circulation of\nblood. The current opinion in those days was that blood oscillates in the vessels of the\nbody. For his views, Harvey was ridiculed and was called “circulator”. He lost most of his\npatients. However, before he died, Harvey's scientific idea about circulation was generally\naccepted as a biological fact.”\nWhich of the following aspects of nature of science is/are illustrated above ?\n(A) Science is based on empirical evidence\n(B) Science is tentative\n(C) Science is objective and value neutral\n(D) Science is socially and culturally embedded",
+  "question": "Consider the following excerpt from NCERT science text book (Grade VII).\n“The English physician, William Harvey (A.D. 1578 - 1657) discovered the circulation of\nblood. The current opinion in those days was that blood oscillates in the vessels of the\nbody. For his views, Harvey was ridiculed and was called “circulator”. He lost most of his\npatients. However, before he died, Harvey's scientific idea about circulation was generally\naccepted as a biological fact.”\nWhich of the following aspects of nature of science is/are illustrated above ?\n(A) Science is based on empirical evidence\n(B) Science is tentative\n(C) Science is objective and value neutral\n(D) Science is socially and culturally embedded",
   "options": [
    "(B) and (D)",
    "(A), (C) and (D)",
@@ -2315,7 +2315,7 @@
   "qno": 90,
   "part": "II",
   "context": null,
-  "question": "Read the following statements and choose the correct option.\nS,: Science is always beneficial for society.\nRead the following statements and choose the correct option. S1 : Science is always beneficial for society. S2 : The application of science has led to invention of optical and electronic devices as well as computer and telecommunication technologies.",
+  "question": "Read the following statements and choose the correct option. S1 : Science is always beneficial for society. S2 : The application of science has led to invention of optical and electronic devices as well as computer and telecommunication technologies.",
   "options": [
    "Both S1 and S2 are true and S2 is the correct explanation of S1",
    "Both S1 and S2 are true and S2 is not the correct explanation of S1",
@@ -2390,7 +2390,7 @@
   "qno": 33,
   "part": "III",
   "context": null,
-  "question": "“A King cannot survive without soldiers. And soldiers cannot live without salaries. Salaries\ncome from the revenue collected from peasants, But peasants can pay revenue only when\nthey are prosperous and happy. This happens when the King promotes justice and honest\ngovernance”, written by which of the following medieval chroniclers ?",
+  "question": "“A King cannot survive without soldiers. And soldiers cannot live without salaries. Salaries\ncome from the revenue collected from peasants. But peasants can pay revenue only when\nthey are prosperous and happy. This happens when the King promotes justice and honest\ngovernance”, written by which of the following medieval chroniclers ?",
   "options": [
    "Amir Khusrao",
    "Minhaj-i Siraj",
@@ -2851,7 +2851,7 @@
   "qno": 53,
   "part": "III",
   "context": null,
-  "question": "“What do we call the phenomena of ocean water rising and falling alternately ?",
+  "question": "What do we call the phenomena of ocean water rising and falling alternately ?",
   "options": [
    "Ocean currents",
    "Tides",
@@ -3642,7 +3642,7 @@
   "qno": 88,
   "part": "III",
   "context": null,
-  "question": "“Why do the animals, vegetation and the way people live vary from place to place ?” Find\nout and explain with some examples”.\nThis question attempts to assess students ability to :",
+  "question": "“Why do the animals, vegetation and the way people live vary from place to place? Find out and explain with some examples”.\nThis question attempts to assess students ability to :",
   "options": [
    "Compare experiences",
    "Extrapolate from situations",

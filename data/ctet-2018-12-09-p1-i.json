@@ -1036,7 +1036,7 @@
   "qno": 42,
   "part": "II",
   "context": null,
-  "question": "On asking a child ‘‘What is area?’’,\nhe/she answered length × breadth.\nWhat can you say about the child’s\nunderstanding about the concept\nof area?",
+  "question": "On asking a child “What is area?”,\nhe/she answered length × breadth.\nWhat can you say about the child’s\nunderstanding about the concept\nof area?",
   "options": [
    "The child has no idea about the concept of area.",
    "The child used the area of rectangle as general idea of area of any closed shape.",
@@ -1214,7 +1214,7 @@
   "qno": 49,
   "part": "II",
   "context": null,
-  "question": "The points A and B represent\nnumbers on a number line as shown\nbelow :\n25000 A 39000 B 61000\nThe distance between the points\nA and B is—",
+  "question": "The points A and B represent\nnumbers on a number line as shown\nbelow :\n[Number line with 25000, 39000 and 61000 marked. A is at 39000 and B is at 61000.] The distance between the points\nA and B is—",
   "options": [
    "29000 units",
    "84000 units",
@@ -1479,7 +1479,7 @@
   "qno": 59,
   "part": "II",
   "context": null,
-  "question": "Which one of the following costs\nmore?\nI. 200 packets of ₹250 each. II. 20 dozens of ₹250 each item.",
+  "question": "Which one of the following costs\nmore?\nI. 200 packets of ₹250 each. II. 20 dozens of ₹250 each item.",
   "options": [
    "I",
    "II",
@@ -2478,7 +2478,7 @@
   "set": "I",
   "qno": 100,
   "part": "IV",
-  "context": "Directions : Read the extract given\nbelow and answer the questions that\nfollow (Q. Nos. 100 to 105) by selecting\nthe correct/most appropriate options.\nMy mother bore me in the southern wild,\nAnd I am black, but O ! my soul is white;\nWhite as an angel is the English child :\nBut I am black as if bereav’d of light.\nMy mother taught me underneath a tree\nAnd sitting down before the heat of day,\nShe took me on her lap and kissed me,\nAnd pointing to the east began to say.\nLook on the rising sun : there God\ndoes live\nAnd gives his light, and gives his\nheat away.\nAnd flowers and trees and beasts and\nmen receive\nComfort in morning joy in the noonday.\nAnd we are put on earth a little space,\nThat we may learn to bear the beams\nof love,\nAnd these black bodies and this\nsun-burnt face\nIs but a cloud, and like a shady grove.",
+  "context": "Directions : Read the extract given\nbelow and answer the questions that\nfollow (Q. Nos. 100 to 105) by selecting\nthe correct/most appropriate options.\nMy mother bore me in the southern wild,\nAnd I am black, but O ! my soul is white;\nWhite as an angel is the English child :\nBut I am black as if bereav’d of light.\nMy mother taught me underneath a tree\nAnd sitting down before the heat of day,\nShe took me on her lap and kissed me,\nAnd pointing to the east began to say.\nLook on the rising sun : there God does live\nAnd gives his light, and gives his heat away.\nAnd flowers and trees and beasts and men receive Comfort in morning, joy in the noonday.\nAnd we are put on earth a little space,\nThat we may learn to bear the beams of love,\nAnd these black bodies and this sun-burnt face\nIs but a cloud, and like a shady grove.",
   "question": "‘The Little Black Boy’ was born in—",
   "options": [
    "the desert wastes",
@@ -2503,7 +2503,7 @@
   "set": "I",
   "qno": 101,
   "part": "IV",
-  "context": "Directions : Read the extract given\nbelow and answer the questions that\nfollow (Q. Nos. 100 to 105) by selecting\nthe correct/most appropriate options.\nMy mother bore me in the southern wild,\nAnd I am black, but O ! my soul is white;\nWhite as an angel is the English child :\nBut I am black as if bereav’d of light.\nMy mother taught me underneath a tree\nAnd sitting down before the heat of day,\nShe took me on her lap and kissed me,\nAnd pointing to the east began to say.\nLook on the rising sun : there God\ndoes live\nAnd gives his light, and gives his\nheat away.\nAnd flowers and trees and beasts and\nmen receive\nComfort in morning joy in the noonday.\nAnd we are put on earth a little space,\nThat we may learn to bear the beams\nof love,\nAnd these black bodies and this\nsun-burnt face\nIs but a cloud, and like a shady grove.",
+  "context": "Directions : Read the extract given\nbelow and answer the questions that\nfollow (Q. Nos. 100 to 105) by selecting\nthe correct/most appropriate options.\nMy mother bore me in the southern wild,\nAnd I am black, but O ! my soul is white;\nWhite as an angel is the English child :\nBut I am black as if bereav’d of light.\nMy mother taught me underneath a tree\nAnd sitting down before the heat of day,\nShe took me on her lap and kissed me,\nAnd pointing to the east began to say.\nLook on the rising sun : there God does live\nAnd gives his light, and gives his heat away.\nAnd flowers and trees and beasts and men receive Comfort in morning, joy in the noonday.\nAnd we are put on earth a little space,\nThat we may learn to bear the beams of love,\nAnd these black bodies and this sun-burnt face\nIs but a cloud, and like a shady grove.",
   "question": "‘The Little Black Boy’ wished that\nhe could be—",
   "options": [
    "educated",
@@ -2681,10 +2681,10 @@
   "context": null,
   "question": "The procedure of alphabetic\nmethod is—",
   "options": [
-   "letters—words—phrases —sentences",
-   "words—phrases—sentences —paragraph",
-   "letters—words—sentences —paragraph",
-   "letters—words—phrases —paragraph"
+   "letters—words—phrases—sentences",
+   "words—phrases—sentences—paragraph",
+   "letters—words—sentences—paragraph",
+   "letters—words—phrases—paragraph"
   ],
   "flags": [],
   "source": "bbox",
@@ -2979,7 +2979,7 @@
   "qno": 145,
   "part": "V",
   "context": null,
-  "question": "Which one of the following sentences\nis a result of error arising out of\ntranslation from our language to\nanother?",
+  "question": "Which one of the following sentences\nis a result of error arising out of\ntranslation from one language to another?",
   "options": [
    "The teacher is giving examination.",
    "The students are giving their examination.",

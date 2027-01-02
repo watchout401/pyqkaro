@@ -606,7 +606,7 @@
   "qno": 24,
   "part": "I",
   "context": null,
-  "question": "Socio-Constructivist environment is characterised by _____ and",
+  "question": "Socio-Constructivist environment is characterised by _____ and _____.",
   "options": [
    "fixed seating arrangement, standardised curriculum",
    "teacher centered pedagogies, focus on rote memorisation",
@@ -1223,7 +1223,7 @@
   "qno": 47,
   "part": "II",
   "context": null,
-  "question": "The base of a triangle is 3 times its corresponding altitude. If its area is 600 cm2, then the\nlength of its base is :",
+  "question": "The base of a triangle is 3 times its corresponding altitude. If its area is 600 cm², then the\nlength of its base is :",
   "options": [
    "45cm",
    "48cm",
@@ -1720,7 +1720,7 @@
   "qno": 66,
   "part": "II",
   "context": null,
-  "question": "Fill in the blanks with appropriate words :\n(a) have thin walls and __(b) have thick elastic walls. Blood flows at high pressure in __(c) __.\nValves are present in __(d) that helps the blood to flow only in one direction.",
+  "question": "Fill in the blanks with appropriate words :\n__(a)__ have thin walls and __(b)__ have thick elastic walls. Blood flows at high pressure in __(c)__. Valves are present in __(d)__ that helps the blood to flow only in one direction.",
   "options": [
    "(a)-Arteries, (b)-Veins, (c)- Arteries, (d)-Veins",
    "(a)-Veins, (b)-Arteries, (c)- Veins, (d)-Arteries",
@@ -2265,7 +2265,7 @@
   "qno": 87,
   "part": "II",
   "context": null,
-  "question": "“Mitochondria is the powerhouse of the cell.’ This statement represents a/an :",
+  "question": "“Mitochondria is the powerhouse of the cell.” This statement represents a/an :",
   "options": [
    "Law",
    "Principle",
@@ -2318,7 +2318,7 @@
   "question": "Which of the following does NOT characterize an inclusive Science classroom ?",
   "options": [
    "Teacher uses variety of teaching-learning approaches to promote learning.",
-   "Teacher engages learners in group work and collaborative learning,",
+   "Teacher engages learners in group work and collaborative learning.",
    "Teacher designs uniform educational approaches for parity among learners.",
    "Teacher develops individualized educational programme based on level of performance of learners."
   ],
@@ -3682,7 +3682,7 @@
   "qno": 84,
   "part": "III",
   "context": null,
-  "question": "Read the two statements given below on how ‘history’ is constructed ?\nStatement I: _ Historians use different ‘sources’ to learn about the past, depending upon\nthe period of their study and the nature of their investigation.\nStatement II: Historians have to read different manuscript versions of the same text to\nspeculate what the author had originally written.\nChoose the correct option.",
+  "question": "Read the two statements given below on how ‘history’ is constructed ?\nStatement I: Historians use different ‘sources’ to learn about the past, depending upon\nthe period of their study and the nature of their investigation.\nStatement II: Historians have to read different manuscript versions of the same text to\nspeculate what the author had originally written.\nChoose the correct option.",
   "options": [
    "Only statement I is correct.",
    "Only statement II is correct.",

@@ -1139,7 +1139,7 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "A student was asked to arrange the following numbers in descending order,\n−20, −150, 0, 23, 46\nThe student wrote the following answer,\n−150, −20, 0, 23, 46\nWhich of the following is most appropriate for the response of the student ?",
+  "question": "A student was asked to arrange the following numbers in descending order,\n−20, −150, 0, 23, 46. The student wrote the following answer,\n−150, −20, 0, 23, 46\nWhich of the following is most appropriate for the response of the student ?",
   "options": [
    "The student does not know the concept of integers.",
    "The student needs to recall the rules of addition of integers.",
@@ -1715,7 +1715,7 @@
   "qno": 66,
   "part": "II",
   "context": null,
-  "question": "Identify the metals on the basis of their reaction with water.\nA - reacts violently with cold water\nB - reacts with steam only\nC - does not react with water",
+  "question": "Identify the metals on the basis of their reaction with water.\nA - reacts violently with cold water B - reacts with steam only C - does not react with water",
   "options": [
    "Calcium, Zinc, Iron",
    "Magnesium, Aluminium, Silver",
@@ -1815,7 +1815,7 @@
   "qno": 70,
   "part": "II",
   "context": null,
-  "question": "The free ends of an electric circuit comprising a cell and switch are connected one by one to wires\nA, B, C and D. Which of these wires would produce least amount of heat ?\nWire length (cm) Area of Cross-section (m²)\nA 10 10 ×10⁻⁸\nB 10 8 ×10⁻⁸\nC 12 6 ×10⁻⁸\nD 5 10 ×10⁻⁸",
+  "question": "The free ends of an electric circuit comprising a cell and switch are connected one by one to wires\nA, B, C and D. Which of these wires would produce least amount of heat ?\nWire A: length 10 cm, area of cross-section 10 × 10⁻⁸ m² Wire B: length 10 cm, area of cross-section 8 × 10⁻⁸ m² Wire C: length 12 cm, area of cross-section 6 × 10⁻⁸ m² Wire D: length 5 cm, area of cross-section 10 × 10⁻⁸ m² ",
   "options": [
    "C",
    "D",
@@ -2172,7 +2172,7 @@
   "qno": 84,
   "part": "II",
   "context": null,
-  "question": "Four test tubes A, B, C and D with different liquids are taken. Test tube A contains glucose solution;\ntest tube B contains turmeric solution, test tube C contains detergent solution and test tube D\ncontains pure water. Which of the following will you observe when you put ?\n(a) a piece of blue litmus paper in each test tube\n(b) a piece of red litmus paper in each test tube\n(c) few drops of phenolphthalein solution to each test tube\nChange in colour Change in colour Change on addition\nof blue litmus of red litmus of phenolphthalein\n(i) A Remains blue Turns blue Turns pink\n(ii) B Turns red Remains red Colourless\n(iii) C Remains blue Turns blue Turns pink\n(iv) D Remains blue Turns blue Colourless",
+  "question": "Four test tubes A, B, C and D with different liquids are taken. Test tube A contains glucose solution;\ntest tube B contains turmeric solution, test tube C contains detergent solution and test tube D\ncontains pure water. Which of the following will you observe when you put ?\n(a) a piece of blue litmus paper in each test tube\n(b) a piece of red litmus paper in each test tube\n(c) few drops of phenolphthalein solution to each test tube\nEach row shows: test tube – change in colour of blue litmus – change in colour of red litmus – change on addition of phenolphthalein\n(i) A Remains blue Turns blue Turns pink\n(ii) B Turns red Remains red Colourless\n(iii) C Remains blue Turns blue Turns pink\n(iv) D Remains blue Turns blue Colourless",
   "options": [
    "(i) and (iii) are correct.",
    "(ii) and (iv) are correct.",
@@ -2404,7 +2404,7 @@
   "qno": 33,
   "part": "III",
   "context": null,
-  "question": "Match the following pairs :\nCrop Climate\n(a) Coffee (i) high temperature, heavy rainfall\n(b) Jute (ii) cool climate\n(c) Tea (iii) moderate temperature and rainfall\n(d) Wheat (iv) warm and wet climate\nChoices :\n(a) (b) (c) (d)",
+  "question": "Match the following pairs :\nCrop Climate\n(a) Coffee (i) high temperature, heavy rainfall\n(b) Jute (ii) cool climate\n(c) Tea (iii) moderate temperature and rainfall\n(d) Wheat (iv) warm and wet climate Choices:\n(a) (b) (c) (d)",
   "options": [
    "(iii) (ii) (i) (iv)",
    "(iv) (i) (ii) (iii)",
@@ -2717,7 +2717,7 @@
   "qno": 45,
   "part": "III",
   "context": null,
-  "question": "Sufficient Rainfall on the earth surface is very important for following reasons :\n(a) Survival of plants and animals.\n(b) Brings fresh water to the Earth’s surface.\n(c) It brings droughts.\n(d) Most of the ground water comes from rainfall.\nChoices :",
+  "question": "Sufficient Rainfall on the earth surface is very important for following reasons :\n(a) Survival of plants and animals.\n(b) Brings fresh water to the Earth’s surface.\n(c) It brings droughts.\n(d) Most of the ground water comes from rainfall. Choices:",
   "options": [
    "(b), (c), (d) are correct.",
    "(a), (c), (d) are correct.",
@@ -2817,7 +2817,7 @@
   "qno": 49,
   "part": "III",
   "context": null,
-  "question": "Consider the following Assertion and Reasons to choose the appropriate option :\nAssertion : There was a huge demand for Indigo in the European Market in 17th and 18th\nCenturies.\nReason 1 : By the 17th Century, European cloth producers persuaded their governments to\nrelax the ban on indigo import.\nReason 2 : By the end of the 17th Century Britain began to industrialise.",
+  "question": "Consider the following Assertion and Reasons to choose the appropriate option :\nAssertion : There was a huge demand for Indigo in the European Market in 17th and 18th Centuries. Reason 1 : By the 17th Century, European cloth producers persuaded their governments to\nrelax the ban on indigo import. Reason 2 : By the end of the 17th Century Britain began to industrialise.",
   "options": [
    "Assertion and both the Reasons are correct.",
    "Assertion is wrong, Reasons on their own are right.",
@@ -2917,7 +2917,7 @@
   "qno": 53,
   "part": "III",
   "context": null,
-  "question": "A river makes waterfalls while flowing in the mountains. Select the two main reasons for the\nwaterfalls :\n(a) River moves in between trees.\n(b) River flows over very hard rocks.\n(c) River moves over soft rocks.\n(d) River flows down a steep valley.\nChoices :",
+  "question": "A river makes waterfalls while flowing in the mountains. Select the two main reasons for the\nwaterfalls :\n(a) River moves in between trees.\n(b) River flows over very hard rocks.\n(c) River moves over soft rocks.\n(d) River flows down a steep valley. Choices:",
   "options": [
    "(a) and (d) are correct.",
    "(b) and (c) are correct.",
@@ -3092,7 +3092,7 @@
   "qno": 60,
   "part": "III",
   "context": null,
-  "question": "In the context of Masulipatnam, which had contacts with distant lands for trade, choose the\nappropriate options :\n(a) In the 17th Century, both the Dutch and English East India Companies attempted to control\nMasulipatnam as it became the most important port on the Andhra Coast.\n(b) Dutch were people from distant lands of Denmark and Spain.\n(c) The competition between trading groups such as the Golconda nobler, Persian merchants,\nTelugu Komati Chettis and European traders made the city prosperous.\n(d) Mir Jumla, the Mughal governor began to play off the Dutch and the English against each\nother.",
+  "question": "In the context of Masulipatnam, which had contacts with distant lands for trade, choose the\nappropriate options :\n(a) In the 17th Century, both the Dutch and English East India Companies attempted to control\nMasulipatnam as it became the most important port on the Andhra Coast.\n(b) Dutch were people from distant lands of Denmark and Spain.\n(c) The competition between trading groups such as the Golconda nobles, Persian merchants,\nTelugu Komati Chettis and European traders made the city prosperous.\n(d) Mir Jumla, the Mughal governor began to play off the Dutch and the English against each\nother.",
   "options": [
    "(a), (b), (c) only",
    "(c), (d), (a) only",

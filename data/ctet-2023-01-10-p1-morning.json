@@ -216,7 +216,7 @@
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
    "(A) is true but (R) is false",
-   "Both (A) and (R) false"
+   "Both (A) and (R) are false"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -261,7 +261,7 @@
   "qno": 11,
   "part": "I",
   "context": null,
-  "question": "As per Lev Vygotsky, language _____ -",
+  "question": "As per Lev Vygotsky, language _____",
   "options": [
    "hinders thinking",
    "facilitates thinking",
@@ -838,9 +838,9 @@
   "context": null,
   "question": "Scales, pencils and erasers are available in packets of 6, 10 and 12 respectively. If a\nshopkeeper wants to buy equal number of these items, then what is the minimum number of\npackets of scales, pencils and erasers respectively he needs to buy ?",
   "options": [
-   "9,7,5",
-   "8, 8,8",
-   "10, 6,5",
+   "9, 7, 5",
+   "8, 8, 8",
+   "10, 6, 5",
    "6, 5, 10"
   ],
   "flags": [],
@@ -1018,9 +1018,9 @@
   "question": "Train P leaves station A at 6:40 o'clock and reaches station B at 21:30 o'clock on the same\nday. Train Q leaves station A at 19:10 o'clock and reaches station B at 10:50 o'clock the next\nday. Which train takes more time and how much more time (in minutes) ?",
   "options": [
    "P, 30",
-   "P,40",
+   "P, 40",
    "Q, 50",
-   "Q,70"
+   "Q, 70"
   ],
   "flags": [],
   "section": "Mathematics",
@@ -1121,7 +1121,7 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "The following table shows the marks in English and Mathematics obtained by four friends :\nEnglish _____ Mathematics\nYogesh _____ 72 _____ 64\nJoseph _____ 75 _____ 68\nVinita _____ 69 _____ 79\nDevika _____ 73 _____ 76\nWhich of the options given below is correct ?",
+  "question": "The following table shows the marks in English and Mathematics obtained by four friends :\nYogesh: English 72, Mathematics 64 Joseph: English 75, Mathematics 68 Vinita: English 69, Mathematics 79 Devika: English 73, Mathematics 76 Which of the options given below is correct ?",
   "options": [
    "Joseph obtained maximum marks in English but minimum marks in Mathematics.",
    "Devika got maximum marks in English and Mathematics combined.",
@@ -2554,7 +2554,7 @@
   "set": "Morning",
   "qno": 101,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildly clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me. “And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildly clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me. “And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
   "question": "What expression came on the girl's face? A look of",
   "options": [
    "happiness",
@@ -2579,7 +2579,7 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildly clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me. “And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildly clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me. “And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
   "question": "What was the age of the girl?",
   "options": [
    "Seven",
@@ -2604,7 +2604,7 @@
   "set": "Morning",
   "qno": 103,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildly clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me. “And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildly clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me. “And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
   "question": "Identify the poetic device in line no. 7.",
   "options": [
    "Oxymoron",
@@ -2629,7 +2629,7 @@
   "set": "Morning",
   "qno": 104,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildly clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me. “And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildly clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me. “And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
   "question": "Find the synonym of the word ‘dwell’ as used in line 12.",
   "options": [
    "wonder",
@@ -2654,7 +2654,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildly clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me. “And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
+  "context": "Directions : Read the extract given below and answer the questions that follow by selecting the\ncorrect / most appropriate options.\nA simple child, that lightly draws its breath,\nAnd feels it’s life in every limb, what should it know of death?\nI met a little cottage girl: she was eight years old, she said;\nHer hair was thick with many a curl that clustered round her head.\nShe had a rustic, woodland air, and she was wildly clad:\nHer eyes were fair, and very fair; - her beauty made me glad.\n“Sisters and brothers, little maid, how many may you be?”\n“How many? Seven in all,” she said, and wondering looked at me. “And where are they? I pray you tell.” She answered, “Seven are we;\nAnd two of us at Conway dwell, and two are gone to sea.\n“Two of us in the churchyard lie, my sister and my brother;\nAnd, in the churchyard cottage, I dwell near them with my mother.”",
   "question": "How many siblings of the girl are not alive?",
   "options": [
    "two",

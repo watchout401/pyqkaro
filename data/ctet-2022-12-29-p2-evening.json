@@ -161,7 +161,7 @@
   "qno": 7,
   "part": "I",
   "context": null,
-  "question": "Assertion (A) : A major criticism of Jean Piaget's theory of cognitive development is his\nbelief that all children progress through the sequence of four stages in\nthe same manner.\nReason (R): Socio-cultural factors play an important role cognitive development\nChoose the correct option",
+  "question": "Assertion (A) : A major criticism of Jean Piaget's theory of cognitive development is his\nbelief that all children progress through the sequence of four stages in\nthe same manner.\nReason (R): Socio-cultural factors play an important role in cognitive development\nChoose the correct option",
   "options": [
    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -715,7 +715,7 @@
   "qno": 29,
   "part": "I",
   "context": null,
-  "question": "“Which of the following is an example of intrinsic motivation ?",
+  "question": "Which of the following is an example of intrinsic motivation ?",
   "options": [
    "Learning a new skill out of interest.",
    "Participating in a quiz to win an award.",

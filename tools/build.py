@@ -106,7 +106,7 @@ SUBJECT_TEXT = {
 }
 
 HOME_FAQ = [
-    ("Are these real CTET previous year questions?", "Yes. Every question is from an official CBSE CTET question paper published on ctet.nic.in, from December 2018 to March 2026, including all 41 computer-based shift papers of December 2022."),
+    ("Are these real CTET previous year questions?", "Yes. Every question is from an official CBSE CTET question paper published on ctet.nic.in, from December 2018 to March 2026, including 41 computer-based shift papers of the December 2022 exam."),
     ("Where do the answers come from?", "From CBSE's final answer key, which is published after candidates' objections are settled. When CBSE accepted more than one option, we show all of them."),
     ("Is PYQ Karo free? Do I need to log in?", "It is completely free and needs no login. Your score, bookmarks and the place where you stopped are saved in your own browser."),
     ("How many questions are there in CTET?", "Each CTET paper has 150 multiple-choice questions worth one mark each, to be done in 2 hours 30 minutes. There is no negative marking."),
@@ -224,6 +224,11 @@ def icon(n):
     return f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true">{ICON[n]}</svg>'
 
 
+def vh(t):
+    """Words that only a screen reader and a search engine get, where two links would otherwise read the same."""
+    return f'<span class="vh">{esc(t)}</span>'
+
+
 def practice_url(up, lang, view):
     """Address of a view of the practice page, e.g. practice/#topics."""
     return f"{up}practice/{'?l=hi' if lang == 'hi' else ''}#{view}"
@@ -268,9 +273,9 @@ def footer_html(up, lang):
     else:
         def subs(p):
             s = PAPERS[p]["slug"]
-            return (f'<div><b>CTET {PAPERS[p]["short"]}</b><a href="{up}ctet/{s}/subject-wise/">Subject wise</a><a href="{up}ctet/{s}/year-wise/">Year wise</a>'
-                    f'<a href="{up}ctet/{s}/weightage/">Topic-wise weightage</a>'
-                    + "".join(f'<a href="{up}ctet/{s}/{SUBJECTS[k][0]}/">{esc(SUBJECTS[k][1])}</a>' for k in PAPER_SUBJECTS[p]) + "</div>")
+            return (f'<div><b>CTET {PAPERS[p]["short"]}</b><a href="{up}ctet/{s}/subject-wise/">Subject wise{vh(" questions, " + PAPERS[p]["short"])}</a><a href="{up}ctet/{s}/year-wise/">Year wise{vh(" papers, " + PAPERS[p]["short"])}</a>'
+                    f'<a href="{up}ctet/{s}/weightage/">Topic-wise weightage{vh(", " + PAPERS[p]["short"])}</a>'
+                    + "".join(f'<a href="{up}ctet/{s}/{SUBJECTS[k][0]}/">{esc(SUBJECTS[k][1])}{vh(" questions, " + PAPERS[p]["short"])}</a>' for k in PAPER_SUBJECTS[p]) + "</div>")
         cols = (f'<div class="fcols"><div><b>PYQ Karo</b><p>Free CTET previous year questions with CBSE\'s official answers. No login.</p></div>{subs("P1")}{subs("P2")}'
                 f'<div><b>More</b><a href="{up}about/">How we check answers</a><a href="{up}bookmarks/">My bookmarks</a><a href="{up}search/">Search</a>'
                 f'<a href="{up}hi/" lang="hi">हिंदी में</a><a href="{up}contact/">Contact and error reports</a>'
@@ -339,6 +344,7 @@ def page(title, desc, body, path, crumbs=None, extra_ld=(), og_type="website", i
 <link rel="icon" href="{up}assets/icon-96.png" sizes="96x96" type="image/png">
 <link rel="icon" href="{up}assets/favicon.svg" sizes="any" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{up}assets/icon-180.png">
+<link rel="manifest" href="{up}site.webmanifest">
 {''.join(ld_script(x) for x in lds)}{head}
 </head>
 <body data-base="{BASE_PATH}" data-v="{VER['data']}">
@@ -465,6 +471,9 @@ def one_by_one(up, lang, view, label=None, test=None):
 def set_view(set_id):
     """'P1-cdp' -> ('sub/1/cdp', None); '2026-03-01-paper-1' -> ('paper/1/2026-03-01', 'test/1/2026-03-01')."""
     sid = set_id[3:] if set_id.startswith("hi-") else set_id
+    m = re.fullmatch(r"P(\d)-(\w+)-topic-(\w+)", sid)
+    if m:
+        return f"topic/{m[1]}/{m[2]}/{m[3]}", None
     m = re.fullmatch(r"([0-9-]{10})-paper-(\d)", sid)
     return (f"paper/{m[2]}/{m[1]}", f"test/{m[2]}/{m[1]}") if m else (f"sub/{sid[1]}/{sid[3:]}", None)
 
@@ -594,7 +603,7 @@ def content_hash(text):
     """Hash of what a page says. Everything that is the same on every page (menu, footer, tab bar, visitor counter, asset links,
     the button to the practice page) is left out, so changing it does not re-date every page in the sitemap."""
     for rx in (r'<header class="top">.*?</header>', r'<footer class="foot">.*?</footer>', r'<nav class="tabs">.*?</nav>', r'<p class="onecta">.*?</p>',
-               r'<script (?:type=\'module\' )?src=[^>]*></script>', r'<!--.*?-->', r'<link rel="(?:stylesheet|icon|apple-touch-icon|preload)"[^>]*>',
+               r'<script (?:type=\'module\' )?src=[^>]*></script>', r'<!--.*?-->', r'<link rel="(?:stylesheet|icon|apple-touch-icon|preload|manifest)"[^>]*>',
                r'<meta name="theme-color"[^>]*>', r'data-v="[0-9a-f]+"', r' data-k="\d+"'):
         text = re.sub(rx, "", text, flags=re.S)
     return hashlib.sha1(re.sub(r"\s+", " ", text).encode("utf-8")).hexdigest()[:12]
@@ -625,13 +634,28 @@ RESUME = '<div class="resume" hidden><div><b>Continue practice</b><span></span><
 
 
 # ---------------------------------------------------------------- topic-wise weightage
+def topic_slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", re.sub(r"\(.*?\)|[’']", "", name).lower()).strip("-")
+
+
+TOPIC_PAGES = set()    # (paper, subject, code) that have a page of their own
+
+
+def topic_link(up, paper, k, t, name, text=None):
+    """Link to a topic. The address is the topic's list page; a plain tap opens the topic on the practice page (data-go in quiz.js).
+    up: the way to ctet/<paper>/"""
+    if (paper, k, t) not in TOPIC_PAGES:
+        return f'<a href="{practice_url("../../" + up, "en", f"topic/{paper[1]}/{k}/{t}")}">{esc(text or name)}</a>'
+    return f'<a href="{up}{SUBJECTS[k][0]}/{topic_slug(name)}/" data-go="topic/{paper[1]}/{k}/{t}">{esc(text or name)}</a>'
+
+
 def weight_table(w, caption, link, rows=None, tags=None):
-    """Topics with average marks, longest bar first. link(code, name): address to practise a topic;
+    """Topics with average marks, longest bar first. link(code, name): link to practise a topic;
     rows: subset to show; tags: {(code, name): subject label}."""
     rows = rows or w["rows"]
     top = max(m for _, _, m, _ in rows)
     trs = "".join(
-        f'<tr><th scope="row"><a href="{link(t, name)}">{esc(name)}</a>{f"<small>{esc(tags[(t, name)])}</small>" if tags else ""}'
+        f'<tr><th scope="row">{link(t, name)}{f"<small>{esc(tags[(t, name)])}</small>" if tags else ""}'
         f'<i class="wbar" style="width:{100 * m / top:.0f}%"></i></th><td>{m:.1f}</td><td class="rec">{r:.1f}</td></tr>'
         for t, name, m, r in rows)
     return (f'<table class="wt"><caption>{esc(caption)}</caption><thead><tr><th scope="col">Topic</th><th scope="col">All papers</th>'
@@ -663,7 +687,7 @@ def weightage_page(paper, weights, npapers):
                     keyof[(t, name)] = k
                     tags[(t, name)] = tags.get((t, name)) or SUBJECTS[k][1]
         rows.sort(key=lambda x: -x[2])
-        return weight_table(None, caption, lambda t, n: practice_url("../../../", "en", f"topic/{paper[1]}/{keyof[(t, n)]}/{t}"), rows[:10], tags)
+        return weight_table(None, caption, lambda t, n: topic_link("../", paper, keyof[(t, n)], t, n), rows[:10], tags)
 
     langs = ("eng1", "eng2")
     if paper == "P1":
@@ -679,7 +703,7 @@ def weightage_page(paper, weights, npapers):
         split = f" About {sp[0]:.0f} marks are content and {sp[1]:.0f} are pedagogy." if sp else ""
         blocks.append(f'<section class="wsec" id="{slug}"><h2>{esc(name)} <small>{w["total"]} marks</small></h2>'
                       f'<p class="muted">Counted from {w["papers"]} papers, {w["recent"]} of them from 2024–26.{split}</p>'
-                      + weight_table(w, "Average marks per paper", lambda t, n, k=k: practice_url("../../../", "en", f"topic/{paper[1]}/{k}/{t}")) +
+                      + weight_table(w, "Average marks per paper", lambda t, n, k=k: topic_link("../", paper, k, t, n)) +
                       f'<p><a href="../{slug}/">Practise {esc(name)} questions →</a></p></section>')
 
     cdp = [f"{n} ({m:.1f})" for _, n, m, _ in weights[(paper, "cdp")]["rows"][:3]]
@@ -726,7 +750,9 @@ def sitemap_part(u):
     """Which sitemap a page belongs to. sitemap-main.xml holds the pages to get into Google first."""
     if "/q/" in "/" + u:
         return "questions-hi" if u.startswith("hi/") else "questions"
-    return "pages" if re.search(r"/(?:page-\d+|pdf)/$", u) else "main"
+    if re.search(r"/page-\d+/$", u):    # page 2, 3 ... of a list: reached by links, and every question in them has its own page in the sitemap
+        return None
+    return "pages" if u.endswith("/pdf/") else "main"
 
 
 def write_sitemaps(urls, today):
@@ -735,7 +761,8 @@ def write_sitemaps(urls, today):
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n'
     parts = {k: [] for k in ("main", "pages", "questions", "questions-hi")}
     for u in urls:
-        parts[sitemap_part(u)].append((u, LASTMOD.get(u, [0, today])[1]))
+        if sitemap_part(u):
+            parts[sitemap_part(u)].append((u, LASTMOD.get(u, [0, today])[1]))
     index = ""
     for k, rows in parts.items():
         if rows:
@@ -744,7 +771,7 @@ def write_sitemaps(urls, today):
     write("sitemap.xml", f"{xml}<sitemapindex {ns}>\n{index}</sitemapindex>\n")
 
 
-PRIVACY_DATE = "2027-01-01"    # change it when the text below changes
+PRIVACY_DATE = "2027-01-02"    # change it when the text below changes
 
 
 def info_pages(total):
@@ -752,10 +779,10 @@ def info_pages(total):
     mail = f'<a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>'
     issue = f'<a href="{REPO}/issues/new?title=Error%20report">error report on GitHub</a>'
     privacy = f"""<h1>Privacy</h1>
-<p class="lead">PYQ Karo has no accounts, no ads and no cookies of its own. We do not ask for your name, email or phone number.</p>
+<p class="lead">This page is about pyqkaro.in. PYQ Karo has no accounts, no ads and no cookies of its own. We do not ask for your name, email or phone number.</p>
 <p lang="hi">संक्षेप में: PYQ Karo पर कोई लॉगिन, विज्ञापन या कुकी नहीं है। आपका स्कोर और बुकमार्क आपके ही ब्राउज़र में रहते हैं। हम केवल यह गिनते हैं कि किसी प्रश्न का कौन-सा विकल्प कितनी बार चुना गया।</p>
 <h2>What stays in your browser</h2>
-<p>Your answers, score, bookmarks, timed tests, chosen paper, language and text size, and the place where you stopped are saved in your browser's local storage. This record is not sent to us. “Clear all my saved data” at the bottom of any question page removes your answers, scores and bookmarks. To remove everything, including your chosen paper and language, clear the data of this site in your browser settings.</p>
+<p>Your answers, score, bookmarks, timed tests, chosen paper, language and text size, and the place where you stopped are saved in your browser's local storage. This record is not sent to us. Your browser also keeps a copy of the pages you have opened, so that they still work when your internet is weak or off. “Clear all my saved data” at the bottom of any question page removes your answers, scores and bookmarks. To remove everything, including your chosen paper and language, clear the data of this site in your browser settings.</p>
 <h2>What is sent when you answer</h2>
 <p>To show what share of people chose each option, the site sends the question's id and the number of the option you picked to a small counter that runs on Cloudflare. We store only a total for each option. We do not store who answered, an IP address or the time. Answers in a timed test are not sent.</p>
 <h2>Visitor count</h2>
@@ -861,7 +888,7 @@ TRY_SLUG = "ctet-2023-01-11-paper-1-q15"    # sample question in the HTML; asset
 # Before the page is painted: hide the first-visit top for a returning visitor, and take a visitor who chose Hindi to the Hindi home.
 # Someone who comes to the English home from another page of the site asked for it, so they get it, and English from then on.
 HOME_HEAD = """
-<script>try{var o=JSON.parse(localStorage.getItem('pk_app')||'{}'),h=document.documentElement;if(h.lang==='en'&&o.hi===true)location.replace('hi/');if(o.p||localStorage.getItem('pk_last')){h.classList.add('ret');setTimeout(function(){h.classList.remove('ret')},4000)}else{h.classList.add('newq');setTimeout(function(){h.classList.remove('newq')},2500)}}catch(e){}</script>""".replace("@BASE@", BASE_PATH)
+<script>try{var o=JSON.parse(localStorage.getItem('pk_app')||'{}'),h=document.documentElement;if(h.lang==='en'&&o.hi===true)location.replace('hi/');if(o.p||localStorage.getItem('pk_last')){h.classList.add('ret');setTimeout(function(){h.classList.remove('ret')},4000)}else if(o.ti!=null){h.classList.add('newq');setTimeout(function(){h.classList.remove('newq')},2500)}}catch(e){}</script>""".replace("@BASE@", BASE_PATH)
 
 
 def app_script(up):
@@ -1059,6 +1086,14 @@ def main():
     partorder = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}
     urls = []
     weights = weightage.compute(data, subject_of)
+    codes = json.load(open(os.path.join(ROOT, "data", "topics", "topics.json"), encoding="utf-8"))
+    topic_of = {qslug(q): codes[q["id"]] for q in live if q["id"] in codes}
+    topic_names = {(p, k): weightage.topics_of(p, k) for p in PAPERS for k in PAPER_SUBJECTS[p]}
+    TOPIC_PAGES.clear()
+    for (p, k), names in topic_names.items():
+        for t in names:
+            if sum(1 for q in live if q["paper"] == p and subject_of(q) == k and topic_of.get(qslug(q)) == t) >= 5:
+                TOPIC_PAGES.add((p, k, t))
 
     hi_pslugs = {f"{q['date']}-{PAPERS[q['paper']]['slug']}" for q in live if qslug(q) in HIQ}
     hi_subj = {(q["paper"], subject_of(q)) for q in live if qslug(q) in HIQ}
@@ -1088,10 +1123,15 @@ def main():
             f'<a href="{"" if (n - 1) // PER_PAGE == 0 else f"page-{(n - 1) // PER_PAGE + 1}/"}#q{n}">{esc(SUBJECTS[k][1])}</a>'
             for k, n in first_of.items())
         note = (" Paper 2 has two streams: Mathematics & Science, and Social Studies. Jump to yours below." if paper == "P2" else "")
-        intro = f'<p class="lead">{esc(setlabel(setc))}, English version.{note} Tap an option to check your answer.</p><p class="jumps">Sections: {jumps}</p>'
+        full = sum(60 if k == "sst" else 30 for k in PAPER_SUBJECTS[paper])
+        gone = [SUBJECTS[k][1] for k in PAPER_SUBJECTS[paper] if k not in subj]
+        here = (f"{len(qs)} of this paper's {full} questions{' (both streams)' if paper == 'P2' else ''} are here, with the numbers they have in the booklet."
+                + (f" The {' and '.join(gone)} section is not on the site." if gone else "")
+                + " The rest are left out because they need a figure, their text did not come out clearly, or CBSE dropped them.")
+        intro = f'<p class="lead">{esc(setlabel(setc))}, English version.{note} Tap an option to check your answer.</p><p class="muted">{here}</p><p class="jumps">Sections: {jumps}</p>'
         crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{pname} year wise", f"ctet/{PAPERS[paper]['slug']}/year-wise/"), (f"{session} ({fdate(d)})", f"ctet/{pslug}/")]
         alts = [("en", f"ctet/{pslug}/"), ("hi", f"hi/ctet/{pslug}/"), ("x-default", f"ctet/{pslug}/")] if pslug in hi_pslugs else None
-        intro = intro.replace("</p><p class=\"jumps\">", f' <a href="pdf/">Question paper PDF with answer key</a>.</p><p class="jumps">', 1)
+        intro = intro.replace("</p><p class=\"muted\">", f' <a href="pdf/">Question paper PDF with answer key</a>.</p><p class="muted">', 1)
         where, written = quiz_set(pslug, f"ctet/{pslug}/", h1, title, desc, crumbs, qs, intro=intro, alts=alts, real_no=True, title_max=70)
         written.append(pdf_page(qs, pslug, session, d, paper, setc, crumbs))
         # the section links on page 1 are relative to page 1; make them work from page 1 only
@@ -1131,7 +1171,7 @@ def main():
             ]
             tail = f"""<section class="seo"><h2>About CTET {esc(pname)} {esc(name)}</h2><p>{esc(what)}</p>
 <h3>Topics covered</h3><ul>{''.join(f'<li>{esc(t)}</li>' for t in topics)}</ul>
-<h3>Topic-wise weightage</h3>{weight_table(weights[(paper, k)], f"Average marks per paper, out of {weights[(paper, k)]['total']}, counted from {weights[(paper, k)]['papers']} papers", lambda t, n: practice_url("../../../", "en", f"topic/{paper[1]}/{k}/{t}"))}
+<h3>Topic-wise weightage</h3>{weight_table(weights[(paper, k)], f"Average marks per paper, out of {weights[(paper, k)]['total']}, counted from {weights[(paper, k)]['papers']} papers", lambda t, n: topic_link("../", paper, k, t, n))}
 <p><a href="../weightage/">Full CTET {esc(pname)} weightage →</a></p>
 <h3>How to prepare</h3><p>{esc(tip)}</p>
 <h3>Frequently asked questions</h3>{faq_html(faqs)}
@@ -1144,6 +1184,35 @@ def main():
             where, written = quiz_set(f"{paper}-{k}", sb, h1, title, desc, crumbs, qs,
                                       intro=intro, tail=tail, extra_ld=[faq_ld(faqs)], alts=alts)
             subj_where.update(where)
+            urls += written
+
+    # ---- one list page for every topic of the weightage table
+    for (paper, k), names in topic_names.items():
+        pname, sname, sslug = PAPERS[paper]["short"], SUBJECTS[k][1], f"ctet/{PAPERS[paper]['slug']}/{SUBJECTS[k][0]}/"
+        marks = {t: (m, r) for t, _, m, r in weights[(paper, k)]["rows"]}
+        for t, name in names.items():
+            if (paper, k, t) not in TOPIC_PAGES:
+                continue
+            qs = sorted((q for q in live if q["paper"] == paper and subject_of(q) == k and topic_of.get(qslug(q)) == t),
+                        key=lambda q: (q["date"], q["qno"]))
+            qs.sort(key=lambda q: q["date"], reverse=True)
+            years = sorted({q["date"][:4] for q in qs})
+            base = f"{sslug}{topic_slug(name)}/"
+            short = {"cdp": "CDP", "evs": "EVS", "sst": "SST"}.get(k, sname)
+            plain_name = re.sub(r"\s*\((?!Gardner).*?\)", "", name)
+            h1 = f"{plain_name}: CTET {pname} {short} Questions"
+            title = f"{plain_name}: CTET {pname} {short} PYQs with Answers"
+            m, r = marks.get(t, (0, 0))
+            desc = (f"{len(qs)} CTET {pname} {sname} previous year questions on {plain_name} ({years[0]} to {years[-1]}), "
+                    f"with CBSE's official answers and short explanations. Free, no login.")
+            intro = (f'<p class="lead">{len(qs)} questions on this topic from CTET {pname} {esc(sname)}, newest first. '
+                     + (f"It carries about {m:.1f} marks in an average paper. " if m else "") + "Tap an option to check it instantly.</p>")
+            others = " · ".join(topic_link("../../", paper, k, o, n) for o, n in names.items() if o != t and (paper, k, o) in TOPIC_PAGES)
+            tail = (f'<section class="seo"><h2>Other {esc(sname)} topics in {esc(pname)}</h2><p class="links">{others}</p>'
+                    f'<p class="links"><a href="../">All {esc(sname)} questions</a> · <a href="../../weightage/">{esc(pname)} weightage of every topic</a></p></section>')
+            crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{pname} subject wise", f"ctet/{PAPERS[paper]['slug']}/subject-wise/"), (sname, sslug), (plain_name, base)]
+            OGIMG[base] = f"og-{PAPERS[paper]['slug']}-{SUBJECTS[k][0]}.png"
+            _, written = quiz_set(f"{paper}-{k}-topic-{t}", base, h1, title, desc, crumbs, qs, intro=intro, tail=tail, title_max=70)
             urls += written
 
     # ---- single-question pages
@@ -1160,7 +1229,7 @@ def main():
               **flashcard(SUBJECTS[subject_of(q)][1], plain, [q["options"][a - 1] for a in q["answer"]], " or ", EXPL.get(sid))}
         spath, _ = subj_where[sid]
         shiftw = f" {q['set']}" if q["set"] in ("Morning", "Evening") else ""
-        body = f"""<h1 class="qh">CTET {held(session, q['date'])}{shiftw}{',' if 'held' in held(session, q['date']) else ''} {esc(pname)} Question {q['qno']} ({esc(SUBJECTS[subject_of(q)][1])})</h1>
+        body = f"""<h1 class="qh">CTET {held(session, q['date'])}{shiftw}{',' if 'held' in held(session, q['date']) else ''} {esc(pname)} Question {q['qno']}: {esc(SUBJECTS[subject_of(q)][1])}</h1>
 {passage(q['context'], 1) if q['context'] else ''}
 <div class="single">{qblock(q, q['qno'], up, show_link=False)}</div>
 {next_btn(next_of.get(sid), up + "ctet/q/", "Next question")}
@@ -1170,9 +1239,19 @@ def main():
             body += f'<p class="src"><a href="{up}hi/q/{sid}/" lang="hi" hreflang="hi">यह प्रश्न हिंदी में देखें →</a></p>'
         order = subj_order[(paper, subject_of(q))]
         i0 = order.index(sid)
-        rel = [x for x in order[i0 + 1:] + order[:i0] if EXPL.get(x)][:3]
+        rest = order[i0 + 1:] + order[:i0]
+        tp = topic_of.get(sid)
+        same = [x for x in rest if topic_of.get(x) == tp and EXPL.get(x)] if tp and tp != "comp" else []
+        rel = (same + [x for x in rest if EXPL.get(x) and x not in same[:3]])[:3]
         if rel:
-            body += '<section class="related"><h2>Related questions</h2><ul>' + "".join(
+            tn = weightage.topics_of(paper, subject_of(q)).get(tp, "")
+            more = (paper, subject_of(q), tp) in TOPIC_PAGES and same
+            head2 = f"More questions on {esc(tn)}" if more else "Related questions"
+            body += f'<section class="related"><h2>{head2}</h2>'
+            if more:
+                pdir = f"{up}ctet/{PAPERS[paper]['slug']}/"
+                body += "<p>" + topic_link(pdir, paper, subject_of(q), tp, tn, f"All {len(same) + 1} questions on this topic") + "</p>"
+            body += '<ul>' + "".join(
                 f'<li><a href="{up}ctet/q/{x}/">{esc(clip(re.sub(chr(92) + "s+", " ", byid[x]["question"]), 90))}</a></li>' for x in rel) + "</ul></section>"
         crumbs = [("Home", ""), ("CTET", "ctet/"), (f"{session} {pname}", ypath), (f"Q{q['qno']}", path)]
         mon = fdate(q["date"])
@@ -1195,7 +1274,7 @@ def main():
         s = PAPERS[paper]["slug"]
         return "".join(
             f'<a class="scard" data-name="{esc(SUBJECTS[k][1].lower())} {PAPERS[paper]["short"].lower()}" href="{up}ctet/{s}/{SUBJECTS[k][0]}/">'
-            f'<i>{SUBJECTS[k][2]}</i><span><b>{esc(SUBJECTS[k][1])}</b><small>{subj_counts[(paper, k)]:,} PYQs</small></span><em>→</em></a>'
+            f'<i>{SUBJECTS[k][2]}</i><span><b>{esc(SUBJECTS[k][1])}{vh(", " + PAPERS[paper]["short"])}</b><small>{subj_counts[(paper, k)]:,} PYQs</small></span><em>→</em></a>'
             for k in PAPER_SUBJECTS[paper] if (paper, k) in subj_counts)
 
     def year_cards(paper, up):
@@ -1224,7 +1303,9 @@ def main():
         path = f"ctet/{s}/subject-wise/"
         body = f"""<h1>CTET {pname} Subject Wise Questions</h1>
 <p class="lead">All {n:,} {pname} previous year questions, grouped by subject. Pick a subject and practise questions from every exam since 2018.</p>
-{search_box('Search a subject or any question…', True)}{RESUME}<div class="sgrid">{subject_cards(paper, '../../../')}</div>"""
+{search_box('Search a subject or any question…', True)}{RESUME}<div class="sgrid">{subject_cards(paper, '../../../')}</div>
+<h2>Topic wise</h2><p class="muted">Every topic of CTET {pname}, with its previous year questions.</p>
+{''.join(f'<h3>{esc(SUBJECTS[k][1])}</h3><p class="links">' + " · ".join(topic_link("../", paper, k, t, n) for t, n in topic_names[(paper, k)].items() if (paper, k, t) in TOPIC_PAGES) + "</p>" for k in PAPER_SUBJECTS[paper])}"""
         write(path + "index.html", page(f"CTET {pname} Subject Wise PYQs with Answers | {SITE}",
                                         f"CTET {PAPERS[paper]['name']} previous year questions subject wise: " + ", ".join(SUBJECTS[k][1] for k in PAPER_SUBJECTS[paper]) + ". Official answers, free.",
                                         body, path, [("Home", ""), ("CTET", "ctet/"), (f"{pname} subject wise", path)], image=f"og-{s}.png"))
@@ -1277,7 +1358,7 @@ def main():
 <div><b>Official answers</b><p>Every answer is taken from CBSE's final answer key, after objections were settled.</p></div>
 <div><b>Instant check</b><p>Tap an option and see right away if you got it. Your score is kept as you go.</p></div>
 <div><b>Pick up where you left off</b><p>Your progress and bookmarks stay saved in your browser, with no account needed.</p></div>
-<div><b>Every paper since 2018</b><p>Including all 41 computer-based shift papers of the December 2022 exam.</p></div></div>
+<div><b>{len(papers)} papers since 2018</b><p>Including 41 computer-based shift papers of the December 2022 exam.</p></div></div>
 <section class="seo"><h2>About CTET</h2><p>The Central Teacher Eligibility Test (CTET) is conducted by CBSE, usually twice a year. Paper 1 is for teachers of Classes I–V and Paper 2 for Classes VI–VIII. Each paper has 150 one-mark multiple-choice questions, to be finished in 2½ hours, with no negative marking. Solving previous year questions is the fastest way to learn the pattern, because CBSE tests the same ideas again and again.</p>
 <h2>Frequently asked questions</h2>{faq_html(HOME_FAQ)}</section>"""
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "alternateName": ["PYQKaro"], "url": BASE_URL,
@@ -1297,7 +1378,7 @@ def main():
 <h2>Why we built it</h2>
 <p>Previous year questions are the best guide to CTET because CBSE tests the same ideas again and again. But the official papers are scattered across dozens of PDFs and Google Drive links, many in two columns of English and Hindi, and the answer keys are separate documents. Most PYQ sites either hide the questions behind a sign-up or retype them with mistakes. We wanted one clean place where a teacher-aspirant can open any CTET paper since 2018, tap an answer and see at once whether it is right.</p>
 <h2>Where the questions come from</h2>
-<ol class="steps"><li><b>Official papers only.</b> We downloaded every question booklet that CBSE has published on ctet.nic.in from December 2018 to March 2026: {len(papers)} papers in all. The December 2022 exam was computer-based, so its 41 shift papers exist only as images. We read those with OCR and then checked every word against a dictionary of words that appear in printed CTET papers.</li>
+<ol class="steps"><li><b>Official papers only.</b> We download the question booklets that CBSE publishes on ctet.nic.in: {len(papers)} papers from December 2018 to March 2026 so far. The December 2022 exam was computer-based, so its 41 shift papers here exist only as images. We read those with OCR and then checked every word against a dictionary of words that appear in printed CTET papers.</li>
 <li><b>Matched to the right key.</b> Each booklet has a set code (or, for computer-based tests, a question ID). We match each question to that exact set in CBSE's final answer key, so the answer you see is the one CBSE used to mark that paper.</li>
 <li><b>Final key, not provisional.</b> CBSE first publishes a provisional key, takes objections from candidates, and then publishes a final key. We use only the final key. Where CBSE accepted more than one option, we show every accepted option. Where CBSE dropped a question, we leave it out.</li></ol>
 <h2>How we check the text</h2>
@@ -1305,7 +1386,7 @@ def main():
 <ul><li>four options, none empty and no two the same;</li><li>no text from the Hindi column mixed into the English;</li><li>no text that spilled over from the next question;</li><li>no broken maths symbols (×, ÷, °, ², ₹) and no OCR misreads;</li><li>no question that depends on a figure or table we could not reproduce.</li></ul>
 <p>A question that fails any check is held back. About 2,000 questions are held back today, mostly ones with figures, tables or maths layouts. They will be added once they have been fixed by hand.</p>
 <h2>Independent solve</h2>
-<p>Official keys are occasionally wrong, so we are also solving every question afresh without looking at the key. When our solve agrees with CBSE's key, the question shows a <span class="chip ok">✓ Verified</span> badge. When they disagree, the question is reviewed by hand; until then we show CBSE's answer, because that is the answer the exam used. Today {verified:,} questions are verified this way, and the number grows with every update.</p>
+<p>Official keys are occasionally wrong, so we solved every question afresh without looking at the key. This was done by software in January 2027 and covered all {total:,} questions. It agreed with CBSE's key on about 96 in 100. Where it did not, we looked at the question again. We always show CBSE's answer, because that is the answer the exam used, and {len(DOUBTS)} questions carry an “under review” note because another option looks as good or better. A <span class="chip ok">✓ Verified</span> badge marks {verified:,} questions that were also matched one by one in an earlier check.</p>
 <h2>Explanations</h2>
 <p>Every question has a short explanation: why the correct option is right and, where it helps, why the others are not. Explanations are written to agree with CBSE's final key and with the NCERT and NCF ideas that CTET tests. Where the official key itself looks doubtful, the question carries an “under review” note and says why. {nex:,} questions have an explanation today.</p>
 <h2>What we don't do</h2>
@@ -1313,7 +1394,7 @@ def main():
 <h2>Corrections</h2>
 <p>If you find a typing mistake, a wrong answer or an explanation you disagree with, please <a href="../contact/">report it</a> with the question link. Every report is checked against the original paper and CBSE's key, and corrections go live in the next update, usually within a few days.</p>
 <h2>Current status</h2>
-<p>{total:,} questions live from {len(papers)} papers · {verified:,} verified by an independent solve · {nex:,} with explanations · last updated {date.today().strftime('%d %B %Y')}.</p>"""
+<p>{total:,} questions live from {len(papers)} papers · all solved again in January 2027 · {nex:,} with explanations · last updated {date.today().strftime('%d %B %Y')}.</p>"""
     write("about/index.html", page(f"About {SITE}: how we check CTET answers", "How PYQ Karo sources every CTET question from official CBSE papers, matches it to CBSE's final answer key, checks the text and adds explanations.",
                                    about, "about/", [("Home", ""), ("How we check", "about/")]))
     urls.append("about/")
@@ -1336,7 +1417,11 @@ def main():
         shift = f" {setc}" if setc in ("Morning", "Evening") else ""
         idx.append(["p", f"CTET {session} {PAPERS[p]['short']} ({fdate(d)}{shift})",
                     f"ctet {session} {PAPERS[p]['short']} {fdate(d)} {fdate(d, '%d %B %Y')} {d}{shift} question paper", f"ctet/{pslug}/"])
-    for sid, q in byid.items():
+    for (p, k), names in topic_names.items():
+        for t, n in names.items():
+            if (p, k, t) in TOPIC_PAGES:
+                idx.append(["p", f"{n}: CTET {PAPERS[p]['short']} {SUBJECTS[k][1]}", f"{n} topic ctet {PAPERS[p]['short']} {SUBJECTS[k][1]}", f"ctet/{PAPERS[p]['slug']}/{SUBJECTS[k][0]}/{topic_slug(n)}/"])
+    for sid, q in sorted(byid.items(), key=lambda x: x[1]["date"], reverse=True):    # newest first, so they come first among equal matches
         qt = re.sub(r"\s+", " ", q["question"])[:240]
         ot = " | ".join(o[:60] for o in q["options"])
         idx.append(["q", f"{exam_label(q)} · {PAPERS[q['paper']]['short']} Q{q['qno']} · {SUBJECTS[subject_of(q)][1]}", qt + " || " + ot, f"ctet/q/{sid}/"]
@@ -1357,6 +1442,22 @@ def main():
     if not NOINDEX:
         json.dump(LASTMOD, open(LASTMOD_FILE, "w"), separators=(",", ":"), sort_keys=True)
     write("robots.txt", "User-agent: *\n" + ("Disallow: /\n" if NOINDEX else f"Allow: /\nSitemap: {BASE_URL}sitemap.xml\n"))
+    write("site.webmanifest", json.dumps({
+        "name": "PYQ Karo: CTET previous year questions", "short_name": SITE, "id": BASE_PATH, "start_url": BASE_PATH, "scope": BASE_PATH, "display": "standalone",
+        "lang": "en-IN", "background_color": "#ffffff", "theme_color": "#2f2e96", "categories": ["education"],
+        "icons": [{"src": f"{BASE_PATH}assets/icon-180.png", "sizes": "180x180", "type": "image/png"}, {"src": f"{BASE_PATH}assets/icon-512.png", "sizes": "512x512", "type": "image/png"}]}, indent=1))
+    sw = open(os.path.join(ROOT, "site_src", "sw.js"), encoding="utf-8").read()
+    write("sw.js", sw.replace("@BASE@", BASE_PATH).replace("@VERSION@", hashlib.md5("".join(VER.values()).encode()).hexdigest()[:8])
+          .replace("@CSS@", VER["style.css"]).replace("@QUIZ@", VER["quiz.js"]).replace("@APP@", VER["app.js"]))
+    for frm, to in [("ctet/paper-1/", "ctet/paper-1/subject-wise/"), ("ctet/paper-2/", "ctet/paper-2/subject-wise/"), ("ctet/q/", "ctet/"),
+                    ("hi/ctet/", "hi/"), ("hi/ctet/paper-1/", "hi/"), ("hi/ctet/paper-2/", "hi/"), ("hi/q/", "hi/")]:
+        write(frm + "index.html", f'<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>CTET PYQs | {SITE}</title>'
+              f'<link rel="canonical" href="{BASE_URL}{to}"><meta http-equiv="refresh" content="0; url={BASE_PATH}{to}">'
+              f'<p><a href="{BASE_PATH}{to}">Open the page</a></p></html>\n')
+    write("offline/index.html", page(f"No internet | {SITE}", "This page was not saved on your phone or computer yet.",
+                                     f'<h1>No internet</h1><p class="lead">This page is not saved on your device yet. Pages and questions that you opened before still work.</p><p><a class="big" href="{BASE_PATH}practice/#topics">Go to practice</a></p><p lang="hi">इंटरनेट नहीं है। जो पेज और प्रश्न आप पहले खोल चुके हैं, वे चलेंगे।</p>',
+                                     "offline/", [("Home", ""), ("No internet", "offline/")], robots_override="noindex"))
+    write(".well-known/security.txt", f"Contact: {BASE_URL}contact/\nExpires: 2027-12-31T18:29:00.000Z\nPreferred-Languages: en, hi\nCanonical: {BASE_URL}.well-known/security.txt\n")
     write(".nojekyll", "")
     print(f"built {len(urls)} pages, {total} questions ({verified} double-checked), noindex={NOINDEX}")
 

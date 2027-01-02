@@ -59,7 +59,7 @@
   "qno": 3,
   "part": "I",
   "context": null,
-  "question": "_____ is a primary agent/agency of socialisation and\nagent/agency of socialisation among young children.",
+  "question": "_____ is a primary agent/agency of socialisation and _____ is a secondary agent/agency of socialisation among young children.",
   "options": [
    "Family; library",
    "Parents’ workplace; neighbourhood",
@@ -239,7 +239,7 @@
    "their ability to measure a broad range of skills",
    "having an implicit western culture bias",
    "considering social influence on intelligence",
-   "overestimating the influence of emotions of cognition"
+   "overestimating the influence of emotions on cognition"
   ],
   "flags": [],
   "section": "Child Development & Pedagogy",
@@ -970,7 +970,7 @@
   "question": "Which one of the following groups of letters have only one line of symmetry ?",
   "options": [
    "B, I, H",
-   "C,G,U",
+   "C, G, U",
    "D, E, M",
    "N, A, B"
   ],
@@ -1324,7 +1324,7 @@
   "qno": 53,
   "part": "II",
   "context": null,
-  "question": "When asked to find out 354 + 99, a primary grade student, solves it in the following way :\n354 +99 = 354 +99+1-1=354+ 100-1 = 454-1 = 453\nThe strategy used by the student to find the sum is known as",
+  "question": "When asked to find out 354 + 99, a primary grade student, solves it in the following way :\n354 + 99 = 354 + 99 + 1 - 1 = 354 + 100 - 1 = 454 - 1 = 453 The strategy used by the student to find the sum is known as",
   "options": [
    "Substitution",
    "Addition-Subtraction",
@@ -1478,7 +1478,7 @@
   "qno": 59,
   "part": "II",
   "context": null,
-  "question": "When asked to solve 12 x 25, a child uses the following method :\n12 x 25=3x 4x 25=3 x 100=300\nAs a constructivist mathematics teacher what will be your reaction to the strategy used by the\nchild ?",
+  "question": "When asked to solve 12 x 25, a child uses the following method :\n12 x 25 = 3 x 4 x 25 = 3 x 100 = 300 As a constructivist mathematics teacher what will be your reaction to the strategy used by the\nchild ?",
   "options": [
    "Accept the answer but tell the child that it is not the right way to do multiplication.",
    "Instruct the child to seek help from other students to solve the problem using correct algorithm.",

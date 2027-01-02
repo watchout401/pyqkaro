@@ -159,7 +159,7 @@
   "qno": 7,
   "part": "I",
   "context": null,
-  "question": "When presented with the ‘Heinz dilemma, 8-year old Gurpreet responded that Heinz should\nsteal the money because he needs it. At which stage of moral reasoning is children’s judgment\nof right and wrong determined by personal needs and wants ?",
+  "question": "When presented with the ‘Heinz dilemma’, 8-year old Gurpreet responded that Heinz should\nsteal the money because he needs it. At which stage of moral reasoning is children’s judgment\nof right and wrong determined by personal needs and wants ?",
   "options": [
    "Punishment and Obedience Orientation",
    "Instrumental Relativist Orientation",
@@ -1068,7 +1068,7 @@
   "qno": 43,
   "part": "II",
   "context": null,
-  "question": "Weights (in kg) of 21 children of a class are given below :\n45.2, 44.8, 42.5, 44, 46, 43,\n46.8, 45.8, 44.4, 47.3, 49.2,\n52.2, 47.8, 54.4, 50, 52.1,\n50.3, 48, 49, 46, 53.5\nHow many children have their weights between 45 kg to 50 kg ?",
+  "question": "Weights (in kg) of 21 children of a class are given below :\n45.2, 44.8, 42.5, 44, 46, 43,\n46.8, 45.8, 44.4, 47.3, 49.2,\n52.2, 47.8, 54.4, 50, 52.1,\n50.3, 48, 49, 46, 53.5 How many children have their weights between 45 kg to 50 kg ?",
   "options": [
    "8",
    "9",
@@ -1093,7 +1093,7 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "The following table shows the number of vehicles sold by a dealer in 5 months :\nMonth : No. of vehicles sold\nJanuary : 225\nFebruary : 318\nMarch : 272\nApril : 180\nMay : 178\nTotal number of vehicles sold by the dealer in January and March is less than the total number of vehicles sold in February, April and May by",
+  "question": "The following table shows the number of vehicles sold by a dealer in 5 months :\nMonth : No. of vehicles sold January : 225 February : 318 March : 272 April : 180 May : 178 Total number of vehicles sold by the dealer in January and March is less than the total number of vehicles sold in February, April and May by",
   "options": [
    "178",
    "179",
@@ -1118,7 +1118,7 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "Observe the following pattern :\n1+2=3\n3+3=6\n6+5=11\n11+7= 18\n18+11=29\n29+ 13=42\n42+x=y\nWhat is the value of (x + y) ?",
+  "question": "Observe the following pattern :\n1+2=3 3+3=6 6+5=11 11+7=18 18+11=29 29+13=42 42+x=y What is the value of (x + y) ?",
   "options": [
    "72",
    "76",
@@ -1193,7 +1193,7 @@
   "qno": 48,
   "part": "II",
   "context": null,
-  "question": "A Class-III student solves the problem of addition in the following way :\n5128 + 2707 = 78215\nWhich is the most appropriate strategy to help the student to identify his/her error ?",
+  "question": "A Class-III student solves the problem of addition in the following way :\n5128 + 2707 = 78215 Which is the most appropriate strategy to help the student to identify his/her error ?",
   "options": [
    "Ask the student to check the answer with his peers",
    "Ask the student to use approximation to find the sum and compare his answer",
@@ -1776,7 +1776,7 @@
   "qno": 71,
   "part": "III",
   "context": null,
-  "question": "The house of a student is at X and his school is at Y and there is no straight path between X\nand Y. So, in order to reach the school the student goes first to A which is 60 m due South of\nX, then to B which is 60 m due East of A, then to C which is 50 m due South of B and finally\nteaches his school which is 60 m due East of C. With respect to the school the correct direction\nof his house is",
+  "question": "The house of a student is at X and his school is at Y and there is no straight path between X\nand Y. So, in order to reach the school the student goes first to A which is 60 m due South of\nX, then to B which is 60 m due East of A, then to C which is 50 m due South of B and finally reaches his school which is 60 m due East of C. With respect to the school the correct direction\nof his house is",
   "options": [
    "South-East",
    "South-West",

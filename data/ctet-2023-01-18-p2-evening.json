@@ -773,7 +773,7 @@
   "qno": 31,
   "part": "II",
   "context": null,
-  "question": "What is the place value of 7 in the greatest 5 - digit number formed by using the digits 2,\n4,7,9 and 8, without repetition of digits ?",
+  "question": "What is the place value of 7 in the greatest 5-digit number formed by using the digits 2, 4, 7, 9 and 8, without repetition of digits ?",
   "options": [
    "70000",
    "7000",
@@ -2080,7 +2080,7 @@
   "options": [
    "Students work collaboratively and are engaged in task oriented dialogue",
    "Teachers elicit students’ ideas and experiences to plan teaching learning",
-   "Teachers use specific out come based end term assessment only to give feedback",
+   "Teachers use specific outcome based end term assessment only to give feedback",
    "Students are given frequent opportunities to engage in complex and meaningful problem solving tasks"
   ],
   "flags": [],
@@ -3110,7 +3110,7 @@
   "qno": 62,
   "part": "III",
   "context": null,
-  "question": "Consider the following mineral deposits :\n(A) Limestone deposits of caucasus region of France\n(B) Manganese deposition of Georgia and Ukraine\n(C) Phosphate beds of Algeria\nWhich kind of rocks holds these deposits ?",
+  "question": "Consider the following mineral deposits :\n(A) Limestone deposits of caucasus region of France\n(B) Manganese deposition of Georgia and Ukraine\n(C) Phosphate beds of Algeria Which kind of rocks holds these deposits ?",
   "options": [
    "Igneous rocks",
    "Sedimentary rocks",

@@ -817,7 +817,7 @@
   "qno": 33,
   "part": "II",
   "context": null,
-  "question": "What should be subtracted from 105 x 806 to get 83902 ?",
+  "question": "What should be subtracted from 105 × 806 to get 83902 ?",
   "options": [
    "829",
    "728",
@@ -1097,7 +1097,7 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "Study the following table and select the correct statement :\nGame liked by students : Number of students\nCricket : 90\nVolleyball : 75\nFootball : 55\nBadminton : 60\n(one student likes only one game)",
+  "question": "Study the following table and select the correct statement :\nGame liked by students : Number of students Cricket : 90 Volleyball : 75 Football : 55 Badminton : 60 (one student likes only one game)",
   "options": [
    "The number of students who like Volleyball is less than the number of students who like Badminton.",
    "The number of students who like Cricket is 25 more than the number of students who like Football.",
@@ -1122,7 +1122,7 @@
   "qno": 45,
   "part": "II",
   "context": null,
-  "question": "Number obtained by 30 students in a mathematics test are given below :\n20, 18, 17, 19, 24, 26, 20, 17, 19, 18, 24, 16, 17, 20, 15, 14, 20, 11, 09, 25, 17, 22, 23, 25, 24,\n20, 19, 18, 17, 26\nThe difference between the number of students who obtained less than 20 marks to that of\nthose who obtained 20 or more marks is :",
+  "question": "Number obtained by 30 students in a mathematics test are given below :\n20, 18, 17, 19, 24, 26, 20, 17, 19, 18, 24, 16, 17, 20, 15, 14, 20, 11, 09, 25, 17, 22, 23, 25, 24,\n20, 19, 18, 17, 26 The difference between the number of students who obtained less than 20 marks to that of\nthose who obtained 20 or more marks is :",
   "options": [
    "1",
    "2",
@@ -1297,7 +1297,7 @@
   "qno": 52,
   "part": "II",
   "context": null,
-  "question": "A child writes number names against each number as\n1: One\n2: To\n3: Three\n4: For\n5: Five\nWhich of the following is correct for the given context ?",
+  "question": "A child writes number names against each number as 1: One 2: To 3: Three 4: For 5: Five\nWhich of the following is correct for the given context ?",
   "options": [
    "The child is unable to understand symbolic representation of numbers",
    "The child is using homophones incorrectly",
@@ -2584,7 +2584,7 @@
   "set": "Morning",
   "qno": 102,
   "part": "IV",
-  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
+  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar laces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
   "question": "The lad can attain greatness if he",
   "options": [
    "works hard.",
@@ -2663,7 +2663,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar faces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
+  "context": "Directions : Read the following extract and answer the questions by choosing the best / most\nappropriate options :\nFigure it out for yourself, my lad,\nYou've all that the greatest of men have had,\nTwo arms, two hands, two legs, two eyes,\nAnd a brain to use if you would be wise.\nWith this equipment they all began,\nSo start for the top and say “I can.”\nLook them over, the wise and great,\nThey take their food from a common plate\nAnd similar knives and forks they use,\nWith similar laces they tie their shoes,\nThe world considers them brave and smart.\nBut you've all they had when they made their start.",
   "question": "The line, ‘Two arms, two hands, two legs, two eyes’ is an example of",
   "options": [
    "Alliteration",

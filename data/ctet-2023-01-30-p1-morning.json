@@ -917,7 +917,7 @@
   "qno": 37,
   "part": "II",
   "context": null,
-  "question": "Look at the following units of measuring length :\nkm, mm, m, cm, dm\nIf we arrange them in ascending order, which unit will be at fourth place ?",
+  "question": "Look at the following units of measuring length :\nkm, mm, m, cm, dm. If we arrange them in ascending order, which unit will be at fourth place ?",
   "options": [
    "cm",
    "dm",
@@ -1096,7 +1096,7 @@
   "qno": 44,
   "part": "II",
   "context": null,
-  "question": "Read the data given in following table and select the correct statement :\nGame liked by students : Number of students\nFootball : 60\nChess : 50\nBadminton : 70\nVolleyball : 20\n(One student likes one game only)",
+  "question": "Read the data given in following table and select the correct statement :\nGame liked by students : Number of students Football : 60 Chess : 50 Badminton : 70 Volleyball : 20 (One student likes one game only)",
   "options": [
    "The number of students who like Chess is more than the number of students who like Football.",
    "The number of students who like Badminton is less than the number of students who like Football.",
@@ -1373,7 +1373,7 @@
   "qno": 55,
   "part": "II",
   "context": null,
-  "question": "When asked to calculate 5 x 28, a child solves it in the following way :\n5x 28= 28x 5=(14x 2) x5=14 x (2x5) =14 x 10 = 140\nThe child has used\na. Commutative law\nb. Distributive law\nc. Associative law\nChoose the correct option :",
+  "question": "When asked to calculate 5 x 28, a child solves it in the following way :\n5 × 28 = 28 × 5 = (14 × 2) × 5 = 14 × (2 × 5) = 14 × 10 = 140. The child has used\na. Commutative law\nb. Distributive law\nc. Associative law\nChoose the correct option :",
   "options": [
    "(a) and (c)",
    "(a) and (b)",
@@ -1855,7 +1855,7 @@
   "qno": 74,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements about a tree named “Desert Oak\" :\nA. This tree is found in the deserts of Abu Dhabi.\nB. This tree grows almost as tall as the height of a common classroom of an\nelementary school, i.e., about 4 metres.\nC. Its roots go deep down into the ground till they reach the water level.\nD. The length of the root of this tree is about 50 such trees laid down in a line end\nto end one after the other.\nE. This tree has very few leaves.\nThe correct statements are",
+  "question": "Consider the following statements about a tree named “Desert Oak\" :\nA. This tree is found in the deserts of Abu Dhabi.\nB. This tree grows almost as tall as the height of a common classroom of an\nelementary school, i.e., about 4 metres.\nC. Its roots go deep down into the ground till they reach the water level.\nD. The length of the root of this tree is about 50 such trees laid down in a line end\nto end one after the other.\nE. This tree has very few leaves. The correct statements are",
   "options": [
    "A, B and",
    "A, D and E",
@@ -2656,7 +2656,7 @@
   "set": "Morning",
   "qno": 105,
   "part": "IV",
-  "context": "Read the poem given below and answer the questions by choosing the best/most appropriate\noptions :\nWinter is the king of showmen,\nTurning tree trumps into snow men\nAnd houses into birthday cakes\nAnd spreading sugar over lakes.\nSmooth and clean and frosty white,\nThe world looks good enough to bite.\nThat's the season to be young,\nCatching snowflakes on your tongue !\nSnow is snowy when it’s snowing.\nI'm sorry it's slushy when it’s going.",
+  "context": "Read the poem given below and answer the questions by choosing the best/most appropriate\noptions :\nWinter is the king of showmen,\nTurning tree stumps into snow men\nAnd houses into birthday cakes\nAnd spreading sugar over lakes.\nSmooth and clean and frosty white,\nThe world looks good enough to bite.\nThat's the season to be young,\nCatching snowflakes on your tongue !\nSnow is snowy when it’s snowing.\nI'm sorry it's slushy when it’s going.",
   "question": "Name the literary device used in “spreading sugar” in line number 4.",
   "options": [
    "Assonance",

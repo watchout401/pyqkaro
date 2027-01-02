@@ -1045,7 +1045,7 @@
   "qno": 42,
   "part": "II",
   "context": null,
-  "question": "The following table shows the number of students in School ABC, present on different days of a week.\nStudy the table and answer the question :\nDays Number of students present\nMonday 382\nTuesday 390\nWednesday 405\nThursday 411\nFriday 388\nThe total number of students present on Tuesday and Thursday exceeds the total number of students present\non Monday and Friday by :",
+  "question": "The following table shows the number of students in School ABC, present on different days of a week.\nStudy the table and answer the question :\nDays: Number of students present Monday: 382 Tuesday: 390 Wednesday: 405 Thursday: 411 Friday: 388 The total number of students present on Tuesday and Thursday exceeds the total number of students present\non Monday and Friday by :",
   "options": [
    "37",
    "31",
@@ -1626,7 +1626,7 @@
   "qno": 65,
   "part": "III",
   "context": null,
-  "question": "Match the Classical dances with the States associated :\nClassical Dance :\nA. Bharatanatyam\nB. Kathak\nC. Mohiniattam\nD. Kuchipudi\nState :\ni. Andhra Pradesh\nii. Kerala\niii. Uttar Pradesh\niv. Tamil Nadu\nChoose the correct option from the following :",
+  "question": "Match the Classical dances with the States associated :\nClassical Dance :\nA. Bharatanatyam\nB. Kathak\nC. Mohiniattam\nD. Kuchipudi State:\ni. Andhra Pradesh\nii. Kerala\niii. Uttar Pradesh\niv. Tamil Nadu\nChoose the correct option from the following :",
   "options": [
    "A‑i, B‑iii, C‑ii, D‑iv",
    "A‑iii, B‑iv, C‑i, D‑ii",
@@ -1776,7 +1776,7 @@
   "qno": 71,
   "part": "III",
   "context": null,
-  "question": "Consider the following statements :\n(i) Dr. Beaumont is the person who on the basis of his experiments found many secrets\nabout digestion of food.\n(ii) He found that a stomach churns the food to digest it with the help of digestive juices\nsecreted by it.\n(iii) He also found that the juice in our stomach is basic.\n(iv) Dr. Beaumont did experiments on the stomach of the same person for nineteen years.\nThe correct statements are :",
+  "question": "Consider the following statements :\n(i) Dr. Beaumont is the person who on the basis of his experiments found many secrets\nabout digestion of food.\n(ii) He found that a stomach churns the food to digest it with the help of digestive juices\nsecreted by it.\n(iii) He also found that the juice in our stomach is basic.\n(iv) Dr. Beaumont did experiments on the stomach of the same person for nineteen years. The correct statements are:",
   "options": [
    "(ii) and (iv)",
    "(i) and (iii)",
@@ -1851,7 +1851,7 @@
   "qno": 74,
   "part": "III",
   "context": null,
-  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Sometimes, kings got their orders inscribed so that people could see, read and obey them.\nReason (A) : There are other kinds of inscriptions as well where kings and queens recorded what they did.",
+  "question": "Given below are two statements, one marked as Assertion (A) and the other as Reason (R). Read the\nstatements and choose the correct option.\nAssertion (A) : Sometimes, kings got their orders inscribed so that people could see, read and obey them.\nReason (R) : There are other kinds of inscriptions as well where kings and queens recorded what they did.",
   "options": [
    "(A) is true, but (R) is false.",
    "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
@@ -3113,7 +3113,7 @@
   "options": [
    "He returned home to live a long life.",
    "He suffered from a mysterious illness all his life.",
-   "He migrated and lived in another city .",
+   "He migrated and lived in another city.",
    "He died a tragic death."
   ],
   "flags": [],
@@ -3384,7 +3384,7 @@
   "qno": 135,
   "part": "V",
   "context": null,
-  "question": "Read the following statements :\nA. Dialect is a variety of a language, spoken in one part of a country.\nB. Languages have written literature but dialects have oral tradition.\nWhich of these statements is/are linguistically correct about language and dialect ?",
+  "question": "Read the following statements :\nA. Dialect is a variety of a language, spoken in one part of a country.\nB. Languages have written literature but dialects have oral tradition. Which of these statements is/are linguistically correct about language and dialect ?",
   "options": [
    "Only A is true.",
    "Both A and B are true.",

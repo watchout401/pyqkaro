@@ -84,7 +84,7 @@
   "qno": 4,
   "part": "I",
   "context": null,
-  "question": "According to Jean Piaget, when a child is shown a toy and then it is hidden. Instead of forgetting,\nabout it the child tries to find that toy. At _____ stage this characteristic is found in the\nchild, and it is called",
+  "question": "According to Jean Piaget, when a child is shown a toy and then it is hidden. Instead of forgetting about it, the child tries to find that toy. At _____ stage this characteristic is found in the\nchild, and it is called _____.",
   "options": [
    "Preoperational, egocentrism",
    "Preoperational, object permanence",
@@ -109,7 +109,7 @@
   "qno": 5,
   "part": "I",
   "context": null,
-  "question": "To facilitate cognitive development in children, Jean Piaget gave importance to\nwhile Lev Vygotsky emphasised",
+  "question": "To facilitate cognitive development in children, Jean Piaget gave importance to _____ while Lev Vygotsky emphasised _____.",
   "options": [
    "activity; language",
    "language; activity",
@@ -593,7 +593,7 @@
   "context": null,
   "question": "In means-end analysis :",
   "options": [
-   "A-step-by-step prescribed procedure is followed for achieving the goals.",
+   "A step-by-step prescribed procedure is followed for achieving the goals.",
    "The problem is divided into a number of intermediate goals and then focus on solving each sub-goal.",
    "The students begin at the goal and move back to the unsolved initial problem.",
    "The student limits her search for solutions to situations that have something in common with the one you currently face."
@@ -3432,7 +3432,7 @@
   "options": [
    "All efforts to reach a common understanding within a classroom are futile.",
    "The teacher's role involves giving the most appropriate explanation of the text book.",
-   "Teachers need to re - select, re - define and re-interpret text material while teaching.",
+   "Teachers need to re-select, re-define and re-interpret text material while teaching.",
    "Text book knowledge is to be rendered ‘given’ with very little scope for interpretation."
   ],
   "flags": [],
@@ -3771,7 +3771,7 @@
    "(C), (A), (D) and (B)",
    "(A), (D), (B) and (C)",
    "(D), (B), (C) and (A)",
-   "(B), (C) (A) and (D)"
+   "(B), (C), (A) and (D)"
   ],
   "flags": [],
   "section": "Social Studies",
