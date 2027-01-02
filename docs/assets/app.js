@@ -36,7 +36,7 @@
     const id = keyOf(test.p, test.d, test.st), o = tests[id];
     if (!o && test.at) return false;
     if (o) { test.a = o.a; test.left = Math.min(test.left, o.left); }
-    if (k) test.a[k] = c;
+    if (k && test.a[k] === c) delete test.a[k]; else if (k) test.a[k] = c;   // the same option again takes the answer back
     test.at = Date.now(); tests[id] = test; save('pk_tests', tests);
     return true;
   }
@@ -653,6 +653,8 @@
     const c = APP.querySelector('.clock'); if (c) c.textContent = clock(t);
   }
 
+  if (APP && 'serviceWorker' in navigator && location.protocol === 'https:') addEventListener('load', () => navigator.serviceWorker.register(BASE + 'sw.js').catch(() => { }));
+
   // ---------- addresses ----------
   function route() {
     let at = location.hash.slice(1); try { at = decodeURIComponent(at); } catch { }   // a damaged address opens Topics
@@ -692,7 +694,8 @@
     addEventListener('pagehide', () => { if (T()) keepTest(); tick.at = 0; });
     setInterval(tick, 1000);
     const ref = document.referrer;         // where the Back arrow of a set leads: the page of this site you came from
-    if (ref.startsWith(location.origin + BASE) && !ref.startsWith(location.origin + BASE + 'practice/')) {
+    const nav1 = performance.getEntriesByType && performance.getEntriesByType('navigation')[0], again = nav1 && nav1.type === 'reload';   // a reload does not change where you came from
+    if (!again && ref.startsWith(location.origin + BASE) && !ref.startsWith(location.origin + BASE + 'practice/')) {
       const path = ref.slice(location.origin.length).split('#')[0];
       from(path === BASE || path === BASE + 'hi/' ? 'home' : path);
     }
@@ -700,6 +703,7 @@
   } else {
     const c = document.documentElement.classList;
     need();
-    if (!P.p && TRIES) another(() => c.contains('newq')).then(() => { if (c.contains('newq')) draw(); }).catch(() => { }).then(() => c.remove('newq'));
+    if (!P.p && TRIES && P.ti == null) { P.ti = Math.floor(Math.random() * TRIES); keep(); }   // first visit: the question that is already in the page
+    else if (!P.p && TRIES) another(() => c.contains('newq')).then(() => { if (c.contains('newq')) draw(); }).catch(() => { }).then(() => c.remove('newq'));
   }
 })();

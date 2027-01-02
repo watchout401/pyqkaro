@@ -1,0 +1,26 @@
+{
+ "name": "PYQ Karo: CTET previous year questions",
+ "short_name": "PYQ Karo",
+ "id": "/",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "lang": "en-IN",
+ "background_color": "#ffffff",
+ "theme_color": "#2f2e96",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "/assets/icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

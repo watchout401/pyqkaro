@@ -2,15 +2,17 @@
 @font-face{font-family:Hind;font-weight:400;font-display:swap;src:url(fonts/hind-latin-400.woff2) format("woff2");unicode-range:U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+20AC,U+2122,U+2212}
 @font-face{font-family:Hind;font-weight:600;font-display:swap;src:url(fonts/hind-latin-600.woff2) format("woff2");unicode-range:U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+20AC,U+2122,U+2212}
 @font-face{font-family:Hind;font-weight:700;font-display:swap;src:url(fonts/hind-latin-700.woff2) format("woff2");unicode-range:U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+20AC,U+2122,U+2212}
-@font-face{font-family:Hind;font-weight:400;font-display:swap;src:url(fonts/hind-devanagari-400.woff2) format("woff2");unicode-range:U+901-903,U+905-90D,U+90F-911,U+913-928,U+92A-933,U+935-939,U+93C-945,U+947-949,U+94B-94D,U+950,U+958-970,U+972,U+200B-200D,U+20B9,U+25CC}
-@font-face{font-family:Hind;font-weight:600;font-display:swap;src:url(fonts/hind-devanagari-600.woff2) format("woff2");unicode-range:U+901-903,U+905-90D,U+90F-911,U+913-928,U+92A-933,U+935-939,U+93C-945,U+947-949,U+94B-94D,U+950,U+958-970,U+972,U+200B-200D,U+20B9,U+25CC}
-@font-face{font-family:Hind;font-weight:700;font-display:swap;src:url(fonts/hind-devanagari-700.woff2) format("woff2");unicode-range:U+901-903,U+905-90D,U+90F-911,U+913-928,U+92A-933,U+935-939,U+93C-945,U+947-949,U+94B-94D,U+950,U+958-970,U+972,U+200B-200D,U+20B9,U+25CC}
+@font-face{font-family:Hind;font-weight:400;font-display:swap;src:url(fonts/hind-devanagari-400.woff2) format("woff2");unicode-range:U+901-903,U+905-90D,U+90F-911,U+913-928,U+92A-933,U+935-939,U+93C-945,U+947-949,U+94B-94D,U+950,U+958-970,U+972,U+200B-200D,U+25CC}
+@font-face{font-family:Hind;font-weight:600;font-display:swap;src:url(fonts/hind-devanagari-600.woff2) format("woff2");unicode-range:U+901-903,U+905-90D,U+90F-911,U+913-928,U+92A-933,U+935-939,U+93C-945,U+947-949,U+94B-94D,U+950,U+958-970,U+972,U+200B-200D,U+25CC}
+@font-face{font-family:Hind;font-weight:700;font-display:swap;src:url(fonts/hind-devanagari-700.woff2) format("woff2");unicode-range:U+901-903,U+905-90D,U+90F-911,U+913-928,U+92A-933,U+935-939,U+93C-945,U+947-949,U+94B-94D,U+950,U+958-970,U+972,U+200B-200D,U+25CC}
 :root{color-scheme:light;--ink:#191b2e;--b:#2f2e96;--a:#f5a034;--ok:#14713a;--okbg:#e6f6ec;--no:#bf3524;--nobg:#fdecea;--l:#dfe1ec;--m:#5b6078;--soft:#ecedf9;--tint:#f3f4fa}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
 body{margin:0;font:17px/1.55 Hind,"Noto Sans Devanagari",system-ui,sans-serif;color:var(--ink);background:#fff;overflow-wrap:break-word}
 button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0;text-align:start}
 a{color:var(--b);text-underline-offset:3px}
+html[lang=en] [lang=hi]{font-family:system-ui,"Noto Sans Devanagari",sans-serif}   /* a word or two of Hindi on an English page: no 140 KB font for it */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 [hidden]{display:none!important}
 button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,h1:focus-visible{outline:3px solid var(--a);outline-offset:2px}h1:focus{outline:none}
 svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
@@ -99,6 +101,7 @@ body>.tabs{position:fixed;inset:auto 0 0;z-index:20}
 .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px;max-height:270px;overflow:auto}
 .rgrid a{font-size:14px;line-height:1.2;text-align:center;min-height:44px;display:grid;place-items:center;padding:4px;border:1.5px solid var(--l);border-radius:10px;text-decoration:none;color:var(--ink)}.rgrid a.cur{background:var(--b);color:#fff;border-color:var(--b)}
 .src{font-size:15px;color:var(--m)}.related ul{padding-left:20px}.related li{margin-bottom:8px}
+.bmr{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--l)}.bmr .bm{flex:1;border:0}.bmx{min-width:44px;min-height:44px;font-size:24px;line-height:1;color:var(--m);text-align:center;border-radius:10px}.bmx:hover{background:var(--tint);color:var(--no)}
 .bm{display:block;border-bottom:1px solid var(--l);padding:12px 0;text-decoration:none;color:var(--ink)}.bm small{display:block;color:var(--b);font-weight:600;font-size:15px}
 .reset{margin-left:10px;font-size:15px}.foot .reset,.single .reset{margin-left:0}
 .reset button{font-weight:600;min-height:44px;margin-right:14px;color:var(--b);text-decoration:underline;text-underline-offset:3px}.reset button.yes{color:var(--no)}

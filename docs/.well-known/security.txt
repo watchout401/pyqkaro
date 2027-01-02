@@ -1,0 +1,4 @@
+Contact: https://pyqkaro.in/contact/
+Expires: 2027-12-31T18:29:00.000Z
+Preferred-Languages: en, hi
+Canonical: https://pyqkaro.in/.well-known/security.txt
