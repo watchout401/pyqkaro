@@ -5,7 +5,7 @@
 //   POST /vote   body {"id": "<question id>", "o": 1-4}  -> {"id": ..., "c": [n1, n2, n3, n4]}
 //   GET  /stats?ids=<id>,<id>,...  (max 30)            -> {"<id>": [n1, n2, n3, n4], ...}
 
-const ORIGINS = ['https://watchout401.github.io'];
+const ORIGINS = ['https://pyqkaro.in', 'https://www.pyqkaro.in', 'https://watchout401.github.io'];
 const ID_RE = /^[a-z0-9-]{5,80}$/;
 
 function cors(req) {

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://watchout401.github.io/pyqkaro/sitemap.xml
+Sitemap: https://pyqkaro.in/sitemap.xml

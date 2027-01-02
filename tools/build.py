@@ -23,7 +23,7 @@ import appdata, weightage
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs")
 SITE = "PYQ Karo"
-BASE_URL = os.environ.get("BASE_URL", "https://watchout401.github.io/pyqkaro/")
+BASE_URL = os.environ.get("BASE_URL", "https://pyqkaro.in/")
 BASE_PATH = urlparse(BASE_URL).path
 REPO = "https://github.com/watchout401/pyqkaro"
 CONTACT_EMAIL = ""    # shown on the contact page and in the privacy note when filled in. It is public, so use an address made for the site.
